@@ -145,7 +145,7 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 @media(prefers-reduced-motion:reduce){.scroll-cue span{animation:none;opacity:.8}}
 
 /* ---------- section shells ---------- */
-.sec{padding:64px 0}
+.sec{padding-block:64px}
 .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:30px;flex-wrap:wrap}
 .sec-head>div{min-width:0;flex:1 1 220px}
 .sec-head h2{overflow-wrap:break-word}
@@ -159,10 +159,10 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .arrow:hover{border-color:var(--gold);color:var(--gold);background:rgba(197,139,60,.08)}
 .arrow svg{width:15px;height:15px}
 /* ---------- categories ---------- */
-.cats{background:var(--espresso);border-block:1px solid var(--line)}
-.cats .rail{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 14px;scrollbar-width:none;scroll-behavior:smooth}
+.cats{background:var(--espresso);border-block:1px solid var(--line);overflow:hidden}
+.cats .rail{display:flex;gap:12px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x mandatory;width:100%;max-width:100%}
 .cats .rail::-webkit-scrollbar{display:none}
-.cat{flex:0 0 auto;width:112px;text-align:center;padding:14px 6px 12px;border:1px solid transparent;border-radius:16px;transition:.35s var(--ease);color:var(--taupe)}
+.cat{flex:0 0 auto;scroll-snap-align:start;width:108px;text-align:center;padding:14px 6px 12px;border:1px solid transparent;border-radius:16px;transition:.35s var(--ease);color:var(--taupe)}
 .cat img{width:66px;height:66px;border-radius:50%;object-fit:cover;margin:0 auto 9px;border:1px solid rgba(64,51,41,.9);transition:.35s var(--ease);filter:saturate(.92)}
 .cat span{display:block;font-family:'Alexandria';font-size:12.5px;font-weight:600;color:#DED4C4}
 .cat:hover{transform:translateY(-4px)}
@@ -247,9 +247,9 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .search svg{width:16px;height:16px;color:var(--taupe);flex:none}
 .search input{flex:1;background:none;border:0;outline:none;color:var(--ivory);font-family:'Tajawal';font-size:13.5px}
 .search input::placeholder{color:#7E7367}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none;scroll-snap-type:x mandatory;width:100%;max-width:100%}
 .chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;border:1px solid var(--line);border-radius:100px;padding:9px 16px;font-size:12.5px;color:#CFC4B4;background:rgba(33,26,21,.55);transition:.3s}
+.chip{flex:0 0 auto;scroll-snap-align:start;border:1px solid var(--line);border-radius:100px;padding:9px 16px;font-size:12.5px;color:#CFC4B4;background:rgba(33,26,21,.55);transition:.3s}
 .chip:hover{border-color:rgba(197,139,60,.55);color:var(--gold)}
 .chip.on{background:var(--gold);border-color:var(--gold);color:#1A130D;font-weight:700}
 .menu-list{display:grid;min-width:0;gap:0;border-top:1px solid var(--line)}
@@ -904,42 +904,42 @@ var PH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d];});}
 var CATS=[["الكل", "all"], ["عروض", "c0"], ["الأكثر طلبًا", "c1"], ["وجبات اقتصادية", "c2"], ["شوربة", "c3"], ["سلطات", "c4"], ["مقبلات", "c5"], ["ساشيمي", "c6"], ["هوسو ماكي", "c7"], ["ماكي خضار", "c8"], ["أورا رولز", "c9"], ["أورا رولز مميزة", "c10"], ["أورا رولز جديدة", "c11"], ["أورا رولز حارة", "c12"], ["تيبانياكي", "c13"], ["تيماكي مميز", "c14"], ["نيجيري", "c15"], ["أوشي وجونكان", "c16"], ["عيلة فيلادلفيا", "c17"], ["رولز جديدة", "c18"], ["نيجيري خضار", "c19"], ["تشيراشي", "c20"], ["نودلز مقلية", "c21"], ["أطباق رئيسية", "c22"], ["أطباق إيطالية", "c23"], ["تاكو", "c24"], ["بيتزا", "c25"], ["أطباق جانبية", "c26"], ["صوصات", "c27"]];
 var D=[
- {id:"a0",n:"عرض ٤٠ قطعة ١",c:"عروض",p:2560,d:"",img:"001"},
- {id:"a1",n:"عرض ٤٠ قطعة ٢",c:"عروض",p:2560,d:"",img:"002"},
- {id:"a2",n:"عرض ٤٠ قطعة ٣",c:"عروض",p:2560,d:"",img:"003"},
- {id:"a3",n:"عرض ٤٠ قطعة ٤",c:"عروض",p:2560,d:"",img:"004"},
- {id:"a4",n:"عرض ٤٠ قطعة ٥",c:"عروض",p:2560,d:"",img:"005"},
- {id:"a5",n:"عرض ميكس ١",c:"عروض",p:2340,d:"",img:"006"},
- {id:"a6",n:"عرض ميكس ٢",c:"عروض",p:2340,d:"",img:"007"},
- {id:"a7",n:"عرض ميكس ٣",c:"عروض",p:2340,d:"",img:"008"},
- {id:"a8",n:"عرض ميكس ٤",c:"عروض",p:2340,d:"",img:"009"},
- {id:"a9",n:"كومبو ١٦ قطعة ١",c:"عروض",p:1250,d:"",img:"010"},
- {id:"a10",n:"كومبو ١٦ قطعة ٢",c:"عروض",p:1250,d:"",img:"011"},
- {id:"a11",n:"كومبو ١٦ قطعة ٣",c:"عروض",p:1250,d:"",img:"012"},
- {id:"a12",n:"كومبو ١٦ قطعة ٤",c:"عروض",p:1250,d:"",img:"013"},
+ {id:"a0",n:"عرض ٤٠ قطعة (١)",c:"عروض",p:2560,d:"",img:"001"},
+ {id:"a1",n:"عرض ٤٠ قطعة (٢)",c:"عروض",p:2560,d:"",img:"002"},
+ {id:"a2",n:"عرض ٤٠ قطعة (٣)",c:"عروض",p:2560,d:"",img:"003"},
+ {id:"a3",n:"عرض ٤٠ قطعة (٤)",c:"عروض",p:2560,d:"",img:"004"},
+ {id:"a4",n:"عرض ٤٠ قطعة (٥)",c:"عروض",p:2560,d:"",img:"005"},
+ {id:"a5",n:"عرض ميكس (١)",c:"عروض",p:2340,d:"",img:"006"},
+ {id:"a6",n:"عرض ميكس (٢)",c:"عروض",p:2340,d:"",img:"007"},
+ {id:"a7",n:"عرض ميكس (٣)",c:"عروض",p:2340,d:"",img:"008"},
+ {id:"a8",n:"عرض ميكس (٤)",c:"عروض",p:2340,d:"",img:"009"},
+ {id:"a9",n:"كومبو ١٦ قطعة (١)",c:"عروض",p:1250,d:"",img:"010"},
+ {id:"a10",n:"كومبو ١٦ قطعة (٢)",c:"عروض",p:1250,d:"",img:"011"},
+ {id:"a11",n:"كومبو ١٦ قطعة (٣)",c:"عروض",p:1250,d:"",img:"012"},
+ {id:"a12",n:"كومبو ١٦ قطعة (٤)",c:"عروض",p:1250,d:"",img:"013"},
  {id:"a13",n:"Spider Roll",c:"الأكثر طلبًا",p:466,d:"",img:"014"},
  {id:"a14",n:"Crispy Roll",c:"الأكثر طلبًا",p:418,d:"",img:"015"},
  {id:"a15",n:"Volcano Roll",c:"الأكثر طلبًا",p:488,d:"",img:"016"},
  {id:"a16",n:"Spicy Salmon Roll",c:"الأكثر طلبًا",p:488,d:"",img:"017"},
  {id:"a17",n:"French Kiss Roll",c:"الأكثر طلبًا",p:514,d:"",img:"018"},
- {id:"a18",n:"كومبو ١٦ قطعة ١",c:"الأكثر طلبًا",p:1250,pmax:968,d:"",img:"019"},
+ {id:"a18",n:"كومبو ١٦ قطعة (١)",c:"الأكثر طلبًا",p:1250,pmax:968,d:"",img:"019"},
  {id:"a19",n:"Spicy Shrimp and Crab Salad",c:"الأكثر طلبًا",p:640,d:"",img:"020"},
- {id:"a20",n:"عرض ٤٠ قطعة ٥",c:"الأكثر طلبًا",p:2560,pmax:2024,d:"",img:"021"},
+ {id:"a20",n:"عرض ٤٠ قطعة (٥)",c:"الأكثر طلبًا",p:2560,pmax:2024,d:"",img:"021"},
  {id:"a21",n:"Shake Sashimi",c:"الأكثر طلبًا",p:418,d:"",img:"022"},
  {id:"a22",n:"California Roll",c:"الأكثر طلبًا",p:418,d:"",img:"023"},
- {id:"a23",n:"عرض ٤٠ قطعة ١",c:"وجبات اقتصادية",p:2560,pmax:2024,d:"",img:"024"},
- {id:"a24",n:"عرض ٤٠ قطعة ٢",c:"وجبات اقتصادية",p:2560,pmax:2024,d:"",img:"025"},
- {id:"a25",n:"عرض ٤٠ قطعة ٣",c:"وجبات اقتصادية",p:2560,pmax:2024,d:"",img:"026"},
- {id:"a26",n:"عرض ٤٠ قطعة ٤",c:"وجبات اقتصادية",p:2560,pmax:2024,d:"",img:"027"},
- {id:"a27",n:"عرض ٤٠ قطعة ٥",c:"وجبات اقتصادية",p:2560,pmax:2024,d:"",img:"028"},
- {id:"a28",n:"عرض ميكس ١",c:"وجبات اقتصادية",p:2340,pmax:1815,d:"",img:"029"},
- {id:"a29",n:"عرض ميكس ٢",c:"وجبات اقتصادية",p:2340,pmax:1815,d:"",img:"030"},
- {id:"a30",n:"عرض ميكس ٣",c:"وجبات اقتصادية",p:2340,pmax:1815,d:"",img:"031"},
- {id:"a31",n:"عرض ميكس ٤",c:"وجبات اقتصادية",p:2340,pmax:1815,d:"",img:"032"},
- {id:"a32",n:"كومبو ١٦ قطعة ١",c:"وجبات اقتصادية",p:1250,pmax:968,d:"",img:"033"},
- {id:"a33",n:"كومبو ١٦ قطعة ٢",c:"وجبات اقتصادية",p:1250,pmax:968,d:"",img:"034"},
- {id:"a34",n:"كومبو ١٦ قطعة ٣",c:"وجبات اقتصادية",p:1250,pmax:968,d:"",img:"035"},
- {id:"a35",n:"كومبو ١٦ قطعة ٤",c:"وجبات اقتصادية",p:1250,pmax:968,d:"",img:"036"},
+ {id:"a23",n:"عرض ٤٠ قطعة (١)",c:"وجبات اقتصادية",p:2560,pmax:2024,d:"",img:"024"},
+ {id:"a24",n:"عرض ٤٠ قطعة (٢)",c:"وجبات اقتصادية",p:2560,pmax:2024,d:"",img:"025"},
+ {id:"a25",n:"عرض ٤٠ قطعة (٣)",c:"وجبات اقتصادية",p:2560,pmax:2024,d:"",img:"026"},
+ {id:"a26",n:"عرض ٤٠ قطعة (٤)",c:"وجبات اقتصادية",p:2560,pmax:2024,d:"",img:"027"},
+ {id:"a27",n:"عرض ٤٠ قطعة (٥)",c:"وجبات اقتصادية",p:2560,pmax:2024,d:"",img:"028"},
+ {id:"a28",n:"عرض ميكس (١)",c:"وجبات اقتصادية",p:2340,pmax:1815,d:"",img:"029"},
+ {id:"a29",n:"عرض ميكس (٢)",c:"وجبات اقتصادية",p:2340,pmax:1815,d:"",img:"030"},
+ {id:"a30",n:"عرض ميكس (٣)",c:"وجبات اقتصادية",p:2340,pmax:1815,d:"",img:"031"},
+ {id:"a31",n:"عرض ميكس (٤)",c:"وجبات اقتصادية",p:2340,pmax:1815,d:"",img:"032"},
+ {id:"a32",n:"كومبو ١٦ قطعة (١)",c:"وجبات اقتصادية",p:1250,pmax:968,d:"",img:"033"},
+ {id:"a33",n:"كومبو ١٦ قطعة (٢)",c:"وجبات اقتصادية",p:1250,pmax:968,d:"",img:"034"},
+ {id:"a34",n:"كومبو ١٦ قطعة (٣)",c:"وجبات اقتصادية",p:1250,pmax:968,d:"",img:"035"},
+ {id:"a35",n:"كومبو ١٦ قطعة (٤)",c:"وجبات اقتصادية",p:1250,pmax:968,d:"",img:"036"},
  {id:"a36",n:"Miso Soup",c:"شوربة",p:184,d:"",img:"037"},
  {id:"a37",n:"Tom Yum Soup",c:"شوربة",p:400,d:"",img:"038"},
  {id:"a38",n:"Spicy Miso Shrimp Soup",c:"شوربة",p:408,d:"",img:"039"},
@@ -1634,6 +1634,27 @@ window.__hero={go:go,index:function(){return cur;}};
     document.getElementById('enqDone2').addEventListener('click',close);
   });
 })();
+</script>
+<script>
+/* clean-cut horizontal rails: settle on a card edge, never a half tab */
+function snapRail(el){
+  if(!el||el.__snap) return; el.__snap=1;
+  function off(k){return k.getBoundingClientRect().left - el.getBoundingClientRect().left + el.scrollLeft;}
+  function pad(){var k=el.lastElementChild; if(!k) return;
+    el.style.paddingRight=Math.max(0, el.clientWidth - k.getBoundingClientRect().width)+'px';}
+  var t=null;
+  el.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){
+    var kids=el.children; if(!kids.length) return;
+    var max=el.scrollWidth-el.clientWidth, s=el.scrollLeft;
+    if(s>=max-1) return;
+    var best=off(kids[0]), bd=1e9, o, i;
+    for(i=0;i<kids.length;i++){o=off(kids[i]); if(Math.abs(o-s)<bd){bd=Math.abs(o-s);best=o;}}
+    if(Math.abs(best-s)>1) el.scrollTo({left:best,behavior:'smooth'});
+  },160);},{passive:true});
+  new MutationObserver(pad).observe(el,{childList:true});
+  pad();
+}
+document.addEventListener('DOMContentLoaded',function(){snapRail(document.getElementById('catRail'));snapRail(document.getElementById('chips'));});
 </script>
 </body>
 </html>
