@@ -969,6 +969,7 @@ function fillFromData(){
   var om=$(".offer .offer-media img"); if(om&&h0.img){ om.src=U(h0.img,900,900); om.alt=h0.n; }
   var on=$(".offer h2"); if(on) on.textContent=h0.n;
   var op=$(".offer .offer-prices .now"); if(op) op.textContent=ar(h0.p);
+  $$(".price").forEach(function(e){ if(!/[0-9\u0660-\u0669]/.test(e.textContent)) e.innerHTML=ar(h0.p)+" <span>جنيه</span>"; });
 }
 
 renderCats(); renderChips(); renderPop(); renderOffers(); renderMenu(); fillFromData();
