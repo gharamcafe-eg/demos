@@ -302,6 +302,7 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .opt .p{margin-inline-start:auto;color:var(--gold);font-size:12px}
 .modal-foot{display:flex;align-items:center;gap:12px;margin-top:18px}
 .modal-foot .qty{padding:4px}
+.modal-foot .mprice{font-family:'Alexandria';font-weight:700;color:var(--gold);font-size:17px;white-space:nowrap}
 .modal-foot .btn{flex:1}
 .avail{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:#9CB489;margin-top:10px}
 .avail i{width:6px;height:6px;border-radius:50%;background:var(--olive)}
@@ -612,7 +613,7 @@ html,body{max-width:100%;overflow-x:hidden}
           <p id="sc3Desc">دجاج مقرمش في عيشة بطاطس مع كول سلو وصوص حار.</p>
           <div class="sc3-row">
             <span class="sc3-price" id="sc3Price">١١٥<i>جنيه</i></span>
-            <a class="btn btn-gold" href="#menu">اطلب دلوقتي
+            <a class="btn btn-gold" href="#menu">شوف المنيو
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></a>
           </div>
           <span class="sc3-count" id="sc3Count" aria-live="polite">١ <b>/</b> ٣</span>
@@ -950,12 +951,11 @@ function openDish(id){
       return '<label><input type="checkbox" name="ex" value="'+e[0]+'"><span>'+e[0]+'</span><span class="p">+ '+ar(e[1])+'</span></label>';
     }).join("")+'</div>':'')+
     '<div class="modal-foot">'+
-    '<button class="btn btn-gold" id="mAdd">ابعتلنا رسالة على الخاص · <span id="mPrice">'+ar(x.p)+'</span> جنيه</button></div>'+
+    '<span class="mprice">'+ar(x.p)+' جنيه</span>'+
+    '<button class="btn btn-gold" id="mAdd">ابعتلنا رسالة على الخاص</button></div>'+
     '<button class="x" id="mClose" style="position:absolute;top:12px;inset-inline-start:12px;background:rgba(16,14,12,.7)">✕</button></div>';
   $("#modal").classList.add("on"); document.body.style.overflow="hidden";
   var price=function(){ var s=x.p; SIZES.forEach(function(z){ if(z[0]===mState.size) s+=z[1]; }); mState.extras.forEach(function(n){ EXTRAS.forEach(function(e){ if(e[0]===n) s+=e[1]; }); }); return s; };
-  $$('input[name=sz]').forEach(function(r){ r.addEventListener("change",function(){ mState.size=r.value; refresh(); }); });
-  $$('input[name=ex]').forEach(function(c){ c.addEventListener("change",function(){ var i=mState.extras.indexOf(c.value); if(c.checked&&i<0) mState.extras.push(c.value); if(!c.checked&&i>-1) mState.extras.splice(i,1); refresh(); }); });
   $("#mAdd").addEventListener("click",function(){ window.open("https://www.instagram.com/howlinbirds/","_blank"); });
   $("#mClose").addEventListener("click",closeModal);
 }
