@@ -722,7 +722,7 @@ html,body{max-width:100%;overflow-x:hidden}
     <div class="wrap">
       <div class="sec-head rv">
         <div><span class="kicker">الأكثر طلبًا</span><h2>اللي الكل بيرجعله</h2>
-          <p>رولز وساشيمي ونيجيري بيتعملوا بعد ما تطلب.</p></div>
+          <p>رولز وساشيمي ونيجيري — والأسعار في المنيو.</p></div>
         <a class="btn btn-ghost" href="#menu" style="height:44px;padding:0 20px">المنيو كامل</a>
       </div>
       <div class="grid" id="popGrid"></div>
@@ -879,7 +879,7 @@ function card(x){
     '</div></article>';
 }
 var OFFRE=/Offer|Combo|عرض|كومبو/;
-function renderPop(){ $("#popGrid").innerHTML=D.filter(function(x){return !OFFRE.test(x.n);}).sort(function(a,b){return (a.lt||999)-(b.lt||999)}).slice(0,8).map(card).join(""); }
+function renderPop(){ $("#popGrid").innerHTML=D.filter(function(x){return !OFFRE.test(x.n)&&x.p>0&&x.img&&!/صوص|إضاف|Sauce|Extras|Dips|Topper/i.test(x.c+x.n);}).sort(function(a,b){return (a.lt||999)-(b.lt||999)}).slice(0,8).map(card).join(""); }
 function renderOffers(){ var box=$("#offList"); if(!box) return; var seen={};box.innerHTML=D.filter(function(x){if(OFFRE.test(x.n)&&!seen[x.n]){seen[x.n]=1;return true;}return false;}).map(function(x){return '<div class="offrow"><span class="on">'+x.n+'</span><span class="op">'+ar(x.p)+'<i>جنيه</i></span></div>';}).join(""); }
 function renderMenu(){
   var list=$("#menuList");
