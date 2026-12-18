@@ -1,0 +1,1268 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ahl Al Karam</title>
+<meta name="description" content="Ahl Al Karam: عروض، الأكثر طلبًا، فطار، شوربة. المنيو كامل بالأسعار.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700;800&family=Tajawal:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Anton&display=swap" rel="stylesheet">
+<style>
+:root{
+  --obsidian:#0A0C11; --espresso:#121823; --gold:#C9A227; --ivory:#EFEAE0;
+  --burgundy:#7A4A2E; --olive:#4F5D45; --taupe:#98A2AE; --line:#232B38;
+  --pad:20px; --max:1240px; --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--obsidian);color:var(--ivory);
+  font-family:'Tajawal',system-ui,sans-serif;font-size:15px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+h1,h2,h3,h4{font-family:'Alexandria',system-ui,sans-serif;margin:0;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul,dl,dd,dt{list-style:none;margin:0;padding:0}
+.lat{font-family:'Playfair Display',serif}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.ground{
+  position:relative;background-color:var(--obsidian);
+  background-image:
+    radial-gradient(900px 520px at 78% -6%, rgba(197,139,60,.10), transparent 62%),
+    radial-gradient(700px 460px at 4% 12%, rgba(140,47,32,.09), transparent 65%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='220' height='220' filter='url(%23n)' opacity='.5'/></svg>");
+  background-blend-mode:normal,normal,overlay;
+}
+/* ---------- utility strip ---------- */
+.util{background:#0B0908;border-bottom:1px solid rgba(64,51,41,.55);font-size:11.5px;color:var(--taupe)}
+.util.wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:34px;flex-wrap:wrap}
+.util.grp{display:flex;align-items:center;gap:16px}
+.util b{color:var(--ivory);font-weight:500}
+.util.dot{width:5px;height:5px;background:var(--olive);border-radius:50%;display:inline-block;margin-inline-end:6px}
+.util a:hover{color:var(--gold)}
+/* ---------- nav ---------- */
+.head{position:sticky;top:0;z-index:60;background:rgba(16,14,12,.72);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:background.4s,border-color.4s}
+.head.solid{background:rgba(33,26,21,.96);border-bottom-color:var(--line)}
+.head.wrap{display:flex;align-items:center;gap:18px;min-height:72px}
+.brand{display:flex;align-items:center;gap:10px;margin-inline-end:auto}
+.brand.mark{width:38px;height:38px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold)}
+.brand.mark svg{width:19px;height:19px}
+.brand.ar{font-family:'Alexandria';font-weight:800;font-size:19px;letter-spacing:-.02em}
+.brand.en{font-family:'Playfair Display';font-size:9.5px;letter-spacing:.34em;color:var(--gold);display:block;margin-top:-2px}
+.nav{display:none;align-items:center;gap:26px;font-size:13.5px;font-weight:500}
+.nav a{position:relative;padding:6px 0;color:#DED4C4;transition:color.3s}
+.nav a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform.35s var(--ease)}
+.nav a:hover,.nav a.on{color:var(--gold)}
+.nav a:hover::after,.nav a.on::after{transform:scaleX(1)}
+.actions{display:flex;align-items:center;gap:8px}
+.icon-btn{width:40px;height:40px;display:grid;place-items:center;border:1px solid rgba(64,51,41,.8);border-radius:50%;color:#DED4C4;transition:.3s}
+.icon-btn:hover{border-color:var(--gold);color:var(--gold)}
+.icon-btn svg{width:17px;height:17px}
+.login{display:none;font-size:12.5px;color:var(--taupe);border-inline-start:1px solid var(--line);padding-inline-start:14px}
+.login:hover{color:var(--gold)}
+@media(min-width:900px){.nav{display:flex}.login{display:block}.menu-toggle{display:none!important}.arrow-row{display:flex}}
+/* mobile sheet */
+.sheet{position:fixed;inset:0;z-index:80;background:rgba(11,9,8,.98);display:flex;flex-direction:column;padding:22px var(--pad);transform:translateY(-102%);transition:transform.45s var(--ease)}
+.sheet.on{transform:none}
+.sheet.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}
+.sheet a{font-family:'Alexandria';font-size:22px;padding:14px 0;border-bottom:1px solid rgba(64,51,41,.6);color:var(--ivory)}
+.sheet a:active{color:var(--gold)}
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:50px;padding:0 26px;border-radius:100px;font-family:'Alexandria';font-weight:600;font-size:14px;transition:transform.3s var(--ease),box-shadow.35s,background.3s,color.3s,border-color.3s}
+.btn svg{width:15px;height:15px}
+.btn-gold{background:linear-gradient(180deg,#D69B47,#B77C2E);color:#1A130D;box-shadow:0 10px 26px -12px rgba(197,139,60,.85),inset 0 1px 0 rgba(255,255,255,.28)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 34px -12px rgba(197,139,60,.95),0 0 0 4px rgba(197,139,60,.12)}
+.btn-ghost{border:1px solid rgba(197,139,60,.55);color:var(--ivory)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold);background:rgba(197,139,60,.07)}
+.btn-burg{background:var(--burgundy);color:#F7EDE2;box-shadow:0 12px 26px -14px rgba(140,47,32,.9)}
+.btn-burg:hover{transform:translateY(-2px)}
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding-top:18px}
+.hero.wrap{display:grid;grid-template-columns:1fr;gap:8px;align-items:center;padding-bottom:34px}
+.hero-copy{position:relative;z-index:2}
+.hero-rest{position:relative;z-index:2}
+.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(197,139,60,.45);background:rgba(33,26,21,.6);border-radius:100px;padding:7px 16px 7px 12px;font-size:12px;color:#E8DCC8}
+.pill i{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(197,139,60,.16)}
+.hero h1{font-size:clamp(2.5rem,9.4vw,4.6rem);font-weight:800;margin:18px 0 0;line-height:1.12;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:var(--gold);position:relative;white-space:nowrap}
+.hero.lede{margin-top:16px;color:var(--taupe);font-size:15px;max-width:44ch;line-height:1.9}
+.hero-cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;font-size:12px;color:var(--taupe)}
+.hero-meta b{display:block;font-family:'Alexandria';font-size:15px;color:var(--ivory);font-weight:600;margin-bottom:2px}
+.hero-art{position:relative;display:flex;justify-content:center;align-items:flex-start;padding:2px 0 4px}
+.hero-art img{height:clamp(160px,25vh,250px);width:auto;max-width:100%;filter:drop-shadow(0 34px 34px rgba(0,0,0,.72));animation:float 7s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-14px) rotate(1deg)}}
+.badge-disc{position:absolute;inset-inline-end:0;top:4%;width:76px;height:76px;border-radius:50%;background:var(--burgundy);border:1px solid rgba(197,139,60,.6);display:grid;place-items:center;text-align:center;box-shadow:0 16px 30px -14px rgba(0,0,0,.9);transform:rotate(9deg)}
+.badge-disc b{font-family:'Alexandria';font-size:17px;line-height:1;color:#FBEFE2}
+.badge-disc span{display:block;font-size:8.5px;line-height:1.35;color:#E7C9B6;margin-top:3px}
+.hero-art::after{content:"";position:absolute;bottom:2%;width:58%;height:26px;background:radial-gradient(ellipse at center,rgba(0,0,0,.75),transparent 70%);filter:blur(6px);z-index:-1}
+@media(min-width:900px){
+ .hero.wrap{grid-template-columns:1.02fr.98fr;grid-template-areas:"copy art" "rest art";column-gap:24px;row-gap:0;padding-bottom:44px;min-height:560px}
+ .hero-copy{grid-area:copy;align-self:end}
+ .hero-rest{grid-area:rest;align-self:start}
+ .hero-art{grid-area:art;align-self:center}
+ .hero-art img{height:min(62vh,520px);width:auto;max-width:100%}
+ .badge-disc{width:96px;height:96px;top:4%;inset-inline-end:6%}
+ .badge-disc b{font-size:21px}
+ .badge-disc span{font-size:9.5px}
+}
+
+/* ---------- entrance ---------- */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.entrance{position:relative;overflow:hidden;min-height:100svh;display:flex;align-items:flex-end;justify-content:center;isolation:isolate}
+.wordmark{position:absolute;left:50%;top:22%;transform:translate(-50%,-50%);z-index:1;width:100%;text-align:center;pointer-events:none}
+.wordmark span{display:block;font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;white-space:nowrap;
+  font-size:clamp(74px,20vw,320px);line-height:.78;letter-spacing:-.005em;color:rgba(169,155,137,.52)}
+.entrance-art{position:absolute;z-index:2;left:50%;bottom:1.5vh;transform:translateX(-50%);width:min(84%,1190px);filter:drop-shadow(0 34px 44px rgba(0,0,0,.72))}
+.entrance-art img{display:block;width:100%;height:auto}
+.scroll-cue{position:absolute;z-index:3;left:50%;bottom:16px;transform:translateX(-50%);width:24px;height:36px;border:1px solid rgba(169,155,137,.34);border-radius:13px}
+.scroll-cue span{position:absolute;left:50%;top:7px;width:2px;height:8px;border-radius:2px;background:var(--taupe);transform:translateX(-50%);animation:cue 2.1s ease-in-out infinite}
+@keyframes cue{0%,100%{opacity:.25;transform:translate(-50%,0)}50%{opacity:1;transform:translate(-50%,9px)}}
+.hero-strip{padding:30px 0 8px}
+.hero-strip.wrap{display:flex;flex-wrap:wrap;align-items:center;gap:22px 34px;justify-content:space-between}
+.hero-strip.lede{margin:0;color:var(--taupe);font-size:14px;line-height:1.85;max-width:46ch}
+.hero-strip.hero-cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero-strip.hero-meta{display:flex;gap:22px;margin:0;font-size:11.5px;color:var(--taupe)}
+.hero-strip.hero-meta b{display:block;font-family:'Alexandria';font-size:14px;color:var(--ivory);font-weight:600;margin-bottom:2px}
+@media(max-width:719px){
+ .entrance{min-height:100svh}
+ .entrance{min-height:calc(100svh - 128px)}
+ .wordmark{top:29%}
+ .wordmark span{font-size:22vw}
+ .entrance-art{width:200vw;bottom:auto;top:32%}
+ .scroll-cue{bottom:10px}
+ .hero-strip.wrap{gap:16px}
+ .hero-strip.lede{font-size:13.5px}
+}
+@media(prefers-reduced-motion:reduce){.scroll-cue span{animation:none;opacity:.8}}
+
+/* ---------- section shells ---------- */
+.sec{padding-block:64px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:30px;flex-wrap:wrap}
+.sec-head>div{min-width:0;flex:1 1 220px}
+.sec-head h2{overflow-wrap:break-word}
+.arrow-row{display:none}
+.kicker{display:inline-flex;align-items:center;gap:9px;font-size:11px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;font-family:'Alexandria';font-weight:600}
+.kicker::before{content:"";width:26px;height:1px;background:var(--gold);opacity:.7}
+.sec-head h2{font-size:clamp(1.75rem,4.6vw,2.7rem);font-weight:800;margin-top:10px;letter-spacing:-.02em}
+.sec-head p{color:var(--taupe);font-size:13.5px;margin-top:8px;max-width:46ch}
+.arrow-row{display:flex;gap:8px}
+.arrow{width:42px;height:42px;border:1px solid rgba(64,51,41,.9);border-radius:50%;display:grid;place-items:center;color:var(--taupe);transition:.3s}
+.arrow:hover{border-color:var(--gold);color:var(--gold);background:rgba(197,139,60,.08)}
+.arrow svg{width:15px;height:15px}
+/* ---------- categories ---------- */
+.cats{background:var(--espresso);border-block:1px solid var(--line);overflow:hidden}
+.cats.rail{display:flex;gap:12px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x mandatory;width:100%;max-width:100%}
+.cats.rail::-webkit-scrollbar{display:none}
+.cat{flex:0 0 auto;scroll-snap-align:start;width:108px;text-align:center;padding:14px 6px 12px;border:1px solid transparent;border-radius:16px;transition:.35s var(--ease);color:var(--taupe)}
+.cat img{width:66px;height:66px;border-radius:50%;object-fit:cover;margin:0 auto 9px;border:1px solid rgba(64,51,41,.9);transition:.35s var(--ease);filter:saturate(.92)}
+.cat span{display:block;font-family:'Alexandria';font-size:12.5px;font-weight:600;color:#DED4C4}
+.cat:hover{transform:translateY(-4px)}
+.cat:hover img{border-color:rgba(197,139,60,.7);transform:scale(1.06)}
+.cat.on{background:rgba(197,139,60,.09);border-color:rgba(197,139,60,.45)}
+.cat.on span{color:var(--gold)}
+.cat.on img{border-color:var(--gold)}
+/* ---------- dish cards ---------- */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+@media(min-width:1080px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{position:relative;background:var(--espresso);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform.4s var(--ease),border-color.4s,box-shadow.4s}
+.card:hover{transform:translateY(-5px);border-color:rgba(197,139,60,.45);box-shadow:0 26px 40px -30px rgba(0,0,0,.95)}
+.noimg{display:grid;place-items:center;width:100%;aspect-ratio:520/390;background:linear-gradient(160deg,#16222B,#0C141A);color:rgba(201,164,106,.5);font-family:'Alexandria';font-size:26px;letter-spacing:.08em}
+.noimg svg{width:46%;height:46%;opacity:.5;color:var(--gold)}
+.card-media{position:relative;overflow:hidden;aspect-ratio:4/3;background:#191411}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform.7s var(--ease);filter:saturate(1.02) contrast(1.03)}
+.card:hover.card-media img{transform:scale(1.07)}
+.tag{position:absolute;top:10px;inset-inline-start:10px;background:var(--burgundy);color:#FBEFE2;font-size:10.5px;font-weight:700;padding:4px 9px;border-radius:100px;letter-spacing:.02em}
+.tag.olive{background:var(--olive)}
+.card-body{padding:12px 13px 14px}
+.card-body h3{font-size:14.5px;font-weight:700;line-height:1.4}
+.card-body.rate{display:flex;align-items:center;gap:4px;font-size:11px;color:var(--taupe);margin-top:5px}
+.card-body.rate svg{width:12px;height:12px;fill:var(--gold);stroke:none}
+.card-body.desc{color:var(--taupe);font-size:11.5px;line-height:1.65;margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:38px}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:11px}
+.price{font-family:'Alexandria';font-weight:700;color:var(--gold);font-size:15px;white-space:nowrap}
+.price s{display:block;font-family:'Tajawal';font-weight:400;font-size:10.5px;color:#7E7367;text-decoration:line-through}
+.price span{font-size:12.5px;color:#B9A88F;font-family:'Tajawal';font-weight:400;margin-inline-start:2px}
+.add-btn{width:34px;height:34px;border-radius:50%;background:rgba(197,139,60,.12);border:1px solid rgba(197,139,60,.5);color:var(--gold);display:grid;place-items:center;transition:.3s}
+.add-btn:hover{background:var(--gold);color:#1A130D;transform:rotate(90deg)}
+.add-btn svg{width:15px;height:15px}
+.add-btn.done{background:var(--olive);border-color:var(--olive);color:#fff}
+/* ---------- offer ---------- */
+.offer{position:relative;background:linear-gradient(120deg,#2A1410 0%,#1A0F0C 46%,#211A15 100%);border-block:1px solid rgba(140,47,32,.5);overflow:hidden}
+.offer::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 88% 0%,rgba(197,139,60,.16),transparent 60%);pointer-events:none}
+.offer.wrap{display:grid;gap:26px;align-items:center;padding-block:46px;position:relative}
+.offer-media{border-radius:20px;overflow:hidden;border:1px solid rgba(197,139,60,.28);box-shadow:0 30px 60px -40px #000}
+.offer-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.offer h2{font-size:clamp(1.7rem,5.4vw,2.6rem);font-weight:800;margin:12px 0 10px}
+.offer.copy{color:#D9C7B7;font-size:13.5px;max-width:44ch;line-height:1.9}
+.offer-prices{display:flex;align-items:baseline;gap:12px;margin:18px 0 6px}
+.offer-prices.now{font-family:'Alexandria';font-size:38px;font-weight:800;color:var(--gold);line-height:1}
+.offer-prices.was{color:#9C8B7C;text-decoration:line-through;font-size:15px}
+.offer-prices.cur{font-size:12px;color:var(--taupe)}
+.countdown{display:flex;gap:8px;margin:16px 0 20px}
+.cd{min-width:54px;background:rgba(16,14,12,.6);border:1px solid rgba(197,139,60,.3);border-radius:10px;padding:7px 4px;text-align:center}
+.cd b{display:block;font-family:'Alexandria';font-size:19px;color:var(--ivory);line-height:1}
+.cd span{font-size:9.5px;color:var(--taupe)}
+@media(min-width:820px){.offer.wrap{grid-template-columns:.95fr 1.05fr;gap:44px;padding-block:56px}.offer-media img{aspect-ratio:1/1}}
+/* ---------- feature band ---------- */
+.band{position:relative;overflow:hidden;border-block:1px solid var(--line)}
+.band.wrap{display:grid;gap:0;align-items:stretch}
+.band-media{position:relative;min-height:300px;overflow:hidden}
+.band-media img{width:100%;height:100%;object-fit:cover;filter:saturate(1.03) contrast(1.04)}
+.band-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,14,12,.35),rgba(16,14,12,.75))}
+.band-copy{padding:34px 0;align-self:center}
+.band-copy h2{font-size:clamp(1.6rem,5vw,2.5rem);font-weight:800;margin:12px 0 12px}
+.band-copy p{color:var(--taupe);font-size:13.5px;line-height:1.95;max-width:44ch}
+.band-facts{display:flex;gap:26px;margin-top:22px;flex-wrap:wrap}
+.band-facts b{display:block;font-family:'Alexandria';font-size:19px;color:var(--gold)}
+.band-facts span{font-size:11.5px;color:var(--taupe)}
+@media(min-width:900px){
+ .band.wrap{grid-template-columns:1fr 1fr;gap:0}
+ .band-media{min-height:440px}
+ .band-copy{padding:64px 44px}
+ .band.flip.band-media{order:2}
+}
+/* ---------- tray card ---------- */
+.tray{background:var(--espresso);border:1px solid var(--line);border-radius:22px;padding:14px;display:flex;align-items:center;gap:14px}
+.tray img{width:112px;height:96px;object-fit:cover;border-radius:14px;border:1px solid rgba(197,139,60,.22)}
+.tray h4{font-size:14.5px;font-family:'Alexandria'}
+.tray p{font-size:11.5px;color:var(--taupe);margin-top:4px}
+.tray.price{margin-top:8px;display:inline-block}
+/* ---------- menu ---------- */
+.menu-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.search{flex:1 1 240px;display:flex;align-items:center;gap:9px;background:var(--espresso);border:1px solid var(--line);border-radius:100px;padding:0 16px;height:48px}
+.search svg{width:16px;height:16px;color:var(--taupe);flex:none}
+.search input{flex:1;background:none;border:0;outline:none;color:var(--ivory);font-family:'Tajawal';font-size:13.5px}
+.search input::placeholder{color:#7E7367}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none;scroll-snap-type:x mandatory;width:100%;max-width:100%}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;scroll-snap-align:start;border:1px solid var(--line);border-radius:100px;padding:9px 16px;font-size:12.5px;color:#CFC4B4;background:rgba(33,26,21,.55);transition:.3s}
+.chip:hover{border-color:rgba(197,139,60,.55);color:var(--gold)}
+.chip.on{background:var(--gold);border-color:var(--gold);color:#1A130D;font-weight:700}
+.menu-list{display:grid;min-width:0;gap:0;border-top:1px solid var(--line)}
+.row{display:grid;min-width:0;width:100%;box-sizing:border-box;grid-template-columns:78px minmax(0,1fr) 84px;gap:13px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(64,51,41,.55);cursor:pointer;transition:background.3s}
+.row:hover{background:rgba(33,26,21,.5)}
+.row img{width:78px;height:78px;border-radius:12px;object-fit:cover;border:1px solid rgba(64,51,41,.8)}
+.row h3{font-size:14.5px;font-weight:700;overflow-wrap:anywhere}
+.row.desc{font-size:11.5px;color:var(--taupe);margin-top:3px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.row.side{text-align:center;min-width:0}
+.row.side.add-btn{margin-top:6px}
+.empty{display:none;padding:40px 0;text-align:center;color:var(--taupe);font-size:13.5px}
+.empty.on{display:block}
+/* ---------- story ---------- */
+.story{background:var(--espresso);border-top:1px solid var(--line)}
+.story-grid{display:grid;gap:12px}
+.story-grid figure{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.story-grid img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.story-body{padding-top:26px}
+.story-body h2{font-size:clamp(1.7rem,5vw,2.5rem);font-weight:800;margin:12px 0 14px}
+.story-body p{color:var(--taupe);font-size:13.5px;line-height:2;max-width:52ch}
+.story-body p+p{margin-top:12px}
+@media(min-width:820px){.story.wrap{display:grid;grid-template-columns:1.05fr.95fr;gap:44px;align-items:center}.story-grid{grid-template-columns:1fr 1fr;gap:14px}.story-grid figure:first-child{margin-top:26px}.story-body{padding-top:0}}
+/* ---------- footer ---------- */
+.foot{background:#0B0908;border-top:1px solid var(--line);padding:52px 0 26px;font-size:12.5px;color:var(--taupe)}
+.foot-grid{display:grid;gap:28px}
+.foot h5{font-family:'Alexandria';font-size:12px;color:var(--gold);letter-spacing:.14em;margin:0 0 12px;font-weight:600}
+.foot a:hover{color:var(--gold)}
+.foot li{margin-bottom:8px}
+.foot.brand{margin-inline-end:0;margin-bottom:12px}
+.foot.brand.ar{font-size:21px}
+.foot-bottom{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid rgba(64,51,41,.6);margin-top:32px;padding-top:18px;font-size:11.5px;color:#7E7367}
+.social{display:flex;gap:9px;margin-top:14px}
+.social a{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:.3s}
+.social a:hover{border-color:var(--gold);color:var(--gold)}
+.social svg{width:14px;height:14px}
+@media(min-width:760px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}}
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(22px);transition:opacity.9s var(--ease),transform.9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero-art img{animation:none}}
+/* ---------- modal ---------- */
+.modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:16px;opacity:0;pointer-events:none;transition:opacity.35s}
+.modal.on{opacity:1;pointer-events:auto}
+.modal-card{width:min(560px,100%);max-height:88vh;overflow-y:auto;background:var(--espresso);border:1px solid var(--line);border-radius:22px;position:relative}
+.modal-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.modal-body{padding:18px 20px 22px}
+.modal-body h3{font-family:'Alexandria';font-size:20px}
+.modal-body.desc{color:var(--taupe);font-size:12.5px;margin-top:8px;line-height:1.85}
+.ing{margin-top:14px}
+.ing h5,.opt h5{font-family:'Alexandria';font-size:11.5px;color:var(--gold);letter-spacing:.1em;margin-bottom:8px}
+.ing ul{display:flex;flex-wrap:wrap;gap:6px}
+.ing li{font-size:11px;color:#CFC4B4;border:1px solid var(--line);border-radius:100px;padding:4px 10px}
+.opt{margin-top:16px}
+.opt label{display:flex;align-items:center;gap:9px;font-size:12.5px;color:#DED4C4;padding:9px 11px;border:1px solid var(--line);border-radius:11px;margin-bottom:7px;cursor:pointer}
+.opt label:has(input:checked){border-color:rgba(197,139,60,.65);background:rgba(197,139,60,.07)}
+.opt input{accent-color:var(--gold)}
+.opt.p{margin-inline-start:auto;color:var(--gold);font-size:12px}
+.modal-foot{display:flex;align-items:center;gap:12px;margin-top:18px}
+.modal-foot.qty{padding:4px}
+.modal-foot.mprice{font-family:'Alexandria';font-weight:700;color:var(--gold);font-size:17px;white-space:nowrap}
+.modal-foot.btn{flex:1}
+.avail{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:#9CB489;margin-top:10px}
+.avail i{width:6px;height:6px;border-radius:50%;background:var(--olive)}
+/* toast */
+.toast{position:fixed;bottom:24px;inset-inline-start:50%;transform:translate(-50%,26px);background:var(--espresso);border:1px solid rgba(197,139,60,.5);color:var(--ivory);border-radius:100px;padding:11px 20px;font-size:12.5px;z-index:120;opacity:0;pointer-events:none;transition:.4s var(--ease);box-shadow:0 18px 34px -20px #000}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* ================= CINEMATIC OPENING ================= */
+.cine{position:relative;background:var(--obsidian)}
+.cine-stage{position:relative;height:calc(100svh - 106px);min-height:560px;overflow:hidden;isolation:isolate;
+  background:
+    radial-gradient(760px 560px at 50% 34%,rgba(197,139,60,.11),transparent 72%),
+    radial-gradient(620px 480px at 6% 94%,rgba(140,47,32,.10),transparent 70%),
+    var(--obsidian)}
+.cine-stage::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;
+  background:radial-gradient(140% 110% at 50% 46%,transparent 55%,rgba(6,5,4,.72) 100%)}
+
+/* --- smoke: 4 independent layers, pure gradients, no downloads --- */
+.smoke{position:absolute;inset:-12%;z-index:1;pointer-events:none}
+.sm{position:absolute;width:76vw;height:74vh;opacity:.6;will-change:transform;
+  background:
+    radial-gradient(closest-side at 38% 52%,rgba(242,232,216,.16),transparent 72%),
+    radial-gradient(closest-side at 68% 42%,rgba(197,139,60,.14),transparent 74%),
+    radial-gradient(closest-side at 52% 70%,rgba(169,155,137,.11),transparent 78%)}
+.s1{left:-14%;top:4%;animation:smk1 27s ease-in-out infinite alternate}
+.s2{right:-14%;top:-2%;animation:smk2 34s ease-in-out infinite alternate}
+.s3{left:6%;bottom:-26%;opacity:.45;animation:smk3 43s ease-in-out infinite alternate}
+.s4{right:2%;bottom:-20%;opacity:.5;animation:smk4 31s ease-in-out infinite alternate}
+@keyframes smk1{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(9%,-7%,0) scale(1.18)}}
+@keyframes smk2{from{transform:translate3d(0,0,0) scale(1.12)}to{transform:translate3d(-10%,8%,0) scale(.92)}}
+@keyframes smk3{from{transform:translate3d(0,0,0) scale(.94)}to{transform:translate3d(7%,-10%,0) scale(1.22)}}
+@keyframes smk4{from{transform:translate3d(0,0,0) scale(1.06)}to{transform:translate3d(-8%,-9%,0) scale(1.26)}}
+/* --- the burger: photo on black + screen + radial mask = real transparency --- */
+.burger{position:absolute;z-index:2;left:50%;top:50%;width:93vw;max-width:1380px;height:auto;display:block;
+  transform:translate(-50%,-50%);opacity:0;animation:burgerIn 1.5s cubic-bezier(.16,1,.3,1).1s both;
+  mix-blend-mode:screen;will-change:transform,opacity;
+  filter:brightness(.9) contrast(1.12) saturate(1.05);
+  -webkit-mask-image:radial-gradient(ellipse 62% 62% at 50% 52%,#000 30%,transparent 80%);
+  mask-image:radial-gradient(ellipse 62% 62% at 50% 52%,#000 30%,transparent 80%)}
+@keyframes burgerIn{from{opacity:0;transform:translate(-50%,-50%) scale(.8)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+/* --- geometric wipe --- */
+.wipe{position:absolute;inset:0;z-index:6;pointer-events:none;visibility:hidden}
+.wipe i{position:absolute;left:0;display:block;width:100%;will-change:transform;
+  background:linear-gradient(180deg,#F9F1E6 0%,#F2E8D8 55%,#E3D4BE 100%);
+  box-shadow:0 0 50px rgba(0,0,0,.35)}
+.wipe i:nth-child(1){top:0;height:24%}
+.wipe i:nth-child(2){top:24%;height:19%}
+.wipe i:nth-child(3){top:43%;height:27%}
+.wipe i:nth-child(4){top:70%;height:16%}
+.wipe i:nth-child(5){top:86%;height:14%}
+/* --- scene 03: product on tray + Arabic copy --- */
+.sc3{position:absolute;inset:0;z-index:3;opacity:0;visibility:hidden;display:grid;grid-template-columns:1.02fr.98fr;align-items:center;
+  gap:clamp(18px,5vw,64px);padding:0 clamp(18px,5vw,76px);direction:ltr}
+.sc3>*{direction:rtl}
+.tray-wrap{grid-column:1;position:relative;width:100%;max-width:620px;justify-self:center}
+#trayWrap.tray{position:relative;padding:20px 20px 54px;border:0;border-radius:26px;overflow:hidden;
+  background:none;box-shadow:none}
+#trayWrap.tray::after{content:none}
+#trayWrap.tray img{border:0!important;border-radius:0!important;background:none}
+.tray-floor{position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(64% 30% at 50% 86%, rgba(206,146,64,.24), rgba(150,98,46,.10) 50%, transparent 82%),
+    linear-gradient(180deg, transparent 58%, rgba(14,9,8,.50) 82%, rgba(10,7,6,.30) 92%, transparent 100%)}
+.tray-contact{position:absolute;z-index:2;left:20%;right:20%;top:83.5%;height:11%;pointer-events:none;
+  background:radial-gradient(48% 52% at 50% 26%, rgba(0,0,0,.94), rgba(0,0,0,.62) 46%, rgba(0,0,0,.20) 74%, transparent 90%);
+  filter:blur(10px)}
+.tray-lip{position:absolute;z-index:3;left:2%;right:2%;bottom:34px;height:24px;pointer-events:none;
+  background:radial-gradient(62% 100% at 50% 50%, rgba(246,209,203,.30), rgba(200,143,147,.15) 46%, transparent 80%);
+  filter:blur(8px)}
+.sc3-copy{grid-column:2;position:relative;max-width:520px}
+.sc3-num{position:absolute;top:-1.02em;inset-inline-start:-.03em;z-index:-1;font-family:'Anton',Impact,sans-serif;
+  font-size:clamp(70px,9.6vw,148px);line-height:.8;color:transparent;
+  -webkit-text-stroke:1px rgba(197,139,60,.26);pointer-events:none}
+.sc3-copy h2{font-size:clamp(1.9rem,4.4vw,3.2rem);margin-top:10px;letter-spacing:-.025em;line-height:1.1}
+/* --- scene 03 : the tray is a product carousel --- */
+#trayShot{position:relative;z-index:1;width:100%;overflow:hidden;border-radius:0;aspect-ratio:9/7;touch-action:pan-y}
+#trayShot.h-shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;
+  will-change:opacity,transform,filter;backface-visibility:hidden}
+#trayShot.h-shot.on{opacity:1}
+#trayShot.css-fade.h-shot{transition:opacity.42s var(--ease)}
+.tray-sweep{position:absolute;inset:0;z-index:3;pointer-events:none;opacity:0;
+  background:linear-gradient(100deg,transparent 41%,rgba(255,248,236,.50) 48%,rgba(255,228,178,.62) 51%,rgba(255,248,236,.42) 54%,transparent 60%);
+  mix-blend-mode:screen;transform:translateX(-150%)}
+.sc3-nav{position:absolute;inset:0;pointer-events:none;z-index:4}
+.h-arrow{position:absolute;top:50%;margin-top:-23px;width:46px;height:46px;border-radius:50%;padding:0;
+  display:grid;place-items:center;pointer-events:auto;cursor:pointer;
+  background:rgba(14,12,10,.58);border:1px solid rgba(197,139,60,.5);color:var(--ivory);
+  -webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);
+  transition:background.25s var(--ease),color.25s var(--ease),border-color.25s var(--ease),transform.2s var(--ease)}
+.h-arrow svg{width:20px;height:20px}
+.h-arrow:hover,.h-arrow:focus-visible{background:var(--gold);border-color:var(--gold);color:#1a1310}
+.h-arrow:active{transform:scale(.93)}
+.h-prev{right:-18px}
+.h-next{left:-18px}
+.sc3-count{display:block;margin-top:16px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
+.sc3-count b{color:var(--gold);font-weight:700}
+.sc3-copy p{color:var(--taupe);margin-top:12px;font-size:14.5px;line-height:1.9;max-width:42ch}
+.sc3-row{display:flex;align-items:center;gap:18px;margin-top:24px;flex-wrap:wrap}
+.sc3-price{white-space:nowrap;font-family:'Alexandria',sans-serif;font-weight:700;font-size:clamp(1.5rem,3.2vw,2.3rem);color:var(--gold);line-height:1}
+.sc3-price i{font-style:normal;font-family:'Tajawal',sans-serif;font-weight:400;font-size:13px;color:var(--taupe);margin-inline-start:7px}
+.scroll-cue{z-index:8}
+/* --- scene 04: cinematic product slider --- */
+.showcase{position:relative;padding:clamp(48px,7vw,92px) 0 clamp(34px,5vw,60px);background:var(--obsidian);overflow:hidden}
+.showcase.wrap{position:relative}
+.bg-num{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);z-index:0;pointer-events:none;user-select:none;
+  font-family:'Anton',Impact,sans-serif;font-size:clamp(150px,26vw,380px);line-height:.72;letter-spacing:-.03em;
+  color:transparent;-webkit-text-stroke:1px rgba(169,155,137,.15);white-space:nowrap}
+.sc-stage{position:relative;z-index:1;display:grid}
+.slide{grid-area:1/1;display:grid;grid-template-columns:1.02fr.98fr;align-items:center;gap:clamp(18px,4vw,54px);
+  direction:ltr;opacity:0;visibility:hidden;pointer-events:none;transform:translateX(5%);
+  transition:opacity.55s var(--ease),transform.8s var(--ease),visibility.55s}
+.slide>*{direction:rtl}
+.slide.on{opacity:1;visibility:visible;pointer-events:auto;transform:none}
+.slide.off-l{transform:translateX(-7%)}
+.slide-art{grid-column:1;position:relative}
+.slide.rev.slide-art{grid-column:2}
+.slide-copy{grid-column:2;max-width:460px;transition:transform.9s var(--ease)}
+.slide.rev.slide-copy{grid-column:1}
+.slide.on.slide-copy{transform:none}
+.slide-copy h3{font-size:clamp(1.4rem,3.1vw,2.2rem);margin-top:8px;letter-spacing:-.02em}
+.slide-copy p{color:var(--taupe);font-size:13.5px;margin-top:10px;line-height:1.85;max-width:40ch}
+.slide-price{display:inline-flex;align-items:baseline;gap:8px;margin-top:16px;font-family:'Alexandria',sans-serif;font-weight:700;color:var(--gold);font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.slide-price i{font-style:normal;font-family:'Tajawal';font-weight:400;font-size:12.5px;color:var(--taupe)}
+.slide-art img{width:100%;height:clamp(210px,31vw,390px);object-fit:cover;border-radius:12px;
+  box-shadow:0 34px 70px -34px rgba(0,0,0,.95);border:1px solid rgba(64,51,41,.55)}
+.sl-nav{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:26px;position:relative;z-index:2}
+.sl-count{font-family:'Alexandria';font-size:12px;color:var(--taupe);letter-spacing:.08em;min-width:52px;text-align:center}
+.sl-dots{display:flex;gap:8px;align-items:center}
+.sl-dot{width:26px;height:2px;background:rgba(169,155,137,.28);transition:background.3s}
+.sl-dot.on{background:var(--gold)}
+/* --- scene 05: editorial typography + chef --- */
+.edito{position:relative;padding:clamp(20px,4vw,44px) 0 clamp(44px,6vw,84px);background:var(--obsidian);overflow:hidden}
+.edito-type{position:absolute;left:0;right:0;top:clamp(4px,2vw,26px);z-index:0;pointer-events:none;text-align:center}
+.edito-type span{display:block;font-family:'Anton',Impact,sans-serif;line-height:.84;color:transparent;
+  -webkit-text-stroke:1px rgba(242,232,216,.12);white-space:nowrap;letter-spacing:.01em}
+.edito-type.t1{font-size:clamp(42px,11vw,150px)}
+.edito-type.t2{font-size:clamp(26px,6.4vw,86px);-webkit-text-stroke-color:rgba(197,139,60,.16);margin-top:4px}
+.edito-type.t3{font-size:clamp(20px,4.6vw,58px);-webkit-text-stroke-color:rgba(242,232,216,.08);margin-top:4px}
+.edito-media{position:relative;z-index:1;width:min(1240px,calc(100% - 32px));margin:clamp(28px,6vw,72px) auto 0;
+  border-radius:14px;overflow:hidden;box-shadow:0 44px 90px -46px rgba(0,0,0,.95)}
+.edito-media img{display:block;width:100%;height:clamp(240px,48vw,520px);object-fit:cover;object-position:50% 42%;
+  clip-path:inset(0 0 0 0);transition:clip-path 1.1s var(--ease),transform 1.6s var(--ease)}
+.edito-media.arm img{clip-path:inset(0 100% 0 0);transform:scale(1.06)}
+.edito-media.arm.in img{clip-path:inset(0 0 0 0);transform:none}
+.edito-copy{position:relative;z-index:1;width:min(1240px,calc(100% - 32px));margin:22px auto 0;
+  display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.edito-copy p{color:var(--taupe);font-size:13.5px;line-height:1.9;max-width:52ch}
+.edito-copy.sig{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold);font-size:15px}
+@media(max-width:760px){
+ .cine-stage{height:auto;min-height:calc(100svh - 128px)}
+ .sc3{position:relative;inset:auto;grid-template-columns:1fr;gap:16px;padding:66px 16px 78px;align-content:center}
+ .tray-wrap{grid-column:auto;max-width:100%}
+ .sc3-copy{grid-column:auto;max-width:none}
+ .sc3-copy h2{font-size:clamp(1.7rem,7vw,2.2rem)}
+ .sc3-num{font-size:clamp(62px,17vw,104px);top:-.9em}
+  #trayWrap.tray{padding:14px 14px 44px;border-radius:20px}
+ .tray-lip{bottom:26px;height:20px}
+ .tray-contact{top:84%;height:10%;filter:blur(9px)}
+ .h-arrow{width:40px;height:40px;margin-top:-20px}
+ .h-arrow svg{width:18px;height:18px}
+ .h-prev{right:8px}
+ .h-next{left:8px}
+ .sc3-count{margin-top:12px}
+ .burger{width:118vw;top:50%}
+ .smoke{inset:-4%}
+ .sm{width:120vw;height:44vh}
+ .sc-stage.slide{grid-template-columns:1fr;gap:16px}
+ .slide-art,.slide.rev.slide-art,.slide-copy,.slide.rev.slide-copy{grid-column:1}
+ .slide-art img{height:clamp(180px,48vw,260px)}
+ .bg-num{font-size:clamp(120px,42vw,220px);top:34%}
+ .edito-type{top:2px}
+ .edito-copy{flex-direction:column;align-items:flex-start;gap:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ .sm{animation:none}
+ .burger{animation:none;opacity:0}
+ .sc3{opacity:1;visibility:visible}
+ .burger,.sm{will-change:auto}
+}
+
+
+/* ---------- demo notice + enquiry form ---------- */
+.util.top-enq{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.util.top-enq:hover{color:var(--gold)}
+.linkbtn{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.linkbtn:hover{color:var(--gold)}
+.muted-note{color:var(--taupe);font-size:.82rem;line-height:1.6}
+.enq{position:fixed;inset:0;z-index:130;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(6,4,3,.74);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.enq.on{display:flex}
+.enq-card{position:relative;width:min(420px,100%);max-height:88vh;overflow:auto;background:var(--espresso);border:1px solid var(--line);border-radius:20px;padding:22px 20px;box-shadow:0 40px 80px -40px #000}
+.enq-card h3{margin:0 0 8px;font-size:1.2rem}
+.enq-card.hint{margin:0 0 14px;font-size:.84rem;color:var(--taupe);line-height:1.7}
+.enq-card.x{position:absolute;top:14px;inset-inline-end:14px}
+.enq-done{font-size:.95rem;line-height:1.8}
+.enq-done b{color:var(--gold)}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<style>.desc:empty{display:none}</style><style>
+.noimg.row-ph,.noimg.line-ph,.noimg.cat-ph{width:100%;height:100%;aspect-ratio:auto;font-size:13px;border-radius:10px}
+.noimg.modal-ph{aspect-ratio:16/10;border-radius:0 0 0 0}
+.noimg.cat-ph{border-radius:50%}
+</style><style>
+@media (max-width:520px){
+.util.hide-sm{display:none!important}
+.util{font-size:10.5px}
+.util.wrap{gap:8px}
+.util.grp{gap:10px;flex-wrap:wrap;min-width:0}
+.util span,.util a{white-space:nowrap}
+}
+</style><style>
+html,body{max-width:100%;overflow-x:hidden}
+.top,.util,.head{max-width:100%;overflow:hidden}
+.top a,.top span{white-space:nowrap}
+</style><style>
+.row.price{display:flex;flex-direction:column;align-items:center;gap:1px;line-height:1.15;white-space:nowrap}
+.row.price span{margin-inline-start:0;font-size:12px;color:#B9A88F}
+</style><style>
+.row.price{display:block;line-height:1.1;white-space:nowrap;font-size:15px}
+</style><style>.offlist{margin:22px 0 8px;border-top:1px solid rgba(197,139,60,.22)}.offlist.offrow{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 2px;border-bottom:1px solid rgba(197,139,60,.14)}.offlist.on{font-family:Alexandria,sans-serif;font-weight:600;font-size:15px;color:#F2E8D8}.offlist.op{font-family:Alexandria,sans-serif;font-weight:700;color:#C9A227;font-size:17px;white-space:nowrap}.offlist.op i{font-style:normal;font-family:Tajawal;font-weight:400;font-size:12.5px;color:#B9A88F;margin-inline-start:4px}</style><style>.row.offrow-item{grid-template-columns:1fr auto;padding-inline-start:0}</style></head>
+<body>
+<div class="util">
+  <div class="wrap">
+    <div class="grp">
+      <span><i class="dot"></i>Ahl Al Karam</span>
+      </div>
+    <div class="grp">
+      <a class="top-enq" href="#menu" target="_blank" rel="noopener">شوف المنيو</a>
+      <a href="#contact"></a>
+    </div>
+  </div>
+</div>
+<header class="head" id="head">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Ahl Al Karam">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10h16M5.5 10a6.5 6.5 0 0 1 13 0M4 13.5h16M4 17h16"/></svg></span>
+      <span><span class="ar">Ahl Al Karam</span><span class="en">Ahl Al Karam</span></span>
+    </a>
+    <nav class="nav" aria-label="تنقل">
+      <a href="#top" class="on">الرئيسية</a>
+      <a href="#menu">المنيو</a>
+      <a href="#about">عننا</a>
+      <a href="#menu" target="_blank" rel="noopener">شوف المنيو</a>
+    </nav>
+    <div class="actions">
+      <button class="icon-btn" id="searchJump" aria-label="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="القائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="sheet" id="sheet">
+  <div class="top">
+    <span class="brand"><span class="ar">Ahl Al Karam</span></span>
+    <button class="x" id="sheetClose" aria-label="إغلاق"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <a href="#top">الرئيسية</a>
+  <a href="#menu">المنيو</a>
+  <a href="#about">عننا</a>
+  <a href="#menu" target="_blank" rel="noopener">شوف المنيو</a>
+</div>
+<main id="top">
+  <!-- ============ CINEMATIC OPENING · 5 SCENES ============ -->
+  <section class="cine" id="cine" aria-label="افتتاحية Ahl Al Karam">
+    <div class="cine-stage" id="cineStage">
+      <h1 class="sr-only">Ahl Al Karam</h1>
+
+      <!-- scene 01 : giant floating burger + smoke -->
+      <div class="smoke" aria-hidden="true">
+        <span class="sm s1"></span><span class="sm s2"></span><span class="sm s3"></span><span class="sm s4"></span>
+      </div>
+      <img class="burger" id="burgerImg" src="assets/m600s/001.jpg" alt="Syrian Chicken Shawerma Sandwich"
+           width="1500" height="744" fetchpriority="high" decoding="async">
+
+      <!-- scene 02 : geometric wipe panels -->
+      <div class="wipe" id="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+      <!-- scene 03 : product on the tray + Arabic heading -->
+      <div class="sc3" id="sc3">
+        <div class="tray-wrap" id="trayWrap">
+          <div class="tray">
+            <span class="tray-floor" aria-hidden="true"></span>
+            <span class="tray-contact" aria-hidden="true"></span>
+            <div class="tray-shot" id="trayShot">
+              <img class="h-shot on" id="trayImg" src="assets/m600s/001.jpg" alt="Syrian Chicken Shawerma Sandwich"
+                   width="1000" height="780" fetchpriority="high" decoding="async">
+              <img class="h-shot" data-src="assets/m600s/002.jpg" alt="Kaiser Chicken Shawerma Sandwich" width="1000" height="780" decoding="async">
+              <img class="h-shot" data-src="assets/m600s/003.jpg" alt="Kaiser Meat Shawerma Sandwich" width="1000" height="780" decoding="async">
+              <span class="tray-sweep" id="traySweep" aria-hidden="true"></span>
+            </div>
+            <span class="tray-lip" aria-hidden="true"></span>
+          </div>
+          <div class="sc3-nav">
+            <button class="h-arrow h-prev" id="hPrev" type="button" aria-label="المنتج السابق" aria-controls="trayShot">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+            </button>
+            <button class="h-arrow h-next" id="hNext" type="button" aria-label="المنتج التالي" aria-controls="trayShot">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="sc3-copy" id="sc3Copy">
+          <span class="sc3-num" aria-hidden="true">01</span>
+          <span class="kicker" id="sc3Kicker">عروض</span>
+          <h2 id="sc3Name"></h2>
+          <p id="sc3Desc"></p>
+          <div class="sc3-row">
+            <span class="sc3-price" id="sc3Price"><i>جنيه</i></span>
+            <a class="btn btn-gold" href="#menu">شوف المنيو
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></a>
+          </div>
+          <span class="sc3-count" id="sc3Count" aria-live="polite">١ <b>/</b> ٣</span>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#showcase" aria-label="انزل للمنيو"><span></span></a>
+    </div>
+  </section>
+
+  <!-- ============ SCENE 04 · CINEMATIC PRODUCT SLIDER ============ -->
+  <section class="showcase" id="showcase" aria-label="Ahl Al Karam">
+    <div class="wrap">
+      <span class="bg-num" id="bgNum" aria-hidden="true">01</span>
+      <div class="sc-stage" id="scStage">
+        <article class="slide on" data-i="0">
+          <div class="slide-art"><img src="assets/m600s/001.jpg" alt="Syrian Chicken Shawerma Sandwich" loading="lazy" decoding="async" width="760" height="560"></div>
+          <div class="slide-copy">
+            <span class="kicker">الأكثر طلبًا</span>
+            <h3></h3>
+            <p></p>
+            <span class="slide-price"><i>جنيه</i></span>
+          </div>
+        </article>
+        <article class="slide rev" data-i="1">
+          <div class="slide-art"><img src="assets/m600s/006.jpg" alt="Arabian Chicken Shawerma Meal" loading="lazy" decoding="async" width="760" height="560"></div>
+          <div class="slide-copy">
+            <span class="kicker">الأكثر طلبًا</span>
+            <h3></h3>
+            <p></p>
+            <span class="slide-price"><i>جنيه</i></span>
+          </div>
+        </article>
+        <article class="slide" data-i="2">
+          <div class="slide-art"><img src="assets/m600s/007.jpg" alt="Special Syrian Chicken Shawerma Sandwich" loading="lazy" decoding="async" width="760" height="560"></div>
+          <div class="slide-copy">
+            <span class="kicker">الأكثر طلبًا</span>
+            <h3></h3>
+            <p></p>
+            <span class="slide-price"><i>جنيه</i></span>
+          </div>
+        </article>
+      </div>
+      <div class="sl-nav">
+        <button class="arrow" id="slPrev" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 6l6 6-6 6"/></svg></button>
+        <div class="sl-dots" id="slDots"></div>
+        <span class="sl-count" id="slCount">١ / ٣</span>
+        <button class="arrow" id="slNext" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 6l-6 6 6 6"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SCENE 05 · EDITORIAL TYPOGRAPHY + CHEF ============ -->
+  <section class="edito" id="story" aria-label="من المطبخ">
+    <div class="edito-type" aria-hidden="true">
+      <span class="t1">Ahl Al Karam</span>
+      <span class="t2">Ahl Al Karam</span>
+      <span class="t3">Ahl Al Karam</span>
+    </div>
+    <div class="edito-media" id="editoMedia">
+      <img src="assets/m600s/005.jpg" alt="Large Chicken Shawerma Fattah" loading="lazy" decoding="async" width="1400" height="933">
+    </div>
+    <div class="edito-copy">
+      <p>Syrian Chicken Shawerma Sandwich وKaiser Chicken Shawerma Sandwich وKaiser Meat Shawerma Sandwich — كلها من منيو المكان وبأسعارها.</p>
+      <span class="sig">Ahl Al Karam</span>
+    </div>
+  </section>
+
+  <section class="hero-strip">
+    <div class="wrap">
+      <p class="lede">فطار، شوربة، مقبلات، وكل حاجة بتتعمل بعد ما تطلب.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#menu" target="_blank" rel="noopener">شوف المنيو
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#menu">شوف المنيو كامل</a>
+      </div>
+      <div class="hero-meta">
+        <div><b>عروض</b>5 صنف</div>
+        <div><b>الأكثر طلبًا</b>10 صنف</div>
+        <div><b>المنيو</b>كامل بالأسعار</div>
+      </div>
+    </div>
+    </div>
+    </div>
+  </section>
+  <section class="cats" id="cats">
+    <div class="wrap sec" style="padding-block:30px">
+      <div class="sec-head" style="margin-bottom:16px">
+        <div><span class="kicker">المنيو</span><h2 style="font-size:clamp(1.4rem,4vw,1.9rem)">اختار اللي نفسك فيه</h2></div>
+        <div class="arrow-row">
+          <button class="arrow" id="catPrev" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 6l6 6-6 6"/></svg></button>
+          <button class="arrow" id="catNext" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 6l-6 6 6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="rail" id="catRail"></div>
+    </div>
+  </section>
+
+  <section class="sec ground" id="popular">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div><span class="kicker">الأكثر طلبًا</span><h2>اللي الكل بيرجعله</h2>
+          <p>عروض، الأكثر طلبًا، فطار، شوربة، وكل حاجة بتتعمل بعد ما تطلب.</p></div>
+        <a class="btn btn-ghost" href="#menu" style="height:44px;padding:0 20px">المنيو كامل</a>
+      </div>
+      <div class="grid" id="popGrid"></div>
+    </div>
+  </section>
+
+  <section class="band" id="craft">
+    <div class="wrap">
+      <div class="band-media"><img src="assets/m600s/004.jpg" alt="Chicken Kofta Sandwich" loading="lazy" width="1000" height="900"></div>
+      <div class="band-copy">
+        <span class="kicker">الطريقة</span>
+        <h2>Syrian Chicken Shawerma Sandwich وKaiser Chicken Shawerma Sandwich</h2>
+        <p>من قسم عروض: Syrian Chicken Shawerma Sandwich، Kaiser Chicken Shawerma Sandwich، Kaiser Meat Shawerma Sandwich.</p>
+        <div class="band-facts">
+          <div><b>عروض</b><span>5 صنف</span></div>
+          <div><b>الأكثر طلبًا</b><span>10 صنف</span></div>
+          <div><b>الطلب</b><span>بيتعمل بعد ما تطلب</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band flip" id="crispy" style="background:var(--obsidian)">
+    <div class="wrap">
+      <div class="band-media"><img src="assets/m600s/005.jpg" alt="Large Chicken Shawerma Fattah" loading="lazy" width="1000" height="900"></div>
+      <div class="band-copy">
+        <span class="kicker">الأكثر طلبًا</span>
+        <h2>Syrian Chicken Shawerma Sandwich</h2>
+        <p>الSyrian Chicken Shawerma Sandwich مع المخبوزات.</p>
+        <div class="tray" style="margin-top:20px">
+          <img src="assets/m600s/001.jpg" alt="Syrian Chicken Shawerma Sandwich" loading="lazy" width="300" height="260">
+          <div>
+            <h4>Syrian Chicken Shawerma Sandwich</h4>
+            <p>من قسم الأكثر طلبًا</p>
+            <span class="price">146 <span>جنيه</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec ground" id="menu">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div><span class="kicker">المنيو كامل</span><h2>كل حاجة على المنيو</h2>
+          <p>دوس على أي طبق تشوف مكوناته وتظبطه زي ما تحب.</p></div>
+      </div>
+      <div class="menu-bar">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="دوّر على حاجة.. مخبوزات، كيك، قهوة" aria-label="بحث في المنيو">
+        </label>
+      </div>
+      <div class="chips" id="chips"></div>
+      <div class="menu-list" id="menuList"></div>
+      <p class="empty" id="empty">مفيش حاجة بالاسم ده. جرّب كلمة تانية.</p>
+    </div>
+  </section>
+
+  <section class="story" id="about">
+    <div class="wrap sec">
+      <div class="story-grid">
+        <figure><img src="assets/m600s/008.jpg" alt="1/2 Plain Charcoal Chicken Meal" loading="lazy" width="700" height="560"></figure>
+        <figure><img src="assets/m600s/009.jpg" alt="1/4 Charcoal Chicken Breasts Meal" loading="lazy" width="700" height="560"></figure>
+      </div>
+      <div class="story-body rv">
+        <span class="kicker">عننا</span>
+        <h2>عروض</h2>
+        <p>Ahl Al Karam. عروض، الأكثر طلبًا، فطار، شوربة.</p>
+        <p>المنيو فيه 361 صنف في 31 قسم، بأسعارها. اطلب من المنيو أو ابعتلنا.</p>
+        <a class="btn btn-ghost" href="#menu" style="margin-top:22px">شوف اللي بنعمله</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10h16M5.5 10a6.5 6.5 0 0 1 13 0M4 13.5h16M4 17h16"/></svg></span><span><span class="ar">Ahl Al Karam</span><span class="en">Ahl Al Karam</span></span></span>
+        <p>منيو Ahl Al Karam كامل بالأسعار.</p>
+        <div class="social">
+          <a href="#menu" target="_blank" rel="noopener" aria-label="انستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.4"/><circle cx="17" cy="7" r="1"/></svg></a>
+        </div>
+      </div>
+      <div><h5>روابط</h5><ul><li><a href="#menu">المنيو</a></li><li></li><li><a href="#about">عننا</a></li><li><a href="#menu" target="_blank" rel="noopener">شوف المنيو</a></li></ul></div>
+      <div><h5>تواصل</h5><ul><li><a class="linkbtn" href="#menu" target="_blank" rel="noopener">شوف المنيو</a></li><li></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© ٢٠٢٦ Ahl Al Karam · كل الحقوق محفوظة</span><span>الصور من منيو Ahl Al Karam</span></div>
+  </div>
+</footer>
+<div class="modal" id="modal">
+  <div class="modal-card" id="modalCard"></div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+(function(){
+"use strict";
+var U=function(id,w,h){ return (id && String(id).length<=4) ? "assets/m600s/"+id+".jpg" : ""; };
+var $=function(s,r){return (r||document).querySelector(s);};
+var $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s));};
+var AR="٠١٢٣٤٥٦٧٨٩";
+var PH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M16 3c-1.5 1.5-2 3.5-2 5.5S15 12 16 12s2-1 2-3.5S17.5 4.5 16 3zM16 12v9"/></svg>';
+function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d];});}
+var CATS=[["الكل", "all"], ["عروض", "c0"], ["الأكثر طلبًا", "c1"], ["فطار", "c2"], ["شوربة", "c3"], ["مقبلات", "c4"], ["Safeha", "c5"], ["Shawerma Sandwiches", "c6"], ["Western Sandwiches", "c7"], ["Meat Sandwiches", "c8"], ["Raw Meat", "c9"], ["Fattah", "c10"], ["بيتزا", "c11"], ["مكرونة", "c12"], ["Trays", "c13"], ["Arabian Shawrema Meals", "c14"], ["Charcoal Chicken Meals", "c15"], ["Grilled Chicken Meals", "c16"], ["Grilled Meat Meals", "c17"], ["Shawerma Meals", "c18"], ["Broasted Meals", "c19"], ["Western Meals", "c20"], ["Mix Meals", "c21"], ["Tawagen", "c22"], ["Shawarma By Kilo", "c23"], ["Chicken Grills By Kilo", "c24"], ["Meat Grills By Kilo", "c25"], ["Tawagen By Kilo", "c26"], ["وجبات أطفال", "c27"], ["صوصات", "c28"], ["حلويات", "c29"], ["مشروبات", "c30"]];
+var D=[{"id": "i0", "n": "Syrian Chicken Shawerma Sandwich", "c": "عروض", "p": 146, "d": "Syrian shawerma 24 cm, stuffed with garlic dip, pickles, served with a mini garlic dip box", "img": "001"}, {"id": "i1", "n": "Kaiser Chicken Shawerma Sandwich", "c": "عروض", "p": 104, "d": "Stuffing (garlic dip, pickled cucumber)", "img": "002"}, {"id": "i2", "n": "Kaiser Meat Shawerma Sandwich", "c": "عروض", "p": 116, "d": "The filling (tahini, onion, parsley, pickled turnips)", "img": "003"}, {"id": "i3", "n": "Chicken Kofta Sandwich", "c": "عروض", "p": 122, "d": "Tahini, biwaz, fresh tomatoes, served with a mini garlic dip box", "img": "004"}, {"id": "i4", "n": "Large Chicken Shawerma Fattah", "c": "عروض", "p": 281, "d": "Toasted bread, rice, shawarma, served with garlic dip, spicy garlic dip, pickles and fries", "img": "005"}, {"id": "i5", "n": "Syrian Chicken Shawerma Sandwich", "c": "الأكثر طلبًا", "p": 146, "d": "Syrian shawerma 24 cm, stuffed with garlic dip, pickles, served with a mini garlic dip box", "img": "001"}, {"id": "i6", "n": "Arabian Chicken Shawerma Meal", "c": "الأكثر طلبًا", "p": 268, "d": "A special sandwich cut into 8 pieces with a chicken shawarma slice, the filling (garlic dip) is served with garlic dip, spicy garlic dip, pickles, potatoes", "img": "006"}, {"id": "i7", "n": "Special Syrian Chicken Shawerma Sandwich", "c": "الأكثر طلبًا", "p": 183, "d": "Syrian shawerma 24 cm, stuffed with (garlic dip, pickles, mozzarella, mushrooms), served with a mini garlic dip box", "img": "007"}, {"id": "i8", "n": "Large Chicken Shawerma Fattah", "c": "الأكثر طلبًا", "p": 281, "d": "Toasted bread, rice, shawarma, served with garlic dip, spicy garlic dip, pickles and fries", "img": "005"}, {"id": "i9", "n": "1/2 Plain Charcoal Chicken Meal", "c": "الأكثر طلبًا", "p": 287, "d": "Served with grilled vegetables, 2 saj breads, a 3-piece salad (garlic dip, spicy garlic dip, pickles), a scented napkin", "img": "008"}, {"id": "i10", "n": "1/4 Charcoal Chicken Breasts Meal", "c": "الأكثر طلبًا", "p": 214, "d": "Served with rice and grilled vegetables, potatoes, garlic dip, spicy garlic dip, pickles, a box of daqoos (tomato sauce), saj bread", "img": "009"}, {"id": "i11", "n": "Syrian Meat Shawerma Sandwich", "c": "الأكثر طلبًا", "p": 171, "d": "Syrian shawarma, 24cm, filling (tahini, onions, parsley, pickled turnips), served with a mini tahini sauce", "img": "010"}, {"id": "i12", "n": "Fries Sandwich", "c": "الأكثر طلبًا", "p": 49, "d": "Garlic dip, pickles, thousand island", "img": "011"}, {"id": "i13", "n": "Garlic Dip Plate", "c": "الأكثر طلبًا", "p": 55, "d": "", "img": "012"}, {"id": "i14", "n": "Chicken Torte 36 Pieces", "c": "الأكثر طلبًا", "p": 1037, "d": "Served with toasted bread pieces, a large jar of garlic dip, a small jar of spicy garlic dip, a large jar of pickles, potatoes inside the box", "img": "013"}, {"id": "i15", "n": "Fries Sandwich", "c": "فطار", "p": 49, "d": "Garlic dip, pickles, thousand island", "img": "011"}, {"id": "i16", "n": "Falafel Sandwich", "c": "فطار", "p": 37, "d": "Falafel, mesabha, iceberg lettuce, tomatoes, pickled turnips, pickled cucumbers, tarator, mixed cabbage, cucumbers, light molasses, a sprinkle of sumac", "img": "014"}, {"id": "i17", "n": "Cheese Fries Sandwich", "c": "فطار", "p": 92, "d": "Garlic dip, pickles, thousand island, mozzarella", "img": "015"}, {"id": "i18", "n": "Special Fries Sandwich", "c": "فطار", "p": 104, "d": "Garlic dip, thousand island, pickles, mozzarella, mushroom, bell peppers", "img": "016"}, {"id": "i19", "n": "Kobeba Sandwich", "c": "فطار", "p": 110, "d": "2 kibbeh discs, tahini, tomatoes, onions, parsley, pomegranate molasses", "img": "017"}, {"id": "i20", "n": "Kobeba with Fries Sandwich", "c": "فطار", "p": 128, "d": "1 kobeba, fries, garlic dip, pickles, ketchup, lettuce", "img": "018"}, {"id": "i21", "n": "Breakfast 1", "c": "فطار", "p": 122, "d": "Foul plate, fried eggs, feta cheese, fresh sliced vegetables, bread", "img": "019"}, {"id": "i22", "n": "Breakfast 2", "c": "فطار", "p": 122, "d": "Foul plate, boiled eggs, feta cheese, fresh sliced vegetables, bread", "img": "020"}, {"id": "i23", "n": "Breakfast 3", "c": "فطار", "p": 122, "d": "Foul plate, falafel, fries, cheese triangles, vegetable slices, bread", "img": "021"}, {"id": "i24", "n": "Arabian Falafel Sandwich", "c": "فطار", "p": 104, "d": "Syrian sandwich cut into 6 pieces (8 discs), 2 falafel discs in a plate filled with musabha, tarator, lettuce, fresh cucumber, served with musabha, cucumber, fresh tomatoes, pickles", "img": "022"}, {"id": "i25", "n": "Subway Sandwich", "c": "فطار", "p": 70, "d": "Kaiser, thousand island dressing, lettuce, tomato, pickle, smoked turkey, cheddar slice, salami, roast beef\nUNAVAILABLE", "img": "023"}, {"id": "i26", "n": "Orzo Soup", "c": "شوربة", "p": 73, "d": "Orzo with lightly grated carrots, served with lemon", "img": "024"}, {"id": "i27", "n": "Chicken Cream Soup", "c": "شوربة", "p": 110, "d": "Cream with chicken", "img": "025"}, {"id": "i28", "n": "Corn Cream Soup", "c": "شوربة", "p": 110, "d": "Cream with sweet corn", "img": "026"}, {"id": "i29", "n": "Mushroom Cream Soup", "c": "شوربة", "p": 110, "d": "Cream with mushrooms", "img": "027"}, {"id": "i30", "n": "Mix Soup", "c": "شوربة", "p": 122, "d": "Cream with chicken and mushrooms", "img": "028"}, {"id": "i31", "n": "Lentil Soup", "c": "شوربة", "p": 92, "d": "", "img": "029"}, {"id": "i32", "n": "Green Salad", "c": "مقبلات", "p": 73, "d": "Cucumber, tomatoes, lettuce, dressing, olive oil, lemon, spices and mint", "img": "030"}, {"id": "i33", "n": "Fattoush Salad", "c": "مقبلات", "p": 85, "d": "Cucumber, tomatoes, lettuce, olives, toasted mushrooms, dressing sauce, olive oil, lemon, pomegranate molasses, spices", "img": "031"}, {"id": "i34", "n": "Tabbouleh Salad", "c": "مقبلات", "p": 85, "d": "Parsley, bulgur, soft onion, tomato, olive oil dressing, lemon", "img": "032"}, {"id": "i35", "n": "Rocca Salad", "c": "مقبلات", "p": 85, "d": "Arugula, mushrooms, tomatoes, onions, olive oil dressing, lemon, pomegranate molasses", "img": "033"}, {"id": "i36", "n": "Coleslaw Salad", "c": "مقبلات", "p": 43, "d": "White cabbage, carrots, chef's secret mixture dressing", "img": "034"}, {"id": "i37", "n": "Cold Pasta Salad", "c": "مقبلات", "p": 73, "d": "Penne pasta, colored peppers, black olives, chef's secret mixture dressing", "img": "035"}, {"id": "i38", "n": "Original Caesar Salad", "c": "مقبلات", "p": 226, "d": "Lettuce, chicken breast pieces, caesar dressing, toasted bread pieces", "img": "036"}, {"id": "i39", "n": "Plain Caesar Salad", "c": "مقبلات", "p": 153, "d": "Lettuce, caesar sauce, pieces of toasted bread", "img": "037"}, {"id": "i40", "n": "Corn Salad", "c": "مقبلات", "p": 73, "d": "Corn with mayonnaise and mustard dressing", "img": "038"}, {"id": "i41", "n": "Cheese Spring Rolls", "c": "مقبلات", "p": 73, "d": "", "img": "039"}, {"id": "i42", "n": "Chicken Mesakhan Roll", "c": "مقبلات", "p": 85, "d": "", "img": "040"}, {"id": "i43", "n": "Fried Kobeba", "c": "مقبلات", "p": 51, "d": "1 piece", "img": "041"}, {"id": "i44", "n": "Fried Keba Plate", "c": "مقبلات", "p": 146, "d": "", "img": "042"}, {"id": "i45", "n": "Grilled Kobeba", "c": "مقبلات", "p": 57, "d": "1 piece", "img": "043"}, {"id": "i46", "n": "Grilled Keba Plate", "c": "مقبلات", "p": 165, "d": "", "img": "044"}, {"id": "i47", "n": "Cheese Barak", "c": "مقبلات", "p": 33, "d": "Sambousak, 1 piece", "img": "045"}, {"id": "i48", "n": "Cheese Barak Plate", "c": "مقبلات", "p": 92, "d": "", "img": "046"}, {"id": "i49", "n": "Meat Barak", "c": "مقبلات", "p": 37, "d": "Sambousak, 1 piece", "img": "047"}, {"id": "i50", "n": "Meat Barak Plate", "c": "مقبلات", "p": 104, "d": "", "img": "048"}, {"id": "i51", "n": "Fries Box", "c": "مقبلات", "p": 61, "d": "", "img": "049"}, {"id": "i52", "n": "Fries with Cheese Box", "c": "مقبلات", "p": 98, "d": "", "img": "050"}, {"id": "i53", "n": "White Rice Plate", "c": "مقبلات", "p": 67, "d": "", "img": "051"}, {"id": "i54", "n": "Basmati Rice Plate", "c": "مقبلات", "p": 67, "d": "", "img": "052"}, {"id": "i55", "n": "Grilled Onion & Tomato Skewer", "c": "مقبلات", "p": 31, "d": "", "img": "053"}, {"id": "i56", "n": "Muhammara Bread", "c": "مقبلات", "p": 31, "d": "A piece of toasted bread cut into 4 pieces", "img": "054"}, {"id": "i57", "n": "Sauteed Vegetables Plate", "c": "مقبلات", "p": 77, "d": "Mushroom, carrot, broccoli, zucchini, butter", "img": "055"}, {"id": "i58", "n": "Onion Rings Plate", "c": "مقبلات", "p": 73, "d": "", "img": "056"}, {"id": "i59", "n": "Mozzarella Sticks Plate", "c": "مقبلات", "p": 104, "d": "", "img": "057"}, {"id": "i60", "n": "Yalanji Plate", "c": "مقبلات", "p": 79, "d": "Served cold with pomegranate molasses", "img": "058"}, {"id": "i61", "n": "Mixed Mahashi", "c": "مقبلات", "p": 110, "d": "2 vine leaves, 2 zucchini, 2 eggplant, served cold with pomegranate molasses", "img": "059"}, {"id": "i62", "n": "Muhammara with Walnut", "c": "مقبلات", "p": 92, "d": "", "img": "060"}, {"id": "i63", "n": "Kebbeh Nayyeh Plate", "c": "مقبلات", "p": 85, "d": "", "img": "061"}, {"id": "i64", "n": "Mix Plate", "c": "مقبلات", "p": 102, "d": "2 vine leaves, 2 raw kibbeh, 2 muhammara with walnuts", "img": "062"}, {"id": "i65", "n": "Puree Potatoes", "c": "مقبلات", "p": 79, "d": "Mashed potatoes", "img": "063"}, {"id": "i66", "n": "Baba Ghanoug Plate", "c": "مقبلات", "p": 89, "d": "Mashed grilled eggplant with pomegranate molasses, chopped vegetables, and walnuts", "img": "064"}, {"id": "i67", "n": "Moutabel", "c": "مقبلات", "p": 79, "d": "Grilled mashed eggplant with tahini", "img": "065"}, {"id": "i68", "n": "Mesbaha", "c": "مقبلات", "p": 67, "d": "Ground chickpeas with tahini", "img": "066"}, {"id": "i69", "n": "Toasted Bread Plate", "c": "مقبلات", "p": 31, "d": "Small potatoes box", "img": "067"}, {"id": "i70", "n": "Pickles Plate Plate", "c": "مقبلات", "p": 37, "d": "A selection of pickled vegetables including cucumbers, carrots, yellow & red turnips, and peppers", "img": "068"}, {"id": "i71", "n": "Garlic Dip Plate", "c": "مقبلات", "p": 55, "d": "", "img": "012"}, {"id": "i72", "n": "Spicy Garlic Dip Plate", "c": "مقبلات", "p": 61, "d": "", "img": "069"}, {"id": "i73", "n": "Tehina Plate", "c": "مقبلات", "p": 61, "d": "", "img": "070"}, {"id": "i74", "n": "Daqus Plate", "c": "مقبلات", "p": 49, "d": "Chopped tomato sauce, onions, garlic, peppers and spices", "img": "071"}, {"id": "i75", "n": "Cheddar Sauce", "c": "مقبلات", "p": 31, "d": "Creamy cheddar sauce", "img": "072"}, {"id": "i76", "n": "Cocktail Sauce", "c": "مقبلات", "p": 31, "d": "Mix between ketchup and mayonnaise sauce", "img": "073"}, {"id": "i77", "n": "Mayonnaise", "c": "مقبلات", "p": 31, "d": "Creamy mayonnaise sauce", "img": "074"}, {"id": "i78", "n": "Sweet Chili Sauce", "c": "مقبلات", "p": 12, "d": "Hot and sweet sauce", "img": "075"}, {"id": "i79", "n": "Ranch Sauce", "c": "مقبلات", "p": 15, "d": "", "img": "076"}, {"id": "i80", "n": "BBQ Sauce", "c": "مقبلات", "p": 15, "d": "", "img": "077"}, {"id": "i81", "n": "New York Sauce", "c": "مقبلات", "p": 12, "d": "", "img": "078"}, {"id": "i82", "n": "Texas Sauce", "c": "مقبلات", "p": 15, "d": "", "img": "079"}, {"id": "i83", "n": "Honey Mustard Sauce", "c": "مقبلات", "p": 12, "d": "", "img": "080"}, {"id": "i84", "n": "Pomegranate Molasses Sauce", "c": "مقبلات", "p": 15, "d": "", "img": "081"}, {"id": "i85", "n": "Marinated Falafel", "c": "مقبلات", "p": 122, "d": "Falafel paste", "img": "082"}, {"id": "i86", "n": "Muhammara", "c": "مقبلات", "p": 24, "d": "", "img": "083"}, {"id": "i87", "n": "Grilled Tomato Skewer", "c": "مقبلات", "p": 24, "d": "", "img": "084"}, {"id": "i88", "n": "Grilled Onion Skewer", "c": "مقبلات", "p": 24, "d": "", "img": "085"}, {"id": "i89", "n": "Intakley Bread", "c": "مقبلات", "p": 24, "d": "", "img": "086"}, {"id": "i90", "n": "Mix Soiree", "c": "مقبلات", "p": 156, "d": "2 musakhan rolls, 2 meat barak, 2 cheese barak, 2 fried kabbeh", "img": "087"}, {"id": "i91", "n": "French Bread", "c": "مقبلات", "p": 11, "d": "", "img": "088"}, {"id": "i92", "n": "Saj Bread", "c": "مقبلات", "p": 9, "d": "", "img": "089"}, {"id": "i93", "n": "Lebanese Bread Bundle", "c": "مقبلات", "p": 31, "d": "", "img": "090"}, {"id": "i94", "n": "Bun Bread", "c": "مقبلات", "p": 11, "d": "", "img": "091"}, {"id": "i95", "n": "B.B Bread", "c": "مقبلات", "p": 12, "d": "", "img": "092"}, {"id": "i96", "n": "Cheesy Fries Plate", "c": "مقبلات", "p": 109, "d": "", "img": "093"}, {"id": "i97", "n": "Hawawshi Plate", "c": "مقبلات", "p": 198, "d": "2 bread", "img": "094"}, {"id": "i98", "n": "Hummus with Meat & Nuts", "c": "مقبلات", "p": 112, "d": "220g mesabaha, 100g meat with lya, 20-30g nuts\nUNAVAILABLE", "img": "095"}, {"id": "i99", "n": "Small Service", "c": "مقبلات", "p": 20, "d": "Small mixed sauce plate: garlic dip, spicy garlic dip, pickles\nUNAVAILABLE", "img": "096"}, {"id": "i100", "n": "Large Service", "c": "مقبلات", "p": 79, "d": "Large mixed sauce plate, garlic dip, spicy garlic dip, pickles\nUNAVAILABLE", "img": "097"}, {"id": "i101", "n": "Kilo Tomato Safeha", "c": "Safeha", "p": 311, "d": "Minced meat, with tomatoes\nUNAVAILABLE", "img": "098"}, {"id": "i102", "n": "Kilo Yogurt Safeha", "c": "Safeha", "p": 311, "d": "Minced meat, yogurt, pomegranate molasses\nUNAVAILABLE", "img": "099"}, {"id": "i103", "n": "Kilo Sharehat Lahma Ala Ajin", "c": "Safeha", "p": 366, "d": "Slices of meat spread on dough\nUNAVAILABLE", "img": "100"}, {"id": "i104", "n": "Kilo Megamrasha Ala Ajin", "c": "Safeha", "p": 366, "d": "Coarse minced meat with vegetables\nUNAVAILABLE", "img": "101"}, {"id": "i105", "n": "Kilo Sanasel with Makhasy Ala Ajin", "c": "Safeha", "p": 244, "d": "Al Sanasel, minced meat, maskhasi\nUNAVAILABLE", "img": "102"}, {"id": "i106", "n": "Kilo Chicken Sharehat Ala Ajin", "c": "Safeha", "p": 229, "d": "Chicken slices spread on dough\nUNAVAILABLE", "img": "103"}, {"id": "i107", "n": "Syrian Chicken Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 146, "d": "Syrian shawerma 24 cm, stuffed with garlic dip, pickles, served with a mini garlic dip box", "img": "001"}, {"id": "i108", "n": "Syrian Meat Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 171, "d": "Syrian shawarma, 24cm, filling (tahini, onions, parsley, pickled turnips), served with a mini tahini sauce", "img": "010"}, {"id": "i109", "n": "Syrian Mix Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 159, "d": "Syrian shawerma 24 cm, stuffed with (garlic dip, pickles), served with a mini garlic dip box", "img": "104"}, {"id": "i110", "n": "Karamesho Chicken Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 79, "d": "Small Syrian shawerma 14 cm, stuffing (garlic dip, pickled cucumber)", "img": "105"}, {"id": "i111", "n": "Karamesho Meat Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 92, "d": "Small Syrian shawarma 14cm, filling (tahini, onion, parsley, pickled turnips)", "img": "106"}, {"id": "i112", "n": "Special Syrian Chicken Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 183, "d": "Syrian shawerma 24 cm, stuffed with (garlic dip, pickles, mozzarella, mushrooms), served with a mini garlic dip box", "img": "007"}, {"id": "i113", "n": "Special Syrian Meat Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 195, "d": "Syrian shawarma, 24cm, filling (tahini, onions, parsley, pickled turnips with mozzarella, mushrooms), served with a mini tahini sauce", "img": "107"}, {"id": "i114", "n": "Special Syrian Mix Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 183, "d": "Syrian shawerma 24 cm, stuffed with (garlic dip, pickles with mozzarella, mushrooms), served with a mini garlic dip box", "img": "108"}, {"id": "i115", "n": "Shami Chicken Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 104, "d": "Filling (garlic dip, pickles), served with every 2 sandwiches, 1 mini garlic dip box", "img": "109"}, {"id": "i116", "n": "Shami Meat Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 116, "d": "The filling (tahini, onion, parsley, pickled turnips) is served with every 2 sandwiches, along with 1 mini tahini sauce", "img": "110"}, {"id": "i117", "n": "French Chicken Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 171, "d": "Stuffing (garlic dip, pickles), served with a mini garlic dip box", "img": "111"}, {"id": "i118", "n": "French Meat Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 195, "d": "The filling (tahini, onion, parsley, pickled turnips) is served with a mini tahini box", "img": "112"}, {"id": "i119", "n": "French Mix Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 183, "d": "Stuffing (garlic dip, pickles), served with a mini garlic dip box", "img": "113"}, {"id": "i120", "n": "Special French Chicken Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 195, "d": "French shawerma, stuffed with garlic dip, pickles with mozzarella, mushrooms, served with a mini garlic dip box", "img": "114"}, {"id": "i121", "n": "Special French Meat Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 214, "d": "French shawarma, filling (tahini, onions, parsley, pickled turnips with mozzarella, mushrooms), served with a mini tahini sauce", "img": "115"}, {"id": "i122", "n": "Special French Mix Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 207, "d": "French shawerma , stuffed with garlic dip, pickles, mozzarella, mushrooms, served with a mini garlic dip box", "img": "116"}, {"id": "i123", "n": "Kaiser Chicken Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 104, "d": "Stuffing (garlic dip, pickled cucumber)", "img": "002"}, {"id": "i124", "n": "Kaiser Meat Shawerma Sandwich", "c": "Shawerma Sandwiches", "p": 116, "d": "The filling (tahini, onion, parsley, pickled turnips)", "img": "003"}, {"id": "i125", "n": "Chicken Kofta Sandwich", "c": "Western Sandwiches", "p": 122, "d": "Tahini, biwaz, fresh tomatoes, served with a mini garlic dip box", "img": "004"}, {"id": "i126", "n": "Crispy Ranch Sandwich", "c": "Western Sandwiches", "p": 183, "d": "Crispy pieces, brioche bun, thousand island sauce, lettuce, smoked turkey, ranch sauce, cheddar slice, pickled cucumber, served with fries", "img": "117"}, {"id": "i127", "n": "Honey Crispy Sandwich", "c": "Western Sandwiches", "p": 183, "d": "Crispy strips pieces, brioche kaiser, honey mustard sauce, salami, thousand island sauce, cheddar slice, lettuce, pickles, served with fries", "img": "118"}, {"id": "i128", "n": "Zinger with Sweet Chili Sauce Sandwich", "c": "Western Sandwiches", "p": 183, "d": "Strips pieces, brioche kaiser, thousand island sauce, sweet chili sauce, lettuce, cheddar slice, pickled cucumber, served with fries", "img": "119"}, {"id": "i129", "n": "Shish Tawook Sandwich", "c": "Western Sandwiches", "p": 177, "d": "French Grilled chicken breast pieces, garlic dip, ketchup, coleslaw, served with fries", "img": "120"}, {"id": "i130", "n": "Shish Supreme Sandwich", "c": "Western Sandwiches", "p": 214, "d": "Grilled chicken breast pieces, French, thousand island sauce, cheddar slice, smoked turkey, lettuce, pickled cucumber, served with fries", "img": "121"}, {"id": "i131", "n": "Chicken Ala Kiev Sandwich", "c": "Western Sandwiches", "p": 195, "d": "French, 2 rolls stuffed with mozzarella, dill, mustard, mushrooms, smoked turkey, cheddar, mayonnaise, lettuce, served with fries", "img": "122"}, {"id": "i132", "n": "Chicken Roll Sandwich", "c": "Western Sandwiches", "p": 195, "d": "French, 2 chicken rolls stuffed with mozzarella, mushrooms, salami, cheddar, cocktail sauce, lettuce, served with fries", "img": "123"}, {"id": "i133", "n": "Mexican Chicken Sandwich", "c": "Western Sandwiches", "p": 195, "d": "Grilled chicken breast pieces, French bread, bell peppers, onions, mushrooms, soy sauce, hot sauce, mozzarella, mayonnaise, served with potatoes", "img": "124"}, {"id": "i134", "n": "Chicken BBQ Sandwich", "c": "Western Sandwiches", "p": 195, "d": "Grilled chicken breast pieces, French bread, onions, mushrooms, barbecue, mozzarella, mayonnaise, served with potatoes", "img": "125"}, {"id": "i135", "n": "Chicken Fajita Sandwich", "c": "Western Sandwiches", "p": 195, "d": "Grilled chicken breast pieces, French bread, bell peppers, onions, garlic, carrots, soy sauce, mozzarella, mayonnaise, served with potatoes", "img": "126"}, {"id": "i136", "n": "Escalope Sandwich", "c": "Western Sandwiches", "p": 207, "d": "Chicken pane,brioche kaiser, lettuce, mayonnaise, cheddar, served with fries", "img": "127"}, {"id": "i137", "n": "Cheese Burger Sandwich", "c": "Meat Sandwiches", "p": 195, "d": "150g burger, brioche bun, filling: lettuce, tomato, cheddar slice, New York sauce, ketchup, pickles, served with fries", "img": "128"}, {"id": "i138", "n": "Canon Burger Sandwich", "c": "Meat Sandwiches", "p": 244, "d": "150g burger, brioche bun, filling: lettuce, tomatoes, New York sauce, roast beef, cheddar slice, mozzarella sticks, pickled cucumber, served with fries", "img": "129"}, {"id": "i139", "n": "Texas Burger Sandwich", "c": "Meat Sandwiches", "p": 244, "d": "150g burger, brioche bun, filling: lettuce, tomatoes, texas sauce, New York sauce, cheddar slice, pineapple slice, pickled cucumber, served with fries", "img": "130"}, {"id": "i140", "n": "Juicy Lucy Burger Sandwich", "c": "Meat Sandwiches", "p": 244, "d": "150g burger patty stuffed with emmental cheese, brioche bun, lettuce, tomato, cheddar slice, New York sauce, onion rings, pickled cucumber, served with fries", "img": "131"}, {"id": "i141", "n": "Classic Burger Sandwich", "c": "Meat Sandwiches", "p": 183, "d": "150g burger, brioche bun, with lettuce, tomatoes, New York sauce, ketchup, pickles, served with fries", "img": "132"}, {"id": "i142", "n": "Shaqaf Meat Kebab Sandwich", "c": "Meat Sandwiches", "p": 220, "d": "Tahini, onions, parsley, served with a mini tahini jar", "img": "133"}, {"id": "i143", "n": "Meat Kofta Sandwich", "c": "Meat Sandwiches", "p": 171, "d": "Tahini, onions, parsley, served with a mini tahini jar", "img": "134"}, {"id": "i144", "n": "Lamb Liver Sandwich", "c": "Meat Sandwiches", "p": 153, "d": "Tahini, onions, parsley, served with a mini tahini jar", "img": "135"}, {"id": "i145", "n": "Chicken Kofta Sandwich", "c": "Meat Sandwiches", "p": 110, "d": "Tahini, onions, parsley, served with a mini garlic dip box", "img": "136"}, {"id": "i146", "n": "Hawawshi", "c": "Meat Sandwiches", "p": 92, "d": "Egyptian bread, served with a mini tahini jar", "img": "137"}, {"id": "i147", "n": "Kunduz Entrecote", "c": "Raw Meat", "p": 668, "d": "", "img": "138"}, {"id": "i148", "n": "Tribianco Kunduz", "c": "Raw Meat", "p": 737, "d": "", "img": "139"}, {"id": "i149", "n": "Kundouz Kolata", "c": "Raw Meat", "p": 626, "d": "", "img": "140"}, {"id": "i150", "n": "Kunduz Kidneys", "c": "Raw Meat", "p": 640, "d": "", "img": "141"}, {"id": "i151", "n": "Lamb Chops", "c": "Raw Meat", "p": 1127, "d": "", "img": ""}, {"id": "i152", "n": "Lamb Matla with Bone", "c": "Raw Meat", "p": 987, "d": "", "img": "143"}, {"id": "i153", "n": "Easaeis", "c": "Raw Meat", "p": 570, "d": "", "img": "144"}, {"id": "i154", "n": "Lamb Neck with Bon", "c": "Raw Meat", "p": 709, "d": "", "img": "145"}, {"id": "i155", "n": "Lamb Bat with Bon", "c": "Raw Meat", "p": 723, "d": "", "img": "146"}, {"id": "i156", "n": "Lamb Thigh with bone", "c": "Raw Meat", "p": 848, "d": "", "img": "147"}, {"id": "i157", "n": "Syrian Naqaniq", "c": "Raw Meat", "p": 737, "d": "", "img": "148"}, {"id": "i158", "n": "Marinated Shish", "c": "Raw Meat", "p": 529, "d": "", "img": "149"}, {"id": "i159", "n": "Kunduz Dahra", "c": "Raw Meat", "p": 654, "d": "UNAVAILABLE", "img": "150"}, {"id": "i160", "n": "Beefsteak Kundouz", "c": "Raw Meat", "p": 668, "d": "UNAVAILABLE", "img": "151"}, {"id": "i161", "n": "Kundouz Thigh Wish", "c": "Raw Meat", "p": 668, "d": "UNAVAILABLE", "img": "152"}, {"id": "i162", "n": "Filleto Kunduz", "c": "Raw Meat", "p": 946, "d": "UNAVAILABLE", "img": "153"}, {"id": "i163", "n": "Dosh Kunduz", "c": "Raw Meat", "p": 584, "d": "UNAVAILABLE", "img": "154"}, {"id": "i164", "n": "Minced Meat Low Fat Kunduz", "c": "Raw Meat", "p": 598, "d": "UNAVAILABLE", "img": "155"}, {"id": "i165", "n": "Kundouz Thigh", "c": "Raw Meat", "p": 668, "d": "UNAVAILABLE", "img": "156"}, {"id": "i166", "n": "Kundouz Loha", "c": "Raw Meat", "p": 668, "d": "UNAVAILABLE", "img": "157"}, {"id": "i167", "n": "Kundouz Sin", "c": "Raw Meat", "p": 668, "d": "UNAVAILABLE", "img": "158"}, {"id": "i168", "n": "Neck Kunduz", "c": "Raw Meat", "p": 626, "d": "UNAVAILABLE", "img": "159"}, {"id": "i169", "n": "Kundouz Mozat", "c": "Raw Meat", "p": 668, "d": "UNAVAILABLE", "img": ""}, {"id": "i170", "n": "Kundouz Veal Cubes", "c": "Raw Meat", "p": 668, "d": "UNAVAILABLE", "img": "161"}, {"id": "i171", "n": "Kundouz Burger", "c": "Raw Meat", "p": 668, "d": "UNAVAILABLE", "img": "162"}, {"id": "i172", "n": "Kundouz Kofta Meat", "c": "Raw Meat", "p": 640, "d": "UNAVAILABLE", "img": "163"}, {"id": "i173", "n": "Kundouz Red Minced", "c": "Raw Meat", "p": 668, "d": "UNAVAILABLE", "img": "164"}, {"id": "i174", "n": "Lamb Liver", "c": "Raw Meat", "p": 737, "d": "UNAVAILABLE", "img": "165"}, {"id": "i175", "n": "Lamb Lya", "c": "Raw Meat", "p": 487, "d": "UNAVAILABLE", "img": ""}, {"id": "i176", "n": "Lamb Thigh Maqshora with Bone", "c": "Raw Meat", "p": 960, "d": "UNAVAILABLE", "img": "167"}, {"id": "i177", "n": "Lamb Marrow Piece", "c": "Raw Meat", "p": 188, "d": "UNAVAILABLE", "img": "168"}, {"id": "i178", "n": "Lamb Mouza with Bon", "c": "Raw Meat", "p": 821, "d": "UNAVAILABLE", "img": "169"}, {"id": "i179", "n": "Minced Red Lamb", "c": "Raw Meat", "p": 1057, "d": "UNAVAILABLE", "img": "170"}, {"id": "i180", "n": "Lamb Msofa Meat", "c": "Raw Meat", "p": 918, "d": "UNAVAILABLE", "img": "171"}, {"id": "i181", "n": "Lamb Matla Maqshora", "c": "Raw Meat", "p": 1196, "d": "UNAVAILABLE", "img": "172"}, {"id": "i182", "n": "Lamb Shaqaf", "c": "Raw Meat", "p": 1196, "d": "UNAVAILABLE", "img": "173"}, {"id": "i183", "n": "Chicken Burger", "c": "Raw Meat", "p": 542, "d": "UNAVAILABLE", "img": "174"}, {"id": "i184", "n": "Chicken Kofta", "c": "Raw Meat", "p": 501, "d": "UNAVAILABLE", "img": "175"}, {"id": "i185", "n": "Large Chicken Shawerma Fattah", "c": "Fattah", "p": 281, "d": "Toasted bread, rice, shawarma, served with garlic dip, spicy garlic dip, pickles and fries", "img": "005"}, {"id": "i186", "n": "Large Meat Shawerma Fattah", "c": "Fattah", "p": 329, "d": "Toasted bread, rice, shawarma, served with garlic dip, spicy garlic dip, pickles and fries", "img": "176"}, {"id": "i187", "n": "Large Mix Shawerma Fattah", "c": "Fattah", "p": 305, "d": "Toasted bread, rice, shawarma, served with garlic dip, spicy garlic dip, pickles and fries", "img": "177"}, {"id": "i188", "n": "Deluxe Chicken Shawerma Fattah", "c": "Fattah", "p": 329, "d": "Served in a tagen, toasted bread, rice, shawarma, mozzarella, mushrooms, served with garlic dip, spicy garlic dip, pickles, fries", "img": "178"}, {"id": "i189", "n": "Deluxe Meat Shawerma Fattah", "c": "Fattah", "p": 378, "d": "Served in a tagen, toasted bread, rice, shawarma, mozzarella, mushrooms, served with garlic dip, spicy garlic dip, pickles, fries", "img": "179"}, {"id": "i190", "n": "Crispy Fattah", "c": "Fattah", "p": 305, "d": "3 crispy pieces, rice, garlic dip, spicy garlic dip, toasted bread, cover", "img": "180"}, {"id": "i191", "n": "Chicken Fajita Fattah", "c": "Fattah", "p": 305, "d": "Grilled chicken breast pieces, colored peppers, onions, garlic, carrots, soy sauce, mozzarella, served with garlic dip, spicy garlic dip and toasted bread", "img": "181"}, {"id": "i192", "n": "Margherita Pizza", "c": "بيتزا", "p": 195, "d": "Tomato sauce, mozzarella\nUNAVAILABLE FOR DELIVERY", "img": "182"}, {"id": "i193", "n": "Vegetables Pizza", "c": "بيتزا", "p": 214, "d": "Tomato sauce, mozzarella, green peppers, olives, tomatoes, mushrooms\nUNAVAILABLE FOR DELIVERY", "img": "183"}, {"id": "i194", "n": "Chicken Shawerma Pizza", "c": "بيتزا", "p": 275, "d": "Tomato sauce, mozzarella, chicken shawarma, corn\nUNAVAILABLE FOR DELIVERY", "img": "184"}, {"id": "i195", "n": "Meat Shawerma Pizza", "c": "بيتزا", "p": 305, "d": "Tomato sauce, mozzarella, beef shawarma, corn\nUNAVAILABLE FOR DELIVERY", "img": "185"}, {"id": "i196", "n": "Chicken Ranch Pizza", "c": "بيتزا", "p": 287, "d": "Tomato sauce, mozzarella, crispy pieces, outer ranch dressing container\nUNAVAILABLE", "img": "186"}, {"id": "i197", "n": "Bolognese Pasta", "c": "مكرونة", "p": 146, "d": "Penne pasta with tomato sauce, minced meat, onions", "img": "187"}, {"id": "i198", "n": "Negresco Pasta", "c": "مكرونة", "p": 214, "d": "Penne pasta, cream, chicken shawarma, mushrooms, bell peppers, mozzarella, cover", "img": "188"}, {"id": "i199", "n": "Bechamel with Minced Meat Pasta", "c": "مكرونة", "p": 159, "d": "Macaroni bechamel tagen with minced meat", "img": "189"}, {"id": "i200", "n": "Bechamel with Chicken Pasta", "c": "مكرونة", "p": 146, "d": "Chicken bechamel pasta tagen\nUNAVAILABLE", "img": "190"}, {"id": "i201", "n": "Large Broasted Tray", "c": "Trays", "p": 2318, "d": "12 pieces of crispy, broasted chicken (6 thighs, 6 drumsticks), served with: rice, potatoes, corn salad, pasta salad, 6 cheese boreks, garlic dip, spicy garlic dip, cocktail sauce, western sauce, mini kaiser rolls, kofir", "img": "191"}, {"id": "i202", "n": "Small Broasted Tray", "c": "Trays", "p": 1037, "d": "4 pieces of crispy broasted chicken (2 thighs, 2 drumsticks) served with: rice, potatoes, 2 cheese boreks, garlic dip, spicy garlic dip, cocktail sauce, western sauce, corn salad, pasta salad, mini kaiser rolls, kofir", "img": "192"}, {"id": "i203", "n": "Large Shawarma Tray", "c": "Trays", "p": 2318, "d": "500g chicken shawarma, 500g lamb shawarma, 8 crispy chicken pieces, served with: rice, potatoes, stuffed vegetables, muhammara bread, daqoos sauce, 6 cheese borek, tahini, green salad, garlic dip, spicy garlic dip, pickles, shami bread, kofir", "img": "193"}, {"id": "i204", "n": "Small Shawarma Tray", "c": "Trays", "p": 1037, "d": "200g chicken shawarma, 200g beef shawarma, 3 crispy chicken pieces, served with: rice, potatoes, stuffed grape leaves, 3 cheese borek, coleslaw, green salad, garlic dip, spicy garlic dip, tahini, pickles, pita bread", "img": "194"}, {"id": "i205", "n": "Large Grilled & Crispy Chicken Tray", "c": "Trays", "p": 2379, "d": "Grilled chicken, 12 crispy pieces, served with: rice, potatoes, stuffed vegetables, pita bread, daqoos sauce, 6 cheese borek, large tahini, green salad, garlic dip, spicy garlic dip, pickles, pita bread, kofir", "img": "195"}, {"id": "i206", "n": "Small Grill Tray", "c": "Trays", "p": 1184, "d": "250g meat kofta, 125g kebab, 125g shish, 2 charcoal chicken thigh, served with: rice, garlic dip, spicy garlic dip, moutabbal, daqoos, green salad, arugula salad, antakli bread, grilled vegetables, 2 cheese borek, shami bread, kofir", "img": "196"}, {"id": "i207", "n": "Large Grill Tray", "c": "Trays", "p": 2806, "d": "500g meat kofta, 500g kebab, 500g shish, 6 charcoal-grilled chicken thighs, served with: rice, garlic dip, spicy garlic dip, baba ghanoush, daqoos, green salad, arugula salad, entekli bread, grilled vegetables, 6 cheese borek, shami bread, kofir", "img": "197"}, {"id": "i208", "n": "Grilled Meats & Hawawshi Tray", "c": "Trays", "p": 2318, "d": "750g kofta, 350g kebab, 350g ribs, 350g shish kebab, 2 hawawshi sandwiches, 2.5kg basmati rice, tahini sauce, green salad, daqoos sauce, grilled vegetables, bread", "img": "198"}, {"id": "i209", "n": "Al Barka Tray", "c": "Trays", "p": 975, "d": "Grilled chicken, 4 crispy chicken pieces, 4 cheese borek, 800g rice, mixed stuffed vegetables box, 2 plates of 3-eye salad (garlic dip, spicy garlic dip, pickles), 2 small loaves bread", "img": "199"}, {"id": "i210", "n": "Al Karm Tray", "c": "Trays", "p": 975, "d": "125g kebab, 250g meat kofta, half a charcoal chicken, 125g shish tawook, 2 cheese borek, 800g rice, 2 skewers of grilled vegetables (tomatoes, onions, peppers), a 3-piece salad (toum, spicy toum, pickles), a 3-piece salad (tahini, mutabbal, baba ghanoush), a small bundle bread", "img": "200"}, {"id": "i211", "n": "Arabian Chicken Shawerma Meal", "c": "Arabian Shawrema Meals", "p": 268, "d": "A special sandwich cut into 8 pieces with a chicken shawarma slice, the filling (garlic dip) is served with garlic dip, spicy garlic dip, pickles, potatoes", "img": "006"}, {"id": "i212", "n": "Arabian Meat Shawerma Meal", "c": "Arabian Shawrema Meals", "p": 311, "d": "A special sandwich cut into 8 pieces with a slice of beef shawarma, filling (tahini, onion, parsley), served with tahini, spicy garlic dip, pickles and potatoes", "img": "201"}, {"id": "i213", "n": "Arabian Mix Shawerma Meal", "c": "Arabian Shawrema Meals", "p": 293, "d": "A special sandwich cut into 8 pieces with a chicken shawarma slice, meat shawarma, and filling (garlic dip for the chicken pieces, tahini, onions, and parsley for the meat pieces), served with garlic sauce, spicy garlic dip, pickles, potatoes", "img": "202"}, {"id": "i214", "n": "Arabian Chicken Shawerma Deluxe Meal", "c": "Arabian Shawrema Meals", "p": 311, "d": "A special sandwich cut into 8 pieces with a chicken shawarma slice, filling (garlic dip with mozzarella and mushrooms), served with garlic dip, spicy garlic dip , pickles, potatoes", "img": "203"}, {"id": "i215", "n": "Arabian Meat Shawerma Deluxe Meal", "c": "Arabian Shawrema Meals", "p": 336, "d": "A special sandwich cut into 8 pieces with a beef shawarma slice. The filling (tahini, onions, parsley with mozzarella, mushrooms) is served with tahini, spicy garlic dip, pickles, potatoes", "img": "204"}, {"id": "i216", "n": "Arabian Chicken Shawerma Meal 12 pcs", "c": "Arabian Shawrema Meals", "p": 366, "d": "A special sandwich cut into 12 pieces with a chicken shawarma slice, filling (garlic dip), served with garlic dip, spicy garlic dip, pickles, potatoes", "img": "205"}, {"id": "i217", "n": "Arabian Meat Shawerma Meal 12 pcs", "c": "Arabian Shawrema Meals", "p": 415, "d": "A special sandwich cut into 12 pieces with a beef shawarma slice, filling (tahini, onion, parsley), served with tahini, spicy garlic dip, pickles and potatoes", "img": "206"}, {"id": "i218", "n": "Arabian Mix Shawerma Meal 12 pcs", "c": "Arabian Shawrema Meals", "p": 397, "d": "A special sandwich cut into 12 pieces with a chicken shawarma slice, beef shawarma, and filling (garlic dip for the chicken pieces, tahini, onions, and parsley for the beef pieces), served with garlic dip, spicy garlic dip, pickles, potatoes", "img": "207"}, {"id": "i219", "n": "Chicken Shawarma Feeter", "c": "Arabian Shawrema Meals", "p": 294, "d": "Shawarma with Kiri cheese, mozzarella served with garlic dip, spicy garlic dip, potatoes, pickles", "img": "208"}, {"id": "i220", "n": "Meat Shawarma Feeter", "c": "Arabian Shawrema Meals", "p": 328, "d": "Shawarma with Kiri cheese, mozzarella served with tahini, spicy garlic dip, potatoes, pickles", "img": "209"}, {"id": "i221", "n": "Chicken Torte", "c": "Arabian Shawrema Meals", "p": 695, "d": "Specially made sandwiches cut into 24 pieces with a chicken shawarma slice, toum (garlic dip) filling, served with toasted bread pieces, a large toum container, a small spicy toum container, a large pickle container, fries inside the box", "img": "210"}, {"id": "i222", "n": "Meat Torte", "c": "Arabian Shawrema Meals", "p": 781, "d": "Specially made sandwiches, cut into 24 pieces with a beef shawarma slice, filling (tahini, onion, parsley), served with toasted bread, a large tahini container, a small spicy garlic dip container, a large pickle container, fries inside the box", "img": "211"}, {"id": "i223", "n": "Mix Torte 24 Pieces", "c": "Arabian Shawrema Meals", "p": 756, "d": "Specially made sandwiches, cut into 24 pieces, with a chicken or beef shawarma slice, filling (garlic dip for chicken pieces) (tahini, onions, and parsley for beef pieces), served with toasted bread, a large jar of garlic dip, a small jar of tahini, a large jar of pickles, fries inside the box", "img": "212"}, {"id": "i224", "n": "Chicken Torte 36 Pieces", "c": "Arabian Shawrema Meals", "p": 1037, "d": "Served with toasted bread pieces, a large jar of garlic dip, a small jar of spicy garlic dip, a large jar of pickles, potatoes inside the box", "img": "013"}, {"id": "i225", "n": "Meat Torte 36 Pieces", "c": "Arabian Shawrema Meals", "p": 1159, "d": "Specially made sandwiches cut into 36 pieces with a beef shawarma slice, toum (garlic dip) filling, served with toasted bread, a large tahini container, a small spicy toum container, a large pickle container, fries inside the box", "img": "213"}, {"id": "i226", "n": "Mix Torte 36 Pieces", "c": "Arabian Shawrema Meals", "p": 1098, "d": "Specially made sandwiches cut into 36 pieces with a chicken shawarma slice, filling (garlic dip), served with toasted bread pieces, a large jar of garlic dip, a small jar of tahini, a large jar of pickles, fries inside the box", "img": "214"}, {"id": "i227", "n": "1/2 Charcoal Chicken Meal", "c": "Charcoal Chicken Meals", "p": 354, "d": "Served with rice, grilled vegetables, a 3-piece salad (garlic dip, spicy garlic dip, pickles), a small potato dish, a jar of daqoos (tomato sauce)", "img": "215"}, {"id": "i228", "n": "Chicken Kofta Meal", "c": "Charcoal Chicken Meals", "p": 232, "d": "4 large chicken kofta skewers, served with rice, grilled vegetables, garlic dip, coleslaw, small potato dish, jar of daqoos , Syrian bread", "img": "216"}, {"id": "i229", "n": "1/4 Charcoal Chicken Thigh Meal", "c": "Charcoal Chicken Meals", "p": 195, "d": "Served with rice and grilled vegetables, potatoes, garlic dip, spicy garlic dip, pickles, a jar of daqoos (tomato sauce), saj bread", "img": "217"}, {"id": "i230", "n": "Plain Charcoal Chicken Meal", "c": "Charcoal Chicken Meals", "p": 561, "d": "Served with grilled vegetables, saj bread, 2 x 3-piece salads (garlic dip, spicy garlic dip, pickles), a small bundle of shami bread, 2 scented tissues", "img": "218"}, {"id": "i231", "n": "1/2 Plain Charcoal Chicken Meal", "c": "Charcoal Chicken Meals", "p": 287, "d": "Served with grilled vegetables, 2 saj breads, a 3-piece salad (garlic dip, spicy garlic dip, pickles), a scented napkin", "img": "008"}, {"id": "i232", "n": "1/4 Charcoal Chicken Breasts Meal", "c": "Charcoal Chicken Meals", "p": 214, "d": "Served with rice and grilled vegetables, potatoes, garlic dip, spicy garlic dip, pickles, a box of daqoos (tomato sauce), saj bread", "img": "009"}, {"id": "i233", "n": "Shish Tawook Meal", "c": "Charcoal Chicken Meals", "p": 268, "d": "2 Shish Tawook skewers (5 pieces each), served with rice, grilled vegetables, garlic dip, coleslaw, a small bundle of shami bread, a small plate of potatoes, a jar of daqoos (tomato sauce)", "img": "219"}, {"id": "i234", "n": "1/2 Plain Charcoal Chicken 2 Breasts", "c": "Charcoal Chicken Meals", "p": 317, "d": "Grilled vegetables, 2 saj bread loaves, 3-compartment side platter, garlic sauce, spicy garlic sauce, pickles, scented wipe", "img": "220"}, {"id": "i235", "n": "1/2 Charcoal Chicken 2 Breasts", "c": "Charcoal Chicken Meals", "p": 366, "d": "Rice, grilled vegetables, 3-compartment side platter, garlic sauce, spicy garlic sauce, pickles, small french fries plate, daqqous sauce cup", "img": "221"}, {"id": "i236", "n": "Plain Grilled Chicken Meal", "c": "Grilled Chicken Meals", "p": 549, "d": "Served with garlic dip, pickles, bread bundle", "img": "222"}, {"id": "i237", "n": "Grilled Chicken Meal", "c": "Grilled Chicken Meals", "p": 683, "d": "Served with rice, garlic dip, spicy garlic dip, fries, pickles and bread bundle", "img": "223"}, {"id": "i238", "n": "1/2 Grilled Chicken Meal", "c": "Grilled Chicken Meals", "p": 348, "d": "Served with rice, garlic dip, spicy garlic dip, fries, pickles and bread bundle", "img": "224"}, {"id": "i239", "n": "1/2 Plain Grilled Chicken Meal", "c": "Grilled Chicken Meals", "p": 268, "d": "Served with garlic dip, pickles, bread bundle", "img": "225"}, {"id": "i240", "n": "1/4 Grilled Chicken Breast Meal", "c": "Grilled Chicken Meals", "p": 195, "d": "Served with rice, fries, garlic dip, pickles and bread", "img": "226"}, {"id": "i241", "n": "1/4 Grilled Chicken Thigh Meal", "c": "Grilled Chicken Meals", "p": 180, "d": "Served with rice, fries, garlic dip, pickles and bread", "img": "227"}, {"id": "i242", "n": "Shish Tawook Meal", "c": "Grilled Chicken Meals", "p": 268, "d": "Served with rice, fries, garlic sauce, coleslaw and bread", "img": "228"}, {"id": "i243", "n": "Chicken Kofta Meal", "c": "Grilled Chicken Meals", "p": 199, "d": "Served with rice, fries, garlic sauce, coleslaw and bread", "img": "229"}, {"id": "i244", "n": "Lamb Kebab Meal", "c": "Grilled Meat Meals", "p": 378, "d": "2 skewers of kebab, 8 to 10 pieces, served with rice, grilled vegetables, tahini, baba ghanoush, daqoos, a small bundle of shami bread", "img": "230"}, {"id": "i245", "n": "Meat Kofta Meal", "c": "Grilled Meat Meals", "p": 342, "d": "3 skewers of meat kofta, served with rice, grilled vegetables, tahini, baba ghanoush, daqoos, a small bundle of shami bread", "img": "231"}, {"id": "i246", "n": "Lamb Liver Meal", "c": "Grilled Meat Meals", "p": 329, "d": "Two liver skewers, served with rice, grilled vegetables, tahini, baba ghanoush, daqoos, a small bundle of shami bread", "img": "232"}, {"id": "i247", "n": "Lamb Chops Meal", "c": "Grilled Meat Meals", "p": 500, "d": "3 pieces of lamb chops, served with rice, grilled vegetables, tahini, baba ghanoush, daqoos, a small bundle of shami bread", "img": "233"}, {"id": "i248", "n": "Mix Grill Meal", "c": "Grilled Meat Meals", "p": 439, "d": "Kebab skewer, shish kebab skewer, meat kofta skewer, chicken kofta skewer, served with grilled vegetables, 2 pieces of stuffed vine leaves, garlic dip, tahini, daqoos, a small bundle of shami bread", "img": "234"}, {"id": "i249", "n": "Maria Chicken Shawerma Meal", "c": "Shawerma Meals", "p": 287, "d": "Chicken shawarma with mozzarella, mushrooms, garlic dip, spicy garlic dip inside a Maria bread, served with fries, a 3-eye service includes garlic dip, spicy garlic dip, pickles", "img": "235"}, {"id": "i250", "n": "Maria Meat Shawerma Meal", "c": "Shawerma Meals", "p": 342, "d": "Beef shawarma with mozzarella, mushrooms, and spicy garlic dip inside a maria bread, served with fries, the 3-eye service includes tahini, spicy garlic dip, pickles", "img": "236"}, {"id": "i251", "n": "Maria Mix Shawerma Meal", "c": "Shawerma Meals", "p": 317, "d": "Beef or chicken shawarma with mozzarella, mushrooms, spicy garlic dip inside a maria bread, served with fries, a 3-eye service includes garlic dip, tahini, pickles", "img": "237"}, {"id": "i252", "n": "Chicken Shawerma 250gm Meal", "c": "Shawerma Meals", "p": 317, "d": "1/4 kilo shawerma, Syrian loaf, 2 muhammara, fries, garlic dip, spicy garlic dip, pickles, bread, cover", "img": "238"}, {"id": "i253", "n": "Meat Shawerma 250gm Meal", "c": "Shawerma Meals", "p": 397, "d": "1/4 kilo shawerma, Syrian loaf, 2 muhammara, fries, garlic dip, spicy garlic dip, pickles, bread, cover", "img": "239"}, {"id": "i254", "n": "Mix Shawerma 250gm Meal", "c": "Shawerma Meals", "p": 366, "d": "1/4 kilo shawerma, Syrian loaf, 1 French fries, fries, garlic dip, spicy garlic dip, pickles, bread, cover", "img": "240"}, {"id": "i255", "n": "4 Pieces Meal", "c": "Broasted Meals", "p": 305, "d": "1\\2 chicken breast, wing, thigh, drumstick, served with potatoes, garlic dip, coleslaw, bread bundle", "img": "241"}, {"id": "i256", "n": "8 Pieces Meal", "c": "Broasted Meals", "p": 695, "d": "Chicken (2 breasts, 2 wings, 2 thighs, 2 drumsticks) served with 2 side dishes (garlic dip, spicy garlic dip, coleslaw), 2 bread bundle", "img": "242"}, {"id": "i257", "n": "1\\4 Breast Meal", "c": "Broasted Meals", "p": 214, "d": "Quarter chicken breast, wing served with rice, potatoes, garlic dip, spicy garlic dip, coleslaw, Syrian bread", "img": "243"}, {"id": "i258", "n": "1\\4 Thigh Meal", "c": "Broasted Meals", "p": 195, "d": "Quarter chicken, thigh, drumstick, served with rice, potatoes, garlic dip, spicy garlic dip, coleslaw, Syrian bread", "img": "244"}, {"id": "i259", "n": "Drumsticks Meal 3 Pieces", "c": "Broasted Meals", "p": 226, "d": "Served with fries, garlic dip, coleslaw, 1 mini kaiser", "img": "245"}, {"id": "i260", "n": "Drumsticks Meal 5 Pieces", "c": "Broasted Meals", "p": 329, "d": "Served with fries, garlic dip, coleslaw, 1 mini kaiser", "img": "246"}, {"id": "i261", "n": "2 Pieces Chicken Breast Meal", "c": "Broasted Meals", "p": 384, "d": "(2 breasts, 2 wings) served with 3 side dishes (garlic dip, spicy garlic dip, coleslaw), bread bundle", "img": "247"}, {"id": "i262", "n": "1/2 Chicken Meal", "c": "Broasted Meals", "p": 354, "d": "", "img": ""}, {"id": "i263", "n": "Zinger Meal", "c": "Western Meals", "p": 329, "d": "4 crispy pieces, covered with spicy sauce, cheddar sauce, served with fries, sweet chili sauce, coleslaw, garlic dip, 2 buns, ketchup sachet, cover", "img": "248"}, {"id": "i264", "n": "Crispy Meal", "c": "Western Meals", "p": 305, "d": "4 crispy pieces served with fries, garlic dip, coleslaw, ranch sauce, 2 buns, ketchup sachet, cover", "img": "249"}, {"id": "i265", "n": "Super Crunchy Meal", "c": "Western Meals", "p": 366, "d": "4 crispy pieces, topped with cheddar sauce, smoked turkey, served with fries, garlic dip, Thousand Island dressing, pasta salad, 2 buns, ketchup packet, cover", "img": "250"}, {"id": "i266", "n": "Chicken Roll Meal", "c": "Western Meals", "p": 329, "d": "3 pieces of stuffed chicken rolls (mozzarella, mushroom) covered with salami pieces, cheddar sauce, served with garlic dip, fries, thousand island sauce, 2 buns, ketchup sachet, cover", "img": "251"}, {"id": "i267", "n": "Chicken Ala Kiev Meal", "c": "Western Meals", "p": 329, "d": "3 pieces of stuffed chicken rolls (mozzarella, dill, mustard, mushroom) covered with smoked turkey, cheddar sauce, served with fries, garlic dip, honey mustard sauce, coleslaw, 2 buns, ketchup sachet, cover", "img": "252"}, {"id": "i268", "n": "Escalope Pane Meal", "c": "Western Meals", "p": 329, "d": "2 pieces of chicken breast, covered with cheddar sauce, served with potatoes, garlic dip, pasta salad, coleslaw, bread, cover", "img": "253"}, {"id": "i269", "n": "Cordon Bleu Meal", "c": "Western Meals", "p": 366, "d": "2 pieces of stuffed chicken (mozzarella, turkey), covered with bechamel sauce, served with potatoes, pasta salad, sauteed vegetables, mashed potatoes, bread, cover", "img": "254"}, {"id": "i270", "n": "Ahl Al Karam Meal", "c": "Mix Meals", "p": 354, "d": "Chicken shawarma 50g, meat shawarma 50g, crispy piece, shish tawook 100g, served with potatoes, rice, garlic dip box, spicy garlic dip box, 2 vine leaves, small fried kibbeh piece, cheese sambousak piece", "img": "255"}, {"id": "i271", "n": "Shish Bashamel Tagen", "c": "Tawagen", "p": 378, "d": "Chicken breasts with bechamel, mozzarella, mushrooms\nUNAVAILABLE", "img": "256"}, {"id": "i272", "n": "Boneless Thighs Metfaya Tagen", "c": "Tawagen", "p": 354, "d": "4 pieces of cast thigh with lemon, garlic, potatoes, colored peppers\nUNAVAILABLE", "img": "257"}, {"id": "i273", "n": "Matfaya Meat Sharhat Tagen", "c": "Tawagen", "p": 403, "d": "Steak slices with potato slices, garlic and lemon\nUNAVAILABLE", "img": "258"}, {"id": "i274", "n": "Mogarmesha Tagen", "c": "Tawagen", "p": 403, "d": "Coarse minced meat with colored peppers, eggplant, onion slices, tomatoes\nUNAVAILABLE", "img": "259"}, {"id": "i275", "n": "Meat Tagen Tray with Tahini", "c": "Tawagen", "p": 378, "d": "Meat kofta with onions and tahini\nUNAVAILABLE", "img": "260"}, {"id": "i276", "n": "Meat Tagen Tray with Tomato", "c": "Tawagen", "p": 378, "d": "Meat kofta with onions and tomato slices\nUNAVAILABLE", "img": "261"}, {"id": "i277", "n": "Dawoud Basha Kofta Tagen", "c": "Tawagen", "p": 390, "d": "Kanduz meat kofta pieces with tomato sauce, onions, spices\nUNAVAILABLE", "img": "262"}, {"id": "i278", "n": "Liver with Heart & Kidneys", "c": "Tawagen", "p": 354, "d": "Mixed meat with colored peppers and onions\nUNAVAILABLE", "img": "263"}, {"id": "i279", "n": "Kilo Chicken Shawarma", "c": "Shawarma By Kilo", "p": 1159, "d": "Served with fried pieces, 2 medium potato plates, 2 large garlic dip box, 2 large pickle containers, 2 small spicy garlic dip box, bread bundle, 2 cofir", "img": "264"}, {"id": "i280", "n": "Kilo Meat Shawarma", "c": "Shawarma By Kilo", "p": 1464, "d": "2 large mixed pickle plates, 2 large tomato and tahini plates, 2 large tahini plates, 2 medium potato plates, 2 mini pomegranate molasses jars, 2 shami bread bundle", "img": "265"}, {"id": "i281", "n": "Kilo Mixed Shawarma", "c": "Shawarma By Kilo", "p": 1342, "d": "Served with fried pieces, 2 medium potato plates, 2 large garlic dip box, 2 large pickle containers, 2 small tahini containers, bread bundle, 2 cofir", "img": "266"}, {"id": "i282", "n": "1/2 Kilo Chicken Shawarma", "c": "Shawarma By Kilo", "p": 610, "d": "Served with toasted bread pieces, a medium potato dish, a large garlic dip box, a large jar of pickles, a small jar of spicy garlic dip box, bread bundle, 2 cofir", "img": "267"}, {"id": "i283", "n": "1/2 Kilo Meat Shawarma", "c": "Shawarma By Kilo", "p": 763, "d": "Served with a large mixed pickle platter, a large tomato and tahini platter, a large potato platter, a mini pomegranate molasses jar, and shami bread bundle", "img": "268"}, {"id": "i284", "n": "1/2 Koil Mixed Shawarma", "c": "Shawarma By Kilo", "p": 720, "d": "Served with toasted bread pieces, a medium potato dish, a large garlic dip box, a large pickles box, small tahini box, bread bundle, 2 cofir", "img": "269"}, {"id": "i285", "n": "1/4 Kilo Chicken Shawarma", "c": "Shawarma By Kilo", "p": 290, "d": "2 pieces muhammara, fries, garlic sauce, spicy garlic sauce, pickles, bread bundle, cover", "img": "270"}, {"id": "i286", "n": "1/4 Kilo Meat Shawarma", "c": "Shawarma By Kilo", "p": 377, "d": "2 pieces muhammara, fries, garlic sauce, spicy garlic sauce, pickles, bread bundle, cover", "img": "271"}, {"id": "i287", "n": "1/4 Koil Mixed Shawarma", "c": "Shawarma By Kilo", "p": 344, "d": "2 pieces muhammara, fries, garlic sauce, spicy garlic sauce, pickles, bread bundle, cover", "img": "272"}, {"id": "i288", "n": "Chicken Kofta", "c": "Chicken Grills By Kilo", "p": 205, "d": "16 chicken kofta skewers served with potatoes, 2 saj breads, grilled vegetables, 4 three-piece salad (garlic dip, spicy garlic dip, pickles), 2 small shami bread bundle", "img": "273"}, {"id": "i289", "n": "Shish Tawook", "c": "Chicken Grills By Kilo", "p": 226, "d": "8 shish tawook skewers (5 pieces per skewer) served with potatoes, 2 saj breads, grilled vegetables, 4 3-piece salad (garlic dip, spicy garlic dip, coleslaw), 2 small shami bread bundle", "img": "274"}, {"id": "i290", "n": "Lamb Kebab", "c": "Meat Grills By Kilo", "p": 390, "d": "8 lamb kebab skewers, served with 2 side dishes (tahini, mutabbal, baba ghanoush), 2 small shami bread bundle", "img": "275"}, {"id": "i291", "n": "Meat Kofta", "c": "Meat Grills By Kilo", "p": 330, "d": "16 lamb kofta skewers, served with 2 side dishes (tahini, mutabbal, baba ghanoush), 2 small shami bread bundle", "img": "276"}, {"id": "i292", "n": "Lamb Liver", "c": "Meat Grills By Kilo", "p": 269, "d": "8 skewers of grilled lamb liver, served with 2 side dishes (tahini, mutabbal, baba ghanoush), 2 small shami bread bundle", "img": "277"}, {"id": "i293", "n": "Lamb Chops", "c": "Meat Grills By Kilo", "p": 897, "d": "Approximately 12 pieces of ribs, depending on weight, may vary slightly. Served with 2 side dishes (tahini, mutabbal, baba ghanoush), and 2 small shami bread bundle", "img": "278"}, {"id": "i294", "n": "Kofta and Kebab", "c": "Meat Grills By Kilo", "p": 348, "d": "4 skewers of kebab, 8 skewers of meat kofta, served with 2 side dishes (tahini, mutabbal, baba ghanoush), 2 small shami bread bundle", "img": "279"}, {"id": "i295", "n": "Mix Grill", "c": "Meat Grills By Kilo", "p": 610, "d": "2 kebab skewers, 2 shish tawook skewers, 4 lamb kofta skewers, 4 chicken kofta skewers, served with 2 three-piece dips (tahini, mutabbal, baba ghanoush), 3-piece dips (garlic dip, spicy garlic dip, pickles), 2 small shami bread bundle", "img": "280"}, {"id": "i296", "n": "Turkish Kofta", "c": "Meat Grills By Kilo", "p": 1586, "d": "Served with tahini, grilled vegetables and bread\nUNAVAILABLE", "img": "281"}, {"id": "i297", "n": "Dawoud Basha Tagen", "c": "Tawagen By Kilo", "p": 769, "d": "Indian meatball casserole: beef meatballs with tomato, onion, spice sauce, served with 2 loaves of bread and 2 mixed vegetable portions", "img": "282"}, {"id": "i298", "n": "Vegetable Mogarmesha Tagen", "c": "Tawagen By Kilo", "p": 805, "d": "Coarsely ground beef with colored peppers, eggplant, onions, tomatoes, served with 2 tahini dips, 2 loaves of bread, and 2 mixed vegetable portions", "img": "283"}, {"id": "i299", "n": "Matfaya Meat Sharhat Tagen", "c": "Tawagen By Kilo", "p": 805, "d": "Served with tahini, a bundle of bread, a mixed vegetable platter", "img": "284"}, {"id": "i300", "n": "Liver, Heart & Kidneys Tagen", "c": "Tawagen By Kilo", "p": 622, "d": "Mixed meats (liver, kidneys, heart) with bell peppers, onions, served with 2 tahini dips, 2 loaves of bread, 2 mixed vegetable portions", "img": "285"}, {"id": "i301", "n": "Meat Tray Tomato Tagen", "c": "Tawagen By Kilo", "p": 744, "d": "Meat kofta with onions and tomato slices (arranged in a tray), served with 2 tahini dips, 2 bundles of bread, 2 mixed vegetable portions", "img": "286"}, {"id": "i302", "n": "Meat Tray Tahini Tagen", "c": "Tawagen By Kilo", "p": 744, "d": "Meat kofta with onions and tahini sauce (spread out in a tray), served with 2 tahini dips, 2 bundles of bread, 2 mixed vegetable portions", "img": "287"}, {"id": "i303", "n": "Boneless Thighs Metfaya Tagen", "c": "Tawagen By Kilo", "p": 622, "d": "Kasta warak (boneless leg) in a sauce with lemon, garlic, potatoes, bell peppers, served with 2 garlic sauces, 2 loaves of bread, 2 pickles", "img": "288"}, {"id": "i304", "n": "Shish Bashamel Tagen", "c": "Tawagen By Kilo", "p": 744, "d": "Chicken breast with bechamel sauce, mozzarella, mushrooms, served with a bun", "img": "289"}, {"id": "i305", "n": "Burger Kids Meal", "c": "وجبات أطفال", "p": 214, "d": "90g burger, 4-inch bun, filling: tomatoes, pickles, ketchup, burger sauce, served with fries, a can of cheddar sauce, Juhayna juice, a children's toy", "img": "290"}, {"id": "i306", "n": "Crispy Kids Meal", "c": "وجبات أطفال", "p": 214, "d": "2 crispy pieces, served with fries, a can of cheddar sauce, Juhayna juice, a ketchup sachet, patty pan bread, a free children's toy", "img": "291"}, {"id": "i307", "n": "Nuggets Kids Meal", "c": "وجبات أطفال", "p": 214, "d": "4 nuggets, 4 inch bun, served with fries, special cocktail, ketchup sachet, Juhayna juice, children's toy\nUNAVAILABLE", "img": "292"}, {"id": "i308", "n": "Texas Sauce", "c": "صوصات", "p": 31, "d": "4 oz container approximately 100 gm", "img": "293"}, {"id": "i309", "n": "Honey Mustard Sauce", "c": "صوصات", "p": 31, "d": "4 oz container approximately 100 gm", "img": "294"}, {"id": "i310", "n": "Sweet Chili Sauce", "c": "صوصات", "p": 24, "d": "4 oz container approximately 100 gm", "img": "295"}, {"id": "i311", "n": "Ranch Sauce", "c": "صوصات", "p": 31, "d": "4 oz container approximately 100 gm\nUNAVAILABLE", "img": "296"}, {"id": "i312", "n": "Rough Konafa with Cheese", "c": "حلويات", "p": 153, "d": "Kunafa stuffed with cheese", "img": "297"}, {"id": "i313", "n": "Chocolate Aish EL Bolbol Box", "c": "حلويات", "p": 31, "d": "Stuffed ring shaped kunafa pieces", "img": "298"}, {"id": "i314", "n": "Lotus Aish El Bolbol Box", "c": "حلويات", "p": 31, "d": "Stuffed ring shaped kunafa pieces", "img": "299"}, {"id": "i315", "n": "Chocolate Kunafa with Bift Roll Cup", "c": "حلويات", "p": 79, "d": "Layers of rhoani cake, chocolate cream, chocolate sauce", "img": "300"}, {"id": "i316", "n": "Strawberry Kunafa Dish", "c": "حلويات", "p": 104, "d": "Layers of kunafa, cream, strawberries with added honey and pistachios", "img": "301"}, {"id": "i317", "n": "Fruit Kunafa", "c": "حلويات", "p": 171, "d": "Layers of kunafa, fruit, cream (various types: strawberry, mango, or mixed)", "img": "302"}, {"id": "i318", "n": "Four Seasons Kunafa", "c": "حلويات", "p": 195, "d": "Layers of kunafa, cream with 4 sauces: white chocolate, brown chocolate, pistachio, lotus, or one type if the customer prefers", "img": "303"}, {"id": "i319", "n": "Mixed Eish Al Bulbul", "c": "حلويات", "p": 293, "d": "50 assorted pieces of kunafa rings filled with sauces (20 chocolate, 10 white chocolate, 10 lotus, 10 pistachio)", "img": "304"}, {"id": "i320", "n": "Chocolate Waffle", "c": "حلويات", "p": 134, "d": "Waffle with dark chocolate", "img": "305"}, {"id": "i321", "n": "Fruits Waffle", "c": "حلويات", "p": 195, "d": "Waffle, white chocolate, dark chocolate, fruits", "img": ""}, {"id": "i322", "n": "Special Waffle", "c": "حلويات", "p": 244, "d": "Waffle, ice cream, fruits, white chocolate and dark chocolate", "img": "307"}, {"id": "i323", "n": "Chocolate Crepe Roll", "c": "حلويات", "p": 195, "d": "Crepe dough filled with cream, qashta, banana, strawberry and dark chocolate", "img": "308"}, {"id": "i324", "n": "Pistachio Crepe Roll", "c": "حلويات", "p": 293, "d": "Crepe dough rolled and filled with pistachio sauce", "img": "309"}, {"id": "i325", "n": "Beqga Ahl El Karam", "c": "حلويات", "p": 177, "d": "Crepe dough filled with cream, qashta, brownie, banana, strawberry, dark chocolate and white chocolate", "img": "310"}, {"id": "i326", "n": "Mini Chocolate Crepe Roll", "c": "حلويات", "p": 73, "d": "Rolled crepe, filled and covered with sauces", "img": "311"}, {"id": "i327", "n": "Mini Lotus Crepe", "c": "حلويات", "p": 73, "d": "Rolled crepe, filled and covered with sauces", "img": "312"}, {"id": "i328", "n": "Mini Pistachio Crepe Roll", "c": "حلويات", "p": 104, "d": "Crepe rolled and stuffed with sauces", "img": "313"}, {"id": "i329", "n": "Burger Pancake", "c": "حلويات", "p": 195, "d": "3 layers of pancakes with brownie cake topped with dark chocolate and banana", "img": "314"}, {"id": "i330", "n": "Molten Cake", "c": "حلويات", "p": 110, "d": "Chocolate cake filled with chocolate sauce", "img": "315"}, {"id": "i331", "n": "Chocolate Pancake", "c": "حلويات", "p": 110, "d": "3 layers of pancakes covered in dark chocolate", "img": "316"}, {"id": "i332", "n": "Plain Fruit Salad", "c": "حلويات", "p": 183, "d": "Fruits, honey, nuts, scoop of ice cream", "img": "317"}, {"id": "i333", "n": "Chocolate Fruit Salad", "c": "حلويات", "p": 244, "d": "Fruits, nuts, ice cream, chanti cream, qashta with dark chocolate", "img": "318"}, {"id": "i334", "n": "Crunchy Fruit Salad", "c": "حلويات", "p": 244, "d": "Fruits, nuts, ice cream, chanti cream, qashta with white chocolate", "img": "319"}, {"id": "i335", "n": "Ambiratur", "c": "حلويات", "p": 183, "d": "Qashta, banana & milk cocktail, topped with whipped cream, sprinkle of nut", "img": "320"}, {"id": "i336", "n": "Ambiratur Ahl Al Karm", "c": "حلويات", "p": 244, "d": "A layer of cream, a layer of chopped fruit, a layer of whipped cream, a layer of chocolate, a layer of fruit cocktail, topped with qashta and nuts", "img": "321"}, {"id": "i337", "n": "Khufu", "c": "حلويات", "p": 226, "d": "Special request similar to the ambiratur", "img": "322"}, {"id": "i338", "n": "Ice Cream Scoop", "c": "حلويات", "p": 37, "d": "", "img": "323"}, {"id": "i339", "n": "Mixed Ice Cream Scoop", "c": "حلويات", "p": 49, "d": "", "img": "324"}, {"id": "i340", "n": "Pistachio Ice Cream Scoop", "c": "حلويات", "p": 61, "d": "", "img": "325"}, {"id": "i341", "n": "Al Saeada Box", "c": "حلويات", "p": 354, "d": "Crepe, waffle, brownies, mini pancakes, fruits, chantilly cream, chocolate, lotus, pistachio", "img": "326"}, {"id": "i342", "n": "Qatayef with Qashta", "c": "حلويات", "p": 24, "d": "", "img": "327"}, {"id": "i343", "n": "Warbat with Qashta", "c": "حلويات", "p": 43, "d": "", "img": "328"}, {"id": "i344", "n": "Avocado with Honey", "c": "حلويات", "p": 85, "d": "", "img": "329"}, {"id": "i345", "n": "Avocado with Nuts", "c": "حلويات", "p": 232, "d": "", "img": "330"}, {"id": "i346", "n": "Konafa Chocolate Cup", "c": "حلويات", "p": 73, "d": "", "img": "331"}, {"id": "i347", "n": "Shish Pancake Box", "c": "حلويات", "p": 152, "d": "3 shish pancake skewers, fresh fruits, chocolate sauce, lotus sauce, pistachio sauce, 2 side chocolate sauces", "img": "332"}, {"id": "i348", "n": "Small Mineral Water", "c": "مشروبات", "p": 12, "d": "", "img": "333"}, {"id": "i349", "n": "V Cola", "c": "مشروبات", "p": 37, "d": "", "img": "334"}, {"id": "i350", "n": "Ayran", "c": "مشروبات", "p": 33, "d": "", "img": "335"}, {"id": "i351", "n": "Pineapple Juice", "c": "مشروبات", "p": 104, "d": "", "img": "336"}, {"id": "i352", "n": "Watermelon Juice", "c": "مشروبات", "p": 61, "d": "", "img": "337"}, {"id": "i353", "n": "Cherry Cola", "c": "مشروبات", "p": 67, "d": "Cola with cherry sauce", "img": "338"}, {"id": "i354", "n": "Milkshake", "c": "مشروبات", "p": 110, "d": "", "img": "339"}, {"id": "i355", "n": "Orange Smoothie", "c": "مشروبات", "p": 73, "d": "UNAVAILABLE", "img": "340"}, {"id": "i356", "n": "Mango Smoothie", "c": "مشروبات", "p": 85, "d": "UNAVAILABLE", "img": "341"}, {"id": "i357", "n": "Lemon Mint Mango Smoothie", "c": "مشروبات", "p": 73, "d": "UNAVAILABLE", "img": "342"}, {"id": "i358", "n": "Strawberry Mango Smoothie", "c": "مشروبات", "p": 85, "d": "UNAVAILABLE", "img": "343"}, {"id": "i359", "n": "Guava Smoothie", "c": "مشروبات", "p": 85, "d": "UNAVAILABLE", "img": "344"}, {"id": "i360", "n": "Watermelon Smoothie", "c": "مشروبات", "p": 73, "d": "UNAVAILABLE", "img": "345"}];
+var OFFER={"id": "of1", "n": "Syrian Chicken Shawerma Sandwich", "c": "عروض", "p": 146, "d": "Syrian shawerma 24 cm, stuffed with garlic dip, pickles, served with a mini garlic dip box", "img": "001"};
+var CATIMG={};
+D.forEach(function(x){ if(!CATIMG[x.c]) CATIMG[x.c]=x.img; });
+var activeCat="الكل", query="";
+function find(id){ if(id==="of1") return OFFER; for(var i=0;i<D.length;i++){ if(D[i].id===id) return D[i]; } return null; }
+function norm(s){ return String(s||"").toLowerCase().replace(/[\u064B-\u0652\u0640]/g,"").replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/[ىي]/g,"ي").replace(/[٠-٩]/g,function(d){return String("٠١٢٣٤٥٦٧٨٩".indexOf(d));}).replace(/\s+/g," ").trim(); }
+var SIZES=[];
+var EXTRAS=[];
+
+/* ---------- toast ---------- */
+var toastT;
+function toast(msg){ var t=$("#toast"); t.textContent=msg; t.classList.add("on"); clearTimeout(toastT); toastT=setTimeout(function(){t.classList.remove("on");},1900); }
+
+/* ---------- categories ---------- */
+function renderCats(){
+  var rail=$("#catRail"); if(!rail) return;
+  rail.innerHTML=CATS.map(function(c){
+    var img=c[0]==="الكل"? "014" : CATIMG[c[0]];
+    var cimg=img?'<img src="'+U(img,140,140)+'" alt="'+c[0]+'" loading="lazy" width="140" height="140">':'<span class="noimg cat-ph" aria-hidden="true">'+PH+'</span>';
+    return '<button class="cat'+(activeCat===c[0]?" on":"")+'" data-cat="'+c[0]+'">'+cimg+'<span>'+c[0]+'</span></button>';
+  }).join("");
+}
+/* ---------- cards ---------- */
+function card(x){
+  return '<article class="card" data-open="'+x.id+'">'+
+    '<div class="card-media">'+(x.img?'<img src="'+U(x.img,520,390)+'" alt="'+x.n+'" loading="lazy" width="520" height="390">':'<span class="noimg" aria-hidden="true">'+PH+'</span>')+
+      (x.badge?'<span class="tag'+(x.badge.indexOf("خصم")===0?"":" olive")+'">'+x.badge+'</span>':'')+
+    '</div>'+
+    '<div class="card-body"><h3>'+x.n+'</h3>'+
+      ''+
+      '<p class="desc">'+x.d+'</p>'+
+      '<div class="card-foot"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'<span>جنيه</span>'+(x.was?'<s>'+ar(x.was)+'</s>':'')+'</span>'+
+    '</div></article>';
+}
+var OFFRE=/Offer|Combo|عرض|كومبو/;
+function renderPop(){ $("#popGrid").innerHTML=D.filter(function(x){return !OFFRE.test(x.n);}).slice(0,8).map(card).join(""); }
+function renderOffers(){ var box=$("#offList"); if(!box) return; var seen={};box.innerHTML=D.filter(function(x){if(OFFRE.test(x.n)&&!seen[x.n]){seen[x.n]=1;return true;}return false;}).map(function(x){return '<div class="offrow"><span class="on">'+x.n+'</span><span class="op">'+ar(x.p)+'<i>جنيه</i></span></div>';}).join(""); }
+function renderMenu(){
+  var list=$("#menuList");
+  var items=D.filter(function(x){
+    if(activeCat!=="الكل" && x.c!==activeCat) return false;
+    if(!query) return true;
+    return norm(x.n+" "+x.d+" "+x.c).indexOf(norm(query))>-1;
+  });
+  $("#empty").classList.toggle("on",items.length===0);
+  list.innerHTML=items.map(function(x){
+    var offer=OFFRE.test(x.n);
+    return '<div class="row'+(offer?' offrow-item':'')+'" data-open="'+x.id+'">'+(offer?'':(x.img?'<img src="'+U(x.img,160,160)+'" alt="'+x.n+'" loading="lazy" width="160" height="160">':'<span class="noimg row-ph" aria-hidden="true">'+PH+'</span>'))+''+
+      '<div><h3>'+x.n+'</h3><p class="desc">'+x.d+'</p></div>'+
+      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span></div>'+
+      '</div>';
+  }).join("");
+}
+function renderChips(){
+  $("#chips").innerHTML=CATS.slice(1).map(function(c){
+    return '<button class="chip'+(activeCat===c[0]?" on":"")+'" data-cat="'+c[0]+'">'+c[0]+'</button>';
+  }).join("");
+}
+/* ---------- modal ---------- */
+var mState={id:null,size:"عادي",extras:[]};
+function openDish(id){
+  var x=find(id); if(!x) return;
+  mState={id:id,size:"عادي",extras:[]};
+  $("#modalCard").innerHTML=(x.img?'<img src="'+U(x.img,900,560)+'" alt="'+x.n+'">':'<span class="noimg modal-ph" aria-hidden="true">'+PH+'</span>')+
+    '<div class="modal-body"><h3>'+x.n+'</h3><p class="desc">'+x.d+'</p>'+
+    '<span class="avail"><i></i>متاح دلوقتي</span>'+
+    ((x.ing&&x.ing.length)?'<div class="ing"><h5>المكونات</h5><ul>'+x.ing.map(function(t){return "<li>"+t+"</li>";}).join("")+'</ul></div>':'')+
+    (SIZES.length?'<div class="opt"><h5>الحجم</h5>'+SIZES.map(function(s,i){
+      return '<label><input type="radio" name="sz" value="'+s[0]+'"'+(i===0?" checked":"")+'><span>'+s[0]+'</span><span class="p">'+(s[1]?"+ "+ar(s[1])+" جنيه":"السعر الأساسي")+'</span></label>';
+    }).join("")+'</div>':'')+
+    (EXTRAS.length?'<div class="opt"><h5>إضافات</h5>'+EXTRAS.map(function(e){
+      return '<label><input type="checkbox" name="ex" value="'+e[0]+'"><span>'+e[0]+'</span><span class="p">+ '+ar(e[1])+'</span></label>';
+    }).join("")+'</div>':'')+
+    '<div class="modal-foot">'+
+    '<span class="mprice">'+ar(x.p)+' جنيه</span>'+
+    '<button class="btn btn-gold" id="mAdd">شوف المنيو</button></div>'+
+    '<button class="x" id="mClose" style="position:absolute;top:12px;inset-inline-start:12px;background:rgba(16,14,12,.7)">✕</button></div>';
+  $("#modal").classList.add("on"); document.body.style.overflow="hidden";
+  var price=function(){ var s=x.p; SIZES.forEach(function(z){ if(z[0]===mState.size) s+=z[1]; }); mState.extras.forEach(function(n){ EXTRAS.forEach(function(e){ if(e[0]===n) s+=e[1]; }); }); return s; };
+  $("#mAdd").addEventListener("click",function(){ window.open("#menu","_blank"); });
+  $("#mClose").addEventListener("click",closeModal);
+}
+function closeModal(){ $("#modal").classList.remove("on"); document.body.style.overflow=""; }
+/* ---------- events ---------- */
+document.addEventListener("click",function(e){
+  var t=e.target.closest("[data-cat],[data-open]");
+  if(!t) return;
+  if(t.hasAttribute("data-cat")){
+    activeCat=t.getAttribute("data-cat"); renderCats(); renderChips(); renderMenu();
+    var m=$("#menu"); if(m && !t.closest("#catRail")) window.scrollTo({top:m.offsetTop-70,behavior:"smooth"});
+    return;
+  }
+  if(t.hasAttribute("data-open")){ openDish(t.getAttribute("data-open")); }
+});
+$("#modal").addEventListener("click",function(e){ if(e.target.id==="modal") closeModal(); });
+$("#menuToggle").addEventListener("click",function(){ $("#sheet").classList.add("on"); });
+$("#sheetClose").addEventListener("click",function(){ $("#sheet").classList.remove("on"); });
+$$("#sheet a").forEach(function(a){ a.addEventListener("click",function(){ $("#sheet").classList.remove("on"); }); });
+$("#searchJump").addEventListener("click",function(){ var m=$("#menu"); window.scrollTo({top:m.offsetTop-70,behavior:"smooth"}); setTimeout(function(){ $("#q").focus(); },500); });
+$("#q").addEventListener("input",function(){ query=this.value; renderMenu(); });
+var rail=$("#catRail");
+$("#catNext").addEventListener("click",function(){ rail.scrollBy({left:260,behavior:"smooth"}); });
+$("#catPrev").addEventListener("click",function(){ rail.scrollBy({left:-260,behavior:"smooth"}); });
+window.addEventListener("scroll",function(){ $("#head").classList.toggle("solid",window.scrollY>40); },{passive:true});
+document.addEventListener("keydown",function(e){ if(e.key==="Escape"){ closeModal(); $("#sheet").classList.remove("on"); } });
+/* countdown to midnight */
+function tick(){
+  var now=new Date(), end=new Date(now); end.setHours(24,0,0,0);
+  var s=Math.max(0,Math.floor((end-now)/1000));
+  var h=Math.floor(s/3600), m=Math.floor(s%3600/60), sec=s%60;
+  var pad=function(v){ return (v<10?"0":"")+v; };
+  var el=$("#cdH"); if(!el) return;
+  el.textContent=ar(pad(h)); $("#cdM").textContent=ar(pad(m)); $("#cdS").textContent=ar(pad(sec));
+}
+setInterval(tick,1000); tick();
+/* reveal */
+var io=("IntersectionObserver" in window)? new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } }); },{threshold:.08}) : null;
+$$(".rv").forEach(function(el){ if(io) io.observe(el); else el.classList.add("in"); });
+setTimeout(function(){ $$(".rv").forEach(function(el){ el.classList.add("in"); }); },2600);
+
+function fillFromData(){
+  if(!D||!D.length) return;
+  var pool=D.filter(function(x){return !OFFRE.test(x.n) && x.img;});
+  if(!pool.length) pool=D.filter(function(x){return !OFFRE.test(x.n);});
+  if(!pool.length) return;
+  var pick=function(i){ return pool[i]||pool[0]; };
+  var h0=pick(0);
+  var n=$("#sc3Name"); if(n) n.textContent=h0.n;
+  var ds=$("#sc3Desc"); if(ds) ds.textContent=h0.d||"";
+  var pr=$("#sc3Price"); if(pr) pr.innerHTML=ar(h0.p)+"<i>جنيه</i>";
+  $$(".slide").forEach(function(s,i){
+    var it=pick(i);
+    var t=s.querySelector("h3"); if(t) t.textContent=it.n;
+    var d2=s.querySelector("p"); if(d2) d2.textContent=it.d||"";
+    var p2=s.querySelector(".slide-price"); if(p2) p2.innerHTML=ar(it.p)+"<i>جنيه</i>";
+    var im=s.querySelector("img"); if(im&&it.img){ im.src=U(it.img,760,560); im.alt=it.n; }
+  });
+  $$(".offer.card").forEach(function(c,i){
+    var it=pick(i);
+    var t=c.querySelector("h4"); if(t) t.textContent=it.n;
+    var p3=c.querySelector(".price"); if(p3) p3.innerHTML=ar(it.p)+" <span>جنيه</span>";
+    var im=c.querySelector("img"); if(im&&it.img){ im.src=U(it.img,520,390); im.alt=it.n; }
+  });
+  var om=$(".offer.offer-media img"); if(om&&h0.img){ om.src=U(h0.img,900,900); om.alt=h0.n; }
+  var on=$(".offer h2"); if(on) on.textContent=h0.n;
+  var op=$(".offer.offer-prices.now"); if(op) op.textContent=ar(h0.p);
+  $$(".price").forEach(function(e){ if(!/[0-9\u0660-\u0669]/.test(e.textContent)) e.innerHTML=ar(h0.p)+" <span>جنيه</span>"; });
+}
+
+renderCats(); renderChips(); renderPop(); renderOffers(); renderMenu(); fillFromData();
+})();
+</script>
+<script>
+/* ===== cinematic opening + product slider ===== */
+(function(){
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s);};
+var $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s));};
+var AR="٠١٢٣٤٥٦٧٨٩";
+var PH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M16 3c-1.5 1.5-2 3.5-2 5.5S15 12 16 12s2-1 2-3.5S17.5 4.5 16 3zM16 12v9"/></svg>';
+var ar=function(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d];});};
+var reduce=!!(window.matchMedia && window.matchMedia("(prefers-reduced-motion:reduce)").matches);
+
+/* ---------- scene 04 : product slider (works with or without GSAP) ---------- */
+var slides=$$(".slide"), dotsBox=$("#slDots"), countEl=$("#slCount"), bgNum=$("#bgNum"), cur=0, autoT=null, inView=true;
+if(dotsBox && slides.length){
+  dotsBox.innerHTML=slides.map(function(_,i){return '<button class="sl-dot'+(i===0?" on":"")+'" data-go="'+i+'" aria-label="طبق رقم '+(i+1)+'"></button>';}).join("");
+}
+function goTo(n,dir){
+  if(!slides.length) return;
+  n=(n+slides.length)%slides.length;
+  if(n===cur) return;
+  slides.forEach(function(s,i){
+    s.classList.remove("on","off-l","off-r");
+    if(i===n) s.classList.add("on");
+    else s.classList.add(dir>0?"off-l":"off-r");
+  });
+  cur=n;
+  if(countEl) countEl.textContent=ar(n+1)+" / "+ar(slides.length);
+  if(bgNum){ bgNum.textContent=(n+1<10?"0":"")+(n+1); }
+  $$(".sl-dot",dotsBox).forEach(function(d,i){ d.classList.toggle("on",i===n); });
+}
+var prevB=$("#slPrev"), nextB=$("#slNext");
+if(prevB) prevB.addEventListener("click",function(){ stopAuto(); goTo(cur-1,-1); });
+if(nextB) nextB.addEventListener("click",function(){ stopAuto(); goTo(cur+1,1); });
+if(dotsBox) dotsBox.addEventListener("click",function(e){
+  var b=e.target.closest("[data-go]"); if(!b) return;
+  stopAuto(); var n=+b.getAttribute("data-go"); goTo(n, n>cur?1:-1);
+});
+function startAuto(){ if(reduce||autoT) return; autoT=setInterval(function(){ if(inView) goTo(cur+1,1); },7000); }
+function stopAuto(){ if(autoT){ clearInterval(autoT); autoT=null; } }
+if(slides.length && "IntersectionObserver" in window){
+  new IntersectionObserver(function(es){ inView=es[0].isIntersecting; if(inView) startAuto(); else stopAuto(); },{threshold:.25}).observe($("#showcase"));
+}
+if(slides.length && bgNum) bgNum.textContent="01";
+startAuto();
+
+/* ---------- scene 05 : masked chef reveal ---------- */
+var em=$("#editoMedia");
+if(em && "IntersectionObserver" in window){
+  em.classList.add("arm");
+  var eio=new IntersectionObserver(function(es){
+    es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add("in"); eio.unobserve(en.target); } });
+  },{threshold:.2});
+  eio.observe(em);
+}
+
+/* ---------- scenes 01-03 : the opening timeline ---------- */
+/* The page is complete without GSAP: scene 01 is a static hero via CSS. GSAP only
+   takes over when it has actually loaded, and it is the only thing that reveals
+   scene 02/03. Nothing is ever blank. */
+if(!reduce){
+  var tries=0;
+  (function wait(){
+    if(window.gsap){ try{ start(); }catch(e){} return; }
+    if(tries++<40){ setTimeout(wait,80); }
+  })();
+}
+
+function start(){
+  var g=window.gsap, ST=window.ScrollTrigger;
+  var stage=$("#cineStage"); if(!stage) return;
+  var bimg=$("#burgerImg"), wipe=$("#wipe"), bands=$$("#wipe i"), sc3=$("#sc3"),
+      tray=$("#trayWrap"), kids=$$("#sc3Copy > *"), cue=$(".scroll-cue",stage);
+
+  bimg.style.animation="none";                 /* hand the entrance over to GSAP */
+  g.set(bimg,{xPercent:-50,yPercent:-50,transformOrigin:"50% 50%",opacity:0,scale:.8});
+  g.set(sc3,{visibility:"visible",opacity:1});
+  g.set(tray,{opacity:0,scale:.94,y:16});
+  g.set(kids,{opacity:0,x:44});
+  g.set(wipe,{visibility:"visible"});
+  g.set(bands,{xPercent:function(i){ return i%2 ? 100 : -100; }});
+  if(cue) g.set(cue,{opacity:0});
+
+  var tl=g.timeline({defaults:{ease:"power3.out"}});
+  tl.to(bimg,{opacity:1,scale:1,duration:1.55,ease:"expo.out"},0)
+   .to(bands,{xPercent:0,duration:.8,ease:"power4.inOut",stagger:.07},1.65)
+   .to(bimg,{scale:.36,opacity:0,duration:.7,ease:"power2.in"},2.3)
+   .to(tray,{opacity:1,scale:1,y:0,duration:.85,ease:"power2.out"},2.4)
+   .to(bands,{xPercent:function(i){ return i%2 ? -100 : 100; },duration:.72,ease:"power4.inOut",stagger:.05},2.85)
+   .set(wipe,{visibility:"hidden"},4.0)
+   .to(kids,{opacity:1,x:0,duration:.65,stagger:.08,ease:"power3.out"},3.05);
+  if(cue) tl.to(cue,{opacity:1,duration:.5},3.7);
+  window.__cine=tl;
+  var frozen=null;
+  try{ frozen=new URLSearchParams(location.search).get("t"); }catch(e){}
+  if(frozen!==null){ tl.pause(+frozen); return; }   /* capture hook: freeze the opening at t */
+
+  /* the burger floats on its own, independent of the smoke drift */
+  g.to(bimg,{y:-14,duration:3.2,yoyo:true,repeat:-1,ease:"sine.inOut",delay:.9});
+
+  /* scroll-linked touches, only if ScrollTrigger actually loaded */
+  if(ST && ST.register){
+    try{
+      ST.register(g);
+      if(bgNum) g.to(bgNum,{yPercent:-16,ease:"none",scrollTrigger:{trigger:"#showcase",start:"top bottom",end:"bottom top",scrub:true}});
+      g.to(".edito-type",{yPercent:-8,ease:"none",scrollTrigger:{trigger:".edito",start:"top bottom",end:"bottom top",scrub:true}});
+    }catch(e){}
+  }
+}
+})();
+</script>
+
+<script>
+/* ===== scene 03 : the hero tray is a multi-product carousel ===== */
+(function(){
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s);};
+var $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s));};
+var AR="٠١٢٣٤٥٦٧٨٩";
+var PH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M16 3c-1.5 1.5-2 3.5-2 5.5S15 12 16 12s2-1 2-3.5S17.5 4.5 16 3zM16 12v9"/></svg>';
+var ar=function(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d];});};
+var reduce=!!(window.matchMedia&&window.matchMedia("(prefers-reduced-motion:reduce)").matches);
+var shot=$("#trayShot"); if(!shot) return;
+var imgs=$$(".h-shot",shot), sweep=$("#traySweep");
+var kicker=$("#sc3Kicker"), nameEl=$("#sc3Name"), descEl=$("#sc3Desc"), priceEl=$("#sc3Price"),
+    numEl=$(".sc3-num"), countEl=$("#sc3Count"), wrap=$("#trayWrap");
+var kids=$$("#sc3Copy > *").filter(function(el){ return el!==numEl; });
+var P=[
+ {
+  "num": "01",
+  "kicker": "عروض",
+  "name": "Syrian Chicken Shawerma Sandwich",
+  "desc": "Syrian shawerma 24 cm, stuffed with garlic dip, pickles, served with a mini garlic dip box",
+  "price": "146",
+  "alt": "Syrian Chicken Shawerma Sandwich"
+ },
+ {
+  "num": "02",
+  "kicker": "عروض",
+  "name": "Kaiser Chicken Shawerma Sandwich",
+  "desc": "Stuffing (garlic dip, pickled cucumber)",
+  "price": "104",
+  "alt": "Kaiser Chicken Shawerma Sandwich"
+ },
+ {
+  "num": "03",
+  "kicker": "عروض",
+  "name": "Kaiser Meat Shawerma Sandwich",
+  "desc": "The filling (tahini, onion, parsley, pickled turnips)",
+  "price": "116",
+  "alt": "Kaiser Meat Shawerma Sandwich"
+ }
+];
+var N=P.length, cur=0, busy=false;
+if(!window.gsap||reduce) shot.classList.add("css-fade");
+
+function load(im){
+  if(im.getAttribute("src")) return Promise.resolve(im);
+  var src=im.getAttribute("data-src");
+  return new Promise(function(res){
+    var done=function(){ res(im); };
+    im.addEventListener("load",done,{once:true});
+    im.addEventListener("error",done,{once:true});
+    im.setAttribute("src",src);
+    if(im.decode){ im.decode().then(done).catch(function(){}); }
+    setTimeout(done,2500);
+  });
+}
+function paint(n){
+  var p=P[n];
+  kicker.textContent=p.kicker; nameEl.textContent=p.name; descEl.textContent=p.desc;
+  priceEl.innerHTML=p.price+"<i>جنيه</i>";
+  if(numEl) numEl.textContent=p.num;
+  countEl.innerHTML=ar(n+1)+" <b>/</b> "+ar(N);
+  imgs[n].alt=p.alt;
+}
+function simple(n){
+  imgs.forEach(function(im,i){ im.classList.toggle("on", i===n); });
+  cur=n; paint(n); busy=false;
+}
+function go(dir,side){
+  if(busy) return;
+  if(side===undefined) side=dir;   /* which way the new photo enters, and which way the light travels */
+  var tl0=window.__cine;
+  if(tl0 && tl0.progress && tl0.progress()<0.995) return;   /* let the opening finish first */
+  var n=(cur+dir+N)%N;
+  busy=true;
+  load(imgs[n]).then(function(to){
+    var from=imgs[cur];
+    if(!window.gsap||reduce){ simple(n); return; }
+    var g=window.gsap;
+    var tl=g.timeline({onComplete:function(){
+      to.classList.add("on"); from.classList.remove("on");
+      g.set([to,from],{clearProps:"opacity,transform,filter,zIndex"});
+      busy=false;
+      setTimeout(function(){ imgs.forEach(load); },260);
+    }});
+    g.set(to,{zIndex:2,opacity:0,x:side>0?64:-64,scale:.9,filter:"blur(16px)"});
+    g.set(from,{zIndex:1});
+    tl.to(from,{opacity:0,x:side>0?-40:40,scale:1.1,filter:"blur(11px)",duration:.5,ease:"power2.in"},0)
+     .to(to,{opacity:1,x:0,scale:1,filter:"blur(0px)",duration:.95,ease:"power3.out"},.16)
+     .fromTo(sweep,{xPercent:side>0?-150:150,opacity:0},
+                    {xPercent:side>0?150:-150,opacity:1,duration:.95,ease:"power2.inOut",
+                     onComplete:function(){ g.set(sweep,{opacity:0}); }},.08)
+     .to(wrap,{scale:1.013,duration:.5,ease:"power2.out",yoyo:true,repeat:1},0)
+     .to(kids,{opacity:0,y:-7,duration:.13,stagger:.012,ease:"power1.in"},.42)
+     .add(function(){ paint(n); },.56)
+     .fromTo(kids,{opacity:0,y:12},{opacity:1,y:0,duration:.42,stagger:.038,ease:"power3.out"},.57);
+    if(numEl) tl.fromTo(numEl,{opacity:0,scale:.82},{opacity:1,scale:1,duration:.55,ease:"back.out(1.7)"},.56);
+    window.__swap=tl;
+    try{ var TS=new URLSearchParams(location.search).get("ts"); if(TS) tl.timeScale(+TS); }catch(e){}
+    cur=n;
+  });
+}
+/* ids are historical: #hPrev is the button on the RIGHT and goes to the NEXT product,
+   #hNext is the button on the LEFT and goes to the PREVIOUS one. dir always follows the
+   side pressed, so the incoming photo enters from that side and the light travels that way. */
+var right=$("#hPrev"), left=$("#hNext");
+if(left) left.addEventListener("click",function(e){ e.preventDefault(); go(1,-1); });   /* LEFT button: next product, enters from the left */
+if(right) right.addEventListener("click",function(e){ e.preventDefault(); go(-1,1); }); /* RIGHT button: previous product, enters from the right */
+document.addEventListener("keydown",function(e){
+  var t=e.target; if(t&&/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)) return;
+  var c=$("#sc3"); if(!c) return;
+  var r=c.getBoundingClientRect();
+  if(r.bottom<0||r.top>innerHeight) return;
+  if(e.key==="ArrowLeft"){ go(1,-1); }
+  else if(e.key==="ArrowRight"){ go(-1,1); }
+});
+var sx=null;
+shot.addEventListener("touchstart",function(e){ sx=e.touches[0].clientX; },{passive:true});
+shot.addEventListener("touchend",function(e){
+  if(sx===null) return;
+  var dx=e.changedTouches[0].clientX-sx; sx=null;
+  if(Math.abs(dx)>44){ var d=dx<0?1:-1; go(d,d); }
+},{passive:true});
+var sd=!!(navigator.connection&&navigator.connection.saveData);
+if(!sd) setTimeout(function(){ load(imgs[1]); },4600);
+paint(0);
+window.__hero={go:go,index:function(){return cur;}};
+})();
+</script>
+<script>
+(function(){
+  var box=document.getElementById('enq'), form=document.getElementById('enqForm'), done=document.getElementById('enqDone');
+  if(!box||!form) return;
+  function open(){ box.classList.add('on'); box.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden';
+    setTimeout(function(){ var f=document.getElementById('ename'); if(f) f.focus(); },80); }
+  function close(){ box.classList.remove('on'); box.setAttribute('aria-hidden','true'); document.body.style.overflow='';
+    setTimeout(function(){ form.hidden=false; form.reset(); done.hidden=true; done.innerHTML='';
+      [].forEach.call(form.querySelectorAll('.field'),function(f){ f.classList.remove('bad'); }); },200); }
+  window.openEnq=open;
+  ['enqOpen','enqOpen2'].forEach(function(id){ var b=document.getElementById(id); if(b) b.addEventListener('click',open); });
+  document.getElementById('enqClose').addEventListener('click',close);
+  box.addEventListener('click',function(e){ if(e.target===box) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&box.classList.contains('on')) close(); });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('ename').value.trim(),
+        phone=document.getElementById('ephone').value.replace(/[\s-]/g,''),
+        msg=document.getElementById('emsg').value.trim(), ok=true;
+    [['ename',name.length>=3],['ephone',phone===''||/^01[0-9]{9}$/.test(phone)],['emsg',msg.length>=4]].forEach(function(t){
+      var f=form.querySelector('.field[data-f="'+t[0]+'"]'); if(!f) return; f.classList.toggle('bad',!t[1]); if(!t[1]) ok=false;
+    });
+    if(!ok) return;
+    form.hidden=true;
+    done.hidden=false;
+    done.innerHTML='<p><b>تم</b> — شكرًا يا '+name.replace(/[<>&]/g,'')+'.</p>'+
+      '<p class="muted-note">نسخة تجريبية: الاستفسار متسجل هنا بس ومتبعتش لأي حد، ومفيش رقم تليفون على السايت لسه.</p>'+
+      '<button class="btn btn-ghost" type="button" id="enqDone2" style="width:100%;margin-top:10px">اقفل</button>';
+    document.getElementById('enqDone2').addEventListener('click',close);
+  });
+})();
+</script>
+<script>
+/* clean-cut horizontal rails: settle on a card edge, never a half tab */
+function snapRail(el){
+  if(!el||el.__snap) return; el.__snap=1;
+  function off(k){return k.getBoundingClientRect().left - el.getBoundingClientRect().left + el.scrollLeft;}
+  function pad(){var k=el.lastElementChild; if(!k) return;
+    el.style.paddingRight=Math.max(0, el.clientWidth - k.getBoundingClientRect().width)+'px';}
+  var t=null;
+  el.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){
+    var kids=el.children; if(!kids.length) return;
+    var max=el.scrollWidth-el.clientWidth, s=el.scrollLeft;
+    if(s>=max-1) return;
+    var best=off(kids[0]), bd=1e9, o, i;
+    for(i=0;i<kids.length;i++){o=off(kids[i]); if(Math.abs(o-s)<bd){bd=Math.abs(o-s);best=o;}}
+    if(Math.abs(best-s)>1) el.scrollTo({left:best,behavior:'smooth'});
+  },160);},{passive:true});
+  new MutationObserver(pad).observe(el,{childList:true});
+  pad();
+}
+document.addEventListener('DOMContentLoaded',function(){snapRail(document.getElementById('catRail'));snapRail(document.getElementById('chips'));});
+</script>
+</body>
+</html>
