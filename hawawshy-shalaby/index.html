@@ -596,7 +596,7 @@ html,body{max-width:100%;overflow-x:hidden}
               <img class="h-shot on" id="trayImg" src="assets/m600s/007.jpg" alt="Baladi Sojouk Hawawshi"
                    width="1000" height="780" fetchpriority="high" decoding="async">
               <img class="h-shot" src="assets/m600s/008.jpg" alt="Meat with Vegetables Hawawshi" width="1000" height="780" decoding="async">
-              <img class="h-shot" src="assets/m600s/009.jpg" alt="Pepsi" width="1000" height="780" decoding="async">
+              <img class="h-shot" src="assets/m600s/010.jpg" alt="Pickled Cucumber" width="1000" height="780" decoding="async">
               <span class="tray-sweep" id="traySweep" aria-hidden="true"></span>
             </div>
             <span class="tray-lip" aria-hidden="true"></span>
@@ -678,7 +678,7 @@ html,body{max-width:100%;overflow-x:hidden}
       <span class="t3">MENU</span>
     </div>
     <div class="edito-media" id="editoMedia">
-      <img src="assets/m600s/009.jpg" alt="Pepsi" loading="lazy" decoding="async" width="1400" height="933">
+      <img src="assets/m600s/010.jpg" alt="Pickled Cucumber" loading="lazy" decoding="async" width="1400" height="933">
     </div>
     <div class="edito-copy">
       <p>Top Dishes وSoup Bram — من منيو Hawawshy Shalaby.</p>
@@ -745,7 +745,7 @@ html,body{max-width:100%;overflow-x:hidden}
 
   <section class="band flip" id="crispy" style="background:var(--obsidian)">
     <div class="wrap">
-      <div class="band-media"><img src="assets/m600s/011.jpg" alt="Orzo Soup Bram" loading="lazy" width="1000" height="900"></div>
+      <div class="band-media"><img src="assets/m600s/009.jpg" alt="Pepsi" loading="lazy" width="1000" height="900"></div>
       <div class="band-copy">
         <span class="kicker">Top Dishes</span>
         <h2>Meat Hawawshi</h2>
@@ -783,8 +783,8 @@ html,body{max-width:100%;overflow-x:hidden}
   <section class="story" id="about">
     <div class="wrap sec">
       <div class="story-grid">
+        <figure><img src="assets/m600s/011.jpg" alt="Orzo Soup Bram" loading="lazy" width="700" height="560"></figure>
         <figure><img src="assets/m600s/012.jpg" alt="Pigeon Soup Bram with Pigeon Rice" loading="lazy" width="700" height="560"></figure>
-        <figure><img src="assets/m600s/013.jpg" alt="Boneless Knuckles Soup Bram" loading="lazy" width="700" height="560"></figure>
       </div>
       <div class="story-body rv">
         <span class="kicker">عننا</span>
@@ -862,7 +862,7 @@ function card(x){
     '</div></article>';
 }
 var OFFRE=/Offer|Combo|عرض|كومبو/;
-function renderPop(){ $("#popGrid").innerHTML=D.filter(function(x){return !OFFRE.test(x.n)&&x.p>0&&x.img&&!/صوص|إضاف|Sauce|Extras|Dips|Topper/i.test(x.c+x.n);}).sort(function(a,b){return (a.lt||999)-(b.lt||999)}).slice(0,8).map(card).join(""); }
+function renderPop(){ $("#popGrid").innerHTML=D.filter(function(x){return !OFFRE.test(x.n)&&x.p>0&&x.img&&!/صوص|إضاف|Sauce|Extras|Dips|Topper|مشروب|عصير|قهو|شاي|مياه|بيبسي|Pepsi|Coca|Fanta|V Cola|Max Cola|كولا|Sprite|Miranda|7up|Schweppes|Red Bull|خبز|عيش|شورب|سلط|Salad|Bread|Soup|Viagra|Cialis|Vigora|Sex|جنس|مقوي|منشط/i.test(x.c+x.n);}).sort(function(a,b){return (a.lt||999)-(b.lt||999)}).slice(0,8).map(card).join(""); }
 function renderOffers(){ var box=$("#offList"); if(!box) return; var seen={};box.innerHTML=D.filter(function(x){if(OFFRE.test(x.n)&&!seen[x.n]){seen[x.n]=1;return true;}return false;}).map(function(x){return '<div class="offrow"><span class="on">'+x.n+'</span><span class="op">'+ar(x.p)+'<i>جنيه</i></span></div>';}).join(""); }
 function renderMenu(){
   var list=$("#menuList");
@@ -950,7 +950,7 @@ setTimeout(function(){ $$(".rv").forEach(function(el){ el.classList.add("in"); }
 function fillFromData(){
   if(!D||!D.length) return;
   var pool=D.filter(function(x){return !OFFRE.test(x.n) && x.img;});
-  if(!pool.length) pool=D.filter(function(x){return !OFFRE.test(x.n)&&x.p>0&&x.img&&!/صوص|إضاف|Sauce|Extras|Dips|Topper/i.test(x.c+x.n);}).sort(function(a,b){return (a.lt||999)-(b.lt||999)});
+  if(!pool.length) pool=D.filter(function(x){return !OFFRE.test(x.n)&&x.p>0&&x.img&&!/صوص|إضاف|Sauce|Extras|Dips|Topper|مشروب|عصير|قهو|شاي|مياه|بيبسي|Pepsi|Coca|Fanta|V Cola|Max Cola|كولا|Sprite|Miranda|7up|Schweppes|Red Bull|خبز|عيش|شورب|سلط|Salad|Bread|Soup|Viagra|Cialis|Vigora|Sex|جنس|مقوي|منشط/i.test(x.c+x.n);}).sort(function(a,b){return (a.lt||999)-(b.lt||999)});
   if(!pool.length) return;
   var pick=function(i){ return pool[i]||pool[0]; };
   var h0=pick(0);
