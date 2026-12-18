@@ -834,10 +834,9 @@ var PH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d];});}
 var CATS=[["الكل", "all"], ["الأكثر طلبًا", "c0"], ["فراخ", "c1"], ["ساندوتشات", "c2"], ["وجبات", "c3"], ["فريز", "c4"], ["وينجز", "c5"], ["أطباق جانبية", "c6"], ["صوصات", "c7"], ["مشروبات", "c8"]];
 var D=[{"id": "h0", "n": "The Sando Sandwich", "c": "الأكثر طلبًا", "p": 115, "d": "", "img": "001"}, {"id": "h1", "n": "Half Bird", "c": "الأكثر طلبًا", "p": 175, "d": "", "img": "002"}, {"id": "h2", "n": "The Boojy Style Sandwich", "c": "الأكثر طلبًا", "p": 120, "d": "", "img": "003"}, {"id": "h3", "n": "5 Jumbo Chicken Tenders", "c": "الأكثر طلبًا", "p": 200, "d": "", "img": "004"}, {"id": "h4", "n": "3 Jumbo Chicken Tenders", "c": "الأكثر طلبًا", "p": 140, "d": ""}, {"id": "h5", "n": "Whole Bird", "c": "الأكثر طلبًا", "p": 350, "d": "", "img": "005"}, {"id": "h6", "n": "Regular Fries", "c": "الأكثر طلبًا", "p": 25, "d": ""}, {"id": "h7", "n": "Coleslaw Salad", "c": "الأكثر طلبًا", "p": 30, "d": ""}, {"id": "h8", "n": "Dark Meat Leg with Thigh", "c": "الأكثر طلبًا", "p": 100, "d": "", "img": "006"}, {"id": "h9", "n": "White Meat Breast with Wing", "c": "فراخ", "p": 100, "d": ""}, {"id": "h10", "n": "Dark Meat Leg with Thigh", "c": "فراخ", "p": 100, "d": "", "img": "007"}, {"id": "h11", "n": "Half Bird", "c": "فراخ", "p": 175, "d": "", "img": "008"}, {"id": "h12", "n": "Whole Bird", "c": "فراخ", "p": 350, "d": "", "img": "009"}, {"id": "h13", "n": "3 Jumbo Chicken Tenders", "c": "فراخ", "p": 140, "d": ""}, {"id": "h14", "n": "5 Jumbo Chicken Tenders", "c": "فراخ", "p": 200, "d": "", "img": "010"}, {"id": "h15", "n": "The Sando Sandwich", "c": "ساندوتشات", "p": 115, "d": "", "img": "011"}, {"id": "h16", "n": "The Boojy Style Sandwich", "c": "ساندوتشات", "p": 120, "d": "", "img": "012"}, {"id": "h17", "n": "Chick Fil -A Tenders Meal", "c": "وجبات", "p": 165, "d": ""}, {"id": "h18", "n": "Tenders Sando Sandwich Meal", "c": "وجبات", "p": 220, "d": ""}, {"id": "h19", "n": "Boojy Style Sando Meal", "c": "وجبات", "p": 260, "d": ""}, {"id": "h20", "n": "Whole Bird Meal", "c": "وجبات", "p": 450, "d": ""}, {"id": "h21", "n": "Sando Fries", "c": "فريز", "p": 150, "d": "", "img": "013"}, {"id": "h22", "n": "Messy Fries", "c": "فريز", "p": 100, "d": "", "img": "014"}, {"id": "h23", "n": "Spicy Crinkles Fries", "c": "فريز", "p": 35, "d": ""}, {"id": "h24", "n": "Regular Fries", "c": "فريز", "p": 25, "d": ""}, {"id": "h25", "n": "Cheese Fries", "c": "فريز", "p": 50, "d": ""}, {"id": "h26", "n": "3 Wings Pieces", "c": "وينجز", "p": 120, "d": ""}, {"id": "h27", "n": "6 Wings Pieces", "c": "وينجز", "p": 190, "d": ""}, {"id": "h28", "n": "12 Wings Pieces", "c": "وينجز", "p": 385, "d": ""}, {"id": "h29", "n": "Mac & Cheese", "c": "أطباق جانبية", "p": 60, "d": ""}, {"id": "h30", "n": "Coleslaw Salad", "c": "أطباق جانبية", "p": 30, "d": ""}, {"id": "h31", "n": "Sweet Corn", "c": "أطباق جانبية", "p": 25, "d": ""}, {"id": "h32", "n": "Nuggies", "c": "أطباق جانبية", "p": 65, "d": ""}, {"id": "h33", "n": "Coca Cola", "c": "مشروبات", "p": 25, "d": "", "img": "015"}, {"id": "h34", "n": "Coca Cola Zero", "c": "مشروبات", "p": 25, "d": "", "img": "016"}, {"id": "h35", "n": "Sprite", "c": "مشروبات", "p": 25, "d": "", "img": "017"}, {"id": "h36", "n": "Ice Tea Lemon", "c": "مشروبات", "p": 52, "d": ""}, {"id": "h37", "n": "Ice Tea Peach", "c": "مشروبات", "p": 52, "d": "", "img": "018"}, {"id": "h38", "n": "Mineral Water", "c": "مشروبات", "p": 15, "d": "", "img": "019"}, {"id": "h39", "n": "Ice Tea Blueberry", "c": "مشروبات", "p": 52, "d": ""}];
-var OFFER={id:"of1",n:"Philadelphia Roll",c:"الأكثر طلبًا",p:240,d:"",img:"001"};
+var OFFER={id:"of1",n:"The Sando Sandwich",c:"الأكثر طلبًا",p:115,d:"من قسم الأكثر طلبًا",img:"001"};
 var CATIMG={};
 D.forEach(function(x){ if(!CATIMG[x.c]) CATIMG[x.c]=x.img; });
-var DELIV=25, FREE=400;
 var activeCat="الكل", query="";
 function find(id){ if(id==="of1") return OFFER; for(var i=0;i<D.length;i++){ if(D[i].id===id) return D[i]; } return null; }
 function norm(s){ return String(s||"").toLowerCase().replace(/[\u064B-\u0652\u0640]/g,"").replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/[ىي]/g,"ي").replace(/[٠-٩]/g,function(d){return String("٠١٢٣٤٥٦٧٨٩".indexOf(d));}).replace(/\s+/g," ").trim(); }
@@ -1083,9 +1082,30 @@ var kicker=$("#sc3Kicker"), nameEl=$("#sc3Name"), descEl=$("#sc3Desc"), priceEl=
     numEl=$(".sc3-num"), countEl=$("#sc3Count"), wrap=$("#trayWrap");
 var kids=$$("#sc3Copy > *").filter(function(el){ return el!==numEl; });
 var P=[
- {num:"01",kicker:"الأكثر طلبًا",name:"The Sando Sandwich",desc:"The Sando Sandwich",price:"١١٥",alt:"The Sando Sandwich"},
- {num:"02",kicker:"الأكثر طلبًا",name:"Half Bird",desc:"Half Bird",price:"١٧٥",alt:"Half Bird"},
- {num:"03",kicker:"الأكثر طلبًا",name:"The Boojy Style Sandwich",desc:"The Boojy Style Sandwich",price:"١٢٠",alt:"The Boojy Style Sandwich"}
+ {
+  "num": "01",
+  "kicker": "ساندوتشات",
+  "name": "The Sando Sandwich",
+  "desc": "من قسم ساندوتشات",
+  "price": "١١٥",
+  "alt": "The Sando Sandwich"
+ },
+ {
+  "num": "02",
+  "kicker": "فراخ",
+  "name": "Half Bird",
+  "desc": "من قسم فراخ",
+  "price": "١٧٥",
+  "alt": "Half Bird"
+ },
+ {
+  "num": "03",
+  "kicker": "ساندوتشات",
+  "name": "The Boojy Style Sandwich",
+  "desc": "من قسم ساندوتشات",
+  "price": "١٢٠",
+  "alt": "The Boojy Style Sandwich"
+ }
 ];
 var N=P.length, cur=0, busy=false;
 if(!window.gsap||reduce) shot.classList.add("css-fade");
