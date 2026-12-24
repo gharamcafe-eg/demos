@@ -19,8 +19,8 @@ h1,h2,h3,.brand{font-family:'Cairo',sans-serif}
 /* ---------- HERO : type only ---------- */
 .hero{position:relative;min-height:92svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:34px 22px 30px;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(620px 520px at 50% 26%,rgba(201,162,39,.11),transparent 68%),radial-gradient(520px 420px at 82% 96%,rgba(140,47,32,.10),transparent 72%);pointer-events:none}
-.ghost{position:absolute;top:47%;left:50%;transform:translate(-50%,-50%);font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(210px,52vw,430px);line-height:1;color:var(--ink);opacity:.05;pointer-events:none;animation:breathe 11s ease-in-out infinite;user-select:none}
-@keyframes breathe{0%,100%{opacity:.042;transform:translate(-50%,-50%) scale(1)}50%{opacity:.07;transform:translate(-50%,-50%) scale(1.03)}}
+.ghost{position:absolute;top:47%;left:50%;transform:translate(-50%,-50%);font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(210px,52vw,430px);line-height:1;color:transparent;-webkit-text-stroke:1.4px rgba(246,239,228,.16);opacity:.9;pointer-events:none;animation:breathe 11s ease-in-out infinite;user-select:none}
+@keyframes breathe{0%,100%{opacity:.55;transform:translate(-50%,-50%) scale(1)}50%{opacity:.95;transform:translate(-50%,-50%) scale(1.02)}}
 .kicker{position:relative;z-index:2;font-size:12px;letter-spacing:.34em;color:var(--gold);margin-bottom:26px}
 h1{position:relative;z-index:2;font-weight:900;font-size:clamp(42px,13.2vw,104px);line-height:1.06;letter-spacing:-1.5px;display:flex;flex-direction:column;gap:2px}
 h1 span{display:block}
