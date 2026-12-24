@@ -1,10 +1,19 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>أطلانتس — كافيه ومطعم</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أطلانتس">
+<meta property="og:title" content="أطلانتس">
+<meta property="og:description" content="موقع منيو كامل بأسعار المطعم وصور الأطباق">
+<meta property="og:url" content="https://gharamcafe-eg.github.io/demos/atlantis/">
+<meta property="og:image" content="https://gharamcafe-eg.github.io/demos/atlantis/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="أطلانتس: المقبلات، الشوربة، السلطات، السندوتشات الساخنة. المنيو كامل بالأسعار.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -251,6 +260,8 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .row img{width:78px;height:78px;border-radius:12px;object-fit:cover;border:1px solid rgba(64,51,41,.8)}
 .row h3{font-size:14.5px;font-weight:700;overflow-wrap:anywhere}
 .row.desc{font-size:11.5px;color:var(--taupe);margin-top:3px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.row.noimg-row{grid-template-columns:minmax(0,1fr) 84px}
+.row.noimg-card{grid-template-columns:minmax(0,1fr) 84px;min-height:106px;align-items:center;padding-inline-start:18px}
 .row.side{text-align:center;min-width:0}
 .row.side.add-btn{margin-top:6px}
 .empty{display:none;padding:40px 0;text-align:center;color:var(--taupe);font-size:13.5px}
@@ -396,10 +407,10 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .h-arrow:active{transform:scale(.93)}
 .h-prev{right:-18px}
 .h-next{left:-18px}
-.sc3-count{display:block;margin-top:16px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
+.sc3-count{display:block;margin-top:18px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
 .sc3-count b{color:var(--gold);font-weight:700}
 .sc3-copy p{color:var(--taupe);margin-top:12px;font-size:14.5px;line-height:1.9;max-width:42ch}
-.sc3-row{display:flex;align-items:center;gap:18px;margin-top:24px;flex-wrap:wrap}
+.sc3-row{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:22px;flex-wrap:nowrap}
 .sc3-price{white-space:nowrap;font-family:'Alexandria',sans-serif;font-weight:700;font-size:clamp(1.5rem,3.2vw,2.3rem);color:var(--gold);line-height:1}
 .sc3-price i{font-style:normal;font-family:'Tajawal',sans-serif;font-weight:400;font-size:13px;color:var(--taupe);margin-inline-start:7px}
 .scroll-cue{z-index:8}
@@ -456,7 +467,7 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
  .tray-wrap{grid-column:auto;max-width:100%}
  .sc3-copy{grid-column:auto;max-width:none}
  .sc3-copy h2{font-size:clamp(1.7rem,7vw,2.2rem)}
- .sc3-num{font-size:clamp(62px,17vw,104px);top:-.9em}
+ .sc3-num{font-size:clamp(46px,11vw,64px);top:-.62em;inset-inline-start:6%;-webkit-text-stroke:1px rgba(197,139,60,.22)}
   #trayWrap.tray{padding:14px 14px 44px;border-radius:20px}
  .tray-lip{bottom:26px;height:20px}
  .tray-contact{top:84%;height:10%;filter:blur(9px)}
@@ -500,7 +511,7 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .enq-card.x{position:absolute;top:14px;inset-inline-end:14px}
 .enq-done{font-size:.95rem;line-height:1.8}
 .enq-done b{color:var(--gold)}
-</style>
+<style id="railfix">.rail{display:flex;gap:12px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x mandatory}.rail::-webkit-scrollbar{display:none}</style></style>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
 <style>.desc:empty{display:none}</style><style>
@@ -532,7 +543,7 @@ html,body{max-width:100%;overflow-x:hidden}
 </style>
 <style id="fix-tray">#trayShot{position:relative!important;width:100%!important;aspect-ratio:9/7!important;overflow:hidden!important;border-radius:20px!important;background:#120E0B}#trayShot img.h-shot{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:contain!important;border:0!important;border-radius:0!important;opacity:0!important}#trayShot img.h-shot.on{opacity:1!important}</style>
 <style>.sc3-nav,.sc3-count{display:none!important}#trayShot img.h-shot{object-fit:cover!important}</style></head>
-</head>
+<style id="railfix2">.rail{display:flex!important;gap:12px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x mandatory}.rail::-webkit-scrollbar{display:none}</style></head>
 <body>
 <div class="util">
   <div class="wrap">
@@ -549,7 +560,7 @@ html,body{max-width:100%;overflow-x:hidden}
   <div class="wrap">
     <a href="#top" class="brand" aria-label="أطلانتس">
       <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10h16M5.5 10a6.5 6.5 0 0 1 13 0M4 13.5h16M4 17h16"/></svg></span>
-      <span><span class="ar">أطلانتس</span><span class="en">أطلانتس</span></span>
+      <span><span class="ar">أطلانتس</span><span class="en"></span></span>
     </a>
     <nav class="nav" aria-label="تنقل">
       <a href="#top" class="on">الرئيسية</a>
@@ -598,8 +609,6 @@ html,body{max-width:100%;overflow-x:hidden}
             <div class="tray-shot" id="trayShot">
               <img class="h-shot on" id="trayImg" src="assets/m600s/g001.jpg" alt="صدور الدجاج المشوية"
                    width="1000" height="780" fetchpriority="high" decoding="async">
-              <img class="h-shot" src="assets/m600s/g001.jpg" alt="صدور الدجاج المشوية" width="1000" height="780" decoding="async">
-              <img class="h-shot" src="assets/m600s/g001.jpg" alt="صدور الدجاج المشوية" width="1000" height="780" decoding="async">
               <span class="tray-sweep" id="traySweep" aria-hidden="true"></span>
             </div>
             <span class="tray-lip" aria-hidden="true"></span>
@@ -634,7 +643,7 @@ html,body{max-width:100%;overflow-x:hidden}
   <!-- ============ SCENE 05 · EDITORIAL TYPOGRAPHY + CHEF ============ -->
   <section class="edito" id="story" aria-label="من المطبخ">
     <div class="edito-type" aria-hidden="true">
-      <span class="t1">أطلانتس</span>
+      <span class="t1"></span>
       <span class="t2">CAFE & RESTAURANT</span>
       <span class="t3">MENU</span>
     </div>
@@ -664,18 +673,6 @@ html,body{max-width:100%;overflow-x:hidden}
     
     </div>
   </section>
-  <style>
-.sig-dishes{padding:26px 0 6px}
-.sig-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 14px}
-.sig-h h2{font-family:'Alexandria';font-size:clamp(1.05rem,3.4vw,1.45rem);font-weight:700;color:var(--ivory);margin:0}
-.sig-h span{font-size:12px;color:var(--gold)}
-.sig-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
-.sig-c{border:1px solid rgba(197,139,60,.28);border-radius:16px;padding:14px 16px;background:rgba(255,255,255,.02)}
-.sig-c b{display:block;font-family:'Alexandria';font-size:15px;color:var(--ivory);font-weight:600;margin-bottom:4px}
-.sig-c i{font-style:normal;font-size:11.5px;color:var(--taupe);display:block;margin-bottom:8px}
-.sig-c u{text-decoration:none;color:var(--gold);font-weight:700;font-size:14px}
-</style>
-  <section class="sig-dishes"><div class="wrap"><div class="sig-h"><h2>الأطباق اللي بننصح بيها</h2><span>من منيو المطعم نفسه</span></div><div class="sig-grid"><div class="sig-c"><b>فيلية استيك</b><i>السندوتشات الساخنة</i><u>70 جنيه</u></div><div class="sig-c"><b>فرايد جمبري</b><i>السندوتشات الساخنة</i><u>70 جنيه</u></div><div class="sig-c"><b>صدور الدجاج المشوية</b><i>الاطباق الرئيسية</i><u>115 جنيه</u></div></div></div></section>
   <section class="cats" id="cats">
     <div class="wrap sec" style="padding-block:30px">
       <div class="sec-head" style="margin-bottom:16px">
@@ -711,13 +708,12 @@ html,body{max-width:100%;overflow-x:hidden}
     <div class="wrap sec">
       <div class="story-grid">
         <figure><img src="assets/m600s/g001.jpg" alt="صدور الدجاج المشوية" loading="lazy" width="700" height="560"></figure>
-        <figure><img src="assets/m600s/g001.jpg" alt="صدور الدجاج المشوية" loading="lazy" width="700" height="560"></figure>
       </div>
       <div class="story-body rv">
         <span class="kicker">عننا</span>
         <h2>المقبلات</h2>
         <p>صدور الدجاج المشوية من قسم الاطباق الرئيسية.</p>
-        <p>أطلانتس. المقبلات، الشوربة، السلطات، السندوتشات الساخنة. المنيو فيه 119 صنف في 18 قسم بأسعارها.</p>
+        <p>أطلانتس. المقبلات، الشوربة، السلطات، السندوتشات الساخنة. المنيو فيه 111 صنف في 18 قسم بأسعارها.</p>
         <a class="btn btn-ghost" href="#menu" style="margin-top:22px">اتفرج على المنيو</a>
       </div>
     </div>
@@ -727,7 +723,7 @@ html,body{max-width:100%;overflow-x:hidden}
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <span class="brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10h16M5.5 10a6.5 6.5 0 0 1 13 0M4 13.5h16M4 17h16"/></svg></span><span><span class="ar">أطلانتس</span><span class="en">أطلانتس</span></span></span>
+        <span class="brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10h16M5.5 10a6.5 6.5 0 0 1 13 0M4 13.5h16M4 17h16"/></svg></span><span><span class="ar">أطلانتس</span><span class="en"></span></span></span>
         <p>المقبلات، الشوربة من منيو أطلانتس.</p>
         <div class="social">
           <a href="#menu" target="_blank" rel="noopener" aria-label="انستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.4"/><circle cx="17" cy="7" r="1"/></svg></a>
@@ -753,9 +749,10 @@ var AR="٠١٢٣٤٥٦٧٨٩";
 var PH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M16 3c-1.5 1.5-2 3.5-2 5.5S15 12 16 12s2-1 2-3.5S17.5 4.5 16 3zM16 12v9"/></svg>';
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d];});}
 var CATS=[["الكل", "all"], ["المقبلات", "c0"], ["الشوربة", "c1"], ["السلطات", "c2"], ["السندوتشات الساخنة", "c3"], ["السندوتشات الباردة", "c4"], ["البرجر", "c5"], ["البيتزا", "c6"], ["الباستا", "c7"], ["الاطباق الرئيسية", "c8"], ["فاهيتا", "c9"], ["الحلو", "c10"], ["المشروبات الغازية", "c11"], ["المشروبات الساخنة", "c12"], ["الاضافات", "c13"], ["صودا كوكتيل", "c14"], ["سموزي", "c15"], ["اضافات", "c16"], ["الكوكتيل", "c17"]];
+
 var D=[{"id": "i0", "n": "موتزاريلا مقلية", "c": "المقبلات", "p": 55, "d": "الجبنة الموتزاريلا المغطاة بأشهي تتبيلة إيطالية مقلية مقرمشة تقدم مع صوص المارينارا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i1", "n": "سبرنج رول بالخضار", "c": "المقبلات", "p": 50, "d": "اصابع السبرنج رول المحشوة خضروات التى تقدم مع صوص الصويا والسويت شيلى", "img": "", "lt": 999, "hero_ok": false}, {"id": "i2", "n": "أصابع الدجاج", "c": "المقبلات", "p": 65, "d": "أصابع الدجاج المقرمشة المغطاة بالتنبورة و الزبدة المقلية تقدم مع صوص العسل و المستردة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i3", "n": "استريبس دجاج", "c": "المقبلات", "p": 65, "d": "دجاج الحار المقلي تقدم مع هاني ماسترد دريسنج", "img": "", "lt": 999, "hero_ok": false}, {"id": "i4", "n": "ناتشوز", "c": "المقبلات", "p": 50, "d": "شيبس التورتيلا الذرة الذى يقدم مع البيكو دى جالو، خليط الجبنة الذائبة والشيلى صوص", "img": "", "lt": 999, "hero_ok": false}, {"id": "i5", "n": "أتلانتس كومبو", "c": "المقبلات", "p": 120, "d": "لدينا أكبر طبق من المقبلات يكفي للتبادل توليفه من أشهر أنواع المقبلات لدينا مشروم محشوة، أصابع الدجاج المقرمشة، الموتزاريلا المقلية، سبرينج رول تقدم مع صوص الجبن الريكفورد، المارينارا، هاني ماسترد، سويا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i6", "n": "شوربة دجاج بالكريمة", "c": "الشوربة", "p": 50, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i7", "n": "شوربة مشروم كابتشينو", "c": "الشوربة", "p": 50, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i8", "n": "شوربه بصل", "c": "الشوربة", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i9", "n": "شوربة طماطم", "c": "الشوربة", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i10", "n": "شوربة جزر بالبرتقال", "c": "الشوربة", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i11", "n": "شوربة طماطم", "c": "الشوربة", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i12", "n": "شوربة سي فود", "c": "الشوربة", "p": 65, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i13", "n": "سلطة سيزر كلاسيك", "c": "السلطات", "p": 65, "d": "الخس الطازج المقرمش مخلوط بصوص السيزر المميز لدينا مع الجبن البارميزان و مكعبات التوست المقرمش", "img": "", "lt": 999, "hero_ok": false}, {"id": "i14", "n": "سلطة يونانية", "c": "السلطات", "p": 70, "d": "خليط من أشهى أنواع الخضار الطازج، خس، خيار، فلفل رومي، زيتون اسود مع مكعبات الجبن الفيتا يقدم مع أشهى صوص لدينا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i15", "n": "سلطة الجرجير", "c": "السلطات", "p": 65, "d": "ورق الجرجير الطازج المخلوط مع شرائح عيش الغراب الطازج مع الجبن البارميزان ممزوج بصوص الفنجريت مع الطماطم الشري", "img": "", "lt": 999, "hero_ok": false}, {"id": "i16", "n": "بنجر خضار", "c": "السلطات", "p": 65, "d": "الخضار الطازج المسلوق (كوسة، جزر، فاصولياء خضراء، كرنب احمر، بروكلى)، جرجير، خيار مخلوط مع صوص البنجر", "img": "", "lt": 999, "hero_ok": false}, {"id": "i17", "n": "سلمون", "c": "السلطات", "p": 95, "d": "محشوة بالخضار ، جرجير ، فلفل الوان ، بقدونس ، كزبرة خضراء ، متبلة بصلصة البهارات تقدم مع عجينة مقرمشة محشوة بالكريمة بالليمون", "img": "", "lt": 999, "hero_ok": false}, {"id": "i18", "n": "اتلانتس شيف", "c": "السلطات", "p": 100, "d": "مزيج من الخس والجرجير الاخضر، بيف ستيك، صدور الفراخ مشوية، طماطم شيرى، اصابع الموزاريلا المقلية، جبنة امينتال مخلوط مع صوص الفواكه الخاص بنا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i19", "n": "فيلية استيك", "c": "السندوتشات الساخنة", "p": 70, "d": "شرائح لحم ممزوج مع الجبن و المشروم و فلفل رومي يقدم في خبز البنيني", "img": "", "lt": 999, "hero_ok": false}, {"id": "i20", "n": "فيلية دجاج", "c": "السندوتشات الساخنة", "p": 55, "d": "شرائح الدجاج المشوية ممزوج من الفلفل الاخضر، المشروم الطازج والجبن، يقدم فى خبز البانينى", "img": "", "lt": 999, "hero_ok": false}, {"id": "i21", "n": "أصابع الدجاج المقلي", "c": "السندوتشات الساخنة", "p": 70, "d": "أصابع الدجاج الحارة المقلية تقدم مع السلامي والخس الطازج و شرائح الهلابينو و الجبنة الامنتال و المايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i22", "n": "سيزر تشيكن", "c": "السندوتشات الساخنة", "p": 70, "d": "خس مقرمش مع صوص السيزر وجبنة بارميزان وصدور دجاج مشوية تقدم مع خبز التورتيلا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i23", "n": "فرايد جمبري", "c": "السندوتشات الساخنة", "p": 70, "d": "جمبري مقلي مع جرجير ، صوص تارتار يقدم مع خبز فيتا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i24", "n": "كلوب توست", "c": "السندوتشات الباردة", "p": 75, "d": "خبز التوست المحمص محشوة جبنة امنتال، صدور الفراخ المشوية، الخس الطازة، البيض المسلوق، الطماطم، شرائح الديك الرومي المدخن يقدم مع المايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i25", "n": "ساندوتش تركي", "c": "السندوتشات الباردة", "p": 55, "d": "خبز البانيني مع التركي المدخن و الخس الطازج و ساور كريم و جبنة امينتال و الطماطم", "img": "", "lt": 999, "hero_ok": false}, {"id": "i26", "n": "السالمون المدخن", "c": "السندوتشات الباردة", "p": 120, "d": "خبز التوست البني محشوة سالمون مدخن سور كريم، خس طازة، بصل و كابري", "img": "", "lt": 999, "hero_ok": false}, {"id": "i27", "n": "تونة بانينى", "c": "السندوتشات الباردة", "p": 55, "d": "خبز الشيباتا مع قطع التونة و طماطم و خس طازج", "img": "", "lt": 999, "hero_ok": false}, {"id": "i28", "n": "كروك مسيو", "c": "السندوتشات الباردة", "p": 65, "d": "خبز محمص خاص مغطى بالمايونيز ، خس ، طماطم ، ميكس تركى مدخن ، سلامى ، مغطى بجبن الشيدر الأحمر الذائب", "img": "", "lt": 999, "hero_ok": false}, {"id": "i29", "n": "كلاسك برجر", "c": "البرجر", "p": 85, "d": "البرجر المصنوع خصيصا بأيدينا يقدم مع خس طازج، طماطم، البصل، الخيار المخلل، و المايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i30", "n": "بصل مكرمل", "c": "البرجر", "p": 85, "d": "برجر خاص بنا مع مايونيز ، خس طازج ، مخلل ، بصل مكرمل ، جبنة أمريكية ، طماطم وخبز كيزر جامبو", "img": "", "lt": 999, "hero_ok": false}, {"id": "i31", "n": "فور تشيز", "c": "البرجر", "p": 90, "d": "برجر مصنوع خصيصًا لدينا مع الخس الطازج، الخيار المخلل، البصل، الطماطم، جبن أمريكان، ايمنتال، شيدر، ريكفورد مع المايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i32", "n": "اتلانتس", "c": "البرجر", "p": 95, "d": "البرجر المصنوع خصيصًا لدينا مع الخس الطازج، الخيار المخلل، البصل، الطماطم، سوسيس، جبن ومايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i33", "n": "برجر دجاج", "c": "البرجر", "p": 60, "d": "البرجر المصنوع خصيصا يقدم مع الخس الطازج، الطماطم، البصل، الخيار المخلل، المايونز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i34", "n": "مارجريتا", "c": "البيتزا", "p": 65, "d": "صوص الطماطم مع الجبنة الموتزاريلا و الزعتر", "img": "", "lt": 999, "hero_ok": false}, {"id": "i35", "n": "اتلانتس", "c": "البيتزا", "p": 85, "d": "صوص الطماطم الخاص بنا مع قطع الديك الرومي المدخن، البيبوريني، المشروم، البصل، الزيتون الاسود، الموتزاريلا و الزعتر الطازة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i36", "n": "الدجاج الباربيكيو", "c": "البيتزا", "p": 85, "d": "صوص الباربيكيو مع شرائح الدجاج المشوية مع الجبنة الموتزاريلا و البصل و الهالبينو و الزعتر", "img": "", "lt": 999, "hero_ok": false}, {"id": "i37", "n": "سلامي", "c": "البيتزا", "p": 75, "d": "صلصة طماطم اعشاب ، موتزاريلا ، سلامي ، فلفل ، زيتون ، اوريجانو و سلطة اعشاب", "img": "", "lt": 999, "hero_ok": false}, {"id": "i38", "n": "بيتزا التونة", "c": "البيتزا", "p": 90, "d": "صوص الطماطم مع قطع التونة و زيتون اسود و جبنة موتزاريلا و زعتر", "img": "", "lt": 999, "hero_ok": false}, {"id": "i39", "n": "بيتزا خضراوات", "c": "البيتزا", "p": 70, "d": "صوص طماطم الخاص بنا مع تشكيلة من الخضروات الطازجة مشروم، فلفل رومي، بصل، زيتون اسود، البروكلي، الجبنة الموتزاريلا، و الزعتر الطازة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i40", "n": "جمبري", "c": "البيتزا", "p": 120, "d": "صلصة طماطم بالاعشاب ، موتزاريلا ، جمبري ، فلفل ، زيتون ، اوريجانو و سلطة اعشاب", "img": "", "lt": 999, "hero_ok": false}, {"id": "i41", "n": "سي فود", "c": "البيتزا", "p": 115, "d": "صوص الطماطم الخاص بنا مع خليط من الجمبري واصابع الكابوريا و الكاليماري و البصل و الجبنة الموتزاريلا و الزعتر", "img": "", "lt": 999, "hero_ok": false}, {"id": "i42", "n": "فتوتشيني الفريدو", "c": "الباستا", "p": 80, "d": "شرائح الدجاج المشوية على طبقة من باستا فيتوتشينى مع مشروم طازج، مخلوط في صلصة ألفريدو الغنية مع جبنة البارميزان والبقدونس الطازج", "img": "", "lt": 999, "hero_ok": false}, {"id": "i43", "n": "اسباجتى بولونيز", "c": "الباستا", "p": 75, "d": "لحم مفروم على مكرونة اسباجيتى مع الزبدة بالثومن صوص الطماطم بالأعشاب، جبن بارميزان، بقدونس", "img": "", "lt": 999, "hero_ok": false}, {"id": "i44", "n": "لازانيا", "c": "الباستا", "p": 70, "d": "طبقات لازانيا محشوة باللحم المفروم، صوص الطماطم بالأعشاب، مخبوز مع الصوص الابيض والموتزاريلا والبارميزان", "img": "", "lt": 999, "hero_ok": false}, {"id": "i45", "n": "سى فود", "c": "الباستا", "p": 110, "d": "مكرونة بنا مع سى فود (سمك، كاليمارى، جمبرى، اصابع كابوريا) وصوص الروز الخاص بنا مع جبن بارميزان وبقدونس", "img": "", "lt": 999, "hero_ok": false}, {"id": "i46", "n": "جمبري", "c": "الباستا", "p": 120, "d": "مكرونة اسباجيتي محمصة بالجمبرى والبصل والكرفس والكزبرة والثوم وصلصة الورد الخاصة بنا مغطاة بجبنة البارميزان والريحان الطازج تقدم مع خبز الثوم", "img": "", "lt": 999, "hero_ok": false}, {"id": "i47", "n": "بنا ارابياتا", "c": "الباستا", "p": 55, "d": "أشهر وأقدم طريقة عمل مكرونة بنا مع صوص الطماطم الحار، زيتون اسود، زبدة ثوم و البقدونس الطازة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i48", "n": "اوسوبوكو", "c": "الاطباق الرئيسية", "p": 175, "d": "قطعة من أوسو بوكو مخبوزة بزبدة الثوم تقدم مع جراتان البطاطس و سوتيه", "img": "", "lt": 999, "hero_ok": false}, {"id": "i49", "n": "تي بون ستيك", "c": "الاطباق الرئيسية", "p": 200, "d": "ستيك مع زبدة الثوم تقدم مع بطاطس مهروسة و سوتيه", "img": "", "lt": 999, "hero_ok": false}, {"id": "i50", "n": "فيليه بقرى", "c": "الاطباق الرئيسية", "p": 185, "d": "قطعة من الفيليه مع اختيارك من صوص المشروم او الفلفل او جبن الريكفورد", "img": "", "lt": 999, "hero_ok": false}, {"id": "i51", "n": "شورت ريبس", "c": "الاطباق الرئيسية", "p": 195, "d": "ضلوع مخبوزة مع روز مارى وزبدة الثوم تقدم مع الخضار المشوية المتبل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i52", "n": "بيكاتا مشروم", "c": "الاطباق الرئيسية", "p": 170, "d": "شرائح اللحم البتلو مع صوص المشروم", "img": "", "lt": 999, "hero_ok": false}, {"id": "i53", "n": "اسكالوب بانيه", "c": "الاطباق الرئيسية", "p": 170, "d": "شرائح اللحم البتلو المتبلة المقلية بالزبدة", "img": "", "lt": 1, "hero_ok": false}, {"id": "i54", "n": "صدور الدجاج المشوية", "c": "الاطباق الرئيسية", "p": 115, "d": "صدور الدجاج المشوي يقدم مع اختيارك من الصوص الابيض ااو صوص الليمون", "img": "g001", "lt": 1, "hero_ok": true}, {"id": "i55", "n": "كوردن بلو", "c": "الاطباق الرئيسية", "p": 120, "d": "صدور دجاج مقلية ملفوفة ومحشوة تركى مدخن، سلامى، زيتون اسود وموتزاريلا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i56", "n": "دجاج مقلي", "c": "الاطباق الرئيسية", "p": 120, "d": "صدور الدجاج المقلية مع التركي المدخن و الجبنة الايمنتال", "img": "", "lt": 999, "hero_ok": false}, {"id": "i57", "n": "تشكن كاري", "c": "الاطباق الرئيسية", "p": 120, "d": "صدور دجاج مشوية ، صوص كاري مع فاصوليا خضراء تقدم مع أرز أبيض وفاصوليا خضراء", "img": "", "lt": 999, "hero_ok": false}, {"id": "i58", "n": "سالمون مشوي", "c": "الاطباق الرئيسية", "p": 285, "d": "قطع السالمون المشوي يقدم مع صلصة الزبدة بالليمون", "img": "", "lt": 999, "hero_ok": false}, {"id": "i59", "n": "شريمب كاري", "c": "الاطباق الرئيسية", "p": 140, "d": "جمبري ، صوص كاري مع أرز أبيض وبطاطس مقلية", "img": "", "lt": 999, "hero_ok": false}, {"id": "i60", "n": "فاهيتا لحمة", "c": "فاهيتا", "p": 140, "d": "شرائح اللحمة مع الفلفل و البصل و الصوص المكسيكي تقدم مع الارز الاسباني", "img": "", "lt": 999, "hero_ok": false}, {"id": "i61", "n": "فاهيتا دجاج", "c": "فاهيتا", "p": 130, "d": "شرائح الدجاج مع الفلفل و البصل و الصوص المكسيكي تقدم مع الارز الاسباني", "img": "", "lt": 999, "hero_ok": false}, {"id": "i62", "n": "فاهيتا كومبو", "c": "فاهيتا", "p": 135, "d": "ميكس من شرائح الدجاج و شرائح اللحمة مع الفلفل و البصل و الصوص المكسيكي تقدم مع الارز الاسباني", "img": "", "lt": 999, "hero_ok": false}, {"id": "i63", "n": "فاهيتا فواكه البحر", "c": "فاهيتا", "p": 150, "d": "الجمبري و الكلماري و الكابوريا مع الفلفل و البصل و الصوص المكسيكي تقدم مع الارز الاسباني", "img": "", "lt": 999, "hero_ok": false}, {"id": "i64", "n": "اتلانتس", "c": "فاهيتا", "p": 145, "d": "شرائح ساخنة من اللحم البقري المتبل والدجاج الجمبرى والبصل والفلفل الحلو مع أرز السبانخ يقدم مع خبز التورتيلا القشطة الحامضة وبيكو دي جالو وجبنة الشيدر", "img": "", "lt": 999, "hero_ok": false}, {"id": "i65", "n": "اتلانتس بالشيكولاتة", "c": "الحلو", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i66", "n": "براونيز", "c": "الحلو", "p": 50, "d": "يقدم مع ايس كريم فانيليا و صوص شوكلت", "img": "", "lt": 999, "hero_ok": false}, {"id": "i67", "n": "كريب", "c": "الحلو", "p": 55, "d": "شيكولاتة، كراميل، عسلن فواكه، شيكولاتة مكسرات، نوتيلا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i68", "n": "وافل", "c": "الحلو", "p": 60, "d": "شيكولاتة، كراميل، عسلن فواكه، شيكولاتة مكسرات، نوتيلا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i69", "n": "ايس كريم ساندوتش", "c": "الحلو", "p": 50, "d": "فانيليان شيكولاتة، فراولة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i70", "n": "ميكس ايس كريم", "c": "الحلو", "p": 55, "d": "3 بولة من اختيارك من الايس كريم و الصوص المفضل و المكسرات", "img": "", "lt": 999, "hero_ok": false}, {"id": "i71", "n": "بنانا اسبليت", "c": "الحلو", "p": 60, "d": "3 اختيارات ايس كريم، موز، كريمة مخفوقة ومكسرات", "img": "", "lt": 999, "hero_ok": false}, {"id": "i72", "n": "سلطة فواكه", "c": "الحلو", "p": 55, "d": "فواكه طازج تقدم مع ايس كريم فانيليا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i73", "n": "مياه معدنية صغيرة", "c": "المشروبات الغازية", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i74", "n": "مياه معدنية كبيرة", "c": "المشروبات الغازية", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i75", "n": "مشروبات غازية", "c": "المشروبات الغازية", "p": 25, "d": "-", "img": "", "lt": 999, "hero_ok": false}, {"id": "i76", "n": "ريد بول", "c": "المشروبات الغازية", "p": 65, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i77", "n": "اسبرسو", "c": "المشروبات الساخنة", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i78", "n": "اسبرسو ماكياتو", "c": "المشروبات الساخنة", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i79", "n": "قهوة امريكي", "c": "المشروبات الساخنة", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i80", "n": "كابيتشينو", "c": "المشروبات الساخنة", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i81", "n": "كافيه لاتيه", "c": "المشروبات الساخنة", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i82", "n": "موكاتشينو", "c": "المشروبات الساخنة", "p": 50, "d": "غامق أو ابيض", "img": "", "lt": 999, "hero_ok": false}, {"id": "i83", "n": "ماكياتو كراميل", "c": "المشروبات الساخنة", "p": 50, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i84", "n": "نسكافيه", "c": "المشروبات الساخنة", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i85", "n": "شاى وشاى بالنكهات", "c": "المشروبات الساخنة", "p": 30, "d": "-", "img": "", "lt": 999, "hero_ok": false}, {"id": "i86", "n": "هوت سيدر", "c": "المشروبات الساخنة", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i87", "n": "المشروبات العشبية", "c": "المشروبات الساخنة", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i88", "n": "هوت شوكلت", "c": "المشروبات الساخنة", "p": 50, "d": "غامق او ابيض", "img": "", "lt": 999, "hero_ok": false}, {"id": "i89", "n": "قهوة تركي", "c": "المشروبات الساخنة", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i90", "n": "نكهات", "c": "الاضافات", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i91", "n": "صوص", "c": "الاضافات", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i92", "n": "لبن", "c": "الاضافات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i93", "n": "باكيت نسكافية", "c": "الاضافات", "p": 8, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i94", "n": "شوت اسبرسو", "c": "الاضافات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i95", "n": "اتلانتس صودا", "c": "صودا كوكتيل", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i96", "n": "بلو هاواي", "c": "صودا كوكتيل", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i97", "n": "صن ليمون", "c": "صودا كوكتيل", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i98", "n": "سموزي خوخ", "c": "سموزي", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i99", "n": "سموزي فراولة", "c": "سموزي", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i100", "n": "سموزي ليمون", "c": "سموزي", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i101", "n": "سموزي ليمون بالنعناع", "c": "سموزي", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i102", "n": "سموزي كيوي", "c": "سموزي", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i103", "n": "سموزي مانجو", "c": "سموزي", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i104", "n": "سموزي توت مشكل", "c": "سموزي", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i105", "n": "-", "c": "اضافات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i106", "n": "-", "c": "اضافات", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i107", "n": "-", "c": "اضافات", "p": 8, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i108", "n": "-", "c": "اضافات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i109", "n": "اتلانتس", "c": "الكوكتيل", "p": 65, "d": "مانجو، فراولة، تفاح، ايس كريم فانيليا، كريمة مخفوقة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i110", "n": "مانجو ماي تاي", "c": "الكوكتيل", "p": 50, "d": "مانجو، برتقال، ليمون، باشون فروت، ميكس حلو وحادق", "img": "", "lt": 999, "hero_ok": false}, {"id": "i111", "n": "فروله دا كيري", "c": "الكوكتيل", "p": 50, "d": "فراولة، ليمون وميكس حلو وحادق", "img": "", "lt": 999, "hero_ok": false}, {"id": "i112", "n": "كوبابنانا", "c": "الكوكتيل", "p": 50, "d": "مانجو، لبن جوز هند، صوص كراميل، ايس كريم فانيليا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i113", "n": "دابومبا", "c": "الكوكتيل", "p": 50, "d": "فراولة، برتقال، كيوى، باشون فروت", "img": "", "lt": 999, "hero_ok": false}, {"id": "i114", "n": "النقطة الخضراء", "c": "الكوكتيل", "p": 50, "d": "جوافة، نعناع وايس كريم فانيليا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i115", "n": "عشاق التوت", "c": "الكوكتيل", "p": 50, "d": "توت، مانجو، ايس كريم فانيليا وصوص التوت المشكل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i116", "n": "بيناكولادا", "c": "الكوكتيل", "p": 50, "d": "عصير اناناس، قطع اناناسن جوزهند وبرتقال", "img": "", "lt": 999, "hero_ok": false}, {"id": "i117", "n": "فلوريدا", "c": "الكوكتيل", "p": 50, "d": "مانجو، جوافة، فراولة ورمان", "img": "", "lt": 999, "hero_ok": false}, {"id": "i118", "n": "تروبيكال", "c": "الكوكتيل", "p": 50, "d": "مانجو، برتقال، خوخ، باشون فروت", "img": "", "lt": 999, "hero_ok": false}];
 var OFFER={"id": "of1", "n": "صدور الدجاج المشوية", "c": "الاطباق الرئيسية", "p": 115, "d": "صدور الدجاج المشوي يقدم مع اختيارك من الصوص الابيض ااو صوص الليمون", "img": "g001"};
-var CATIMG={};
+var CATIMG={};var CATCOV={};(function(){var tot={},ph={};D.forEach(function(x){tot[x.c]=(tot[x.c]||0)+1;if(x.img)ph[x.c]=(ph[x.c]||0)+1;});for(var k in tot){CATCOV[k]=(ph[k]||0)/tot[k];}})();
 D.forEach(function(x){ if(!CATIMG[x.c]) CATIMG[x.c]=x.img; });
 var activeCat="الكل", query="";
 function find(id){ if(id==="of1") return OFFER; for(var i=0;i<D.length;i++){ if(D[i].id===id) return D[i]; } return null; }
@@ -771,7 +768,7 @@ function toast(msg){ var t=$("#toast"); t.textContent=msg; t.classList.add("on")
 function renderCats(){
   var rail=$("#catRail"); if(!rail) return;
   rail.innerHTML=CATS.map(function(c){
-    var img=c[0]==="الكل"? "014" : CATIMG[c[0]];
+    var img="";
     var cimg=img?'<img src="'+U(img,140,140)+'" alt="'+c[0]+'" loading="lazy" width="140" height="140">':'<span class="noimg cat-ph" aria-hidden="true">'+PH+'</span>';
     return '<button class="cat'+(activeCat===c[0]?" on":"")+'" data-cat="'+c[0]+'">'+cimg+'<span>'+c[0]+'</span></button>';
   }).join("");
@@ -801,9 +798,10 @@ function renderMenu(){
   $("#empty").classList.toggle("on",items.length===0);
   list.innerHTML=items.map(function(x){
     var offer=OFFRE.test(x.n);
-    return '<div class="row'+(offer?' offrow-item':'')+'" data-open="'+x.id+'">'+(offer?'':(x.img?'<img src="'+U(x.img,160,160)+'" alt="'+x.n+'" loading="lazy" width="160" height="160">':'<span class="noimg row-ph" aria-hidden="true">'+PH+'</span>'))+''+
+    var showImg=!!x.img&&CATCOV[x.c]>=0.8;
+    return '<div class="row'+(offer?' offrow-item':(showImg?'':(CATCOV[x.c]>=0.8?' noimg-card':' noimg-row')))+'" data-open="'+x.id+'">'+(offer||!showImg?'':'<img src="'+U(x.img,160,160)+'" alt="'+x.n+'" loading="lazy" width="160" height="160">')+''+
       '<div><h3>'+x.n+'</h3><p class="desc">'+x.d+'</p></div>'+
-      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span></div>'+
+      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span>'+'</div>'+
       '</div>';
   }).join("");
 }
@@ -817,7 +815,7 @@ var mState={id:null,size:"عادي",extras:[]};
 function openDish(id){
   var x=find(id); if(!x) return;
   mState={id:id,size:"عادي",extras:[]};
-  $("#modalCard").innerHTML=(x.img?'<img src="'+U(x.img,900,560)+'" alt="'+x.n+'">':'<span class="noimg modal-ph" aria-hidden="true">'+PH+'</span>')+
+  $("#modalCard").innerHTML=(x.img?'<img src="'+U(x.img,900,560)+'" alt="'+x.n+'">':'')+
     '<div class="modal-body"><h3>'+x.n+'</h3><p class="desc">'+x.d+'</p>'+
     '<span class="avail"><i></i>متاح دلوقتي</span>'+
     ((x.ing&&x.ing.length)?'<div class="ing"><h5>المكونات</h5><ul>'+x.ing.map(function(t){return "<li>"+t+"</li>";}).join("")+'</ul></div>':'')+
@@ -1040,22 +1038,6 @@ var P=[
   "desc": "صدور الدجاج المشوي يقدم مع اختيارك من الصوص الابيض ااو صوص الليمون",
   "price": "١١٥",
   "alt": "صدور الدجاج المشوية"
- },
- {
-  "num": "02",
-  "kicker": "الاطباق الرئيسية",
-  "name": "صدور الدجاج المشوية",
-  "desc": "صدور الدجاج المشوي يقدم مع اختيارك من الصوص الابيض ااو صوص الليمون",
-  "price": "١١٥",
-  "alt": "صدور الدجاج المشوية"
- },
- {
-  "num": "03",
-  "kicker": "الاطباق الرئيسية",
-  "name": "صدور الدجاج المشوية",
-  "desc": "صدور الدجاج المشوي يقدم مع اختيارك من الصوص الابيض ااو صوص الليمون",
-  "price": "١١٥",
-  "alt": "صدور الدجاج المشوية"
  }
 ];
 var N=P.length, cur=0, busy=false;
@@ -1141,7 +1123,7 @@ shot.addEventListener("touchend",function(e){
   if(Math.abs(dx)>44){ var d=dx<0?1:-1; go(d,d); }
 },{passive:true});
 var sd=!!(navigator.connection&&navigator.connection.saveData);
-if(!sd) setTimeout(function(){ load(imgs[1]); },4600);
+if(!sd) setTimeout(function(){ load(imgs[Math.min(1,imgs.length-1)]); },4600);
 paint(0);
 window.__hero={go:go,index:function(){return cur;}};
 })();
@@ -1199,5 +1181,21 @@ function snapRail(el){
 }
 document.addEventListener('DOMContentLoaded',function(){snapRail(document.getElementById('catRail'));snapRail(document.getElementById('chips'));});
 </script>
+<script id="imgfix">(function(){function fix(){var imgs=Array.prototype.slice.call(document.querySelectorAll("img"));var good=null;for(var i=0;i<imgs.length;i++){var s=imgs[i].getAttribute("src")||"";if(s.indexOf("assets/m600s/")===0&&imgs[i].complete&&imgs[i].naturalWidth>0){good=s;break;}}imgs.forEach(function(im){var s=im.getAttribute("src")||"";if(im.complete&&im.naturalWidth===0){if(good&&im.closest(".cat")){im.setAttribute("src",good);}else{im.style.display="none";}}});}[700,1800,3500,6500].forEach(function(t){setTimeout(fix,t)});document.addEventListener("DOMContentLoaded",function(){setTimeout(fix,300)});})();</script><a id="waBar" class="wa-bar" href="https://wa.me/201229137671?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D8%AF%D9%87%20%D9%84%D9%85%D8%B7%D8%B9%D9%85%D9%8A" target="_blank" rel="noopener" aria-label="كلمني واتساب">
+<span class="wa-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></span>
+<span class="wa-t">عايز موقع زي ده لمطعمك؟ كلمني واتساب</span>
+<span class="wa-s">نسخة تجريبية — الصور عامة مؤقتة</span>
+</a>
+<style>
+body{padding-bottom:86px}
+.wa-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:#25D366;color:#062b14;text-decoration:none;direction:rtl;
+box-shadow:0 -6px 22px rgba(0,0,0,.35);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wa-bar:active{filter:brightness(.96)}
+.wa-t{font:700 14.5px/1.25 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wa-s{font:600 10.5px/1.2 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;opacity:.78}
+.wa-ic{position:absolute;right:14px;top:50%;transform:translateY(-50%);opacity:.85}
+@media(min-width:760px){.wa-t{font-size:15.5px}.wa-s{font-size:11.5px}}
+</style>
 </body>
 </html>

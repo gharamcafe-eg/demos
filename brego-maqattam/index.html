@@ -1,10 +1,19 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta name="robots" content="noindex, nofollow">
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>بريجو المقطم — بيتزا ومكرونة</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بريجو المقطم">
+<meta property="og:title" content="بريجو المقطم">
+<meta property="og:description" content="موقع منيو كامل بأسعار المطعم وصور الأطباق">
+<meta property="og:url" content="https://gharamcafe-eg.github.io/demos/brego-maqattam/">
+<meta property="og:image" content="https://gharamcafe-eg.github.io/demos/brego-maqattam/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="بريجو المقطم: أحسن الأطباق، وجبات التوفير، الاصناف الجديدة، ساندوتشات الدجاج. المنيو كامل بالأسعار.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -398,10 +407,10 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .h-arrow:active{transform:scale(.93)}
 .h-prev{right:-18px}
 .h-next{left:-18px}
-.sc3-count{display:block;margin-top:16px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
+.sc3-count{display:block;margin-top:18px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
 .sc3-count b{color:var(--gold);font-weight:700}
 .sc3-copy p{color:var(--taupe);margin-top:12px;font-size:14.5px;line-height:1.9;max-width:42ch}
-.sc3-row{display:flex;align-items:center;gap:18px;margin-top:24px;flex-wrap:wrap}
+.sc3-row{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:22px;flex-wrap:nowrap}
 .sc3-price{white-space:nowrap;font-family:'Alexandria',sans-serif;font-weight:700;font-size:clamp(1.5rem,3.2vw,2.3rem);color:var(--gold);line-height:1}
 .sc3-price i{font-style:normal;font-family:'Tajawal',sans-serif;font-weight:400;font-size:13px;color:var(--taupe);margin-inline-start:7px}
 .scroll-cue{z-index:8}
@@ -679,8 +688,8 @@ html,body{max-width:100%;overflow-x:hidden}
   <section class="edito" id="story" aria-label="من المطبخ">
     <div class="edito-type" aria-hidden="true">
       <span class="t1"></span>
-      <span class="t2">PIZZA & PASTA</span>
-      <span class="t3">MENU</span>
+      <span class="t2">المنيو</span>
+      <span class="t3">المنيو</span>
     </div>
     <div class="edito-media" id="editoMedia">
       <img src="assets/m600s/034.jpg" alt="مسحب بريجو" loading="lazy" decoding="async" width="1400" height="933">
@@ -724,7 +733,7 @@ html,body{max-width:100%;overflow-x:hidden}
   <section class="sec ground" id="popular">
     <div class="wrap">
       <div class="sec-head rv">
-        <div><span class="kicker">الأكثر طلبًا</span><h2>اللي الكل بيرجعله</h2>
+        <div><span class="kicker">الأكثر طلبًا</span><h2>أشهر الأطباق</h2>
           <p>أحسن الأطباق، وجبات التوفير، الاصناف الجديدة، ساندوتشات الدجاج — من منيو بريجو المقطم.</p></div>
         <a class="btn btn-ghost" href="#menu" style="height:44px;padding:0 20px">المنيو كامل</a>
       </div>
@@ -831,6 +840,7 @@ var AR="٠١٢٣٤٥٦٧٨٩";
 var PH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M16 3c-1.5 1.5-2 3.5-2 5.5S15 12 16 12s2-1 2-3.5S17.5 4.5 16 3zM16 12v9"/></svg>';
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d];});}
 var CATS=[["الكل", "all"], ["أحسن الأطباق", "c0"], ["وجبات التوفير", "c1"], ["الاصناف الجديدة", "c2"], ["ساندوتشات الدجاج", "c3"], ["ساندوتشات اللحوم", "c4"], ["وجبات بريجو", "c5"], ["مسحب بريجو", "c6"], ["الوجبات المشكلة", "c7"], ["وجبات عائلية", "c8"], ["وجبات الكيلو", "c9"], ["السلطات", "c10"], ["المشروبات", "c11"], ["الصوصات", "c12"]];
+
 var D=[{"id": "i0", "n": "ارز مكسيكي", "c": "أحسن الأطباق", "p": 129, "d": "دجاج مشوي مشكل، ارز بسمتي، خضار، صوص مكسيكي، صوص حار", "img": "001", "lt": 200, "hero_ok": false}, {"id": "i1", "n": "دارك اوفر", "c": "وجبات التوفير", "p": 235, "d": "2 ربع دجاج مشوي ورك، ارز بسمتي، صوص من اختيارك، خبز", "img": "002", "lt": 211, "hero_ok": false}, {"id": "i2", "n": "عرض وجبة سوبر", "c": "وجبات التوفير", "p": 256, "d": "ساندوتش من اختيارك مع أرز بالدجاج المكسيكي وكان كوكاكولا", "img": "003", "lt": 192, "hero_ok": false}, {"id": "i3", "n": "عرض ميكس سبيشيال", "c": "وجبات التوفير", "p": 318, "d": "قطعة فيليه دجاج، قطعتين شيش طاووق، قطعتين كفتة، أرز بالدجاج المكسيكي، طحينة، وخبز", "img": "004", "lt": 197, "hero_ok": false}, {"id": "i4", "n": "عرض ستار بوكس 6", "c": "وجبات التوفير", "p": 521, "d": "2 ساندوتش ستار برجر، 2 ساندوتش ستار تشيكن، 2 ساندوتش ستار فاهيتا، بطاطس عائلى و 2 صوص من اختيارك", "img": "005", "lt": 215, "hero_ok": false}, {"id": "i5", "n": "عرض سوبريم كومبو", "c": "وجبات التوفير", "p": 229, "d": "ساندوتش من اختيارك مع بطاطس مقلية ومشروب", "img": "006", "lt": 215, "hero_ok": false}, {"id": "i6", "n": "عرض البيج 4", "c": "وجبات التوفير", "p": 746, "d": "2 ساندوتش برجر سوبريم، 2 ساندوتش من اختيارك، بطاطس عائلية و 4 مشروب", "img": "007", "lt": 207, "hero_ok": false}, {"id": "i7", "n": "عرض فلاش", "c": "وجبات التوفير", "p": 187, "d": "2 ساندوتش شرقي من اختيارك", "img": "008", "lt": 191, "hero_ok": false}, {"id": "i8", "n": "أرز مع دجاج باربكيو", "c": "الاصناف الجديدة", "p": 119, "d": "قطع دجاج كرسبى مع صوص الباربكيو و الأرز البسمتى الأصفر", "img": "009", "lt": 206, "hero_ok": false}, {"id": "i9", "n": "ساندوتش اورينتال شيش طاووق", "c": "الاصناف الجديدة", "p": 75, "d": "2 قطعة شيش عادى او سبايسى، 2 فلفل ، رانش و خبز شامى", "img": "010", "lt": 228, "hero_ok": false}, {"id": "i10", "n": "ساندوتش اورينتال كفتة مشوية", "c": "الاصناف الجديدة", "p": 75, "d": "2 قطعة كفتة، بصل بالبقدونس، طحينة و خبز شامى", "img": "011", "lt": 231, "hero_ok": false}, {"id": "i11", "n": "بوكس شرقى", "c": "الاصناف الجديدة", "p": 399, "d": "6 ساندوتش شرقى من اختيارك 3 كفتة و 3 شيش طاووق، 6 كفتة، 6 فليمز او 6 شيش", "img": "012", "lt": 208, "hero_ok": false}, {"id": "i12", "n": "ساندوتش كرسبي فيليه سوبريم", "c": "الاصناف الجديدة", "p": 155, "d": "فيليه مقلي مقرمش، طماطم، خس، صوص باربيكيو كريمي و جبنة شيدر", "img": "013", "lt": 205, "hero_ok": false}, {"id": "i13", "n": "ساندوتش فاهيتا شرقي", "c": "الاصناف الجديدة", "p": 75, "d": "شرائح دجاج مكسيكي، خضروات مكسيكي و صوص باربيكيو كريمي", "img": "014", "lt": 213, "hero_ok": false}, {"id": "i14", "n": "برجر ستار", "c": "الاصناف الجديدة", "p": 75, "d": "برجر لحم، بصل، طماطم، خس و صوص تكساس", "img": "015", "lt": 210, "hero_ok": false}, {"id": "i15", "n": "برجر دجاج ستار", "c": "الاصناف الجديدة", "p": 75, "d": "برجر دجاج، خس و صوص رانش", "img": "016", "lt": 218, "hero_ok": false}, {"id": "i16", "n": "ساندوتش فاهيتا ستار", "c": "الاصناف الجديدة", "p": 75, "d": "شرائح دجاج مكسيكي، خضروات مكسيكي و صوص باربيكيو كريمي", "img": "017", "lt": 222, "hero_ok": false}, {"id": "i17", "n": "وجبة اكسترا", "c": "الاصناف الجديدة", "p": 149, "d": "6 أجنحة، ساندوتش ستار برجر لحم او دجاج، بطاطس، كولا أو سبيرو سباتس مع صوص من اختيارك", "img": "018", "lt": 207, "hero_ok": false}, {"id": "i18", "n": "وجبة وينجز اند فرايز", "c": "الاصناف الجديدة", "p": 99, "d": "8 اجنحة، بطاطس مع صوص من اختيارك", "img": "019", "lt": 216, "hero_ok": false}, {"id": "i19", "n": "ساندوتش دجاج فيليه مشوي", "c": "ساندوتشات الدجاج", "p": 155, "d": "فيليه دجاج مشوي مع خس، جبن أمريكي، طماطم وصوص مايونيز", "img": "020", "lt": 214, "hero_ok": false}, {"id": "i20", "n": "ساندوتش اوريجينال شيش", "c": "ساندوتشات الدجاج", "p": 170, "d": "4 قطع شيش طاووق حار، خس، جبنة شيدر، مايونيز", "img": "021", "lt": 218, "hero_ok": false}, {"id": "i21", "n": "ساندوتش طاووق فليمز", "c": "ساندوتشات الدجاج", "p": 170, "d": "4 قطع شيش طاووق حار، خس، جبنة شيدر، مايونيز", "img": "022", "lt": 215, "hero_ok": false}, {"id": "i22", "n": "ساندوتش كرانشو", "c": "ساندوتشات الدجاج", "p": 175, "d": "دجاج كرانشى ، رومى مدخن، جبنة شيدر، خس، مايونيز", "img": "023", "lt": 217, "hero_ok": false}, {"id": "i23", "n": "ساندوتش دجاج بافلو", "c": "ساندوتشات الدجاج", "p": 155, "d": "قطع كرسبي مغطاه بصوص البافلو الذيذ، خس، مايونيز، يقدم في خبز كوارتر", "img": "024", "lt": 211, "hero_ok": false}, {"id": "i24", "n": "ساندوتش دجاج رانش", "c": "ساندوتشات الدجاج", "p": 165, "d": "قطعتين دجاج مقلي، جبن، خس، رانش، طماطم", "img": "025", "lt": 207, "hero_ok": false}, {"id": "i25", "n": "ساندوتش كفتة مشوية", "c": "ساندوتشات اللحوم", "p": 140, "d": "كفتة مشوية على الفحم، طماطم، خيار، بقدونس، بصل، طحينة", "img": "026", "lt": 203, "hero_ok": false}, {"id": "i26", "n": "ساندوتش برجر سوبريم", "c": "ساندوتشات اللحوم", "p": 155, "d": "150 جرام برجر لحم، طماطم، خس، بصل، خيار مخلل، صوص برجر، صوص جبنة شيدر، خبز", "img": "027", "lt": 212, "hero_ok": false}, {"id": "i27", "n": "وجبة ربع دجاج مشوي (ورك)", "c": "وجبات بريجو", "p": 118, "d": "ربع دجاج مشوي، سلطة طحينة او ثومية و خبز لبنانى", "img": "028", "lt": 219, "hero_ok": false}, {"id": "i28", "n": "وجبة ربع دجاج مشوي (صدر)", "c": "وجبات بريجو", "p": 138, "d": "ربع دجاج مشوي، سلطة طحينة او ثومية و خبز لبنانى", "img": "029", "lt": 215, "hero_ok": false}, {"id": "i29", "n": "وجبة نصف دجاج مشوي", "c": "وجبات بريجو", "p": 218, "d": "نصف دجاج مشوي، سلطة طحينة او ثومية", "img": "030", "lt": 207, "hero_ok": false}, {"id": "i30", "n": "وجبة شيش طاووق", "c": "وجبات بريجو", "p": 188, "d": "شيش طاووق مشوى وسلطة الطحينة او الثومية و الخبز اللبنانى", "img": "031", "lt": 214, "hero_ok": false}, {"id": "i31", "n": "وجبة كفتة مشوية", "c": "وجبات بريجو", "p": 188, "d": "كفتة مشوية و سلطة طحينة او ثومية و خبز لبنانى", "img": "032", "lt": 199, "hero_ok": false}, {"id": "i32", "n": "وجبة فيليه مشوي", "c": "وجبات بريجو", "p": 238, "d": "2 قطعة دجاج فيليه مشوي تقدم مع سلطة طحينة أو ثومية", "img": "033", "lt": 207, "hero_ok": false}, {"id": "i33", "n": "مسحب بريجو", "c": "مسحب بريجو", "p": 253, "d": "نصف دجاج مشوي، 2 خبز مع صوص من إختيارك", "img": "034", "lt": 201, "hero_ok": false}, {"id": "i34", "n": "وجبة بريك", "c": "الوجبات المشكلة", "p": 228, "d": "ربع دجاجة مشوية ورك، 3 أصابع كفتة، خبز، سلطة طحينة أو ثومية", "img": "035", "lt": 215, "hero_ok": false}, {"id": "i35", "n": "وجبة مكس شيش وكفتة", "c": "الوجبات المشكلة", "p": 213, "d": "3 قطع شيش طاووق، 3 قطع كفتة، خبز، مخلل، طحينة او ثومية", "img": "036", "lt": 99, "hero_ok": false}, {"id": "i36", "n": "وجبة بريجو ميكس", "c": "الوجبات المشكلة", "p": 248, "d": "2 قطعة شيش طاووق، قطعة دجاج فيليه، 2 كفتة، خبز، طحينة او ثومية", "img": "037", "lt": 203, "hero_ok": false}, {"id": "i37", "n": "وجبة الملوك", "c": "الوجبات المشكلة", "p": 353, "d": "ربع دجاجة مشوية مخلية، 3 كفتة، 3 شيش طاووق، خبز، صوص طحينة", "img": "038", "lt": 192, "hero_ok": false}, {"id": "i38", "n": "وجبة دجاجة كاملة مشوية", "c": "وجبات عائلية", "p": 411, "d": "دجاجة كاملة مشوية، طحينة او ثومية، خبز", "img": "039", "lt": 207, "hero_ok": false}, {"id": "i39", "n": "وجبة شير", "c": "وجبات عائلية", "p": 491, "d": "نصف دجاجة مشوية ، 5 قطع كفتة ، 5 قطع شيش طاووق تقدم مع طحينة أو ثومية و خبز", "img": "040", "lt": 198, "hero_ok": false}, {"id": "i40", "n": "وجبة عائلية", "c": "وجبات عائلية", "p": 960, "d": "دجاجة كاملة مشوية ، 10 قطع كفتة ، 10 قطع شيش طاووق ، مخلل ، طحينة أو ثومية ، خبز ، لتر كوكاكولا", "img": "041", "lt": 196, "hero_ok": false}, {"id": "i41", "n": "وجبة كيلو شيش وكفتة", "c": "وجبات الكيلو", "p": 649, "d": "كيلو مشكل شيش طاووق وكفتة، يقدم مع 2 صوص من اختيارك وخبز", "img": "042", "lt": 199, "hero_ok": false}, {"id": "i42", "n": "وجبة كيلو شيش طاووق", "c": "وجبات الكيلو", "p": 649, "d": "كيلو شيش طاووق، يقدم مع صوص من اختيارك وخبز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i43", "n": "وجبة كيلو كفتة مشوية", "c": "وجبات الكيلو", "p": 649, "d": "تقدم مع خبز، 2 صوص", "img": "", "lt": 999, "hero_ok": false}, {"id": "i44", "n": "سلطة كول سلو", "c": "السلطات", "p": 37, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i45", "n": "سلطة خضراء", "c": "السلطات", "p": 42, "d": "خس، طماطم شيري، فلفل اخضر، خيار، كرنب احمر، صوص ايطالي", "img": "", "lt": 999, "hero_ok": false}, {"id": "i46", "n": "مخلل", "c": "السلطات", "p": 12, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i47", "n": "كوكاكولا", "c": "المشروبات", "p": 19, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i48", "n": "كوكاكولا زيرو", "c": "المشروبات", "p": 19, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i49", "n": "سبرايت", "c": "المشروبات", "p": 19, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i50", "n": "فانتا برتقال", "c": "المشروبات", "p": 19, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i51", "n": "سبيرو سباتس", "c": "المشروبات", "p": 19, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i52", "n": "مياه معدنية", "c": "المشروبات", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i53", "n": "صوص طحينة", "c": "الصوصات", "p": 14, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i54", "n": "ثومية", "c": "الصوصات", "p": 14, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i55", "n": "صوص رانش", "c": "الصوصات", "p": 12, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i56", "n": "صوص حار", "c": "الصوصات", "p": 12, "d": "", "img": "", "lt": 999, "hero_ok": false}];
 var OFFER={"id": "of1", "n": "وجبة عائلية", "c": "وجبات عائلية", "p": 960, "d": "دجاجة كاملة مشوية ، 10 قطع كفتة ، 10 قطع شيش طاووق ، مخلل ، طحينة أو ثومية ، خبز ، لتر كوكاكولا", "img": "041"};
 var CATIMG={};var CATCOV={};(function(){var tot={},ph={};D.forEach(function(x){tot[x.c]=(tot[x.c]||0)+1;if(x.img)ph[x.c]=(ph[x.c]||0)+1;});for(var k in tot){CATCOV[k]=(ph[k]||0)/tot[k];}})();
@@ -882,7 +892,7 @@ function renderMenu(){
     var showImg=!!x.img&&CATCOV[x.c]>=0.8;
     return '<div class="row'+(offer?' offrow-item':(showImg?'':(CATCOV[x.c]>=0.8?' noimg-card':' noimg-row')))+'" data-open="'+x.id+'">'+(offer||!showImg?'':'<img src="'+U(x.img,160,160)+'" alt="'+x.n+'" loading="lazy" width="160" height="160">')+''+
       '<div><h3>'+x.n+'</h3><p class="desc">'+x.d+'</p></div>'+
-      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span></div>'+
+      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span>'+'</div>'+
       '</div>';
   }).join("");
 }
@@ -1278,5 +1288,21 @@ function snapRail(el){
 }
 document.addEventListener('DOMContentLoaded',function(){snapRail(document.getElementById('catRail'));snapRail(document.getElementById('chips'));});
 </script>
-<script id="imgfix">(function(){function fix(){var imgs=Array.prototype.slice.call(document.querySelectorAll("img"));var good=null;for(var i=0;i<imgs.length;i++){var s=imgs[i].getAttribute("src")||"";if(s.indexOf("assets/m600s/")===0&&imgs[i].complete&&imgs[i].naturalWidth>0){good=s;break;}}imgs.forEach(function(im){var s=im.getAttribute("src")||"";if(im.complete&&im.naturalWidth===0){if(good&&im.closest(".cat")){im.setAttribute("src",good);}else{im.style.display="none";}}});}[700,1800,3500,6500].forEach(function(t){setTimeout(fix,t)});document.addEventListener("DOMContentLoaded",function(){setTimeout(fix,300)});})();</script></body>
+<script id="imgfix">(function(){function fix(){var imgs=Array.prototype.slice.call(document.querySelectorAll("img"));var good=null;for(var i=0;i<imgs.length;i++){var s=imgs[i].getAttribute("src")||"";if(s.indexOf("assets/m600s/")===0&&imgs[i].complete&&imgs[i].naturalWidth>0){good=s;break;}}imgs.forEach(function(im){var s=im.getAttribute("src")||"";if(im.complete&&im.naturalWidth===0){if(good&&im.closest(".cat")){im.setAttribute("src",good);}else{im.style.display="none";}}});}[700,1800,3500,6500].forEach(function(t){setTimeout(fix,t)});document.addEventListener("DOMContentLoaded",function(){setTimeout(fix,300)});})();</script><a id="waBar" class="wa-bar" href="https://wa.me/201229137671?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D8%AF%D9%87%20%D9%84%D9%85%D8%B7%D8%B9%D9%85%D9%8A" target="_blank" rel="noopener" aria-label="كلمني واتساب">
+<span class="wa-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></span>
+<span class="wa-t">عايز موقع زي ده لمطعمك؟ كلمني واتساب</span>
+<span class="wa-s">نسخة تجريبية — الصور عامة مؤقتة</span>
+</a>
+<style>
+body{padding-bottom:86px}
+.wa-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:#25D366;color:#062b14;text-decoration:none;direction:rtl;
+box-shadow:0 -6px 22px rgba(0,0,0,.35);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wa-bar:active{filter:brightness(.96)}
+.wa-t{font:700 14.5px/1.25 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wa-s{font:600 10.5px/1.2 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;opacity:.78}
+.wa-ic{position:absolute;right:14px;top:50%;transform:translateY(-50%);opacity:.85}
+@media(min-width:760px){.wa-t{font-size:15.5px}.wa-s{font-size:11.5px}}
+</style>
+</body>
 </html>

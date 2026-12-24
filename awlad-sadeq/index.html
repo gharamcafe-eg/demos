@@ -1,10 +1,19 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>أولاد صادق — مصري وحواوشي</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أولاد صادق">
+<meta property="og:title" content="أولاد صادق">
+<meta property="og:description" content="موقع منيو كامل بأسعار المطعم وصور الأطباق">
+<meta property="og:url" content="https://gharamcafe-eg.github.io/demos/awlad-sadeq/">
+<meta property="og:image" content="https://gharamcafe-eg.github.io/demos/awlad-sadeq/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="أولاد صادق: الشوربة، الأرز، المكرونة، فتة. المنيو كامل بالأسعار.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -251,6 +260,8 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .row img{width:78px;height:78px;border-radius:12px;object-fit:cover;border:1px solid rgba(64,51,41,.8)}
 .row h3{font-size:14.5px;font-weight:700;overflow-wrap:anywhere}
 .row.desc{font-size:11.5px;color:var(--taupe);margin-top:3px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.row.noimg-row{grid-template-columns:minmax(0,1fr) 84px}
+.row.noimg-card{grid-template-columns:minmax(0,1fr) 84px;min-height:106px;align-items:center;padding-inline-start:18px}
 .row.side{text-align:center;min-width:0}
 .row.side.add-btn{margin-top:6px}
 .empty{display:none;padding:40px 0;text-align:center;color:var(--taupe);font-size:13.5px}
@@ -396,10 +407,10 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .h-arrow:active{transform:scale(.93)}
 .h-prev{right:-18px}
 .h-next{left:-18px}
-.sc3-count{display:block;margin-top:16px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
+.sc3-count{display:block;margin-top:18px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
 .sc3-count b{color:var(--gold);font-weight:700}
 .sc3-copy p{color:var(--taupe);margin-top:12px;font-size:14.5px;line-height:1.9;max-width:42ch}
-.sc3-row{display:flex;align-items:center;gap:18px;margin-top:24px;flex-wrap:wrap}
+.sc3-row{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:22px;flex-wrap:nowrap}
 .sc3-price{white-space:nowrap;font-family:'Alexandria',sans-serif;font-weight:700;font-size:clamp(1.5rem,3.2vw,2.3rem);color:var(--gold);line-height:1}
 .sc3-price i{font-style:normal;font-family:'Tajawal',sans-serif;font-weight:400;font-size:13px;color:var(--taupe);margin-inline-start:7px}
 .scroll-cue{z-index:8}
@@ -456,7 +467,7 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
  .tray-wrap{grid-column:auto;max-width:100%}
  .sc3-copy{grid-column:auto;max-width:none}
  .sc3-copy h2{font-size:clamp(1.7rem,7vw,2.2rem)}
- .sc3-num{font-size:clamp(62px,17vw,104px);top:-.9em}
+ .sc3-num{font-size:clamp(46px,11vw,64px);top:-.62em;inset-inline-start:6%;-webkit-text-stroke:1px rgba(197,139,60,.22)}
   #trayWrap.tray{padding:14px 14px 44px;border-radius:20px}
  .tray-lip{bottom:26px;height:20px}
  .tray-contact{top:84%;height:10%;filter:blur(9px)}
@@ -500,7 +511,7 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .enq-card.x{position:absolute;top:14px;inset-inline-end:14px}
 .enq-done{font-size:.95rem;line-height:1.8}
 .enq-done b{color:var(--gold)}
-</style>
+<style id="railfix">.rail{display:flex;gap:12px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x mandatory}.rail::-webkit-scrollbar{display:none}</style></style>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
 <style>.desc:empty{display:none}</style><style>
@@ -532,7 +543,7 @@ html,body{max-width:100%;overflow-x:hidden}
 </style>
 <style id="fix-tray">#trayShot{position:relative!important;width:100%!important;aspect-ratio:9/7!important;overflow:hidden!important;border-radius:20px!important;background:#120E0B}#trayShot img.h-shot{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:contain!important;border:0!important;border-radius:0!important;opacity:0!important}#trayShot img.h-shot.on{opacity:1!important}</style>
 <style>.sc3-nav,.sc3-count{display:none!important}#trayShot img.h-shot{object-fit:cover!important}</style></head>
-</head>
+<style id="railfix2">.rail{display:flex!important;gap:12px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x mandatory}.rail::-webkit-scrollbar{display:none}</style></head>
 <body>
 <div class="util">
   <div class="wrap">
@@ -549,7 +560,7 @@ html,body{max-width:100%;overflow-x:hidden}
   <div class="wrap">
     <a href="#top" class="brand" aria-label="أولاد صادق">
       <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10h16M5.5 10a6.5 6.5 0 0 1 13 0M4 13.5h16M4 17h16"/></svg></span>
-      <span><span class="ar">أولاد صادق</span><span class="en">أولاد صادق</span></span>
+      <span><span class="ar">أولاد صادق</span><span class="en"></span></span>
     </a>
     <nav class="nav" aria-label="تنقل">
       <a href="#top" class="on">الرئيسية</a>
@@ -583,7 +594,7 @@ html,body{max-width:100%;overflow-x:hidden}
       <div class="smoke" aria-hidden="true">
         <span class="sm s1"></span><span class="sm s2"></span><span class="sm s3"></span><span class="sm s4"></span>
       </div>
-      <img class="burger" id="burgerImg" src="assets/m600s/g001.jpg" alt="حواوشي أولاد صادق"
+      <img class="burger" id="burgerImg" src="assets/m600s/g002.jpg" alt="طلب كبدة جملي مشكل"
            width="1500" height="744" fetchpriority="high" decoding="async">
 
       <!-- scene 02 : geometric wipe panels -->
@@ -598,8 +609,6 @@ html,body{max-width:100%;overflow-x:hidden}
             <div class="tray-shot" id="trayShot">
               <img class="h-shot on" id="trayImg" src="assets/m600s/g001.jpg" alt="حواوشي أولاد صادق"
                    width="1000" height="780" fetchpriority="high" decoding="async">
-              <img class="h-shot" src="assets/m600s/g001.jpg" alt="حواوشي أولاد صادق" width="1000" height="780" decoding="async">
-              <img class="h-shot" src="assets/m600s/g001.jpg" alt="حواوشي أولاد صادق" width="1000" height="780" decoding="async">
               <span class="tray-sweep" id="traySweep" aria-hidden="true"></span>
             </div>
             <span class="tray-lip" aria-hidden="true"></span>
@@ -634,12 +643,12 @@ html,body{max-width:100%;overflow-x:hidden}
   <!-- ============ SCENE 05 · EDITORIAL TYPOGRAPHY + CHEF ============ -->
   <section class="edito" id="story" aria-label="من المطبخ">
     <div class="edito-type" aria-hidden="true">
-      <span class="t1">أولاد صادق</span>
+      <span class="t1"></span>
       <span class="t2">EGYPTIAN</span>
       <span class="t3">MENU</span>
     </div>
     <div class="edito-media" id="editoMedia">
-      <img src="assets/m600s/g001.jpg" alt="حواوشي أولاد صادق" loading="lazy" decoding="async" width="1400" height="933">
+      <img src="assets/m600s/g002.jpg" alt="طلب كبدة جملي مشكل" loading="lazy" decoding="async" width="1400" height="933">
     </div>
     <div class="edito-copy">
       <p>الشوربة والأرز — من منيو أولاد صادق.</p>
@@ -698,7 +707,6 @@ html,body{max-width:100%;overflow-x:hidden}
   <section class="story" id="about">
     <div class="wrap sec">
       <div class="story-grid">
-        <figure><img src="assets/m600s/g002.jpg" alt="طلب كبدة جملي مشكل" loading="lazy" width="700" height="560"></figure>
         <figure><img src="assets/m600s/g001.jpg" alt="حواوشي أولاد صادق" loading="lazy" width="700" height="560"></figure>
       </div>
       <div class="story-body rv">
@@ -715,7 +723,7 @@ html,body{max-width:100%;overflow-x:hidden}
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <span class="brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10h16M5.5 10a6.5 6.5 0 0 1 13 0M4 13.5h16M4 17h16"/></svg></span><span><span class="ar">أولاد صادق</span><span class="en">أولاد صادق</span></span></span>
+        <span class="brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10h16M5.5 10a6.5 6.5 0 0 1 13 0M4 13.5h16M4 17h16"/></svg></span><span><span class="ar">أولاد صادق</span><span class="en"></span></span></span>
         <p>الشوربة، الأرز من منيو أولاد صادق.</p>
         <div class="social">
           <a href="#menu" target="_blank" rel="noopener" aria-label="انستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.4"/><circle cx="17" cy="7" r="1"/></svg></a>
@@ -741,9 +749,10 @@ var AR="٠١٢٣٤٥٦٧٨٩";
 var PH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M16 3c-1.5 1.5-2 3.5-2 5.5S15 12 16 12s2-1 2-3.5S17.5 4.5 16 3zM16 12v9"/></svg>';
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d];});}
 var CATS=[["الكل", "all"], ["الشوربة", "c0"], ["الأرز", "c1"], ["المكرونة", "c2"], ["فتة", "c3"], ["السندوتشات", "c4"], ["سندوتشات بالجبنة", "c5"], ["البرجر", "c6"], ["الوجبات", "c7"], ["الحواوشي", "c8"], ["حواوشي مكس", "c9"], ["أصناف متنوعة", "c10"], ["لحمة جملي", "c11"], ["إفتكاسات", "c12"], ["الحلويات", "c13"]];
+
 var D=[{"id": "i0", "n": "شوربة", "c": "الشوربة", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i1", "n": "شوربة نخاع", "c": "الشوربة", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i2", "n": "شوربة كوارع", "c": "الشوربة", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i3", "n": "شوربة دمار شامل", "c": "الشوربة", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i4", "n": "أرز سادة", "c": "الأرز", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i5", "n": "أرز بالكبدة", "c": "الأرز", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i6", "n": "أرز بالكلاوي", "c": "الأرز", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i7", "n": "أرز بالكفتة", "c": "الأرز", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i8", "n": "أرز مشكل", "c": "الأرز", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i9", "n": "نجرسكو سادة", "c": "المكرونة", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i10", "n": "نجرسكو بالخلطة", "c": "المكرونة", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i11", "n": "نجرسكو مكس جبن", "c": "المكرونة", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i12", "n": "نجرسكو مكس جبن و بسطرمة", "c": "المكرونة", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i13", "n": "نجرسكو سجق", "c": "المكرونة", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i14", "n": "نجرسكو سجق شرقي", "c": "المكرونة", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i15", "n": "نجرسكو كفتة", "c": "المكرونة", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i16", "n": "نجرسكو كبدة", "c": "المكرونة", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i17", "n": "نجرسكو لحمة", "c": "المكرونة", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i18", "n": "نجرسكو مكس لحوم", "c": "المكرونة", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i19", "n": "نجرسكو مكس فراخ", "c": "المكرونة", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i20", "n": "نجرسكو بالفراخ و البسطرمة", "c": "المكرونة", "p": 50, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i21", "n": "نجرسكو كوكتيل", "c": "المكرونة", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i22", "n": "نجرسكو أولاد صادق", "c": "المكرونة", "p": 45, "d": "صوص أحمر، كبدة، كلاوي، فراخ و جبنة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i23", "n": "سادة", "c": "فتة", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i24", "n": "باللحمة", "c": "فتة", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i25", "n": "بالنخاع", "c": "فتة", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i26", "n": "بالكوارع", "c": "فتة", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i27", "n": "كبدة إسكندراني", "c": "السندوتشات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i28", "n": "سجق إسكندراني", "c": "السندوتشات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i29", "n": "كفتة داوود باشا", "c": "السندوتشات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i30", "n": "كفتة بانيه", "c": "السندوتشات", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i31", "n": "بسطرمة بالبيض", "c": "السندوتشات", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i32", "n": "ستيك مشوي", "c": "السندوتشات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i33", "n": "سجق شرقى", "c": "السندوتشات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i34", "n": "شاورما لحمة", "c": "السندوتشات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i35", "n": "شاورما فراخ", "c": "السندوتشات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i36", "n": "فراخ بانيه", "c": "السندوتشات", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i37", "n": "بفتيك", "c": "السندوتشات", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i38", "n": "شيش طاووق", "c": "السندوتشات", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i39", "n": "فاهيتا فراخ", "c": "السندوتشات", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i40", "n": "فاهيتا لحمة", "c": "السندوتشات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i41", "n": "كبدة مشوية", "c": "السندوتشات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i42", "n": "كلاوي", "c": "السندوتشات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i43", "n": "أولاد صادق", "c": "السندوتشات", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i44", "n": "سجق بلدي بالجبنة", "c": "سندوتشات بالجبنة", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i45", "n": "بانيه بالجبنة", "c": "سندوتشات بالجبنة", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i46", "n": "فاهيتا فراخ بالجبنة", "c": "سندوتشات بالجبنة", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i47", "n": "شيش بالجبنة", "c": "سندوتشات بالجبنة", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i48", "n": "ألا جريك بالجبنة", "c": "سندوتشات بالجبنة", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i49", "n": "بسطرمة بالبيض و الجبنة", "c": "سندوتشات بالجبنة", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i50", "n": "برجر جامبو سادة", "c": "البرجر", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i51", "n": "برجر جامبو بالبيض", "c": "البرجر", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i52", "n": "برجر جامبو بالجبنة", "c": "البرجر", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i53", "n": "برجر جامبو بالبيض و الجبنة", "c": "البرجر", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i54", "n": "برجر جامبو أولاد صادق", "c": "البرجر", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i55", "n": "برجر جامبو دبل بالجبنة و البسطرمة", "c": "البرجر", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i56", "n": "برجر الكينج", "c": "البرجر", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i57", "n": "وجبة بيتي", "c": "الوجبات", "p": 50, "d": "مكرونة بالموتزاريلا، بانيه، سجق بلدي، بالخلطة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i58", "n": "وجبة التوفير", "c": "الوجبات", "p": 35, "d": "مكرونة بالموتزاريلا، حواوشي بالجبنة و مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i59", "n": "وجبة بيج", "c": "الوجبات", "p": 40, "d": "كبدة، كفتة، سجق، كلاوي، نخاع، لحمة، ممبار و بيبسي", "img": "", "lt": 999, "hero_ok": false}, {"id": "i60", "n": "وجبة بيج لارج", "c": "الوجبات", "p": 55, "d": "كبدة، كفتة، سجق، كلاوي، نخاع، لحمة، ممبار أرز، شوربة و بيبسي", "img": "", "lt": 999, "hero_ok": false}, {"id": "i61", "n": "سوبر لوكس خضروات", "c": "الحواوشي", "p": 20, "d": "لحمة، طماطم و فلفل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i62", "n": "حواوشي بالموتزاريلا", "c": "الحواوشي", "p": 25, "d": "موتزاريلا، لحمة، طماطم و فلفل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i63", "n": "حواوشي بمكس جبن", "c": "الحواوشي", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i64", "n": "حواوشي دبل بالجبنة و البسطرمة", "c": "الحواوشي", "p": 35, "d": "بسطرمة، جبنة، لحمة، طماطم و فلفل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i65", "n": "سجق", "c": "الحواوشي", "p": 30, "d": "سجق بلدي، لحمة، طماطم و فلفل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i66", "n": "سجق مع مكس جبن", "c": "الحواوشي", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i67", "n": "سجق، بسطرمة و مكس جبن", "c": "الحواوشي", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i68", "n": "فراخ مع مكس جبن", "c": "الحواوشي", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i69", "n": "فراخ، بسطرمة و مكس جبن", "c": "الحواوشي", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i70", "n": "بفتيك بمكس جبن", "c": "الحواوشي", "p": 35, "d": "بفتيك، لحمة، طماطم، فلفل، مكس جبن", "img": "", "lt": 999, "hero_ok": false}, {"id": "i71", "n": "كبدة", "c": "الحواوشي", "p": 25, "d": "كبدة، طماطم و فلفل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i72", "n": "حواوشي بالكلاوي", "c": "الحواوشي", "p": 25, "d": "كلاوي، طماطم و فلفل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i73", "n": "لحوم مدخنة", "c": "الحواوشي", "p": 35, "d": "بسطرمة، سلامي، تركي مدخن، لحمة، طماطم و فلفل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i74", "n": "مخاضي", "c": "الحواوشي", "p": 45, "d": "مخاضي، لحمة، طماطم و فلفل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i75", "n": "حواوشي بالنخاغ", "c": "الحواوشي", "p": 35, "d": "نخاع، لحمة، طماطم و فلفل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i76", "n": "فخر الحواوشي", "c": "الحواوشي", "p": 65, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i77", "n": "حواوشي أولاد صادق", "c": "الحواوشي", "p": 45, "d": "", "img": "g001", "lt": 1, "hero_ok": true}, {"id": "i78", "n": "حواوشي فراخ، بسطرمة و كيري", "c": "حواوشي مكس", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i79", "n": "حواوشي سجق، بسطرمة و كيري", "c": "حواوشي مكس", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i80", "n": "حواوشي بسطرمة و كيري", "c": "حواوشي مكس", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i81", "n": "بقري سادة", "c": "أصناف متنوعة", "p": 60, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i82", "n": "بقري مشكل", "c": "أصناف متنوعة", "p": 50, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i83", "n": "بقري و كلاوي", "c": "أصناف متنوعة", "p": 60, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i84", "n": "بقري ومخاصي", "c": "أصناف متنوعة", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i85", "n": "ضاني سادة", "c": "أصناف متنوعة", "p": 70, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i86", "n": "ضاني مشكل", "c": "أصناف متنوعة", "p": 60, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i87", "n": "ضاني و كلاوي", "c": "أصناف متنوعة", "p": 60, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i88", "n": "ضاني و مخاصي", "c": "أصناف متنوعة", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i89", "n": "علبة ممبار", "c": "أصناف متنوعة", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i90", "n": "ممبار سادة", "c": "أصناف متنوعة", "p": 60, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i91", "n": "ممبار بالبطاطس و السمبوسك", "c": "أصناف متنوعة", "p": 60, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i92", "n": "بطاطس سادة", "c": "أصناف متنوعة", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i93", "n": "بطاطس بالجبنة", "c": "أصناف متنوعة", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i94", "n": "مخاصي سادة", "c": "أصناف متنوعة", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i95", "n": "نخاع", "c": "أصناف متنوعة", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i96", "n": "ريش", "c": "أصناف متنوعة", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i97", "n": "سجق شرقي", "c": "أصناف متنوعة", "p": 60, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i98", "n": "كفتة ضاني", "c": "أصناف متنوعة", "p": 60, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i99", "n": "لحمة", "c": "أصناف متنوعة", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i100", "n": "طلب كبدة مشكل بلدي", "c": "أصناف متنوعة", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i101", "n": "ورقة لحمة بالبصل", "c": "أصناف متنوعة", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i102", "n": "ربع كعب عالي", "c": "أصناف متنوعة", "p": 75, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i103", "n": "ربع كعب عالي بالمخاصي", "c": "أصناف متنوعة", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i104", "n": "جملي مشكل", "c": "لحمة جملي", "p": 70, "d": "كبدة، كلاوي، سجق و قلب", "img": "", "lt": 999, "hero_ok": false}, {"id": "i105", "n": "جملي مع مخاصي و قلب", "c": "لحمة جملي", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i106", "n": "جملي مع مخاصي و كلاوي", "c": "لحمة جملي", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i107", "n": "لحمة و قلب جملي", "c": "لحمة جملي", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i108", "n": "لحمة و كلاوي جملي", "c": "لحمة جملي", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i109", "n": "طلب كبدة جملي مشكل", "c": "لحمة جملي", "p": 40, "d": "", "img": "g002", "lt": 1, "hero_ok": true}, {"id": "i110", "n": "بانيه بالجبنة و البسطرمة", "c": "إفتكاسات", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i111", "n": "دجاج رول بالبسطرمة", "c": "إفتكاسات", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i112", "n": "سجق بلدي بالجبنة و البسطرمة", "c": "إفتكاسات", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i113", "n": "إفتكاسة أولاد صادق", "c": "إفتكاسات", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i114", "n": "قشطة و عسل", "c": "الحلويات", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i115", "n": "قشطة و مربى", "c": "الحلويات", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i116", "n": "قشطة و حلاوة", "c": "الحلويات", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i117", "n": "سكلانس", "c": "الحلويات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i118", "n": "سكلانس بالموز", "c": "الحلويات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}];
-var OFFER={"id": "of1", "n": "حواوشي أولاد صادق", "c": "الحواوشي", "p": 45, "d": "من قسم الحواوشي", "img": "g001"};
-var CATIMG={};
+var OFFER={"id": "of1", "n": "حواوشي أولاد صادق", "c": "الحواوشي", "p": 45, "d": "من قسم الحواوشي", "img": "g002"};
+var CATIMG={};var CATCOV={};(function(){var tot={},ph={};D.forEach(function(x){tot[x.c]=(tot[x.c]||0)+1;if(x.img)ph[x.c]=(ph[x.c]||0)+1;});for(var k in tot){CATCOV[k]=(ph[k]||0)/tot[k];}})();
 D.forEach(function(x){ if(!CATIMG[x.c]) CATIMG[x.c]=x.img; });
 var activeCat="الكل", query="";
 function find(id){ if(id==="of1") return OFFER; for(var i=0;i<D.length;i++){ if(D[i].id===id) return D[i]; } return null; }
@@ -759,7 +768,7 @@ function toast(msg){ var t=$("#toast"); t.textContent=msg; t.classList.add("on")
 function renderCats(){
   var rail=$("#catRail"); if(!rail) return;
   rail.innerHTML=CATS.map(function(c){
-    var img=c[0]==="الكل"? "014" : CATIMG[c[0]];
+    var img="";
     var cimg=img?'<img src="'+U(img,140,140)+'" alt="'+c[0]+'" loading="lazy" width="140" height="140">':'<span class="noimg cat-ph" aria-hidden="true">'+PH+'</span>';
     return '<button class="cat'+(activeCat===c[0]?" on":"")+'" data-cat="'+c[0]+'">'+cimg+'<span>'+c[0]+'</span></button>';
   }).join("");
@@ -789,9 +798,10 @@ function renderMenu(){
   $("#empty").classList.toggle("on",items.length===0);
   list.innerHTML=items.map(function(x){
     var offer=OFFRE.test(x.n);
-    return '<div class="row'+(offer?' offrow-item':'')+'" data-open="'+x.id+'">'+(offer?'':(x.img?'<img src="'+U(x.img,160,160)+'" alt="'+x.n+'" loading="lazy" width="160" height="160">':'<span class="noimg row-ph" aria-hidden="true">'+PH+'</span>'))+''+
+    var showImg=!!x.img&&CATCOV[x.c]>=0.8;
+    return '<div class="row'+(offer?' offrow-item':(showImg?'':(CATCOV[x.c]>=0.8?' noimg-card':' noimg-row')))+'" data-open="'+x.id+'">'+(offer||!showImg?'':'<img src="'+U(x.img,160,160)+'" alt="'+x.n+'" loading="lazy" width="160" height="160">')+''+
       '<div><h3>'+x.n+'</h3><p class="desc">'+x.d+'</p></div>'+
-      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span></div>'+
+      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span>'+'</div>'+
       '</div>';
   }).join("");
 }
@@ -805,7 +815,7 @@ var mState={id:null,size:"عادي",extras:[]};
 function openDish(id){
   var x=find(id); if(!x) return;
   mState={id:id,size:"عادي",extras:[]};
-  $("#modalCard").innerHTML=(x.img?'<img src="'+U(x.img,900,560)+'" alt="'+x.n+'">':'<span class="noimg modal-ph" aria-hidden="true">'+PH+'</span>')+
+  $("#modalCard").innerHTML=(x.img?'<img src="'+U(x.img,900,560)+'" alt="'+x.n+'">':'')+
     '<div class="modal-body"><h3>'+x.n+'</h3><p class="desc">'+x.d+'</p>'+
     '<span class="avail"><i></i>متاح دلوقتي</span>'+
     ((x.ing&&x.ing.length)?'<div class="ing"><h5>المكونات</h5><ul>'+x.ing.map(function(t){return "<li>"+t+"</li>";}).join("")+'</ul></div>':'')+
@@ -1028,22 +1038,6 @@ var P=[
   "desc": "من قسم الحواوشي",
   "price": "٤٥",
   "alt": "حواوشي أولاد صادق"
- },
- {
-  "num": "02",
-  "kicker": "لحمة جملي",
-  "name": "طلب كبدة جملي مشكل",
-  "desc": "من قسم لحمة جملي",
-  "price": "٤٠",
-  "alt": "طلب كبدة جملي مشكل"
- },
- {
-  "num": "03",
-  "kicker": "الحواوشي",
-  "name": "حواوشي أولاد صادق",
-  "desc": "من قسم الحواوشي",
-  "price": "٤٥",
-  "alt": "حواوشي أولاد صادق"
  }
 ];
 var N=P.length, cur=0, busy=false;
@@ -1129,7 +1123,7 @@ shot.addEventListener("touchend",function(e){
   if(Math.abs(dx)>44){ var d=dx<0?1:-1; go(d,d); }
 },{passive:true});
 var sd=!!(navigator.connection&&navigator.connection.saveData);
-if(!sd) setTimeout(function(){ load(imgs[1]); },4600);
+if(!sd) setTimeout(function(){ load(imgs[Math.min(1,imgs.length-1)]); },4600);
 paint(0);
 window.__hero={go:go,index:function(){return cur;}};
 })();
@@ -1187,5 +1181,21 @@ function snapRail(el){
 }
 document.addEventListener('DOMContentLoaded',function(){snapRail(document.getElementById('catRail'));snapRail(document.getElementById('chips'));});
 </script>
+<script id="imgfix">(function(){function fix(){var imgs=Array.prototype.slice.call(document.querySelectorAll("img"));var good=null;for(var i=0;i<imgs.length;i++){var s=imgs[i].getAttribute("src")||"";if(s.indexOf("assets/m600s/")===0&&imgs[i].complete&&imgs[i].naturalWidth>0){good=s;break;}}imgs.forEach(function(im){var s=im.getAttribute("src")||"";if(im.complete&&im.naturalWidth===0){if(good&&im.closest(".cat")){im.setAttribute("src",good);}else{im.style.display="none";}}});}[700,1800,3500,6500].forEach(function(t){setTimeout(fix,t)});document.addEventListener("DOMContentLoaded",function(){setTimeout(fix,300)});})();</script><a id="waBar" class="wa-bar" href="https://wa.me/201229137671?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D8%AF%D9%87%20%D9%84%D9%85%D8%B7%D8%B9%D9%85%D9%8A" target="_blank" rel="noopener" aria-label="كلمني واتساب">
+<span class="wa-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></span>
+<span class="wa-t">عايز موقع زي ده لمطعمك؟ كلمني واتساب</span>
+<span class="wa-s">نسخة تجريبية — الصور عامة مؤقتة</span>
+</a>
+<style>
+body{padding-bottom:86px}
+.wa-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:#25D366;color:#062b14;text-decoration:none;direction:rtl;
+box-shadow:0 -6px 22px rgba(0,0,0,.35);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wa-bar:active{filter:brightness(.96)}
+.wa-t{font:700 14.5px/1.25 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wa-s{font:600 10.5px/1.2 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;opacity:.78}
+.wa-ic{position:absolute;right:14px;top:50%;transform:translateY(-50%);opacity:.85}
+@media(min-width:760px){.wa-t{font-size:15.5px}.wa-s{font-size:11.5px}}
+</style>
 </body>
 </html>

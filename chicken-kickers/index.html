@@ -1,10 +1,19 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>تشيكن كيكرز — دجاج مقرمش</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="تشيكن كيكرز">
+<meta property="og:title" content="تشيكن كيكرز">
+<meta property="og:description" content="موقع منيو كامل بأسعار المطعم وصور الأطباق">
+<meta property="og:url" content="https://gharamcafe-eg.github.io/demos/chicken-kickers/">
+<meta property="og:image" content="https://gharamcafe-eg.github.io/demos/chicken-kickers/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="تشيكن كيكرز: أحسن الأطباق، ساندوتشات، اصناف جانبية، بطاطس. المنيو كامل بالأسعار.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -398,10 +407,10 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .h-arrow:active{transform:scale(.93)}
 .h-prev{right:-18px}
 .h-next{left:-18px}
-.sc3-count{display:block;margin-top:16px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
+.sc3-count{display:block;margin-top:18px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
 .sc3-count b{color:var(--gold);font-weight:700}
 .sc3-copy p{color:var(--taupe);margin-top:12px;font-size:14.5px;line-height:1.9;max-width:42ch}
-.sc3-row{display:flex;align-items:center;gap:18px;margin-top:24px;flex-wrap:wrap}
+.sc3-row{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:22px;flex-wrap:nowrap}
 .sc3-price{white-space:nowrap;font-family:'Alexandria',sans-serif;font-weight:700;font-size:clamp(1.5rem,3.2vw,2.3rem);color:var(--gold);line-height:1}
 .sc3-price i{font-style:normal;font-family:'Tajawal',sans-serif;font-weight:400;font-size:13px;color:var(--taupe);margin-inline-start:7px}
 .scroll-cue{z-index:8}
@@ -740,6 +749,7 @@ var AR="٠١٢٣٤٥٦٧٨٩";
 var PH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M16 3c-1.5 1.5-2 3.5-2 5.5S15 12 16 12s2-1 2-3.5S17.5 4.5 16 3zM16 12v9"/></svg>';
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d];});}
 var CATS=[["الكل", "all"], ["أحسن الأطباق", "c0"], ["ساندوتشات", "c1"], ["اصناف جانبية", "c2"], ["بطاطس", "c3"], ["أيس كريم", "c4"], ["مشروبات", "c5"], ["الصوصات", "c6"]];
+
 var D=[{"id": "i0", "n": "وجبة كيكرز دينير", "c": "أحسن الأطباق", "p": 160, "d": "3 قطع دجاج مقلي بروست، ارز، بطاطس، خبز، كول سلو، مايونيز بالثوم", "img": "001", "lt": 194, "hero_ok": false}, {"id": "i1", "n": "ساندويتش كيكرز مادنيس", "c": "أحسن الأطباق", "p": 125, "d": "صدور فراخ مقلية، ديك رومي مدخن، اصابع شيدر هالبينو، صوص كيكرز، شريحة جبنة شيدر، مايونيز، خس وخيار مخلل", "img": "002", "lt": 224, "hero_ok": false}, {"id": "i2", "n": "ريزو", "c": "أحسن الأطباق", "p": 65, "d": "أرز بتتبيلة كيكرز الخاصة مع قطع الدجاج المقرمشة مع اختيارك من صوص الباربكيو أو الحار", "img": "", "lt": 999, "hero_ok": false}, {"id": "i3", "n": "ساندويتش كلاسيك كيكرز", "c": "أحسن الأطباق", "p": 100, "d": "صدور فراخ مقلية، شريحة جبنة شيدر، مايونيز، خس و خيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i4", "n": "بطاطس رانشي", "c": "أحسن الأطباق", "p": 65, "d": "بطاطس، لحم بيكون، مشروم طازج و صوص رانش", "img": "", "lt": 999, "hero_ok": false}, {"id": "i5", "n": "ساندويتش سويت شيلى", "c": "أحسن الأطباق", "p": 110, "d": "صدور فراخ مقلية، ديك رومي مدخن، صوص سويت شيلي،شريحة جبنة شيدر، مايونيز، خس و خيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i6", "n": "ساندويتش رانشى مشروم", "c": "أحسن الأطباق", "p": 120, "d": "صدور فراخ مقلية، بيف بيكون، مشروم طازج، صوص رانش، شريحة جبنة شيدر، مايونيز، خس و خيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i7", "n": "ساندويتش عشاق الجبن", "c": "أحسن الأطباق", "p": 125, "d": "صدور فراخ مقلية، جبنة كيكرز، ديك رومي مدخن، شريحة جبنة شيدر، مايونيز، خس وخيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i8", "n": "طبق كيكرز", "c": "أحسن الأطباق", "p": 155, "d": "2 استربس مقلي، 2 قطعة شيدر هالبينو، 2 قطعة أصابع موتزاريلا، 4 قطع حلقات بصل، وافل بطاطس و 4 صوصات", "img": "", "lt": 999, "hero_ok": false}, {"id": "i9", "n": "بطاطس كولد", "c": "أحسن الأطباق", "p": 65, "d": "بطاطس، بيف بيكون، ديك رومي مدخن و صوص شيدر", "img": "", "lt": 999, "hero_ok": false}, {"id": "i10", "n": "ساندويتش هانى مسترد", "c": "ساندوتشات", "p": 110, "d": "صدور فراخ مقلية، بيف بيكون، صوص مسطردة بالعسل، شريحة جبنة شيدر، مايونيز، خس، خيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i11", "n": "ساندويتش دوريتوس المكسيكية", "c": "ساندوتشات", "p": 110, "d": "صدور فراخ مقلية، ديك رومي مدخن، دوريتوس، صوص لافا حار، شريحة جبنة شيدر، مايونيز، خس وخيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i12", "n": "ساندويتش ريكفورد", "c": "ساندوتشات", "p": 115, "d": "صدور فراخ مقلية، بيف بيكون، صوص ريكفورد، شريحة جبنة شيدر، مايونيز، خيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i13", "n": "ساندويتش باربيكيو لافرز", "c": "ساندوتشات", "p": 115, "d": "صدور فراخ مقلية، بيف بيكون، حلقات بصل مقلية ، صوص باربيكيو، شريحة جبنة شيدر، مايونيز، خس، خيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i14", "n": "ساندويتش هوت جيتس", "c": "ساندوتشات", "p": 120, "d": "صدور فراخ مقلية، لحم بيكون، حلقات بصل مقلية، صوص لافا حارة، شريحة جبنة شيدر، مايونيز، خس و خيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i15", "n": "وجبة ساندوتش دوبيو", "c": "ساندوتشات", "p": 140, "d": "2 ساندوتش صدور دجاج مقلي، عيش كيكرز المميز، 2 صوص، كول سلو", "img": "", "lt": 999, "hero_ok": false}, {"id": "i16", "n": "ساندوتش سان دييجو", "c": "ساندوتشات", "p": 110, "d": "صدور دجاج مقلي، صوص شيدر كيكرز المميز، رقائق شيتوس الحارة، مايونيز، خس، خيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i17", "n": "ساندوتش راب كيكرز حار", "c": "ساندوتشات", "p": 80, "d": "صدور دجاج مقلي، صوص، شريحة جبنة شيدر، خس و خيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i18", "n": "ساندوتش جونير سوبريم", "c": "ساندوتشات", "p": 115, "d": "صدور دجاج مقلي،بيف مدخن، شريحة جبنة شيدر، صوص، مايونيز، خس و خيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i19", "n": "ساندوتش سموكي كيكرز", "c": "ساندوتشات", "p": 115, "d": "صدور دجاج مقلي، لحم مدخن، صوص كيكرز مدخن، شريحة جبنة شيدر، خس، خيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i20", "n": "ساندوتش ساندويتش كيكرز", "c": "ساندوتشات", "p": 115, "d": "صدور فراخ مقلية، بيف بيكون، حلقات بصل، صوص سيزر، شريحة جبنة شيدر، مايونيز، خس وخيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i21", "n": "كول سلو", "c": "اصناف جانبية", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i22", "n": "أرز", "c": "اصناف جانبية", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i23", "n": "حلقات البصل", "c": "اصناف جانبية", "p": 40, "d": "5 قطع", "img": "", "lt": 999, "hero_ok": false}, {"id": "i24", "n": "اصابع موتزاريلا", "c": "اصناف جانبية", "p": 45, "d": "3 قطع", "img": "", "lt": 999, "hero_ok": false}, {"id": "i25", "n": "اصابع شيدر وهاليبينو", "c": "اصناف جانبية", "p": 45, "d": "3 قطع", "img": "", "lt": 999, "hero_ok": false}, {"id": "i26", "n": "بطاطس مقلية", "c": "بطاطس", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i27", "n": "بطاطس وافل", "c": "بطاطس", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i28", "n": "بطاطس فريسكاس", "c": "بطاطس", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i29", "n": "بطاطس فاميلي", "c": "بطاطس", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i30", "n": "فريسكيس فاميلي", "c": "بطاطس", "p": 60, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i31", "n": "ايس كريم صن داي كراميل", "c": "أيس كريم", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i32", "n": "ايس كريم صن داي شيكولاتة", "c": "أيس كريم", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i33", "n": "أيس كريم بسكويت", "c": "أيس كريم", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i34", "n": "مياه", "c": "مشروبات", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i35", "n": "عصير", "c": "مشروبات", "p": 12, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i36", "n": "كولا كانز", "c": "مشروبات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i37", "n": "كولا لتر", "c": "مشروبات", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i38", "n": "كولا 2 لتر", "c": "مشروبات", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i39", "n": "كولا ماشين وسط", "c": "مشروبات", "p": 18, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i40", "n": "كولا ماشين كبير", "c": "مشروبات", "p": 22, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i41", "n": "صوص رانش", "c": "الصوصات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i42", "n": "صوص باربيكيو", "c": "الصوصات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i43", "n": "صوص لافا", "c": "الصوصات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i44", "n": "صوص مستردة بالعسل", "c": "الصوصات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i45", "n": "صوص سيزر", "c": "الصوصات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i46", "n": "صوص سويت شيلى", "c": "الصوصات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i47", "n": "صوص ثاوزند ايلاند", "c": "الصوصات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i48", "n": "صوص جبنة ريكفورد", "c": "الصوصات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i49", "n": "صوص كيكرز", "c": "الصوصات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i50", "n": "صوص كيكرز مدخن", "c": "الصوصات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i51", "n": "صوص ثومية مايونيز", "c": "الصوصات", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i52", "n": "صوص شيدر", "c": "الصوصات", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}];
 var OFFER={"id": "of1", "n": "وجبة كيكرز دينير", "c": "أحسن الأطباق", "p": 160, "d": "3 قطع دجاج مقلي بروست، ارز، بطاطس، خبز، كول سلو، مايونيز بالثوم", "img": "002"};
 var CATIMG={};var CATCOV={};(function(){var tot={},ph={};D.forEach(function(x){tot[x.c]=(tot[x.c]||0)+1;if(x.img)ph[x.c]=(ph[x.c]||0)+1;});for(var k in tot){CATCOV[k]=(ph[k]||0)/tot[k];}})();
@@ -791,7 +801,7 @@ function renderMenu(){
     var showImg=!!x.img&&CATCOV[x.c]>=0.8;
     return '<div class="row'+(offer?' offrow-item':(showImg?'':(CATCOV[x.c]>=0.8?' noimg-card':' noimg-row')))+'" data-open="'+x.id+'">'+(offer||!showImg?'':'<img src="'+U(x.img,160,160)+'" alt="'+x.n+'" loading="lazy" width="160" height="160">')+''+
       '<div><h3>'+x.n+'</h3><p class="desc">'+x.d+'</p></div>'+
-      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span></div>'+
+      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span>'+'</div>'+
       '</div>';
   }).join("");
 }
@@ -1171,5 +1181,21 @@ function snapRail(el){
 }
 document.addEventListener('DOMContentLoaded',function(){snapRail(document.getElementById('catRail'));snapRail(document.getElementById('chips'));});
 </script>
-<script id="imgfix">(function(){function fix(){var imgs=Array.prototype.slice.call(document.querySelectorAll("img"));var good=null;for(var i=0;i<imgs.length;i++){var s=imgs[i].getAttribute("src")||"";if(s.indexOf("assets/m600s/")===0&&imgs[i].complete&&imgs[i].naturalWidth>0){good=s;break;}}imgs.forEach(function(im){var s=im.getAttribute("src")||"";if(im.complete&&im.naturalWidth===0){if(good&&im.closest(".cat")){im.setAttribute("src",good);}else{im.style.display="none";}}});}[700,1800,3500,6500].forEach(function(t){setTimeout(fix,t)});document.addEventListener("DOMContentLoaded",function(){setTimeout(fix,300)});})();</script></body>
+<script id="imgfix">(function(){function fix(){var imgs=Array.prototype.slice.call(document.querySelectorAll("img"));var good=null;for(var i=0;i<imgs.length;i++){var s=imgs[i].getAttribute("src")||"";if(s.indexOf("assets/m600s/")===0&&imgs[i].complete&&imgs[i].naturalWidth>0){good=s;break;}}imgs.forEach(function(im){var s=im.getAttribute("src")||"";if(im.complete&&im.naturalWidth===0){if(good&&im.closest(".cat")){im.setAttribute("src",good);}else{im.style.display="none";}}});}[700,1800,3500,6500].forEach(function(t){setTimeout(fix,t)});document.addEventListener("DOMContentLoaded",function(){setTimeout(fix,300)});})();</script><a id="waBar" class="wa-bar" href="https://wa.me/201229137671?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D8%AF%D9%87%20%D9%84%D9%85%D8%B7%D8%B9%D9%85%D9%8A" target="_blank" rel="noopener" aria-label="كلمني واتساب">
+<span class="wa-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></span>
+<span class="wa-t">عايز موقع زي ده لمطعمك؟ كلمني واتساب</span>
+<span class="wa-s">نسخة تجريبية — الصور عامة مؤقتة</span>
+</a>
+<style>
+body{padding-bottom:86px}
+.wa-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:#25D366;color:#062b14;text-decoration:none;direction:rtl;
+box-shadow:0 -6px 22px rgba(0,0,0,.35);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wa-bar:active{filter:brightness(.96)}
+.wa-t{font:700 14.5px/1.25 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wa-s{font:600 10.5px/1.2 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;opacity:.78}
+.wa-ic{position:absolute;right:14px;top:50%;transform:translateY(-50%);opacity:.85}
+@media(min-width:760px){.wa-t{font-size:15.5px}.wa-s{font-size:11.5px}}
+</style>
+</body>
 </html>

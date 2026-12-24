@@ -1,10 +1,19 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>اسماك الفنار — أسماك وسي فود</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="اسماك الفنار">
+<meta property="og:title" content="اسماك الفنار">
+<meta property="og:description" content="موقع منيو كامل بأسعار المطعم وصور الأطباق">
+<meta property="og:url" content="https://gharamcafe-eg.github.io/demos/asmak-el-fanar/">
+<meta property="og:image" content="https://gharamcafe-eg.github.io/demos/asmak-el-fanar/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="اسماك الفنار: شوربة، السلطات، المعجنات، الوجبات. المنيو كامل بالأسعار.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -398,10 +407,10 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .h-arrow:active{transform:scale(.93)}
 .h-prev{right:-18px}
 .h-next{left:-18px}
-.sc3-count{display:block;margin-top:16px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
+.sc3-count{display:block;margin-top:18px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
 .sc3-count b{color:var(--gold);font-weight:700}
 .sc3-copy p{color:var(--taupe);margin-top:12px;font-size:14.5px;line-height:1.9;max-width:42ch}
-.sc3-row{display:flex;align-items:center;gap:18px;margin-top:24px;flex-wrap:wrap}
+.sc3-row{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:22px;flex-wrap:nowrap}
 .sc3-price{white-space:nowrap;font-family:'Alexandria',sans-serif;font-weight:700;font-size:clamp(1.5rem,3.2vw,2.3rem);color:var(--gold);line-height:1}
 .sc3-price i{font-style:normal;font-family:'Tajawal',sans-serif;font-weight:400;font-size:13px;color:var(--taupe);margin-inline-start:7px}
 .scroll-cue{z-index:8}
@@ -679,8 +688,8 @@ html,body{max-width:100%;overflow-x:hidden}
   <section class="edito" id="story" aria-label="من المطبخ">
     <div class="edito-type" aria-hidden="true">
       <span class="t1"></span>
-      <span class="t2">SEAFOOD</span>
-      <span class="t3">MENU</span>
+      <span class="t2">المنيو</span>
+      <span class="t3">المنيو</span>
     </div>
     <div class="edito-media" id="editoMedia">
       <img src="assets/m600s/007.jpg" alt="ارز الفنار سي فود بالزعفران" loading="lazy" decoding="async" width="1400" height="933">
@@ -724,7 +733,7 @@ html,body{max-width:100%;overflow-x:hidden}
   <section class="sec ground" id="popular">
     <div class="wrap">
       <div class="sec-head rv">
-        <div><span class="kicker">الأكثر طلبًا</span><h2>اللي الكل بيرجعله</h2>
+        <div><span class="kicker">الأكثر طلبًا</span><h2>أشهر الأطباق</h2>
           <p>شوربة، السلطات، المعجنات، الوجبات — من منيو اسماك الفنار.</p></div>
         <a class="btn btn-ghost" href="#menu" style="height:44px;padding:0 20px">المنيو كامل</a>
       </div>
@@ -831,6 +840,7 @@ var AR="٠١٢٣٤٥٦٧٨٩";
 var PH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M16 3c-1.5 1.5-2 3.5-2 5.5S15 12 16 12s2-1 2-3.5S17.5 4.5 16 3zM16 12v9"/></svg>';
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d];});}
 var CATS=[["الكل", "all"], ["شوربة", "c0"], ["السلطات", "c1"], ["المعجنات", "c2"], ["الوجبات", "c3"], ["الصواني", "c4"], ["السمك", "c5"], ["الاطباق", "c6"], ["طواجن", "c7"]];
+
 var D=[{"id": "i0", "n": "شوربة سي فود", "c": "شوربة", "p": 115, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i1", "n": "شوربة سي فود مخلية", "c": "شوربة", "p": 125, "d": "", "img": "001", "lt": 123, "hero_ok": false}, {"id": "i2", "n": "شوربة جمبري", "c": "شوربة", "p": 120, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i3", "n": "شوربة سمك لوت", "c": "شوربة", "p": 90, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i4", "n": "شوربة بطارخ بالجمبري", "c": "شوربة", "p": 150, "d": "", "img": "002", "lt": 147, "hero_ok": false}, {"id": "i5", "n": "شوربة جندوفلى", "c": "شوربة", "p": 90, "d": "", "img": "003", "lt": 79, "hero_ok": false}, {"id": "i6", "n": "شوربة الفنار", "c": "شوربة", "p": 220, "d": "تكفي فردين", "img": "", "lt": 999, "hero_ok": false}, {"id": "i7", "n": "شوربة ديليسبس", "c": "شوربة", "p": 300, "d": "تكفي فردين", "img": "", "lt": 999, "hero_ok": false}, {"id": "i8", "n": "ملوخية بالجمبري", "c": "شوربة", "p": 65, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i9", "n": "سلطة بلدي", "c": "السلطات", "p": 13, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i10", "n": "طحينة", "c": "السلطات", "p": 13, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i11", "n": "بابا غنوج", "c": "السلطات", "p": 13, "d": "", "img": "004", "lt": 119, "hero_ok": false}, {"id": "i12", "n": "مخلل", "c": "السلطات", "p": 13, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i13", "n": "طماطم متبلة", "c": "السلطات", "p": 13, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i14", "n": "سلطة يونانية", "c": "السلطات", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i15", "n": "سلطة تونة", "c": "السلطات", "p": 65, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i16", "n": "سلطة رنجة", "c": "السلطات", "p": 65, "d": "", "img": "005", "lt": 132, "hero_ok": false}, {"id": "i17", "n": "سلطة سي فود", "c": "السلطات", "p": 105, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i18", "n": "سلطة سردين", "c": "السلطات", "p": 55, "d": "", "img": "006", "lt": 114, "hero_ok": false}, {"id": "i19", "n": "أرز صيادية سادة", "c": "المعجنات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i20", "n": "أرز أبيض", "c": "المعجنات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i21", "n": "أرز صيادية بالسي فود", "c": "المعجنات", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i22", "n": "أرز صيادية بالجمبري", "c": "المعجنات", "p": 70, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i23", "n": "ارز الفنار سي فود بالزعفران", "c": "المعجنات", "p": 85, "d": "", "img": "007", "lt": 111, "hero_ok": false}, {"id": "i24", "n": "مكرونة سي فود", "c": "المعجنات", "p": 165, "d": "إختيارك من صوص أبيض، صوص أحمر، وصوص روزي", "img": "", "lt": 999, "hero_ok": false}, {"id": "i25", "n": "اسباجيتي بلح البحر", "c": "المعجنات", "p": 150, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i26", "n": "ارز بايلا بالسي فود", "c": "المعجنات", "p": 150, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i27", "n": "فتة جمبري", "c": "المعجنات", "p": 120, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i28", "n": "نجرسكو سي فود", "c": "المعجنات", "p": 175, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i29", "n": "وجبة ميكس 1", "c": "الوجبات", "p": 350, "d": "شوربة، سمك بوري مشوي، جمبري ، سيبيا، كفتة، أرز، سلطة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i30", "n": "وجبة ميكس 2", "c": "الوجبات", "p": 380, "d": "شوربة، سمك لوت جزل، جمبري ، سيبيا، كفتة، أرز، سلطة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i31", "n": "وجبة ميكس 3", "c": "الوجبات", "p": 450, "d": "شوربة سي فود، سمك دنيس مشوي، جمبري ، سيبيا، كفتة، أرز، سلطة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i32", "n": "وجبة الفنار فاهيتا ميكس", "c": "الوجبات", "p": 420, "d": "جمبري، سيبيا، بيض سيبيا، بطارخ، بلح البحر، أرز، سلطات", "img": "", "lt": 999, "hero_ok": false}, {"id": "i33", "n": "صينية الفنار", "c": "الصواني", "p": 1280, "d": "تكفي من 4 أفراد، سمك لوت أو سمك بوري، جمبري ، سيبيا، بلح البحر، كابوريا، أرز، سلطات", "img": "", "lt": 999, "hero_ok": false}, {"id": "i34", "n": "صينية القبطان", "c": "الصواني", "p": 820, "d": "جمبري، سبيط، بيض سبيط، بطارخ، بلح البحر، كفتة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i35", "n": "جردل الفنار", "c": "الصواني", "p": 1450, "d": "جمبري، سيبيا، بيض سيبيا، بطارخ، بلح البحر، كابوريا، أخطبوط، سمك، أرز، سلطات", "img": "", "lt": 999, "hero_ok": false}, {"id": "i36", "n": "سمك لوت", "c": "السمك", "p": 350, "d": "مقلي، صينية أو سنجاري", "img": "", "lt": 999, "hero_ok": false}, {"id": "i37", "n": "سمك بوري", "c": "السمك", "p": 290, "d": "مشوي، صينية، أو سنجاري", "img": "008", "lt": 115, "hero_ok": false}, {"id": "i38", "n": "جمبري وسط", "c": "السمك", "p": 520, "d": "مقلي، مشوي، بترفلاي", "img": "", "lt": 999, "hero_ok": false}, {"id": "i39", "n": "جمبري كبير", "c": "السمك", "p": 600, "d": "مقلي، مشوي، بترفلاي", "img": "009", "lt": 148, "hero_ok": false}, {"id": "i40", "n": "جمبري جامبو", "c": "السمك", "p": 800, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i41", "n": "مشكل", "c": "السمك", "p": 650, "d": "جمبري، سيبيا، كفتة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i42", "n": "سيبيا", "c": "السمك", "p": 630, "d": "مقلي، مشوي أو فاهيتا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i43", "n": "كابوريا", "c": "السمك", "p": 300, "d": "مخلي، مشوي أو مسلوق", "img": "010", "lt": 127, "hero_ok": false}, {"id": "i44", "n": "بطارخ", "c": "السمك", "p": 800, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i45", "n": "بلح البحر", "c": "السمك", "p": 450, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i46", "n": "بيض سيبيا", "c": "السمك", "p": 630, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i47", "n": "استاكوزا", "c": "السمك", "p": 1800, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i48", "n": "طبق سيبيا", "c": "الاطباق", "p": 190, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i49", "n": "طبق جمبري", "c": "الاطباق", "p": 170, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i50", "n": "طبق مشكل", "c": "الاطباق", "p": 200, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i51", "n": "طبق كقتة جمبري", "c": "الاطباق", "p": 160, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i52", "n": "طبق سمك لوت فيليه", "c": "الاطباق", "p": 140, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i53", "n": "طبق بيض سيبيا", "c": "الاطباق", "p": 190, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i54", "n": "طبق تونة البحر الأبيض شيش", "c": "الاطباق", "p": 120, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i55", "n": "طبق سلمون", "c": "الاطباق", "p": 200, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i56", "n": "طاجن جمبري كفتة", "c": "طواجن", "p": 130, "d": "صوص أحمر", "img": "", "lt": 999, "hero_ok": false}, {"id": "i57", "n": "طاجن جمبري", "c": "طواجن", "p": 140, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i58", "n": "طاجن سي فود", "c": "طواجن", "p": 155, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i59", "n": "طاجن سبيا", "c": "طواجن", "p": 155, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i60", "n": "طاجن ميكس كفتة جمبري وجمبري", "c": "طواجن", "p": 200, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i61", "n": "طاجن جمبري بطارخ", "c": "طواجن", "p": 170, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i62", "n": "طاجن سي فود بطارخ", "c": "طواجن", "p": 200, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i63", "n": "طاجن ثعابين", "c": "طواجن", "p": 200, "d": "صوص أحمر", "img": "", "lt": 999, "hero_ok": false}, {"id": "i64", "n": "طاجن الفنار", "c": "طواجن", "p": 300, "d": "يكفي لفردين", "img": "", "lt": 999, "hero_ok": false}, {"id": "i65", "n": "طاجن سمك سي فود", "c": "طواجن", "p": 300, "d": "يكفي لفردين", "img": "", "lt": 999, "hero_ok": false}, {"id": "i66", "n": "طاجن سمك لوت", "c": "طواجن", "p": 120, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i67", "n": "طاجن لسان عصفور بالجمبري", "c": "طواجن", "p": 60, "d": "", "img": "", "lt": 999, "hero_ok": false}];
 var OFFER={"id": "of1", "n": "جمبري كبير", "c": "السمك", "p": 600, "d": "مقلي، مشوي، بترفلاي", "img": "009"};
 var CATIMG={};var CATCOV={};(function(){var tot={},ph={};D.forEach(function(x){tot[x.c]=(tot[x.c]||0)+1;if(x.img)ph[x.c]=(ph[x.c]||0)+1;});for(var k in tot){CATCOV[k]=(ph[k]||0)/tot[k];}})();
@@ -882,7 +892,7 @@ function renderMenu(){
     var showImg=!!x.img&&CATCOV[x.c]>=0.8;
     return '<div class="row'+(offer?' offrow-item':(showImg?'':(CATCOV[x.c]>=0.8?' noimg-card':' noimg-row')))+'" data-open="'+x.id+'">'+(offer||!showImg?'':'<img src="'+U(x.img,160,160)+'" alt="'+x.n+'" loading="lazy" width="160" height="160">')+''+
       '<div><h3>'+x.n+'</h3><p class="desc">'+x.d+'</p></div>'+
-      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span></div>'+
+      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span>'+'</div>'+
       '</div>';
   }).join("");
 }
@@ -1278,5 +1288,21 @@ function snapRail(el){
 }
 document.addEventListener('DOMContentLoaded',function(){snapRail(document.getElementById('catRail'));snapRail(document.getElementById('chips'));});
 </script>
-<script id="imgfix">(function(){function fix(){var imgs=Array.prototype.slice.call(document.querySelectorAll("img"));var good=null;for(var i=0;i<imgs.length;i++){var s=imgs[i].getAttribute("src")||"";if(s.indexOf("assets/m600s/")===0&&imgs[i].complete&&imgs[i].naturalWidth>0){good=s;break;}}imgs.forEach(function(im){var s=im.getAttribute("src")||"";if(im.complete&&im.naturalWidth===0){if(good&&im.closest(".cat")){im.setAttribute("src",good);}else{im.style.display="none";}}});}[700,1800,3500,6500].forEach(function(t){setTimeout(fix,t)});document.addEventListener("DOMContentLoaded",function(){setTimeout(fix,300)});})();</script></body>
+<script id="imgfix">(function(){function fix(){var imgs=Array.prototype.slice.call(document.querySelectorAll("img"));var good=null;for(var i=0;i<imgs.length;i++){var s=imgs[i].getAttribute("src")||"";if(s.indexOf("assets/m600s/")===0&&imgs[i].complete&&imgs[i].naturalWidth>0){good=s;break;}}imgs.forEach(function(im){var s=im.getAttribute("src")||"";if(im.complete&&im.naturalWidth===0){if(good&&im.closest(".cat")){im.setAttribute("src",good);}else{im.style.display="none";}}});}[700,1800,3500,6500].forEach(function(t){setTimeout(fix,t)});document.addEventListener("DOMContentLoaded",function(){setTimeout(fix,300)});})();</script><a id="waBar" class="wa-bar" href="https://wa.me/201229137671?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D8%AF%D9%87%20%D9%84%D9%85%D8%B7%D8%B9%D9%85%D9%8A" target="_blank" rel="noopener" aria-label="كلمني واتساب">
+<span class="wa-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></span>
+<span class="wa-t">عايز موقع زي ده لمطعمك؟ كلمني واتساب</span>
+<span class="wa-s">نسخة تجريبية — الصور عامة مؤقتة</span>
+</a>
+<style>
+body{padding-bottom:86px}
+.wa-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:#25D366;color:#062b14;text-decoration:none;direction:rtl;
+box-shadow:0 -6px 22px rgba(0,0,0,.35);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wa-bar:active{filter:brightness(.96)}
+.wa-t{font:700 14.5px/1.25 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wa-s{font:600 10.5px/1.2 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;opacity:.78}
+.wa-ic{position:absolute;right:14px;top:50%;transform:translateY(-50%);opacity:.85}
+@media(min-width:760px){.wa-t{font-size:15.5px}.wa-s{font-size:11.5px}}
+</style>
+</body>
 </html>

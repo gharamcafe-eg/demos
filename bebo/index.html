@@ -1,10 +1,19 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>مطعم بيبو — مصري ومشويات</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مطعم بيبو">
+<meta property="og:title" content="مطعم بيبو">
+<meta property="og:description" content="موقع منيو كامل بأسعار المطعم وصور الأطباق">
+<meta property="og:url" content="https://gharamcafe-eg.github.io/demos/bebo/">
+<meta property="og:image" content="https://gharamcafe-eg.github.io/demos/bebo/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="مطعم بيبو: أحسن الأطباق، سلطة، ركن المشويات، محمر باللية. المنيو كامل بالأسعار.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -398,10 +407,10 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .h-arrow:active{transform:scale(.93)}
 .h-prev{right:-18px}
 .h-next{left:-18px}
-.sc3-count{display:block;margin-top:16px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
+.sc3-count{display:block;margin-top:18px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
 .sc3-count b{color:var(--gold);font-weight:700}
 .sc3-copy p{color:var(--taupe);margin-top:12px;font-size:14.5px;line-height:1.9;max-width:42ch}
-.sc3-row{display:flex;align-items:center;gap:18px;margin-top:24px;flex-wrap:wrap}
+.sc3-row{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:22px;flex-wrap:nowrap}
 .sc3-price{white-space:nowrap;font-family:'Alexandria',sans-serif;font-weight:700;font-size:clamp(1.5rem,3.2vw,2.3rem);color:var(--gold);line-height:1}
 .sc3-price i{font-style:normal;font-family:'Tajawal',sans-serif;font-weight:400;font-size:13px;color:var(--taupe);margin-inline-start:7px}
 .scroll-cue{z-index:8}
@@ -458,7 +467,7 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
  .tray-wrap{grid-column:auto;max-width:100%}
  .sc3-copy{grid-column:auto;max-width:none}
  .sc3-copy h2{font-size:clamp(1.7rem,7vw,2.2rem)}
- .sc3-num{font-size:clamp(62px,17vw,104px);top:-.9em}
+ .sc3-num{font-size:clamp(46px,11vw,64px);top:-.62em;inset-inline-start:6%;-webkit-text-stroke:1px rgba(197,139,60,.22)}
   #trayWrap.tray{padding:14px 14px 44px;border-radius:20px}
  .tray-lip{bottom:26px;height:20px}
  .tray-contact{top:84%;height:10%;filter:blur(9px)}
@@ -551,7 +560,7 @@ html,body{max-width:100%;overflow-x:hidden}
   <div class="wrap">
     <a href="#top" class="brand" aria-label="مطعم بيبو">
       <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10h16M5.5 10a6.5 6.5 0 0 1 13 0M4 13.5h16M4 17h16"/></svg></span>
-      <span><span class="ar">مطعم بيبو</span><span class="en">مطعم بيبو</span></span>
+      <span><span class="ar">مطعم بيبو</span><span class="en"></span></span>
     </a>
     <nav class="nav" aria-label="تنقل">
       <a href="#top" class="on">الرئيسية</a>
@@ -585,7 +594,7 @@ html,body{max-width:100%;overflow-x:hidden}
       <div class="smoke" aria-hidden="true">
         <span class="sm s1"></span><span class="sm s2"></span><span class="sm s3"></span><span class="sm s4"></span>
       </div>
-      <img class="burger" id="burgerImg" src="assets/m600s/g001.jpg" alt="بيبو"
+      <img class="burger" id="burgerImg" src="assets/m600s/g002.jpg" alt="ربع ممبار"
            width="1500" height="744" fetchpriority="high" decoding="async">
 
       <!-- scene 02 : geometric wipe panels -->
@@ -600,8 +609,6 @@ html,body{max-width:100%;overflow-x:hidden}
             <div class="tray-shot" id="trayShot">
               <img class="h-shot on" id="trayImg" src="assets/m600s/g001.jpg" alt="بيبو"
                    width="1000" height="780" fetchpriority="high" decoding="async">
-              <img class="h-shot" src="assets/m600s/g001.jpg" alt="بيبو" width="1000" height="780" decoding="async">
-              <img class="h-shot" src="assets/m600s/g001.jpg" alt="بيبو" width="1000" height="780" decoding="async">
               <span class="tray-sweep" id="traySweep" aria-hidden="true"></span>
             </div>
             <span class="tray-lip" aria-hidden="true"></span>
@@ -636,12 +643,12 @@ html,body{max-width:100%;overflow-x:hidden}
   <!-- ============ SCENE 05 · EDITORIAL TYPOGRAPHY + CHEF ============ -->
   <section class="edito" id="story" aria-label="من المطبخ">
     <div class="edito-type" aria-hidden="true">
-      <span class="t1">مطعم بيبو</span>
+      <span class="t1"></span>
       <span class="t2">EGYPTIAN</span>
       <span class="t3">MENU</span>
     </div>
     <div class="edito-media" id="editoMedia">
-      <img src="assets/m600s/g001.jpg" alt="بيبو" loading="lazy" decoding="async" width="1400" height="933">
+      <img src="assets/m600s/g002.jpg" alt="ربع ممبار" loading="lazy" decoding="async" width="1400" height="933">
     </div>
     <div class="edito-copy">
       <p>أحسن الأطباق وسلطة — من منيو مطعم بيبو.</p>
@@ -700,14 +707,13 @@ html,body{max-width:100%;overflow-x:hidden}
   <section class="story" id="about">
     <div class="wrap sec">
       <div class="story-grid">
-        <figure><img src="assets/m600s/g002.jpg" alt="ربع ممبار" loading="lazy" width="700" height="560"></figure>
         <figure><img src="assets/m600s/g001.jpg" alt="بيبو" loading="lazy" width="700" height="560"></figure>
       </div>
       <div class="story-body rv">
         <span class="kicker">عننا</span>
         <h2>أحسن الأطباق</h2>
         <p>بيبو من قسم طواجن لحمة.</p>
-        <p>مطعم بيبو. أحسن الأطباق، سلطة، ركن المشويات، محمر باللية. المنيو فيه 70 صنف في 10 قسم بأسعارها.</p>
+        <p>مطعم بيبو. أحسن الأطباق، سلطة، ركن المشويات، محمر باللية. المنيو فيه 61 صنف في 10 قسم بأسعارها.</p>
         <a class="btn btn-ghost" href="#menu" style="margin-top:22px">اتفرج على المنيو</a>
       </div>
     </div>
@@ -717,7 +723,7 @@ html,body{max-width:100%;overflow-x:hidden}
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <span class="brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10h16M5.5 10a6.5 6.5 0 0 1 13 0M4 13.5h16M4 17h16"/></svg></span><span><span class="ar">مطعم بيبو</span><span class="en">مطعم بيبو</span></span></span>
+        <span class="brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10h16M5.5 10a6.5 6.5 0 0 1 13 0M4 13.5h16M4 17h16"/></svg></span><span><span class="ar">مطعم بيبو</span><span class="en"></span></span></span>
         <p>أحسن الأطباق، سلطة من منيو مطعم بيبو.</p>
         <div class="social">
           <a href="#menu" target="_blank" rel="noopener" aria-label="انستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.4"/><circle cx="17" cy="7" r="1"/></svg></a>
@@ -743,8 +749,9 @@ var AR="٠١٢٣٤٥٦٧٨٩";
 var PH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M16 3c-1.5 1.5-2 3.5-2 5.5S15 12 16 12s2-1 2-3.5S17.5 4.5 16 3zM16 12v9"/></svg>';
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d];});}
 var CATS=[["الكل", "all"], ["أحسن الأطباق", "c0"], ["سلطة", "c1"], ["ركن المشويات", "c2"], ["محمر باللية", "c3"], ["طواجن لحمة", "c4"], ["مشويات", "c5"], ["الطيور", "c6"], ["فتة", "c7"], ["بيبو تيك اواي", "c8"], ["اطباق جانبية", "c9"]];
+
 var D=[{"id": "i0", "n": "ربع مشكل", "c": "أحسن الأطباق", "p": 100, "d": "كفتة، كبدة و لحمة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i1", "n": "بيبو", "c": "أحسن الأطباق", "p": 100, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i2", "n": "ملوخية سادة", "c": "أحسن الأطباق", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i3", "n": "سلطة خضراء", "c": "سلطة", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i4", "n": "طحينة", "c": "سلطة", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i5", "n": "بابا غنوج", "c": "سلطة", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i6", "n": "طماطم مخللة", "c": "سلطة", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i7", "n": "زبادي بالخيار", "c": "سلطة", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i8", "n": "مخلل", "c": "سلطة", "p": 10, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i9", "n": "جبنة قديمة", "c": "سلطة", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i10", "n": "ميكس سلطة", "c": "سلطة", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i11", "n": "كباب مشكل", "c": "ركن المشويات", "p": 110, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i12", "n": "ربع كفتة ضاني", "c": "ركن المشويات", "p": 75, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i13", "n": "ربع كفتة كندوز", "c": "ركن المشويات", "p": 70, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i14", "n": "ربع طرب ضاني", "c": "ركن المشويات", "p": 90, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i15", "n": "ربع كباب ضاني", "c": "ركن المشويات", "p": 105, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i16", "n": "ربع مشكل", "c": "ركن المشويات", "p": 100, "d": "كباب و كفتة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i17", "n": "ربع ستيك مشوي", "c": "ركن المشويات", "p": 100, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i18", "n": "نيفة ضاني", "c": "ركن المشويات", "p": 110, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i19", "n": "موزة", "c": "ركن المشويات", "p": 175, "d": "مع ارز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i20", "n": "فراخ مشوية", "c": "ركن المشويات", "p": 125, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i21", "n": "ربع لحمة", "c": "محمر باللية", "p": 110, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i22", "n": "ربع كفتة", "c": "محمر باللية", "p": 70, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i23", "n": "ربع كبدة", "c": "محمر باللية", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i24", "n": "ربع مشكل", "c": "محمر باللية", "p": 100, "d": "كفتة، كبدة و لحمة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i25", "n": "موزة", "c": "طواجن لحمة", "p": 175, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i26", "n": "عكاوي", "c": "طواجن لحمة", "p": 165, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i27", "n": "بيبو", "c": "طواجن لحمة", "p": 100, "d": "", "img": "g001", "lt": 1, "hero_ok": true}, {"id": "i28", "n": "كوارع", "c": "طواجن لحمة", "p": 110, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i29", "n": "محشي ورق عنب الكوارع", "c": "طواجن لحمة", "p": 120, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i30", "n": "بطاطس", "c": "طواجن لحمة", "p": 85, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i31", "n": "لسان عصفور", "c": "طواجن لحمة", "p": 85, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i32", "n": "بامية", "c": "طواجن لحمة", "p": 85, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i33", "n": "تورلي", "c": "طواجن لحمة", "p": 85, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i34", "n": "بصل", "c": "طواجن لحمة", "p": 85, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i35", "n": "فريك", "c": "طواجن لحمة", "p": 85, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i36", "n": "ملوخية باللحمة", "c": "طواجن لحمة", "p": 85, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i37", "n": "ملوخية سادة", "c": "طواجن لحمة", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i38", "n": "ورقة لحمة", "c": "مشويات", "p": 120, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i39", "n": "ربع ستيك", "c": "مشويات", "p": 100, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i40", "n": "ربع سجق تركي", "c": "مشويات", "p": 85, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i41", "n": "ربع ممبار", "c": "مشويات", "p": 55, "d": "", "img": "g002", "lt": 1, "hero_ok": false}, {"id": "i42", "n": "ربع كبدة كندوز", "c": "مشويات", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i43", "n": "ميكس بيبو", "c": "مشويات", "p": 85, "d": "لحمة، سجق، ممبار و كبدة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i44", "n": "ميكس بيبو المتميز", "c": "مشويات", "p": 120, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i45", "n": "فراخ بلدي", "c": "الطيور", "p": 125, "d": "محشي فريك او ارز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i46", "n": "حمام محشي", "c": "الطيور", "p": 80, "d": "فريك او ارز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i47", "n": "نص فراخ رول", "c": "الطيور", "p": 75, "d": "محشي فريك", "img": "", "lt": 999, "hero_ok": false}, {"id": "i48", "n": "نص فراخ فرن", "c": "الطيور", "p": 75, "d": "مع بطاطس و ارز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i49", "n": "لحمة", "c": "فتة", "p": 85, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i50", "n": "سجق", "c": "فتة", "p": 65, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i51", "n": "كبدة", "c": "فتة", "p": 70, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i52", "n": "كوارع", "c": "فتة", "p": 90, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i53", "n": "كفتة", "c": "فتة", "p": 70, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i54", "n": "فتة سادة", "c": "فتة", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i55", "n": "فتة موزة", "c": "فتة", "p": 180, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i56", "n": "كفتة مخصوص", "c": "بيبو تيك اواي", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i57", "n": "لحمة", "c": "بيبو تيك اواي", "p": 50, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i58", "n": "كبدة", "c": "بيبو تيك اواي", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i59", "n": "كبدة و كفتة", "c": "بيبو تيك اواي", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i60", "n": "لحمة و كفتة", "c": "بيبو تيك اواي", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i61", "n": "حواوشي", "c": "بيبو تيك اواي", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i62", "n": "حواوشي بيبو اضافي", "c": "بيبو تيك اواي", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i63", "n": "شوربة حمام", "c": "اطباق جانبية", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i64", "n": "كوارع مخلية", "c": "اطباق جانبية", "p": 60, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i65", "n": "لسان عصفور", "c": "اطباق جانبية", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i66", "n": "ارز بالشعرية", "c": "اطباق جانبية", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i67", "n": "ارز بالكبدة", "c": "اطباق جانبية", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i68", "n": "مكرونة فرن", "c": "اطباق جانبية", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i69", "n": "بطاطس محمرة", "c": "اطباق جانبية", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}];
-var OFFER={"id": "of1", "n": "بيبو", "c": "طواجن لحمة", "p": 100, "d": "من قسم طواجن لحمة", "img": "g001"};
+var OFFER={"id": "of1", "n": "بيبو", "c": "طواجن لحمة", "p": 100, "d": "من قسم طواجن لحمة", "img": "g002"};
 var CATIMG={};var CATCOV={};(function(){var tot={},ph={};D.forEach(function(x){tot[x.c]=(tot[x.c]||0)+1;if(x.img)ph[x.c]=(ph[x.c]||0)+1;});for(var k in tot){CATCOV[k]=(ph[k]||0)/tot[k];}})();
 D.forEach(function(x){ if(!CATIMG[x.c]) CATIMG[x.c]=x.img; });
 var activeCat="الكل", query="";
@@ -761,7 +768,7 @@ function toast(msg){ var t=$("#toast"); t.textContent=msg; t.classList.add("on")
 function renderCats(){
   var rail=$("#catRail"); if(!rail) return;
   rail.innerHTML=CATS.map(function(c){
-    var img=c[0]==="الكل"? (D.filter(function(x){return x.img;})[0]||{}).img||"014" : CATIMG[c[0]];
+    var img="";
     var cimg=img?'<img src="'+U(img,140,140)+'" alt="'+c[0]+'" loading="lazy" width="140" height="140">':'<span class="noimg cat-ph" aria-hidden="true">'+PH+'</span>';
     return '<button class="cat'+(activeCat===c[0]?" on":"")+'" data-cat="'+c[0]+'">'+cimg+'<span>'+c[0]+'</span></button>';
   }).join("");
@@ -794,7 +801,7 @@ function renderMenu(){
     var showImg=!!x.img&&CATCOV[x.c]>=0.8;
     return '<div class="row'+(offer?' offrow-item':(showImg?'':(CATCOV[x.c]>=0.8?' noimg-card':' noimg-row')))+'" data-open="'+x.id+'">'+(offer||!showImg?'':'<img src="'+U(x.img,160,160)+'" alt="'+x.n+'" loading="lazy" width="160" height="160">')+''+
       '<div><h3>'+x.n+'</h3><p class="desc">'+x.d+'</p></div>'+
-      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span></div>'+
+      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span>'+'</div>'+
       '</div>';
   }).join("");
 }
@@ -1031,22 +1038,6 @@ var P=[
   "desc": "من قسم طواجن لحمة",
   "price": "١٠٠",
   "alt": "بيبو"
- },
- {
-  "num": "02",
-  "kicker": "مشويات",
-  "name": "ربع ممبار",
-  "desc": "من قسم مشويات",
-  "price": "٥٥",
-  "alt": "ربع ممبار"
- },
- {
-  "num": "03",
-  "kicker": "طواجن لحمة",
-  "name": "بيبو",
-  "desc": "من قسم طواجن لحمة",
-  "price": "١٠٠",
-  "alt": "بيبو"
  }
 ];
 var N=P.length, cur=0, busy=false;
@@ -1132,7 +1123,7 @@ shot.addEventListener("touchend",function(e){
   if(Math.abs(dx)>44){ var d=dx<0?1:-1; go(d,d); }
 },{passive:true});
 var sd=!!(navigator.connection&&navigator.connection.saveData);
-if(!sd) setTimeout(function(){ load(imgs[1]); },4600);
+if(!sd) setTimeout(function(){ load(imgs[Math.min(1,imgs.length-1)]); },4600);
 paint(0);
 window.__hero={go:go,index:function(){return cur;}};
 })();
@@ -1190,5 +1181,21 @@ function snapRail(el){
 }
 document.addEventListener('DOMContentLoaded',function(){snapRail(document.getElementById('catRail'));snapRail(document.getElementById('chips'));});
 </script>
-<script id="imgfix">(function(){function fix(){var imgs=Array.prototype.slice.call(document.querySelectorAll("img"));var good=null;for(var i=0;i<imgs.length;i++){var s=imgs[i].getAttribute("src")||"";if(s.indexOf("assets/m600s/")===0&&imgs[i].complete&&imgs[i].naturalWidth>0){good=s;break;}}imgs.forEach(function(im){var s=im.getAttribute("src")||"";if(im.complete&&im.naturalWidth===0){if(good&&im.closest(".cat")){im.setAttribute("src",good);}else{im.style.display="none";}}});}[700,1800,3500,6500].forEach(function(t){setTimeout(fix,t)});document.addEventListener("DOMContentLoaded",function(){setTimeout(fix,300)});})();</script></body>
+<script id="imgfix">(function(){function fix(){var imgs=Array.prototype.slice.call(document.querySelectorAll("img"));var good=null;for(var i=0;i<imgs.length;i++){var s=imgs[i].getAttribute("src")||"";if(s.indexOf("assets/m600s/")===0&&imgs[i].complete&&imgs[i].naturalWidth>0){good=s;break;}}imgs.forEach(function(im){var s=im.getAttribute("src")||"";if(im.complete&&im.naturalWidth===0){if(good&&im.closest(".cat")){im.setAttribute("src",good);}else{im.style.display="none";}}});}[700,1800,3500,6500].forEach(function(t){setTimeout(fix,t)});document.addEventListener("DOMContentLoaded",function(){setTimeout(fix,300)});})();</script><a id="waBar" class="wa-bar" href="https://wa.me/201229137671?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D8%AF%D9%87%20%D9%84%D9%85%D8%B7%D8%B9%D9%85%D9%8A" target="_blank" rel="noopener" aria-label="كلمني واتساب">
+<span class="wa-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></span>
+<span class="wa-t">عايز موقع زي ده لمطعمك؟ كلمني واتساب</span>
+<span class="wa-s">نسخة تجريبية — الصور عامة مؤقتة</span>
+</a>
+<style>
+body{padding-bottom:86px}
+.wa-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:#25D366;color:#062b14;text-decoration:none;direction:rtl;
+box-shadow:0 -6px 22px rgba(0,0,0,.35);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wa-bar:active{filter:brightness(.96)}
+.wa-t{font:700 14.5px/1.25 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wa-s{font:600 10.5px/1.2 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;opacity:.78}
+.wa-ic{position:absolute;right:14px;top:50%;transform:translateY(-50%);opacity:.85}
+@media(min-width:760px){.wa-t{font-size:15.5px}.wa-s{font-size:11.5px}}
+</style>
+</body>
 </html>

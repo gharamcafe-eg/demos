@@ -1,10 +1,19 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>كبابجى الأهرام براغيتو — مشويات</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="كبابجى الأهرام براغيتو">
+<meta property="og:title" content="كبابجى الأهرام براغيتو">
+<meta property="og:description" content="موقع منيو كامل بأسعار المطعم وصور الأطباق">
+<meta property="og:url" content="https://gharamcafe-eg.github.io/demos/ahram-bragito/">
+<meta property="og:image" content="https://gharamcafe-eg.github.io/demos/ahram-bragito/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="كبابجى الأهرام براغيتو: المشويات، الساندوتشات، الاطباق الجانبية، السلطات. المنيو كامل بالأسعار.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -251,6 +260,8 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .row img{width:78px;height:78px;border-radius:12px;object-fit:cover;border:1px solid rgba(64,51,41,.8)}
 .row h3{font-size:14.5px;font-weight:700;overflow-wrap:anywhere}
 .row.desc{font-size:11.5px;color:var(--taupe);margin-top:3px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.row.noimg-row{grid-template-columns:minmax(0,1fr) 84px}
+.row.noimg-card{grid-template-columns:minmax(0,1fr) 84px;min-height:106px;align-items:center;padding-inline-start:18px}
 .row.side{text-align:center;min-width:0}
 .row.side.add-btn{margin-top:6px}
 .empty{display:none;padding:40px 0;text-align:center;color:var(--taupe);font-size:13.5px}
@@ -396,10 +407,10 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .h-arrow:active{transform:scale(.93)}
 .h-prev{right:-18px}
 .h-next{left:-18px}
-.sc3-count{display:block;margin-top:16px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
+.sc3-count{display:block;margin-top:18px;font-family:'Alexandria',sans-serif;font-size:12px;letter-spacing:.16em;color:var(--taupe)}
 .sc3-count b{color:var(--gold);font-weight:700}
 .sc3-copy p{color:var(--taupe);margin-top:12px;font-size:14.5px;line-height:1.9;max-width:42ch}
-.sc3-row{display:flex;align-items:center;gap:18px;margin-top:24px;flex-wrap:wrap}
+.sc3-row{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:22px;flex-wrap:nowrap}
 .sc3-price{white-space:nowrap;font-family:'Alexandria',sans-serif;font-weight:700;font-size:clamp(1.5rem,3.2vw,2.3rem);color:var(--gold);line-height:1}
 .sc3-price i{font-style:normal;font-family:'Tajawal',sans-serif;font-weight:400;font-size:13px;color:var(--taupe);margin-inline-start:7px}
 .scroll-cue{z-index:8}
@@ -456,7 +467,7 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
  .tray-wrap{grid-column:auto;max-width:100%}
  .sc3-copy{grid-column:auto;max-width:none}
  .sc3-copy h2{font-size:clamp(1.7rem,7vw,2.2rem)}
- .sc3-num{font-size:clamp(62px,17vw,104px);top:-.9em}
+ .sc3-num{font-size:clamp(46px,11vw,64px);top:-.62em;inset-inline-start:6%;-webkit-text-stroke:1px rgba(197,139,60,.22)}
   #trayWrap.tray{padding:14px 14px 44px;border-radius:20px}
  .tray-lip{bottom:26px;height:20px}
  .tray-contact{top:84%;height:10%;filter:blur(9px)}
@@ -500,7 +511,7 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .enq-card.x{position:absolute;top:14px;inset-inline-end:14px}
 .enq-done{font-size:.95rem;line-height:1.8}
 .enq-done b{color:var(--gold)}
-</style>
+<style id="railfix">.rail{display:flex;gap:12px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x mandatory}.rail::-webkit-scrollbar{display:none}</style></style>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
 <style>.desc:empty{display:none}</style><style>
@@ -532,7 +543,7 @@ html,body{max-width:100%;overflow-x:hidden}
 </style>
 <style id="fix-tray">#trayShot{position:relative!important;width:100%!important;aspect-ratio:9/7!important;overflow:hidden!important;border-radius:20px!important;background:#120E0B}#trayShot img.h-shot{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:contain!important;border:0!important;border-radius:0!important;opacity:0!important}#trayShot img.h-shot.on{opacity:1!important}</style>
 <style>.sc3-nav,.sc3-count{display:none!important}#trayShot img.h-shot{object-fit:cover!important}</style></head>
-</head>
+<style id="railfix2">.rail{display:flex!important;gap:12px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x mandatory}.rail::-webkit-scrollbar{display:none}</style></head>
 <body>
 <div class="util">
   <div class="wrap">
@@ -549,7 +560,7 @@ html,body{max-width:100%;overflow-x:hidden}
   <div class="wrap">
     <a href="#top" class="brand" aria-label="كبابجى الأهرام براغيتو">
       <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10h16M5.5 10a6.5 6.5 0 0 1 13 0M4 13.5h16M4 17h16"/></svg></span>
-      <span><span class="ar">كبابجى الأهرام براغيتو</span><span class="en">كبابجى الأهرام براغيتو</span></span>
+      <span><span class="ar">كبابجى الأهرام براغيتو</span><span class="en"></span></span>
     </a>
     <nav class="nav" aria-label="تنقل">
       <a href="#top" class="on">الرئيسية</a>
@@ -583,7 +594,7 @@ html,body{max-width:100%;overflow-x:hidden}
       <div class="smoke" aria-hidden="true">
         <span class="sm s1"></span><span class="sm s2"></span><span class="sm s3"></span><span class="sm s4"></span>
       </div>
-      <img class="burger" id="burgerImg" src="assets/m600s/g002.jpg" alt="كباب وكفتة ضاني"
+      <img class="burger" id="burgerImg" src="assets/m600s/g001.jpg" alt="شيش طاووق"
            width="1500" height="744" fetchpriority="high" decoding="async">
 
       <!-- scene 02 : geometric wipe panels -->
@@ -598,8 +609,6 @@ html,body{max-width:100%;overflow-x:hidden}
             <div class="tray-shot" id="trayShot">
               <img class="h-shot on" id="trayImg" src="assets/m600s/g002.jpg" alt="كباب وكفتة ضاني"
                    width="1000" height="780" fetchpriority="high" decoding="async">
-              <img class="h-shot" src="assets/m600s/g002.jpg" alt="كباب وكفتة ضاني" width="1000" height="780" decoding="async">
-              <img class="h-shot" src="assets/m600s/g002.jpg" alt="كباب وكفتة ضاني" width="1000" height="780" decoding="async">
               <span class="tray-sweep" id="traySweep" aria-hidden="true"></span>
             </div>
             <span class="tray-lip" aria-hidden="true"></span>
@@ -634,12 +643,12 @@ html,body{max-width:100%;overflow-x:hidden}
   <!-- ============ SCENE 05 · EDITORIAL TYPOGRAPHY + CHEF ============ -->
   <section class="edito" id="story" aria-label="من المطبخ">
     <div class="edito-type" aria-hidden="true">
-      <span class="t1">كبابجى الأهرام براغيتو</span>
+      <span class="t1"></span>
       <span class="t2">GRILL</span>
       <span class="t3">MENU</span>
     </div>
     <div class="edito-media" id="editoMedia">
-      <img src="assets/m600s/g002.jpg" alt="كباب وكفتة ضاني" loading="lazy" decoding="async" width="1400" height="933">
+      <img src="assets/m600s/g001.jpg" alt="شيش طاووق" loading="lazy" decoding="async" width="1400" height="933">
     </div>
     <div class="edito-copy">
       <p>المشويات والساندوتشات — من منيو كبابجى الأهرام براغيتو.</p>
@@ -698,14 +707,13 @@ html,body{max-width:100%;overflow-x:hidden}
   <section class="story" id="about">
     <div class="wrap sec">
       <div class="story-grid">
-        <figure><img src="assets/m600s/g001.jpg" alt="شيش طاووق" loading="lazy" width="700" height="560"></figure>
         <figure><img src="assets/m600s/g002.jpg" alt="كباب وكفتة ضاني" loading="lazy" width="700" height="560"></figure>
       </div>
       <div class="story-body rv">
         <span class="kicker">عننا</span>
         <h2>المشويات</h2>
         <p>كباب وكفتة ضاني من قسم المشويات.</p>
-        <p>كبابجى الأهرام براغيتو. المشويات، الساندوتشات، الاطباق الجانبية، السلطات. المنيو فيه 84 صنف في 6 قسم بأسعارها.</p>
+        <p>كبابجى الأهرام براغيتو. المشويات، الساندوتشات، الاطباق الجانبية، السلطات. المنيو فيه 83 صنف في 6 قسم بأسعارها.</p>
         <a class="btn btn-ghost" href="#menu" style="margin-top:22px">اتفرج على المنيو</a>
       </div>
     </div>
@@ -715,7 +723,7 @@ html,body{max-width:100%;overflow-x:hidden}
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <span class="brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10h16M5.5 10a6.5 6.5 0 0 1 13 0M4 13.5h16M4 17h16"/></svg></span><span><span class="ar">كبابجى الأهرام براغيتو</span><span class="en">كبابجى الأهرام براغيتو</span></span></span>
+        <span class="brand"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 10h16M5.5 10a6.5 6.5 0 0 1 13 0M4 13.5h16M4 17h16"/></svg></span><span><span class="ar">كبابجى الأهرام براغيتو</span><span class="en"></span></span></span>
         <p>المشويات، الساندوتشات من منيو كبابجى الأهرام براغيتو.</p>
         <div class="social">
           <a href="#menu" target="_blank" rel="noopener" aria-label="انستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.4"/><circle cx="17" cy="7" r="1"/></svg></a>
@@ -741,9 +749,10 @@ var AR="٠١٢٣٤٥٦٧٨٩";
 var PH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M16 3c-1.5 1.5-2 3.5-2 5.5S15 12 16 12s2-1 2-3.5S17.5 4.5 16 3zM16 12v9"/></svg>';
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d];});}
 var CATS=[["الكل", "all"], ["المشويات", "c0"], ["الساندوتشات", "c1"], ["الاطباق الجانبية", "c2"], ["السلطات", "c3"], ["الشوربة", "c4"], ["الحلويات", "c5"]];
+
 var D=[{"id": "i0", "n": "كباب وكفتة ضاني", "c": "المشويات", "p": 740, "d": "", "img": "g002", "lt": 1, "hero_ok": false}, {"id": "i1", "n": "كباب ضانى صافى", "c": "المشويات", "p": 860, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i2", "n": "كفتة ضانى", "c": "المشويات", "p": 600, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i3", "n": "ريش ضانى", "c": "المشويات", "p": 920, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i4", "n": "ضانى فليتو", "c": "المشويات", "p": 1000, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i5", "n": "ستيك بقري مشوي", "c": "المشويات", "p": 800, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i6", "n": "نيفة", "c": "المشويات", "p": 800, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i7", "n": "حلويات", "c": "المشويات", "p": 740, "d": "كبدة، كلاوى ومخاصى", "img": "", "lt": 999, "hero_ok": false}, {"id": "i8", "n": "طرب", "c": "المشويات", "p": 660, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i9", "n": "فرد حمام محشى", "c": "المشويات", "p": 170, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i10", "n": "فرد حمام مشوى", "c": "المشويات", "p": 140, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i11", "n": "سمان مشوى", "c": "المشويات", "p": 140, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i12", "n": "سجق ضانى", "c": "المشويات", "p": 680, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i13", "n": "شيش طاووق", "c": "المشويات", "p": 500, "d": "", "img": "g001", "lt": 1, "hero_ok": false}, {"id": "i14", "n": "اوزى", "c": "المشويات", "p": 400, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i15", "n": "موزة بالارز", "c": "المشويات", "p": 350, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i16", "n": "موزة بالفتة", "c": "المشويات", "p": 350, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i17", "n": "موزة بورق العنب", "c": "المشويات", "p": 350, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i18", "n": "موزة مع بطاطس", "c": "المشويات", "p": 350, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i19", "n": "فرخة مخلية", "c": "المشويات", "p": 260, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i20", "n": "فرخة سليمة", "c": "المشويات", "p": 260, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i21", "n": "فرخه شيش", "c": "المشويات", "p": 260, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i22", "n": "فرخه محشية", "c": "المشويات", "p": 280, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i23", "n": "طبق شيش طاووق", "c": "المشويات", "p": 200, "d": "مع ارز او بطاطس", "img": "", "lt": 999, "hero_ok": false}, {"id": "i24", "n": "طبق فراخ بانيه", "c": "المشويات", "p": 200, "d": "مع ارز او بطاطس", "img": "", "lt": 999, "hero_ok": false}, {"id": "i25", "n": "ممبار", "c": "المشويات", "p": 400, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i26", "n": "ساندوتش كباب", "c": "الساندوتشات", "p": 100, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i27", "n": "ساندوتش كفتة", "c": "الساندوتشات", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i28", "n": "ساندوتش طرب", "c": "الساندوتشات", "p": 90, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i29", "n": "شيش طاووق", "c": "الساندوتشات", "p": 75, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i30", "n": "ساندوتش بانيه", "c": "الساندوتشات", "p": 75, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i31", "n": "ساندوتش فراخ", "c": "الساندوتشات", "p": 75, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i32", "n": "ساندوتش كبدة", "c": "الساندوتشات", "p": 90, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i33", "n": "ساندوتش حلويات", "c": "الساندوتشات", "p": 90, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i34", "n": "ساندوتش سجق", "c": "الساندوتشات", "p": 70, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i35", "n": "حواوشى بلدى", "c": "الساندوتشات", "p": 100, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i36", "n": "حواوشى شامى", "c": "الساندوتشات", "p": 80, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i37", "n": "طاجن أرز معمر باللحم البتلو", "c": "الاطباق الجانبية", "p": 100, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i38", "n": "طاجن بامية باللحمة", "c": "الاطباق الجانبية", "p": 100, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i39", "n": "طاجن خضار مشكل باللحم", "c": "الاطباق الجانبية", "p": 100, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i40", "n": "طاجن خضار مشكل", "c": "الاطباق الجانبية", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i41", "n": "طاجن بامية", "c": "الاطباق الجانبية", "p": 50, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i42", "n": "طاجن ملوخية", "c": "الاطباق الجانبية", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i43", "n": "محشى مشكل", "c": "الاطباق الجانبية", "p": 50, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i44", "n": "ورق عنب", "c": "الاطباق الجانبية", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i45", "n": "ارز بالخلطة بالكبد و الكلاوى", "c": "الاطباق الجانبية", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i46", "n": "ارز بسمتى", "c": "الاطباق الجانبية", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i47", "n": "ارز سادة بالتوابل", "c": "الاطباق الجانبية", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i48", "n": "طبق فتة", "c": "الاطباق الجانبية", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i49", "n": "ارز ابيض", "c": "الاطباق الجانبية", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i50", "n": "أرز بالشعرية", "c": "الاطباق الجانبية", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i51", "n": "مكرونة اسباجيتى بصوص الطماطم", "c": "الاطباق الجانبية", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i52", "n": "مكرونة اسباجيتى باللحمة المفرومة", "c": "الاطباق الجانبية", "p": 90, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i53", "n": "اسباجيتى بالكبد و الكلاوى", "c": "الاطباق الجانبية", "p": 90, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i54", "n": "سمبوسك باللحمة", "c": "الاطباق الجانبية", "p": 80, "d": "4 قطع", "img": "", "lt": 999, "hero_ok": false}, {"id": "i55", "n": "سمبوسك جبن", "c": "الاطباق الجانبية", "p": 80, "d": "4 قطع", "img": "", "lt": 999, "hero_ok": false}, {"id": "i56", "n": "بطاطس بوم فريت", "c": "الاطباق الجانبية", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i57", "n": "طبق سجق", "c": "الاطباق الجانبية", "p": 170, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i58", "n": "طبق ممبار", "c": "الاطباق الجانبية", "p": 100, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i59", "n": "طاجن مكرونة بشاميل باللحمة المفرومة", "c": "الاطباق الجانبية", "p": 90, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i60", "n": "سلطة خضراء", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i61", "n": "سلطة طحينة", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i62", "n": "بابا غنوج", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i63", "n": "سلطة زبادى", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i64", "n": "ثومية", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i65", "n": "خيار مخلل", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i66", "n": "مخلل مشكل", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i67", "n": "فلفل مقلى", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i68", "n": "كول سلو", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i69", "n": "سلطة بنجر", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i70", "n": "طماطم متبلة", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i71", "n": "جبنة قريش", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i72", "n": "جبنة قديمة", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i73", "n": "باذنجان مخلل", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i74", "n": "باذنجان رول", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i75", "n": "باذنجان", "c": "السلطات", "p": 20, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i76", "n": "شوربة عدس", "c": "الشوربة", "p": 50, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i77", "n": "شوربة لسان عصفور", "c": "الشوربة", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i78", "n": "شوربة حمام", "c": "الشوربة", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i79", "n": "شوربة فراخ بالكريمة", "c": "الشوربة", "p": 70, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i80", "n": "شوربة حمام بقطع الحمام", "c": "الشوربة", "p": 70, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i81", "n": "أرز بالبن", "c": "الحلويات", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i82", "n": "كريم كراميل", "c": "الحلويات", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i83", "n": "سلطة فواكه", "c": "الحلويات", "p": 50, "d": "", "img": "", "lt": 999, "hero_ok": false}];
-var OFFER={"id": "of1", "n": "كباب وكفتة ضاني", "c": "المشويات", "p": 740, "d": "من قسم المشويات", "img": "g002"};
-var CATIMG={};
+var OFFER={"id": "of1", "n": "كباب وكفتة ضاني", "c": "المشويات", "p": 740, "d": "من قسم المشويات", "img": "g001"};
+var CATIMG={};var CATCOV={};(function(){var tot={},ph={};D.forEach(function(x){tot[x.c]=(tot[x.c]||0)+1;if(x.img)ph[x.c]=(ph[x.c]||0)+1;});for(var k in tot){CATCOV[k]=(ph[k]||0)/tot[k];}})();
 D.forEach(function(x){ if(!CATIMG[x.c]) CATIMG[x.c]=x.img; });
 var activeCat="الكل", query="";
 function find(id){ if(id==="of1") return OFFER; for(var i=0;i<D.length;i++){ if(D[i].id===id) return D[i]; } return null; }
@@ -759,7 +768,7 @@ function toast(msg){ var t=$("#toast"); t.textContent=msg; t.classList.add("on")
 function renderCats(){
   var rail=$("#catRail"); if(!rail) return;
   rail.innerHTML=CATS.map(function(c){
-    var img=c[0]==="الكل"? "014" : CATIMG[c[0]];
+    var img="";
     var cimg=img?'<img src="'+U(img,140,140)+'" alt="'+c[0]+'" loading="lazy" width="140" height="140">':'<span class="noimg cat-ph" aria-hidden="true">'+PH+'</span>';
     return '<button class="cat'+(activeCat===c[0]?" on":"")+'" data-cat="'+c[0]+'">'+cimg+'<span>'+c[0]+'</span></button>';
   }).join("");
@@ -777,7 +786,7 @@ function card(x){
     '</div></article>';
 }
 var OFFRE=/Offer|Combo|عرض|كومبو/;
-function renderPop(){ $("#popGrid").innerHTML=D.filter(function(x){return !OFFRE.test(x.n)&&x.p>0&&x.img&&!/صوص|إضاف|Sauce|Extras|Dips|Topper|مشروب|عصير|قهو|شاي|مياه|بيبسي|Pepsi|Coca|Fanta|V Cola|Max Cola|كولا|Sprite|Mirinda|Miranda|7up|Schweppes|Red Bull|خبز|عيش|شورب|سلط|Salad|Bread|Soup|Viagra|Cialis|Vigora|Sex|جنس|مقوي|منشط/i.test(x.c+x.n);}).sort(function(a,b){return (a.lt||999)-(b.lt||999)}).filter(function(x,i,a){return a.findIndex(function(y){return y.n===x.n})===i;}).slice(0,8).map(card).join(""); }
+function renderPop(){ var g=$("#popGrid"); if(!g) return; g.innerHTML=D.filter(function(x){return !OFFRE.test(x.n)&&x.p>0&&x.img&&!/صوص|إضاف|Sauce|Extras|Dips|Topper|مشروب|عصير|قهو|شاي|مياه|بيبسي|Pepsi|Coca|Fanta|V Cola|Max Cola|كولا|Sprite|Mirinda|Miranda|7up|Schweppes|Red Bull|خبز|عيش|شورب|سلط|Salad|Bread|Soup|Viagra|Cialis|Vigora|Sex|جنس|مقوي|منشط/i.test(x.c+x.n);}).sort(function(a,b){return (a.lt||999)-(b.lt||999)}).filter(function(x,i,a){return a.findIndex(function(y){return y.n===x.n})===i;}).slice(0,8).map(card).join(""); }
 function renderOffers(){ var box=$("#offList"); if(!box) return; var seen={};box.innerHTML=D.filter(function(x){if(OFFRE.test(x.n)&&!seen[x.n]){seen[x.n]=1;return true;}return false;}).map(function(x){return '<div class="offrow"><span class="on">'+x.n+'</span><span class="op">'+ar(x.p)+'<i>جنيه</i></span></div>';}).join(""); }
 function renderMenu(){
   var list=$("#menuList");
@@ -789,9 +798,10 @@ function renderMenu(){
   $("#empty").classList.toggle("on",items.length===0);
   list.innerHTML=items.map(function(x){
     var offer=OFFRE.test(x.n);
-    return '<div class="row'+(offer?' offrow-item':'')+'" data-open="'+x.id+'">'+(offer?'':(x.img?'<img src="'+U(x.img,160,160)+'" alt="'+x.n+'" loading="lazy" width="160" height="160">':'<span class="noimg row-ph" aria-hidden="true">'+PH+'</span>'))+''+
+    var showImg=!!x.img&&CATCOV[x.c]>=0.8;
+    return '<div class="row'+(offer?' offrow-item':(showImg?'':(CATCOV[x.c]>=0.8?' noimg-card':' noimg-row')))+'" data-open="'+x.id+'">'+(offer||!showImg?'':'<img src="'+U(x.img,160,160)+'" alt="'+x.n+'" loading="lazy" width="160" height="160">')+''+
       '<div><h3>'+x.n+'</h3><p class="desc">'+x.d+'</p></div>'+
-      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span></div>'+
+      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span>'+'</div>'+
       '</div>';
   }).join("");
 }
@@ -805,7 +815,7 @@ var mState={id:null,size:"عادي",extras:[]};
 function openDish(id){
   var x=find(id); if(!x) return;
   mState={id:id,size:"عادي",extras:[]};
-  $("#modalCard").innerHTML=(x.img?'<img src="'+U(x.img,900,560)+'" alt="'+x.n+'">':'<span class="noimg modal-ph" aria-hidden="true">'+PH+'</span>')+
+  $("#modalCard").innerHTML=(x.img?'<img src="'+U(x.img,900,560)+'" alt="'+x.n+'">':'')+
     '<div class="modal-body"><h3>'+x.n+'</h3><p class="desc">'+x.d+'</p>'+
     '<span class="avail"><i></i>متاح دلوقتي</span>'+
     ((x.ing&&x.ing.length)?'<div class="ing"><h5>المكونات</h5><ul>'+x.ing.map(function(t){return "<li>"+t+"</li>";}).join("")+'</ul></div>':'')+
@@ -1028,22 +1038,6 @@ var P=[
   "desc": "من قسم المشويات",
   "price": "٧٤٠",
   "alt": "كباب وكفتة ضاني"
- },
- {
-  "num": "02",
-  "kicker": "المشويات",
-  "name": "شيش طاووق",
-  "desc": "من قسم المشويات",
-  "price": "٥٠٠",
-  "alt": "شيش طاووق"
- },
- {
-  "num": "03",
-  "kicker": "المشويات",
-  "name": "كباب وكفتة ضاني",
-  "desc": "من قسم المشويات",
-  "price": "٧٤٠",
-  "alt": "كباب وكفتة ضاني"
  }
 ];
 var N=P.length, cur=0, busy=false;
@@ -1129,7 +1123,7 @@ shot.addEventListener("touchend",function(e){
   if(Math.abs(dx)>44){ var d=dx<0?1:-1; go(d,d); }
 },{passive:true});
 var sd=!!(navigator.connection&&navigator.connection.saveData);
-if(!sd) setTimeout(function(){ load(imgs[1]); },4600);
+if(!sd) setTimeout(function(){ load(imgs[Math.min(1,imgs.length-1)]); },4600);
 paint(0);
 window.__hero={go:go,index:function(){return cur;}};
 })();
@@ -1187,15 +1181,21 @@ function snapRail(el){
 }
 document.addEventListener('DOMContentLoaded',function(){snapRail(document.getElementById('catRail'));snapRail(document.getElementById('chips'));});
 </script>
-<a class="wa-fab" href="https://wa.me/201229137671?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D9%86%D9%8A%D9%88%20%D9%83%D8%A8%D8%A7%D8%A8%D8%AC%D9%89%20%D8%A7%D9%84%D8%A3%D9%87%D8%B1%D8%A7%D9%85%20%D8%A8%D8%B1%D8%A7%D8%BA%D9%8A%D8%AA%D9%88" target="_blank" rel="noopener" aria-label="اطلب على واتساب — كبابجى الأهرام براغيتو">
-<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2s-.8 1-.9 1.2c-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.3 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
-<span>اطلب على واتساب</span></a>
-<style>.wa-fab{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom));right:16px;z-index:9999;
-display:inline-flex;align-items:center;gap:8px;padding:12px 16px;border-radius:999px;background:#25D366;color:#062b14;
-font:700 14px/1 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;text-decoration:none;
-box-shadow:0 8px 22px rgba(0,0,0,.35);direction:rtl}
-.wa-fab:active{transform:scale(.97)}
-@media(max-width:480px){.wa-fab{font-size:13px;padding:10px 14px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom))}}
+<script id="imgfix">(function(){function fix(){var imgs=Array.prototype.slice.call(document.querySelectorAll("img"));var good=null;for(var i=0;i<imgs.length;i++){var s=imgs[i].getAttribute("src")||"";if(s.indexOf("assets/m600s/")===0&&imgs[i].complete&&imgs[i].naturalWidth>0){good=s;break;}}imgs.forEach(function(im){var s=im.getAttribute("src")||"";if(im.complete&&im.naturalWidth===0){if(good&&im.closest(".cat")){im.setAttribute("src",good);}else{im.style.display="none";}}});}[700,1800,3500,6500].forEach(function(t){setTimeout(fix,t)});document.addEventListener("DOMContentLoaded",function(){setTimeout(fix,300)});})();</script><a id="waBar" class="wa-bar" href="https://wa.me/201229137671?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D8%AF%D9%87%20%D9%84%D9%85%D8%B7%D8%B9%D9%85%D9%8A" target="_blank" rel="noopener" aria-label="كلمني واتساب">
+<span class="wa-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></span>
+<span class="wa-t">عايز موقع زي ده لمطعمك؟ كلمني واتساب</span>
+<span class="wa-s">نسخة تجريبية — الصور عامة مؤقتة</span>
+</a>
+<style>
+body{padding-bottom:86px}
+.wa-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:#25D366;color:#062b14;text-decoration:none;direction:rtl;
+box-shadow:0 -6px 22px rgba(0,0,0,.35);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wa-bar:active{filter:brightness(.96)}
+.wa-t{font:700 14.5px/1.25 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wa-s{font:600 10.5px/1.2 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;opacity:.78}
+.wa-ic{position:absolute;right:14px;top:50%;transform:translateY(-50%);opacity:.85}
+@media(min-width:760px){.wa-t{font-size:15.5px}.wa-s{font-size:11.5px}}
 </style>
 </body>
 </html>
