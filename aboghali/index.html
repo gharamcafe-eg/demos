@@ -547,7 +547,7 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .row .price{font-size:16.5px}
 .row .price .cur{font-style:normal;font-family:'Tajawal';font-weight:400;font-size:11.5px;color:var(--taupe);margin-inline-start:4px}
 /* FIX10: mobile chips wrap in rows instead of a clipped scroll rail */
-@media(max-width:719px){.menu-bar .chips{flex-wrap:wrap!important;overflow:visible!important;scroll-snap-type:none!important}.menu-bar .chips .chip{flex:0 0 auto!important}}
+@media(max-width:719px){.chips.chips{flex-wrap:wrap!important;overflow:visible!important;scroll-snap-type:none!important;padding:0 0 6px!important;width:100%!important;max-width:100%!important;min-width:0!important}.chips.chips .chip{flex:0 0 auto!important;scroll-snap-align:none!important}}
 /* FIX9: hero photo stays sharp; legibility from bottom/side scrim only, no blur */
 .wa-bar{background:#12100E!important;color:#E8C27A!important;border-top:1px solid rgba(197,139,60,.45)}
 .wa-bar .wa-s{color:rgba(232,194,122,.75)!important}
