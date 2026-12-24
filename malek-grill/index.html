@@ -546,6 +546,9 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .util .grp:first-child .ar{display:none!important}
 /* EDIFIX5 */
 .util .ar,.util .en{display:none!important}
+/* FIX6 */
+.pgrid{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))!important;gap:12px!important;max-width:820px;margin-inline:auto!important;justify-content:stretch!important}
+.pgrid img{width:100%!important;height:auto!important;aspect-ratio:4/3;object-fit:cover}
 </style></style>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
@@ -777,7 +780,7 @@ html,body{max-width:100%;overflow-x:hidden}
           <a href="#menu" target="_blank" rel="noopener" aria-label="انستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.4"/><circle cx="17" cy="7" r="1"/></svg></a>
         </div>
       </div>
-      <div><h5>روابط</h5><ul><li><a href="#menu">المنيو</a></li><li></li><li><a href="#about">عننا</a></li><li><a href="#menu" target="_blank" rel="noopener">ابعتلنا رسالة على الخاص</a></li></ul></div>
+      <div><h5>روابط</h5><ul><li><a href="#menu">المنيو</a></li><li></li><li><a href="#about">عننا</a></li></ul></div>
       <div><h5>تواصل</h5><ul><li><a class="linkbtn" href="#menu" target="_blank" rel="noopener">ابعتلنا رسالة على الخاص</a></li></ul></div>
     </div>
     <div class="foot-bottom"><span>© ٢٠٢٦ كبابجي ومشويات الملك · كل الحقوق محفوظة</span><span>صور من المكان ومن منيو كبابجي ومشويات الملك</span></div>
