@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><title>shot</title>
+<body style="margin:0;background:#000;display:flex;gap:10px">
+<script>
+var s=new URLSearchParams(location.search).get('s')||'alexcrepe';
+var v=Date.now();
+document.write('<iframe src="/demos/'+s+'/?v='+v+'" style="width:390px;height:700px;border:0"></iframe>');
+document.write('<iframe src="/demos/'+s+'/?v='+v+'#phgrid" style="width:390px;height:700px;border:0"></iframe>');
+</script>
