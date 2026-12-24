@@ -584,7 +584,7 @@ html,body{max-width:100%;overflow-x:hidden}
 @media(max-width:640px){.tray-shot{aspect-ratio:1/1}}
 </style>
 <style id="fix-tray">#trayShot{position:relative!important;width:100%!important;aspect-ratio:9/7!important;overflow:hidden!important;border-radius:20px!important;background:#120E0B}#trayShot img.h-shot{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:contain!important;border:0!important;border-radius:0!important;opacity:0!important}#trayShot img.h-shot.on{opacity:1!important}</style>
-<style>.sc3-nav,.sc3-count{display:none!important}#trayShot img.h-shot{object-fit:cover!important}</style></head>
+<style>.sc3-nav,.sc3-count{display:none!important}#trayShot img.h-shot{object-fit:cover!important}</style><style>.row .price{font-size:16.5px}.row .price .cur{font-style:normal;font-family:'Tajawal';font-weight:400;font-size:11.5px;color:var(--taupe);margin-inline-start:4px}@media(max-width:719px){.chips.chips{flex-wrap:wrap!important;overflow:visible!important;scroll-snap-type:none!important;padding:0 0 6px!important;width:100%!important;max-width:100%!important;min-width:0!important}.chips.chips .chip{flex:0 0 auto!important;scroll-snap-align:none!important}}</style></head>
 <style id="railfix2">.rail{display:flex!important;gap:12px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x mandatory}.rail::-webkit-scrollbar{display:none}</style></head>
 <body>
 <div class="util">
@@ -853,7 +853,7 @@ function renderMenu(){
     var showImg=!!x.img&&CATCOV[x.c]>=0.8;
     return '<div class="row'+(offer?' offrow-item':(showImg?'':(CATCOV[x.c]>=0.8?' noimg-card':' noimg-row')))+'" data-open="'+x.id+'">'+(offer||!showImg?'':'<img src="'+U(x.img,160,160)+'" alt="'+x.n+'" loading="lazy" width="160" height="160">')+''+
       '<div><h3>'+x.n+'</h3><p class="desc">'+x.d+'</p></div>'+
-      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span>'+'</div>'+
+      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'<i class="cur">ج.م</i></span>'+'</div>'+
       '</div>';
   }).join("");
 }
