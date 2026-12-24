@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>فورنو — ساندوتشات وكريب</title>
+<title>فورنو — بيتزا ومخبوزات</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="فورنو">
 <meta property="og:title" content="فورنو">
@@ -511,7 +511,35 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .enq-card.x{position:absolute;top:14px;inset-inline-end:14px}
 .enq-done{font-size:.95rem;line-height:1.8}
 .enq-done b{color:var(--gold)}
-<style id="railfix">.rail{display:flex;gap:12px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x mandatory}.rail::-webkit-scrollbar{display:none}</style></style>
+<style id="railfix">.rail{display:flex;gap:12px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x mandatory}.rail::-webkit-scrollbar{display:none}/* IMG512: 512px photos never appear big. Hero = gradient + type. Photos only in small cards. */
+#trayShot,#trayWrap,.h-arrow,#burgerImg,.edito-media{display:none!important}
+.hero-art{display:none!important}
+.story-grid figure img{width:190px;height:auto;max-width:190px}
+.card-media{max-width:190px;margin:0 auto;border-radius:12px}
+.card-media img{width:190px;height:auto;aspect-ratio:4/3;object-fit:cover}
+.grid{grid-template-columns:repeat(2,minmax(0,190px));justify-content:center}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,190px))}}
+@media(min-width:1080px){.grid{grid-template-columns:repeat(5,minmax(0,190px))}}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,190px);gap:12px;justify-content:center;margin-top:18px}
+.pgrid img{width:190px;height:143px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.cine-stage .hero-bg{position:absolute;inset:-40px;background-size:cover;background-position:50% 45%;filter:blur(12px) brightness(.7) saturate(1) sepia(.1);transform:scale(1.07);z-index:0;pointer-events:none}
+.cine-stage .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(6,5,4,.92) 0%,rgba(6,5,4,.55) 18%,rgba(6,5,4,0) 42%)}
+/* EDIFIX */
+.edito-type .t1,.edito-type .t3{display:none!important}
+.edito-type .t2{-webkit-text-stroke:0!important;color:rgba(242,232,216,.62)!important;font-size:clamp(20px,4.6vw,40px)!important;margin:0!important}
+/* EDIFIX2 */
+.edito{padding:26px 0 30px!important}
+.edito-type{position:static!important;top:auto!important;margin:0 0 14px!important;text-align:start!important;padding-inline-start:16px}
+.edito-copy{margin-top:0!important}
+.rail,.cats.rail{flex-wrap:wrap!important;overflow-x:visible!important;justify-content:flex-start!important}
+.chips{flex-wrap:wrap!important;overflow-x:visible!important}
+.cat{width:auto!important;min-width:92px;padding:10px 14px!important;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.cat img,.cat-ph{display:none!important}
+/* EDIFIX3 */
+.rail,.cats.rail{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(104px,1fr))!important;gap:10px!important;overflow:visible!important;height:auto!important;max-height:none!important;padding:4px 0 12px!important}
+.cat{width:auto!important;min-width:0!important;flex:none!important;padding:12px 8px!important}
+.cat img,.cat-ph{display:none!important}
+</style></style>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
 <style>.desc:empty{display:none}</style><style>
@@ -587,8 +615,8 @@ html,body{max-width:100%;overflow-x:hidden}
 <main id="top">
   <!-- ============ CINEMATIC OPENING · 5 SCENES ============ -->
   <section class="cine" id="cine" aria-label="افتتاحية فورنو">
-    <div class="cine-stage" id="cineStage">
-      <h1 class="sr-only">فورنو — ساندوتشات وكريب</h1>
+    <div class="cine-stage" id="cineStage"><div class="hero-bg" id="heroBg" aria-hidden="true" style="background-image:url('assets/m600s/g01.jpg')"></div>
+      <h1 class="sr-only">فورنو — بيتزا ومخبوزات</h1>
 
       <!-- scene 01 : giant floating burger + smoke -->
       <div class="smoke" aria-hidden="true">
@@ -712,9 +740,25 @@ html,body{max-width:100%;overflow-x:hidden}
       <div class="story-body rv">
         <span class="kicker">عننا</span>
         <h2>ساندوتشات فطار</h2>
-        <p>فورنو من قسم ساندوتشات وكريب.</p>
+        <p>فورنو من قسم بيتزا ومخبوزات.</p>
         <p>فورنو. ساندوتشات فطار، كريب، برجر، ساندوتشات دجاج مقلى. المنيو فيه ٧٩ صنف في ١٠ قسم بأسعارها.</p>
         <a class="btn btn-ghost" href="#menu" style="margin-top:22px">اتفرج على المنيو</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="phgrid" aria-label="صور المكان">
+    <div class="wrap">
+      <div class="kicker">صور المكان</div>
+      <div class="pgrid">
+      <img src="assets/m600s/g01.jpg" alt="صورة من فورنو" loading="lazy">
+      <img src="assets/m600s/g02.jpg" alt="صورة من فورنو" loading="lazy">
+      <img src="assets/m600s/g03.jpg" alt="صورة من فورنو" loading="lazy">
+      <img src="assets/m600s/g04.jpg" alt="صورة من فورنو" loading="lazy">
+      <img src="assets/m600s/g05.jpg" alt="صورة من فورنو" loading="lazy">
+      <img src="assets/m600s/g06.jpg" alt="صورة من فورنو" loading="lazy">
+      <img src="assets/m600s/g07.jpg" alt="صورة من فورنو" loading="lazy">
+      <img src="assets/m600s/g08.jpg" alt="صورة من فورنو" loading="lazy">
       </div>
     </div>
   </section>
@@ -751,7 +795,7 @@ function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d];});}
 var CATS=[["الكل", "all"], ["ساندوتشات فطار", "c0"], ["كريب", "c1"], ["برجر", "c2"], ["ساندوتشات دجاج مقلى", "c3"], ["ساندوتشات مشاوى", "c4"], ["وجبات", "c5"], ["دجاج بروستد", "c6"], ["مكرونة", "c7"], ["مقبلات", "c8"], ["صوصات", "c9"]];
 
 var D=[{"id": "i0", "n": "ساندوتش بطاطس صاج", "c": "ساندوتشات فطار", "p": 40, "d": "عيش صاج، بطاطس، ثومية و خيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i1", "n": "ساندوتش بطاطس مكس صاج", "c": "ساندوتشات فطار", "p": 60, "d": "عيش صاج، بطاطس، سوسيس، سجق، بسطرمة، طماطم، زيتون و مشروم", "img": "", "lt": 999, "hero_ok": false}, {"id": "i2", "n": "ساندوتش بطاطس هالبينو صاج", "c": "ساندوتشات فطار", "p": 50, "d": "عيش صاج، هالوبينو، بطاطس، طماطم، مشروم و جبنة رومى", "img": "", "lt": 999, "hero_ok": false}, {"id": "i3", "n": "ساندوتش بطاطس مكس جبن صاج", "c": "ساندوتشات فطار", "p": 55, "d": "عيش صاج، جبنة رومى، جبنة موتزاريلا، صوص جبنة شيدر", "img": "", "lt": 999, "hero_ok": false}, {"id": "i4", "n": "ساندوتش بطاطس سوسيس صاج", "c": "ساندوتشات فطار", "p": 50, "d": "عيش صاج، سوسيس، طماطم و صوص باربيكيو", "img": "", "lt": 999, "hero_ok": false}, {"id": "i5", "n": "ساندوتش بطاطس كاتشب ومايونيز صاج", "c": "ساندوتشات فطار", "p": 40, "d": "عيش صاج، بطاطس، كاتشب و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i6", "n": "ساندوتش سخن فورنو", "c": "ساندوتشات فطار", "p": 35, "d": "عيش بيتى بان، طماطم، جبنة رومى، لانشون، فلفل، زيتون، كاتشب و جبنة موتزاريلا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i7", "n": "ساندوتش رومى سخن", "c": "ساندوتشات فطار", "p": 25, "d": "عيش بيتى بان، جبنة رومى، زيتون، كاتشب و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i8", "n": "ساندوتش لانشون سخن", "c": "ساندوتشات فطار", "p": 25, "d": "عيش بيتى بان، لانشون، زيتون، كاتشب و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i9", "n": "ساندوتش رومى جريل", "c": "ساندوتشات فطار", "p": 35, "d": "عيش بيتى بان، جبنة رومى جريل، زيتون، كاتشب، مايونيز و جبنة موتزاريلا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i10", "n": "كريب بطاطس", "c": "كريب", "p": 80, "d": "جبنة موتزاريلا، خس، فلفل، كاتشب و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i11", "n": "كريب مكس جبن", "c": "كريب", "p": 95, "d": "جبنة موتزاريلا، جبنة رومى، صوص جبنة شيدر، خس، فلفل، زيتون و كاتشب", "img": "", "lt": 999, "hero_ok": false}, {"id": "i12", "n": "كريب سوبر كرانشي عادى", "c": "كريب", "p": 150, "d": "جبنة موتزاريلا، صدور دجاج مشوية ، خس، فلفل، تركى مدخن، كاتشب و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i13", "n": "كريب سوبر كرانشي حار", "c": "كريب", "p": 150, "d": "جبنة موتزاريلا، صدور دجاج مشوية حارة ، خس، فلفل، تركى مدخن، كاتشب و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i14", "n": "كريب شيش طاووق", "c": "كريب", "p": 135, "d": "جبنة موتزاريلا، قطع شيش طاووق مشوية على الفحم، خس، فلفل، كاتشب و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i15", "n": "كريب فاهيتا", "c": "كريب", "p": 130, "d": "جبنة موتزاريلا، فاهيتا دجاج، خس، فلفل، كاتشب و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i16", "n": "كريب دجاج رانش", "c": "كريب", "p": 140, "d": "جبنة موتزاريلا، صدور الدجاج المشوية على الفحم، خس، فلفل و صوص رانش", "img": "", "lt": 999, "hero_ok": false}, {"id": "i17", "n": "كريب دجاج باربيكيو", "c": "كريب", "p": 140, "d": "جبنة موتزاريلا، صدور الدجاج المشوية على الفحم، خس، فلفل، كاتشب و صوص الباربيكيو", "img": "", "lt": 999, "hero_ok": false}, {"id": "i18", "n": "كريب ميكس فراخ", "c": "كريب", "p": 160, "d": "جبنة موتزاريلا، دجاج استربس فريش، شيش طاووق مشوى على الفحم، فاهيتا، خس، فلفل، كاتشب و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i19", "n": "كريب كفتة مشوية على الفحم", "c": "كريب", "p": 135, "d": "جبنة موتزاريلا، كفتة مشوية على الفحم، خس، فلفل، كاتشب و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i20", "n": "كريب زنجر", "c": "كريب", "p": 140, "d": "جبنة موتزاريلا، قطع الاستربس الفريش، خس، فلفل، كاتشب و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i21", "n": "كريب زنجر حار", "c": "كريب", "p": 140, "d": "جبنة موتزاريلا، قطع الاستربس الحار الفريش، خس، فلفل، كاتشب و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i22", "n": "كريب هوم ميد برجر", "c": "كريب", "p": 145, "d": "جبنة موتزاريلا، برجر مشوى على الفحم، خس، طماطم، بصل و صوص تيستى", "img": "", "lt": 999, "hero_ok": false}, {"id": "i23", "n": "كريب باربيكيو رينج", "c": "كريب", "p": 160, "d": "جبنة موتزاريلا، شرائح طازجة، حلقات بصل مقلية، خس، طماطم، صوص باربيكيو", "img": "", "lt": 999, "hero_ok": false}, {"id": "i24", "n": "كريب تشيز برجر", "c": "كريب", "p": 170, "d": "جبنة موتزاريلا، برجر مشوي على الفحم، خس، صوص شيدر", "img": "", "lt": 999, "hero_ok": false}, {"id": "i25", "n": "كريب سماش داون", "c": "كريب", "p": 185, "d": "جبنة موتزاريلا، برجر مشوي على الفحم، أصابع موتزاريلا، خس، صوص تيستي، صوص باربيكيو", "img": "", "lt": 999, "hero_ok": false}, {"id": "i26", "n": "كريب اون فاير", "c": "كريب", "p": 170, "d": "جبنة موتزاريلا، زنجر حار فريش، خس، هالوبينو، صوص حار، كاتشب و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i27", "n": "كريب الاكيل", "c": "كريب", "p": 200, "d": "جبنة موتزاريلا، برجر مشوى على الفحم، ستربس، بطاطس، حلقات البصل المقلية، صوص جبنة شيدر، كاتشب و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i28", "n": "بيف برجر اوريجنال", "c": "برجر", "p": 130, "d": "برجر مشوى على الفحم، خس، طماطم، بصل، صوص تيستى و كاتشب", "img": "", "lt": 999, "hero_ok": false}, {"id": "i29", "n": "تشيز برجر", "c": "برجر", "p": 145, "d": "برجر مشوى على الفحم، خس، طماطم و صوص جبنة شيدر", "img": "", "lt": 999, "hero_ok": false}, {"id": "i30", "n": "برجر باربيكيو رينج", "c": "برجر", "p": 145, "d": "برجر مشوى على الفحم، خس، طماطم، بصل، حلقات البصل المقلية و صوص الباربيكيو المدخن", "img": "", "lt": 999, "hero_ok": false}, {"id": "i31", "n": "برجر جوسى", "c": "برجر", "p": 175, "d": "برجر مشوى على الفحم، خس، طماطم، بصل، صوص تيستى، صوص جبنة، باربيكيو، كاتشب و موزاريلا ستيكس", "img": "", "lt": 999, "hero_ok": false}, {"id": "i32", "n": "برجر مشروم رانش", "c": "برجر", "p": 190, "d": "برجر مشوى على الفحم، خس، طماطم، بصل، مشروم، ضوض الرانش", "img": "", "lt": 999, "hero_ok": false}, {"id": "i33", "n": "برجر فورنو", "c": "برجر", "p": 190, "d": "برجر مشوى على الفحم، خس، طماطم، بصل، صوص تيستى، صوص جبنة، صوص باربيكيو، صوص كاتشب، 2 اصابع موتزاريلا و تركى مدخن", "img": "", "lt": 999, "hero_ok": false}, {"id": "i34", "n": "كوفتيرجر", "c": "برجر", "p": 130, "d": "قطع الكفتة المشوية على الفحم فى عيش البرجر، خس، طماطم، بصل، صوص تيستى و صوص باربيكيو", "img": "", "lt": 999, "hero_ok": false}, {"id": "i35", "n": "كوفتيرجر جبنة", "c": "برجر", "p": 140, "d": "قطع الكفتة المشوية على الفحم فى عيش البرجر، خس، طماطم، بصل و صوص الجبنة الشيدر", "img": "", "lt": 999, "hero_ok": false}, {"id": "i36", "n": "ساندوتش دجاج اوريجنال", "c": "ساندوتشات دجاج مقلى", "p": 130, "d": "شريحة من الدجاج المقلى، خس، طماطم، مايوزنيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i37", "n": "ساندوتش دجاج باربيكيو رينج", "c": "ساندوتشات دجاج مقلى", "p": 140, "d": "شريحة من الدجاج المقلى، خس، طماطم، حلقات البصل المقلية و صوص الباربيكيو المدخن", "img": "", "lt": 999, "hero_ok": false}, {"id": "i38", "n": "ساندوتش دجاج تركى رانش", "c": "ساندوتشات دجاج مقلى", "p": 140, "d": "شريحة من الدجاج المقلى، خس، طماطم، صوص الرانش و شريحة تركى مدخن", "img": "", "lt": 999, "hero_ok": false}, {"id": "i39", "n": "ساندوتش تشيز دجاج", "c": "ساندوتشات دجاج مقلى", "p": 135, "d": "شريحة من الدجاج المقلى، خس، طماطم و صوص الجبنة الشيدر", "img": "", "lt": 999, "hero_ok": false}, {"id": "i40", "n": "ساندوتش دجاج اند مور", "c": "ساندوتشات دجاج مقلى", "p": 140, "d": "شريحة من الدجاج المقلى، خس، طماطم، صوص التيستى، صوص الباربيكيو، صوص الكاتشب و شريحة تركى مدخن", "img": "", "lt": 999, "hero_ok": false}, {"id": "i41", "n": "ساندوتش دجاج فورنو", "c": "ساندوتشات دجاج مقلى", "p": 185, "d": "شريحة من الدجاج المقلى، خس، طماطم، صوص التيستى، صوص الباربيكيو، صوص الجبنة، موزاريلا ستيكس و شريحة تركى مدخن", "img": "", "lt": 999, "hero_ok": false}, {"id": "i42", "n": "ساندوتش كفتة صاج", "c": "ساندوتشات مشاوى", "p": 90, "d": "عيش صاج، كفتة مشوية على الفحم، صوص طحينة و سلطة فورنو المميزة", "img": "", "lt": 999, "hero_ok": false}, {"id": "i43", "n": "ساندوتش شيش طاووق صاج", "c": "ساندوتشات مشاوى", "p": 85, "d": "عيش صاج، قطع الشيش طاووق المشوية فحم، صوص الكوكتيل، خيار مخلل و كابوتشا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i44", "n": "سندوتش فاهيتا صاج", "c": "ساندوتشات مشاوى", "p": 70, "d": "عيش صاج، قطع فاهيتا الدجاج، بصل فريش، فلفل فريش، زيتون، جبنة موتزاريلا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i45", "n": "سندوتش صدور دجاج صاج", "c": "ساندوتشات مشاوى", "p": 85, "d": "عيش صاج، قطع صدور الدجاج المشوية على الفحم، كابوتشا، صوص الرانش و خيار مخلل", "img": "", "lt": 999, "hero_ok": false}, {"id": "i46", "n": "سندوتش زنجر صاج", "c": "ساندوتشات مشاوى", "p": 85, "d": "قطع الاستربس المقلية، خس و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i47", "n": "سندوتش زنجر حارصاج", "c": "ساندوتشات مشاوى", "p": 85, "d": "قطع الاستربس المقلية، خس و مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i48", "n": "وجبة مكس جريل", "c": "وجبات", "p": 220, "d": "ارز بسمتى، قطعة صدور مشوية، 2 قطعة كفتة، 2 قطعة شيش طاووق، سلطة، طحينة، بطاطس و عيش", "img": "", "lt": 999, "hero_ok": false}, {"id": "i49", "n": "وجبة فورنو شيش طاووق", "c": "وجبات", "p": 150, "d": "ارز بسمتى، 5 قطعة شيش طاووق، سلطة، طحينة، بطاطس و عيش", "img": "", "lt": 999, "hero_ok": false}, {"id": "i50", "n": "وجبة فاهيتا", "c": "وجبات", "p": 135, "d": "ارز بسمتى، فاهيتا دجاج، سلطة، طحينة، بطاطس و عيش", "img": "", "lt": 999, "hero_ok": false}, {"id": "i51", "n": "وجبة زنجر حار", "c": "وجبات", "p": 180, "d": "ارز بسمتى، 3 قطعة زنجر حار، صوص رانش، صوص كاتشب او صوص مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i52", "n": "وجبة زنجر", "c": "وجبات", "p": 180, "d": "ارز بسمتى، 3 قطعة زنجر ، صوص رانش، صوص كاتشب او صوص مايونيز", "img": "", "lt": 999, "hero_ok": false}, {"id": "i53", "n": "وجبة صدور مشويه", "c": "وجبات", "p": 170, "d": "ارز بسمتى، 2 صدور مشوية، سلطة، طحينة، بطاطس و عيش", "img": "", "lt": 999, "hero_ok": false}, {"id": "i54", "n": "وجبة كفتة مشوى فحم", "c": "وجبات", "p": 160, "d": "ارز بسمتى، 5 قطعة كفتة، سلطة، طحينة، بطاطس و عيش غير متاح", "img": "", "lt": 999, "hero_ok": false}, {"id": "i55", "n": "وجبة 2 قطع ورك", "c": "دجاج بروستد", "p": 130, "d": "2 قطعة من الدجاج البروست الحار المقرمش، بطاطس، ثومية و خبز غير متاح", "img": "", "lt": 999, "hero_ok": false}, {"id": "i56", "n": "وجبة 2 قطع صدر", "c": "دجاج بروستد", "p": 160, "d": "2 قطعة من الدجاج البروست الحار المقرمش، بطاطس، ثومية و خبز غير متاح", "img": "", "lt": 999, "hero_ok": false}, {"id": "i57", "n": "وجبة 3 قطع", "c": "دجاج بروستد", "p": 240, "d": "3 قطع من الدجاج البروستد المقرمش، بطاطس، ثومية، كلو سلو و خبز غير متاح", "img": "", "lt": 999, "hero_ok": false}, {"id": "i58", "n": "وجبة 4 قطع", "c": "دجاج بروستد", "p": 300, "d": "4 قطع من الدجاج البروستد المقرمش، بطاطس، ثومية، كلو سلو و خبز غير متاح", "img": "", "lt": 999, "hero_ok": false}, {"id": "i59", "n": "وجبة 6 قطع", "c": "دجاج بروستد", "p": 450, "d": "6 قطع من الدجاج البروست المقرمش، بطاطس عائلى، ثومية و خبز غير متاح", "img": "", "lt": 999, "hero_ok": false}, {"id": "i60", "n": "وجبة 8 قطع", "c": "دجاج بروستد", "p": 540, "d": "8 قطع من الدجاج البروست المقرمش، بطاطس عائلى، ثومية و خبز غير متاح", "img": "", "lt": 999, "hero_ok": false}, {"id": "i61", "n": "مكرونة نجرسكو فورنو", "c": "مكرونة", "p": 105, "d": "مكرونة بنا، صوص احمر و صدور دجاج مشوى فحم", "img": "", "lt": 999, "hero_ok": false}, {"id": "i62", "n": "مكرونة دجاج الفريدو", "c": "مكرونة", "p": 95, "d": "مكرونة بنا، صوص نجرسكو، صدور مشوى فحم و موتزاريلا", "img": "", "lt": 999, "hero_ok": false}, {"id": "i63", "n": "مكرونة فورنو", "c": "مكرونة", "p": 80, "d": "مكرونة بنا، صوص الفريدو، صدور دجاج مشوى فحم غير متاح", "img": "", "lt": 999, "hero_ok": false}, {"id": "i64", "n": "باكت بطاطس", "c": "مقبلات", "p": 40, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i65", "n": "دجاج كرسبى بطاطس", "c": "مقبلات", "p": 90, "d": "بطاطس، قطع الكرسبى المقلية، صوص الجبنة، صوص التيستى و صوص الباربيكيو", "img": "", "lt": 999, "hero_ok": false}, {"id": "i66", "n": "دجاج تركى بطاطس", "c": "مقبلات", "p": 100, "d": "بطاطس، قطع الكرسبى المقلية، صوص الجبنة، صوص التيستى، صوص الباربيكيو و تركى مدخن", "img": "", "lt": 999, "hero_ok": false}, {"id": "i67", "n": "2 اصابع موتزاريلا", "c": "مقبلات", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i68", "n": "6 حلقات بصل", "c": "مقبلات", "p": 45, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i69", "n": "سلطة كول سلو", "c": "مقبلات", "p": 35, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i70", "n": "علبة ثومية", "c": "مقبلات", "p": 25, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i71", "n": "قطعة ستربس", "c": "مقبلات", "p": 55, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i72", "n": "صوص رانش", "c": "صوصات", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i73", "n": "صوص باربيكيو", "c": "صوصات", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i74", "n": "صوص تيستى", "c": "صوصات", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i75", "n": "صوص جبنة", "c": "صوصات", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i76", "n": "صوص حار", "c": "صوصات", "p": 30, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i77", "n": "كاتشب", "c": "صوصات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}, {"id": "i78", "n": "مايونيز", "c": "صوصات", "p": 15, "d": "", "img": "", "lt": 999, "hero_ok": false}];
-var OFFER={"id": "of1", "n": "فورنو", "c": "ساندوتشات وكريب", "p": 0, "d": "من قسم ساندوتشات وكريب", "img": "g01"};
+var OFFER={"id": "of1", "n": "فورنو", "c": "بيتزا ومخبوزات", "p": 0, "d": "من قسم بيتزا ومخبوزات", "img": "g01"};
 var CATIMG={};var CATCOV={};(function(){var tot={},ph={};D.forEach(function(x){tot[x.c]=(tot[x.c]||0)+1;if(x.img)ph[x.c]=(ph[x.c]||0)+1;});for(var k in tot){CATCOV[k]=(ph[k]||0)/tot[k];}})();
 D.forEach(function(x){ if(!CATIMG[x.c]) CATIMG[x.c]=x.img; });
 var activeCat="الكل", query="";
@@ -1033,9 +1077,9 @@ var kids=$$("#sc3Copy > *").filter(function(el){ return el!==numEl; });
 var P=[
  {
   "num": "01",
-  "kicker": "ساندوتشات وكريب",
+  "kicker": "بيتزا ومخبوزات",
   "name": "فورنو",
-  "desc": "من قسم ساندوتشات وكريب",
+  "desc": "من قسم بيتزا ومخبوزات",
   "price": "٠",
   "alt": "فورنو"
  }
