@@ -36,6 +36,9 @@ h1 span{display:block}
 .tn{font-size:14.5px;font-weight:500;text-align:start}
 .tp{flex:0 0 auto;font-family:'Cairo';font-size:18px;font-weight:800;color:var(--ink);display:flex;align-items:baseline;gap:4px}
 .tp em{font-style:normal;font-family:'Tajawal';font-size:12px;font-weight:500;color:var(--gold)}
+.tp.range{flex-direction:column;align-items:flex-start;gap:2px}
+.tp.range .fr{font-family:'Tajawal';font-size:11px;font-weight:500;color:var(--gold);letter-spacing:.02em;unicode-bidi:plaintext}
+.tp .pn{display:flex;align-items:baseline;gap:4px;font-family:'Cairo';font-weight:800;unicode-bidi:plaintext}
 #cue,.cue{margin-top:0;display:flex;flex-direction:column;align-items:center}
 .cue i{width:9px;height:9px;border-right:1.6px solid var(--gold);border-bottom:1.6px solid var(--gold);transform:rotate(45deg);animation:drop 1.9s ease-in-out infinite}
 @keyframes drop{0%,100%{transform:translateY(0) rotate(45deg);opacity:.5}50%{transform:translateY(6px) rotate(45deg);opacity:1}}
@@ -101,14 +104,14 @@ footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;l
     <h1><span>الشرقاوى عين</span><span>شمس</span></h1>
     <div class="rule"></div>
     <p class="sub"><b>كبدة وفيلية</b> · القاهرة</p>
-    <ul class="trio"><li><span class="tn">ساندوتش فيليه</span><span class="tp">‏من ٢٠‏<em>ج.م</em></span></li><li><span class="tn">كيلو جمبري وسط</span><span class="tp">‏٤٨٠‏<em>ج.م</em></span></li><li><span class="tn">كيلو فيليه</span><span class="tp">‏٢٨٠‏<em>ج.م</em></span></li></ul>
+    <ul class="trio"><li><span class="tn">ساندوتش فيليه</span><span class="tp range"><span class="fr">يبدأ من</span><span class="pn">٢٠<em>ج.م</em></span></span></li><li><span class="tn">كيلو جمبري وسط</span><span class="tp"><span class="pn">‏٤٨٠‏<em>ج.م</em></span></span></li><li><span class="tn">كيلو فيليه</span><span class="tp"><span class="pn">‏٢٨٠‏<em>ج.م</em></span></span></li></ul>
     <div class="cue"><i></i></div>
   </div>
 </header>
 
 <div class="topbar">
-  <div class="in"><span class="brand">الشرقاوى عين شمس</span><span class="count">٥٠ صنف</span></div>
-  <nav class="rail"><a href="#s0">السلطات</a><a href="#s1">كبدة</a><a href="#s2">ميكس كبدة و مخ</a><a href="#s3">فيلية</a><a href="#s4">جمبري صغير</a><a href="#s5">جمبري وسط</a><a href="#s6">أطباق جانبية</a><a href="#s7">المشروبات</a></nav>
+  <div class="in"><span class="brand">الشرقاوى عين شمس</span><span class="count">٤٧ صنف</span></div>
+  <nav class="rail"><a href="#s0">السلطات</a><a href="#s1">كبدة</a><a href="#s2">ميكس كبدة و مخ</a><a href="#s3">فيلية</a><a href="#s4">جمبري صغير</a><a href="#s5">جمبري وسط</a><a href="#s6">أطباق جانبية</a></nav>
 </div>
 
 <main>
@@ -119,7 +122,6 @@ footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;l
 <section class="sec" id="s4"><h2><b>جمبري صغير</b></h2><ul><li class="it"><div class="txt"><h3>كيلو جمبري صغير</h3></div><div class="pr">‏٣٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>٣/٤ كيلو جمبري صغير</h3></div><div class="pr">‏٢٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>١/٢ كيلو جمبري صغير</h3></div><div class="pr">‏١٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>١/٤ كيلو جمبري صغير</h3></div><div class="pr">‏٩٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>١/٨ كيلو جمبري صغير</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش جمبري صغير</h3></div><div class="pr">‏٢٠ – ٣٠‏<em>ج.م</em></div></li></ul></section>
 <section class="sec" id="s5"><h2><b>جمبري وسط</b></h2><ul><li class="it"><div class="txt"><h3>كيلو جمبري وسط</h3></div><div class="pr">‏٤٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ثلاث ارباع كيلو جمبري وسط</h3></div><div class="pr">‏٣٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>نصف كيلو جمبري وسط</h3></div><div class="pr">‏٢٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ربع كيلو جمبري وسط</h3></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ثمن كيلو جمبري وسط</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش جمبري وسط</h3></div><div class="pr">‏٣٠ – ٤٠‏<em>ج.م</em></div></li></ul></section>
 <section class="sec" id="s6"><h2><b>أطباق جانبية</b></h2><ul><li class="it"><div class="txt"><h3>باكيت بطاطس</h3></div><div class="pr">‏١٥ – ٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ارز صيادية</h3></div><div class="pr">‏١٥ – ٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ارز بالجمبري الصغير</h3></div><div class="pr">‏٥٠ – ٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ارز بالجمبري الوسط</h3></div><div class="pr">‏٦٥ – ٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ارز بالكبدة</h3></div><div class="pr">‏٤٠ – ٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ارز بالفيليه</h3></div><div class="pr">‏٤٥ – ٥٥‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s7"><h2><b>المشروبات</b></h2><ul><li class="it"><div class="txt"><h3>بيبسي</h3></div><div class="pr">‏١٢ – ٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مياه معدنية صغيرة</h3></div><div class="pr">‏٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مياه معدنية كبيرة</h3></div><div class="pr">‏١٠‏<em>ج.م</em></div></li></ul></section>
 </main>
 
 <div class="cta">

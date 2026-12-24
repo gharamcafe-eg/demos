@@ -36,6 +36,9 @@ h1 span{display:block}
 .tn{font-size:14.5px;font-weight:500;text-align:start}
 .tp{flex:0 0 auto;font-family:'Cairo';font-size:18px;font-weight:800;color:var(--ink);display:flex;align-items:baseline;gap:4px}
 .tp em{font-style:normal;font-family:'Tajawal';font-size:12px;font-weight:500;color:var(--gold)}
+.tp.range{flex-direction:column;align-items:flex-start;gap:2px}
+.tp.range .fr{font-family:'Tajawal';font-size:11px;font-weight:500;color:var(--gold);letter-spacing:.02em;unicode-bidi:plaintext}
+.tp .pn{display:flex;align-items:baseline;gap:4px;font-family:'Cairo';font-weight:800;unicode-bidi:plaintext}
 #cue,.cue{margin-top:0;display:flex;flex-direction:column;align-items:center}
 .cue i{width:9px;height:9px;border-right:1.6px solid var(--gold);border-bottom:1.6px solid var(--gold);transform:rotate(45deg);animation:drop 1.9s ease-in-out infinite}
 @keyframes drop{0%,100%{transform:translateY(0) rotate(45deg);opacity:.5}50%{transform:translateY(6px) rotate(45deg);opacity:1}}
@@ -101,7 +104,7 @@ footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;l
     <h1><span>تشيكن ريان</span></h1>
     <div class="rule"></div>
     <p class="sub"><b>بروست وبرجر</b> · القاهرة</p>
-    <ul class="trio"><li><span class="tn">ساندوتش برجر جبنة</span><span class="tp">‏من ١١٥‏<em>ج.م</em></span></li><li><span class="tn">وجبة ١٥ قطع استربس</span><span class="tp">‏٦٥٠‏<em>ج.م</em></span></li><li><span class="tn">ريزو حار</span><span class="tp">‏٨٥‏<em>ج.م</em></span></li></ul>
+    <ul class="trio"><li><span class="tn">ساندوتش برجر جبنة</span><span class="tp range"><span class="fr">يبدأ من</span><span class="pn">١١٥<em>ج.م</em></span></span></li><li><span class="tn">وجبة ١٥ قطع استربس</span><span class="tp"><span class="pn">‏٦٥٠‏<em>ج.م</em></span></span></li><li><span class="tn">ريزو حار</span><span class="tp"><span class="pn">‏٨٥‏<em>ج.م</em></span></span></li></ul>
     <div class="cue"><i></i></div>
   </div>
 </header>
