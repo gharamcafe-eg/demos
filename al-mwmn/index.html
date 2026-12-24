@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>آل مؤمن — المنيو والأسعار</title>
+<meta name="description" content="منيو آل مؤمن بأسعاره — ساندوتشات شرقي في الاسكندرية.">
+<meta name="theme-color" content="#0B0908">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0B0908;--ink:#F6EFE4;--dim:#A2957F;--gold:#C9A227;--line:rgba(246,239,228,.10)}
+html{scroll-behavior:smooth;background:var(--bg);scrollbar-width:none;-ms-overflow-style:none}
+html::-webkit-scrollbar{display:none;width:0}
+html::-webkit-scrollbar-thumb{background:transparent}
+html::-webkit-scrollbar-track{background:transparent}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:96px}
+h1,h2,h3,.brand{font-family:'Cairo',sans-serif}
+
+/* ---------------- HERO : type only ---------------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:stretch;padding:30px 20px 118px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 460px at 50% 34%,rgba(201,162,39,.10),transparent 70%);pointer-events:none}
+.hero-in{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;text-align:center;max-width:760px;margin-inline:auto;gap:10px}
+.corner{position:absolute;top:22px;inset-inline-start:22px;width:26px;height:26px;border-top:1px solid rgba(201,162,39,.55);border-inline-start:1px solid rgba(201,162,39,.55);pointer-events:none}
+.kicker{font-size:11.5px;letter-spacing:.34em;color:var(--gold)}
+h1{font-weight:900;font-size:clamp(40px,12.4vw,88px);line-height:1.07;letter-spacing:-1px;display:flex;flex-direction:column;gap:2px}
+h1 span{display:block}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);width:0;margin:6px 0;animation:grow 1.3s .3s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes grow{to{width:min(220px,60vw)}}
+.sub{color:var(--dim);font-size:15px;font-weight:400}
+.sub b{color:var(--ink);font-weight:500}
+.trio{list-style:none;margin-top:0;display:flex;flex-direction:column;gap:9px;width:100%;max-width:420px}
+.trio li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:12px;padding:11px 14px;background:rgba(246,239,228,.02)}
+.tn{font-size:14.5px;font-weight:500;text-align:start}
+.tp{flex:0 0 auto;font-family:'Cairo';font-size:18px;font-weight:800;color:var(--ink);display:flex;align-items:baseline;gap:4px}
+.tp em{font-style:normal;font-family:'Tajawal';font-size:12px;font-weight:500;color:var(--gold)}
+.tp.range{flex-direction:column;align-items:flex-start;gap:2px}
+.tp.range .fr{font-family:'Tajawal';font-size:11px;font-weight:500;color:var(--gold);letter-spacing:.02em;unicode-bidi:plaintext}
+.tp .pn{display:flex;align-items:baseline;gap:4px;font-family:'Cairo';font-weight:800;unicode-bidi:plaintext}
+#cue,.cue{margin-top:0;display:flex;flex-direction:column;align-items:center}
+.cue i{width:9px;height:9px;border-right:1.6px solid var(--gold);border-bottom:1.6px solid var(--gold);transform:rotate(45deg);animation:drop 1.9s ease-in-out infinite}
+@keyframes drop{0%,100%{transform:translateY(0) rotate(45deg);opacity:.5}50%{transform:translateY(6px) rotate(45deg);opacity:1}}
+
+/* ---------------- MENU ---------------- */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(11,9,8,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topbar .in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 18px;width:min(880px,100%);margin-inline:auto}
+.brand{font-size:16px;font-weight:800}
+.count{font-size:12.5px;color:var(--dim)}
+nav.rail{display:flex;gap:9px;overflow-x:auto;padding:0 18px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch;width:min(880px,100%);margin-inline:auto}
+nav.rail::-webkit-scrollbar{display:none}
+nav.rail a{flex:0 0 auto;font-size:13px;color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 13px;white-space:nowrap;transition:.25s}
+nav.rail a:hover,nav.rail a:active{color:var(--ink);border-color:rgba(201,162,39,.5)}
+main{width:min(880px,100%);margin-inline:auto;padding:26px 18px 140px}
+.sec{margin-bottom:36px;scroll-margin-top:120px}
+.sec h2{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;color:var(--gold);margin-bottom:12px}
+.sec h2 b{font-weight:800}
+.sec h2 em{font-style:normal;font-family:'Tajawal';font-size:11.5px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.sec h2::after{content:"";flex:1;min-width:20px;height:1px;background:var(--line)}
+ul{list-style:none}
+.it{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(246,239,228,.055)}
+.it:last-child{border-bottom:0}
+.txt h3{font-size:18px;font-weight:600;line-height:1.4}
+.txt p{margin-top:4px;font-size:12.5px;color:var(--dim);font-weight:300;line-height:1.6;max-width:34ch}
+.pr{flex:0 0 auto;font-family:'Cairo';font-size:21px;font-weight:800;color:var(--ink);letter-spacing:-.2px;white-space:nowrap;display:flex;align-items:baseline;gap:5px}
+.pr em{font-style:normal;font-family:'Tajawal';font-size:12.5px;font-weight:500;color:var(--gold)}
+
+/* ---------------- CTA + FOOTER ---------------- */
+.cta{position:fixed;inset-inline:0;bottom:0;z-index:30;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 58%,rgba(11,9,8,0))}
+.cta a{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:420px;margin-inline:auto;background:var(--gold);color:#1A1204;text-decoration:none;font-family:'Cairo';font-weight:800;font-size:16px;padding:15px 18px;border-radius:14px}
+.cta a svg{width:20px;height:20px;flex:0 0 auto}
+footer{padding:0 18px 46px;text-align:center;color:var(--dim);font-size:12px;line-height:1.9}
+footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;letter-spacing:.04em}
+
+/* ---------------- DESKTOP ---------------- */
+@media(min-width:900px){
+  .hero{min-height:100vh;padding:40px 24px 112px}
+  .hero-in{max-width:820px}
+  h1{font-size:clamp(56px,6.6vw,96px);letter-spacing:-1.6px}
+  .rule{margin:8px 0}
+  .sub{font-size:16.5px}
+  .trio{flex-direction:row;max-width:none;gap:12px;margin-top:0;justify-content:center}
+  .trio li{flex:1 1 0;max-width:250px;flex-direction:column;align-items:flex-start;text-align:start;gap:8px;padding:14px 16px}
+  .tn{font-size:15px}
+  .tp{font-size:17px}
+  .cue{margin-top:0}
+  main{padding:34px 24px 150px}
+  .cta a{max-width:320px}
+  .topbar .in,nav.rail{width:min(980px,100%)}
+  main{width:min(980px,100%)}
+  .sec h2{font-size:16px}
+  .it{padding:15px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="corner" aria-hidden="true"></span>
+  <div class="hero-in">
+    <div class="kicker">المنيو</div>
+    <h1><span>آل مؤمن</span></h1>
+    <div class="rule"></div>
+    <p class="sub"><b>ساندوتشات شرقي</b> · الاسكندرية</p>
+    <ul class="trio"><li><span class="tn">كريب مكس لحوم</span><span class="tp"><span class="pn">‏٧٥‏<em>ج.م</em></span></span></li><li><span class="tn">ساندوتش بانيه فريش</span><span class="tp"><span class="pn">‏٧٠‏<em>ج.م</em></span></span></li><li><span class="tn">برجر دجاج كرانشي</span><span class="tp"><span class="pn">‏٦٠‏<em>ج.م</em></span></span></li></ul>
+    <div class="cue"><i></i></div>
+  </div>
+</header>
+
+<div class="topbar">
+  <div class="in"><span class="brand">آل مؤمن</span><span class="count">١٧١ صنف</span></div>
+  <nav class="rail"><a href="#s0">سلطات</a><a href="#s1">ساندوتشات شرقي</a><a href="#s2">ساندوتشات اللحوم</a><a href="#s3">ساندوتشات الدجاج</a><a href="#s4">العلب</a><a href="#s5">باكيت</a><a href="#s6">المكرونة</a><a href="#s7">الصواريخ السورى</a><a href="#s8">كريب حادق</a><a href="#s9">الاطباق</a><a href="#s10">الكريب الحلو</a><a href="#s11">ساندوتشات الحلو</a></nav>
+</div>
+
+<main>
+<section class="sec" id="s0"><h2><b>سلطات</b></h2><ul><li class="it"><div class="txt"><h3>سلطة خضراء</h3></div><div class="pr">‏١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة طحينة</h3></div><div class="pr">‏١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة ثومية</h3></div><div class="pr">‏١٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s1"><h2><b>ساندوتشات شرقي</b></h2><ul><li class="it"><div class="txt"><h3>ساندوتش فول بالخلطة</h3></div><div class="pr">‏٨ – ١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فول مخصوص</h3></div><div class="pr">‏٩ – ١١‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فول قدرة</h3></div><div class="pr">‏٩ – ١١‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فول اسكندراني</h3></div><div class="pr">‏٩ – ١١‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فول بالزيت</h3><p>ذرة او حار</p></div><div class="pr">‏١٠ – ١٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فول بالزيت الزيتون</h3></div><div class="pr">‏١١ – ١٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش ميكس فول</h3></div><div class="pr">‏١١ – ١٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فول بالبيض المسلوق</h3></div><div class="pr">‏١٤ – ١٦‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فول بالبيض المقلي</h3></div><div class="pr">‏١٥ – ١٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فول بالسجق و الخلطة</h3></div><div class="pr">‏١٦ – ١٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فول بالسجق المشوي</h3></div><div class="pr">‏١٨ – ٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فول بالبسطرمة</h3></div><div class="pr">‏١٨ – ٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طعمية</h3></div><div class="pr">‏٨ – ١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طعمية مخصوص</h3></div><div class="pr">‏٩ – ١١‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طعمية محشية</h3></div><div class="pr">‏٩ – ١١‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طعمية بالبيض المسلوق</h3></div><div class="pr">‏١٤ – ١٦‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طعمية بيض مقلى</h3></div><div class="pr">‏١٥ – ١٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طعمية و بابا غنوج</h3></div><div class="pr">‏١٢ – ١٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طعمية بالباذنجان</h3></div><div class="pr">‏١٢ – ١٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طعمية بالمسقعة</h3></div><div class="pr">‏١٢ – ١٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طعمية بالبطاطس</h3></div><div class="pr">‏١٢ – ١٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طعمية و جبنة قريش</h3></div><div class="pr">‏١٢ – ١٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طعمية و جبنة قديمة</h3></div><div class="pr">‏١٢ – ١٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طعمية و جبنة نستو</h3></div><div class="pr">‏١٢ – ١٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طعمية و بسطرمة</h3></div><div class="pr">‏١٣ – ١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طعمية و ميكس جبن</h3></div><div class="pr">‏١٦ – ١٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بطاطس</h3></div><div class="pr">‏١١ – ١٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بطاطس كاتشب و مايونيز</h3></div><div class="pr">‏١٢ – ١٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش شيبسي</h3></div><div class="pr">‏١١ – ١٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش شيبسى كاتشب و مايونيز</h3></div><div class="pr">‏١٢ – ١٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بطاطس موتزاريلا</h3></div><div class="pr">‏٢١ – ٢٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بطاطس و بيض مسلوق</h3></div><div class="pr">‏١٦ – ١٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بطاطس بيوريه</h3></div><div class="pr">‏١٠ – ١٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بطاطس بيوريه و بيض مسلوق</h3></div><div class="pr">‏١٦ – ١٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بطاطس بيوريه و بيض مقلي</h3></div><div class="pr">‏١٧ – ١٩‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بطاطس و باذنجان</h3></div><div class="pr">‏١٢ – ١٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بيض مسلوق</h3></div><div class="pr">‏١٠ – ١٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش اومليت</h3></div><div class="pr">‏١٢ – ١٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بيض بالبسطرمة</h3></div><div class="pr">‏١٨ – ٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بيض بالسجق</h3></div><div class="pr">‏١٨ – ٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بيض اسباني</h3></div><div class="pr">‏٢٠ – ٢٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بيتزا</h3></div><div class="pr">‏٢٠ – ٢٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش اف ١٦</h3></div><div class="pr">‏٢٢ – ٢٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش شكشوكة</h3></div><div class="pr">‏١٥ – ١٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش عجة فرنساوي</h3></div><div class="pr">‏١٠ – ١٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش باذنجان مقلي</h3></div><div class="pr">‏٩ – ١١‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش مسقعة</h3></div><div class="pr">‏٩ – ١١‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بابا غنوج</h3></div><div class="pr">‏١٠ – ١٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش ديناميت المؤمن</h3></div><div class="pr">‏١٥ – ١٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش جبنة قريش بالطماطم</h3></div><div class="pr">‏٩ – ١١‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش جبنة قديمة بالطماطم</h3></div><div class="pr">‏١٠ – ١٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش جبنة تركى مقلية</h3></div><div class="pr">‏١٨ – ٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جرين برجر سادة صغير</h3></div><div class="pr">‏١٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جرين برجر جبنة صغير</h3></div><div class="pr">‏٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جرين برجر جبنة جامبو</h3></div><div class="pr">‏٢٣‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s2"><h2><b>ساندوتشات اللحوم</b></h2><ul><li class="it"><div class="txt"><h3>ساندوتش كبدة اسكندراني</h3></div><div class="pr">‏١٥ – ٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش كلاوي</h3></div><div class="pr">‏١٥ – ٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش سجق اسكندراني</h3></div><div class="pr">‏١٨ – ٢٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش سجق مشوي</h3></div><div class="pr">‏٢٧ – ٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش كفتة مشوية</h3></div><div class="pr">‏٣٥ – ٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش سوسيس</h3></div><div class="pr">‏٣٥ – ٤٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش ميكسيكانو</h3></div><div class="pr">‏٤٠ – ٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر جامبو دبل بصوص البيج تيستي</h3></div><div class="pr">‏٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر جامبو بصوص البيج تيستي</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر جامبوميكس جبن</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر جامبو بيض و ميكس جبنة</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر جامبو سادة</h3></div><div class="pr">‏٤٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر جامبو بالجبنة</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر جامبو بالبيض</h3></div><div class="pr">‏٥٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر بالجبنة و البيض</h3></div><div class="pr">‏٤٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر جبنة</h3></div><div class="pr">‏٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر بيض</h3></div><div class="pr">‏٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر سادة</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s3"><h2><b>ساندوتشات الدجاج</b></h2><ul><li class="it"><div class="txt"><h3>ساندوتش فراخ بانيه</h3></div><div class="pr">‏٢٠ – ٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فراخ كريسبي</h3></div><div class="pr">‏٢٠ – ٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بانيه فريش</h3></div><div class="pr">‏٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فراخ استربس</h3></div><div class="pr">‏٤٥ – ٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش شيش طاووق</h3></div><div class="pr">‏٤٥ – ٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر دجاج كرانشي</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فراخ برجر</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر فراخ جبنة</h3></div><div class="pr">‏٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر فراخ بالبيض</h3></div><div class="pr">‏٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر فراخ مكس</h3><p>بيض و جبنة</p></div><div class="pr">‏٤٢‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s4"><h2><b>العلب</b></h2><ul><li class="it"><div class="txt"><h3>علبة فول سادة</h3></div><div class="pr">‏٨ – ١٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة فول بالخلطة</h3></div><div class="pr">‏١٠ – ٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة فول اسكندراني</h3></div><div class="pr">‏١١ – ٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة فول بالزيت</h3><p>زيتون، حار او ذرة</p></div><div class="pr">‏١١ – ٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة فول بالسجق</h3></div><div class="pr">‏١٩ – ٣٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة عجينة طعمية</h3></div><div class="pr">‏١٢ – ١٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة باذنجان مقلي</h3></div><div class="pr">‏١١ – ٢١‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة مسقعة</h3></div><div class="pr">‏١١ – ٢١‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة بابا غنوج</h3></div><div class="pr">‏١٤ – ٢٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة جبنة قريش بالطماطم</h3></div><div class="pr">‏١٢ – ٢٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة جبنة قديمة بالطماطم</h3></div><div class="pr">‏١٤ – ٢٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة بطاطس بوريه</h3></div><div class="pr">‏١٢ – ٢٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة كبدة اسكندراني</h3></div><div class="pr">‏٣٢ – ٤٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة كلاوى</h3></div><div class="pr">‏٢٢ – ٤٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة سجق خلطة</h3></div><div class="pr">‏٤٠ – ٥٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>علبة سجق مشوى</h3></div><div class="pr">‏٥٠ – ٦٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s5"><h2><b>باكيت</b></h2><ul><li class="it"><div class="txt"><h3>قرص فلافل بالسمسم</h3></div><div class="pr">‏٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قرص فلافل محشية</h3></div><div class="pr">‏٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قرص فلافل بالجبنة النستو</h3></div><div class="pr">‏٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قرص فلافل بالبسطرمة</h3></div><div class="pr">‏٩‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قرص فلافل ميكس</h3></div><div class="pr">‏١١‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قرص عين كتكوت</h3></div><div class="pr">‏١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيضة مسلوقة</h3></div><div class="pr">‏٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قطعة عجة فرنساوي</h3></div><div class="pr">‏٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بطاطس</h3></div><div class="pr">‏١٥ – ٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شيبسي</h3></div><div class="pr">‏١٢‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s6"><h2><b>المكرونة</b></h2><ul><li class="it"><div class="txt"><h3>مكرونة بالصلصة</h3></div><div class="pr">‏٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة بالكبدة</h3></div><div class="pr">‏٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة بالسجق الإسكندراني</h3></div><div class="pr">‏٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة بالسجق المشوى</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة بالسوسيس</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة مع مشكل لحم</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة مع بانيه</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة مع استربس</h3><p>حار</p></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة بالشيش طاووق</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة مكس فراخ</h3></div><div class="pr">‏٧٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s7"><h2><b>الصواريخ السورى</b></h2><ul><li class="it"><div class="txt"><h3>صاروخ طعمية سورى</h3></div><div class="pr">‏٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صاروخ ديناميت سورى</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صاروخ بطاطس سورى</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صاروخ بطاطس بالموتزاريلا سورى</h3></div><div class="pr">‏٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صاروخ كبدة سورى</h3></div><div class="pr">‏٤٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صاروخ سجق اسكندرانى سورى</h3></div><div class="pr">‏٤٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صاروخ سجق مشوي سورى</h3></div><div class="pr">‏٥٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صاروخ سوسيس سورى</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صاروخ بانيه سورى</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صاروخ كرسبى سورى</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صاروخ استربس سورى</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صاروخ شيش طاووق سورى</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صاروخ مكس دجاج سورى</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صاروخ مكس جبن سورى</h3></div><div class="pr">‏٥٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s8"><h2><b>كريب حادق</b></h2><ul><li class="it"><div class="txt"><h3>كريب بطاطس</h3></div><div class="pr">‏٤٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب عشاق الجبنة</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب مشروم</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب كبدة</h3></div><div class="pr">‏٤٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب سجق اسكندرانى</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب سجق مشوى</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب سوسيس</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب بسطرمة</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب كفتة مشوية</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب مكس لحوم</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب مكس دجاج</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب بانيه</h3></div><div class="pr">‏٥٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب بانيه فريش</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب زنجر</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب شيش طاووق</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب تونة</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s9"><h2><b>الاطباق</b></h2><ul><li class="it"><div class="txt"><h3>طبق بيض اومليت</h3></div><div class="pr">‏٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طبق شكشوكة</h3></div><div class="pr">‏٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طبق بيض سجق</h3></div><div class="pr">‏٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طبق بيض بسطرمة</h3></div><div class="pr">‏٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>عيش بسكويت</h3></div><div class="pr">‏٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طبق باذنجان مخلل</h3></div><div class="pr">‏٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مخلل</h3></div><div class="pr">‏٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s10"><h2><b>الكريب الحلو</b></h2><ul><li class="it"><div class="txt"><h3>كريب نوتيلا</h3></div><div class="pr">‏٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب نوتيلا مكسرات</h3></div><div class="pr">‏٤٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب نوتيلا فواكه</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب نوتيلا مكس</h3></div><div class="pr">‏٥٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s11"><h2><b>ساندوتشات الحلو</b></h2><ul><li class="it"><div class="txt"><h3>ساندوتش حلاوة بالقشطة</h3></div><div class="pr">‏١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش مربى بالقشطة</h3></div><div class="pr">‏١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش قشطة بالعسل</h3></div><div class="pr">‏١٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش سكلانس بالعسل</h3></div><div class="pr">‏١٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش سكلانس بالنوتيلا</h3></div><div class="pr">‏٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش نوتيلا</h3></div><div class="pr">‏١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش نوتيلا بالقشطة</h3></div><div class="pr">‏١٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش نوتيلا بالحلاوة</h3></div><div class="pr">‏١٧‏<em>ج.م</em></div></li></ul></section>
+</main>
+
+<div class="cta">
+  <a href="https://wa.me/201007736720" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6 0-1.2.6-1.8.9-2.1.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.2.1.6-.1 1.1Z"/></svg>
+    اطلب من آل مؤمن
+  </a>
+</div>
+
+<footer>
+  <div class="ph">٠١٠٠٧٧٣٦٧٢٠</div>
+  الأسعار والمنيو من مطعم آل مؤمن<br>
+  صفحة تجريبية من إنستنكت
+</footer>
+
+</body>
+</html>
