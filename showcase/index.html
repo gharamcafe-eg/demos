@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مواقع مطاعم بأسعارها وصورها</title>
+<meta name="description" content="مواقع جاهزة لمطاعم مصرية — المنيو بأسعاره وصور المطعم، على الموبايل.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;500;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#070708;--panel:#0E0E10;--line:rgba(255,255,255,.09);--ink:#F4F0E9;--dim:#8C8579;--gold:#C9A227}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.brand{font-family:'Alexandria',sans-serif}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+header.top{min-height:78svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;overflow:hidden;padding:70px 0 40px}
+header.top::before{content:"";position:absolute;inset:0;background:radial-gradient(760px 520px at 50% 18%,rgba(201,162,39,.13),transparent 70%),radial-gradient(600px 460px at 80% 92%,rgba(140,47,32,.10),transparent 72%);pointer-events:none}
+.mark{width:46px;height:46px;border-radius:50%;border:1px solid rgba(201,162,39,.55);display:grid;place-items:center;color:var(--gold);font-size:15px;margin-bottom:26px;position:relative;z-index:1}
+h1{font-size:clamp(30px,7.2vw,64px);font-weight:800;line-height:1.18;letter-spacing:-.5px;position:relative;z-index:1}
+h1 span{color:var(--gold)}
+.sub{margin-top:16px;color:var(--dim);font-size:clamp(14px,3.6vw,17px);font-weight:300;position:relative;z-index:1}
+.cue{margin-top:34px;color:var(--dim);font-size:12.5px;letter-spacing:.14em;position:relative;z-index:1}
+.cue::after{content:"";display:block;width:1px;height:34px;background:linear-gradient(var(--gold),transparent);margin:14px auto 0}
+section.grid-wrap{padding:10px 0 30px}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:12px;letter-spacing:.16em;margin:0 0 22px}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--gold);opacity:.7}
+.grid{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:620px){.grid{grid-template-columns:1fr 1fr;gap:20px}}
+@media(min-width:980px){.grid{grid-template-columns:repeat(3,1fr);gap:22px}}
+.card{display:block;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .5s,box-shadow .5s}
+.card:hover{transform:translateY(-4px);border-color:rgba(201,162,39,.45);box-shadow:0 22px 60px -28px rgba(0,0,0,.9)}
+.shot{position:relative;aspect-ratio:4/3;overflow:hidden;background:#111}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.1s cubic-bezier(.2,.7,.2,1);filter:saturate(1.02)}
+.card:hover .shot img{transform:scale(1.045)}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(7,7,8,.55) 0%,rgba(7,7,8,0) 45%)}
+.meta{padding:16px 18px 20px}
+.meta h3{font-size:clamp(17px,4.4vw,20px);font-weight:700;line-height:1.35}
+.meta p{margin-top:6px;color:var(--dim);font-size:13px;font-weight:300}
+footer.cta{margin-top:34px;padding:60px 0 70px;border-top:1px solid var(--line);text-align:center}
+footer.cta h2{font-size:clamp(22px,5.4vw,32px);font-weight:800;line-height:1.35}
+footer.cta p{margin-top:12px;color:var(--dim);font-size:14px;font-weight:300}
+.wa{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--gold);color:#14100A;text-decoration:none;font-weight:700;font-family:'Alexandria',sans-serif;font-size:15px;padding:15px 26px;border-radius:100px;transition:transform .3s,box-shadow .3s}
+.wa:hover{transform:translateY(-2px);box-shadow:0 16px 40px -18px rgba(201,162,39,.8)}
+.wa svg{width:19px;height:19px}
+.foot{padding:0 0 40px;text-align:center;color:#5F594F;font-size:11.5px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="mark">غ</div>
+    <h1>مواقع مطاعم <span>بأسعارها</span> وصورها</h1>
+    <p class="sub">منيو كامل بالأسعار، صور المطعم، وزرار واتساب — كل ده في صفحة واحدة تفتح على الموبايل في ثانية.</p>
+    <p class="cue">شوف الشغل</p>
+  </div>
+</header>
+<section class="grid-wrap">
+  <div class="wrap">
+    <p class="eyebrow">مطاعم اتعملها مواقع</p>
+    <div class="grid">
+      <a class="card" href="../demos/cookyp/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/cookyp/assets/m600s/g01.jpg" alt="كوكي بروست" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>كوكي بروست</h3><p>القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/malek-grill/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/malek-grill/assets/m600s/g01.jpg" alt="كبابجي ومشويات الملك" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>كبابجي ومشويات الملك</h3><p>التجمع الخامس</p></div>
+      </a>
+      <a class="card" href="../demos/tabarak/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/tabarak/assets/m600s/g01.jpg" alt="أسماك تبارك" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>أسماك تبارك</h3><p>مصر الجديدة</p></div>
+      </a>
+      <a class="card" href="../demos/aboghali/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/aboghali/assets/m600s/g01.jpg" alt="اسماك ابو غالي" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>اسماك ابو غالي</h3><p>مصر الجديدة - القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/kefak/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/kefak/assets/m600s/g01.jpg" alt="بيتزا وفطير علي كيفك" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>بيتزا وفطير علي كيفك</h3><p>الدخيلة - الإسكندرية</p></div>
+      </a>
+      <a class="card" href="../demos/crepe-club-xdnv/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/crepe-club-xdnv/assets/m600s/g01.jpg" alt="كريب كلوب" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>كريب كلوب</h3><p>سيدى جابر - الإسكندرية</p></div>
+      </a>
+      <a class="card" href="../demos/bolivar/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/bolivar/assets/m600s/g01.jpg" alt="مطعم وكافيه بوليفار" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>مطعم وكافيه بوليفار</h3><p>بني سويف</p></div>
+      </a>
+      <a class="card" href="../demos/a-class/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/a-class/assets/m600s/g01.jpg" alt="ايه-كلاس" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>ايه-كلاس</h3><p>بني سويف</p></div>
+      </a>
+      <a class="card" href="../demos/lamira/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/lamira/assets/m600s/g01.jpg" alt="لاميرا كافية" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>لاميرا كافية</h3><p>بني سويف</p></div>
+      </a>
+      <a class="card" href="../demos/naomi/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/naomi/assets/m600s/g01.jpg" alt="نعومي" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>نعومي</h3><p>الزمالك، القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/alegria/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/alegria/assets/m600s/g01.jpg" alt="مطعم وكافية أليجريا" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>مطعم وكافية أليجريا</h3><p>أسيوط</p></div>
+      </a>
+      <a class="card" href="../demos/pizza-el-mohandes/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/pizza-el-mohandes/assets/m600s/g01.jpg" alt="بيتزا المهندس" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>بيتزا المهندس</h3><p>القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/qaryet-el-sultan/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/qaryet-el-sultan/assets/m600s/g01.jpg" alt="قرية السلطان" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>قرية السلطان</h3><p>بني سويف</p></div>
+      </a>
+      <a class="card" href="../demos/el-hag-ashour-el-kababgy/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/el-hag-ashour-el-kababgy/assets/m600s/g01.jpg" alt="الحاج عاشور الكبابجى" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>الحاج عاشور الكبابجى</h3><p>شبرا الخيمة</p></div>
+      </a>
+      <a class="card" href="../demos/baskota/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/baskota/assets/m600s/g01.jpg" alt="بسكلتة" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>بسكلتة</h3><p>الإسماعيلية</p></div>
+      </a>
+      <a class="card" href="../demos/el-soltan/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/el-soltan/assets/m600s/g01.jpg" alt="مطعم السلطان" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>مطعم السلطان</h3><p>المقطم</p></div>
+      </a>
+      <a class="card" href="../demos/bashandy/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/bashandy/assets/m600s/g01.jpg" alt="عم بشندي" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>عم بشندي</h3><p>المهندسين</p></div>
+      </a>
+      <a class="card" href="../demos/kabab-shaker/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/kabab-shaker/assets/m600s/g01.jpg" alt="كباب شاكر" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>كباب شاكر</h3><p>القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/kery/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/kery/assets/m600s/g01.jpg" alt="مطعم كيري" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>مطعم كيري</h3><p>أسيوط</p></div>
+      </a>
+      <a class="card" href="../demos/koko/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/koko/assets/m600s/g01.jpg" alt="مطعم كوكو" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>مطعم كوكو</h3><p>القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/babaroty/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/babaroty/assets/m600s/g01.jpg" alt="باباروتى" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>باباروتى</h3><p>الإسكندرية</p></div>
+      </a>
+      <a class="card" href="../demos/fatayer-3al-tayer/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/fatayer-3al-tayer/assets/m600s/g01.jpg" alt="فطاير على الطاير" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>فطاير على الطاير</h3><p>القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/salsa/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/salsa/assets/m600s/g01.jpg" alt="صلصه" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>صلصه</h3><p>أسيوط</p></div>
+      </a>
+      <a class="card" href="../demos/shawermaty/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/shawermaty/assets/m600s/g01.jpg" alt="شاورمتي" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>شاورمتي</h3><p>القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/bellz/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/bellz/assets/m600s/g03.jpg" alt="مطعم وكافيه بيل" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>مطعم وكافيه بيل</h3><p>المعادي، القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/hamdy-shalaby/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/hamdy-shalaby/assets/m600s/g01.jpg" alt="مطعم حمدي شلبي" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>مطعم حمدي شلبي</h3><p>المنصورة</p></div>
+      </a>
+      <a class="card" href="../demos/maweyat-crepe-elmasry/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/maweyat-crepe-elmasry/assets/m600s/g01.jpg" alt="مشويات و كريب المصري" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>مشويات و كريب المصري</h3><p>القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/qasr-el-mashwayat/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/qasr-el-mashwayat/assets/m600s/g01.jpg" alt="قصر المشويات" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>قصر المشويات</h3><p>القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/candy-roll/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/candy-roll/assets/m600s/g01.jpg" alt="كاندى رول" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>كاندى رول</h3><p>القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/khufu/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/khufu/assets/m600s/g01.jpg" alt="خوفو" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>خوفو</h3><p>الفيوم</p></div>
+      </a>
+      <a class="card" href="../demos/aboomar/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/aboomar/assets/m600s/g01.jpg" alt="أبو عمار بيتزا و كريب" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>أبو عمار بيتزا و كريب</h3><p>القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/azouz/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/azouz/assets/m600s/g01.jpg" alt="عزوز" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>عزوز</h3><p>المنيب، الجيزة</p></div>
+      </a>
+      <a class="card" href="../demos/abu-omar-mansoura/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/abu-omar-mansoura/assets/m600s/g01.jpg" alt="ابو عمر" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>ابو عمر</h3><p>المنصورة</p></div>
+      </a>
+      <a class="card" href="../demos/pizza-house-obour/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/pizza-house-obour/assets/m600s/g01.jpg" alt="بيتزا هاوس العبور" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>بيتزا هاوس العبور</h3><p>العبور</p></div>
+      </a>
+      <a class="card" href="../demos/shaheen-again/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/shaheen-again/assets/m600s/g01.jpg" alt="شاهين اجين" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>شاهين اجين</h3><p>دمياط</p></div>
+      </a>
+      <a class="card" href="../demos/nada/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/nada/assets/m600s/g01.jpg" alt="حاتي احمد ندا" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>حاتي احمد ندا</h3><p>عين شمس، القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/ahl-alsham/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/ahl-alsham/assets/m600s/g01.jpg" alt="أهل الشام" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>أهل الشام</h3><p>المنصورة</p></div>
+      </a>
+      <a class="card" href="../demos/haty-hosainy-may15/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/haty-hosainy-may15/assets/m600s/g01.jpg" alt="حاتي الحسيني" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>حاتي الحسيني</h3><p>القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/diasty/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/diasty/assets/m600s/g01.jpg" alt="دياستي كافية" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>دياستي كافية</h3><p>إمبابة، الجيزة</p></div>
+      </a>
+      <a class="card" href="../demos/nahel/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/nahel/assets/m600s/g01.jpg" alt="الناحل" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>الناحل</h3><p>أسيوط</p></div>
+      </a>
+      <a class="card" href="../demos/crepe-club/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/crepe-club/assets/m600s/g01.jpg" alt="كريب كلوب" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>كريب كلوب</h3><p>الإسكندرية</p></div>
+      </a>
+      <a class="card" href="../demos/bashw/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/bashw/assets/m600s/g01.jpg" alt="مشويات البشوات" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>مشويات البشوات</h3><p>البيطاش، الإسكندرية</p></div>
+      </a>
+      <a class="card" href="../demos/mandi/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/mandi/assets/m600s/g01.jpg" alt="مندي قصر السلطان" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>مندي قصر السلطان</h3><p>المعادي، القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/el-magnoon/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/el-magnoon/assets/m600s/g01.jpg" alt="المجنون" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>المجنون</h3><p>القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/ala-crepe/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/ala-crepe/assets/m600s/g01.jpg" alt="على كريب" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>على كريب</h3><p>دمياط</p></div>
+      </a>
+      <a class="card" href="../demos/pizza-maaloum/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/pizza-maaloum/assets/m600s/g01.jpg" alt="بيتزا معلوم" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>بيتزا معلوم</h3><p>القاهرة</p></div>
+      </a>
+      <a class="card" href="../demos/amo-google/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/amo-google/assets/m600s/g01.jpg" alt="عمو جوجل" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>عمو جوجل</h3><p>السويس</p></div>
+      </a>
+      <a class="card" href="../demos/khalshami/" target="_blank" rel="noopener">
+        <div class="shot"><img src="../demos/khalshami/assets/m600s/g01.jpg" alt="الخال الشامي" loading="lazy" decoding="async" width="600" height="450"></div>
+        <div class="meta"><h3>الخال الشامي</h3><p>الإسكندرية</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+<footer class="cta">
+  <div class="wrap">
+    <h2>مطعمك مش عندنا؟</h2>
+    <p>ابعتلي اسم المطعم وأنا أعملك صفحة زي دي تشوفها قبل ما تدفع حاجة.</p>
+    <a class="wa" href="https://wa.me/201229137671" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6 0-1.2.6-1.8.9-2.1.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.2.1.6-.1 1.1Z"/></svg>
+      كلمني على واتساب
+    </a>
+  </div>
+</footer>
+<div class="foot">الصور والمنيوهات من مطاعم حقيقية · المواقع نماذج تجريبية</div>
+</body>
+</html>
