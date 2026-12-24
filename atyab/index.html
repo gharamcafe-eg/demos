@@ -145,5 +145,5 @@ footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;l
   صفحة تجريبية من إنستنكت
 </footer>
 
-<script id="visguard">(function(){function f(){try{var n=0;document.querySelectorAll("img").forEach(function(e){var cs=getComputedStyle(e);var r=e.getBoundingClientRect();if((cs.opacity==="0"||cs.transform.indexOf("0.36")>-1)&&r.width>60){e.style.setProperty("opacity","1","important");e.style.setProperty("transform","none","important");e.style.setProperty("visibility","visible","important");n++;}});return n}catch(x){return -1}}window.addEventListener("load",function(){setTimeout(f,2200)});setTimeout(f,4500);setTimeout(f,7000);})();</script></body>
+<script id="visguard">(function(){function f(){try{document.querySelectorAll("img").forEach(function(e){var cs=getComputedStyle(e);var r=e.getBoundingClientRect();if((cs.opacity==="0"||cs.transform.indexOf("0.36")>-1)&&r.width>60){e.style.setProperty("opacity","1","important");e.style.setProperty("transform","none","important");e.style.setProperty("visibility","visible","important");}});}catch(x){}}function start(){f();[600,1500,3000,6000,9000].forEach(function(t){setTimeout(f,t)});}if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",start)}else{start()}window.addEventListener("load",start);})();</script></body>
 </html>
