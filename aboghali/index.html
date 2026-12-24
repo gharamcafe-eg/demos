@@ -543,6 +543,9 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .cine-stage .hero-bg{filter:none!important}
 .cine-stage .hero-bg::after{background:linear-gradient(to top,rgba(6,5,4,.94) 0%,rgba(6,5,4,.62) 22%,rgba(6,5,4,.12) 52%,rgba(6,5,4,0) 70%),linear-gradient(to left,rgba(6,5,4,.72) 0%,rgba(6,5,4,.30) 42%,rgba(6,5,4,0) 68%)!important}
 
+/* FIX11: price reads as a price - add ج.م and bump size */
+.row .price{font-size:16.5px}
+.row .price .cur{font-style:normal;font-family:'Tajawal';font-weight:400;font-size:11.5px;color:var(--taupe);margin-inline-start:4px}
 /* FIX10: mobile chips wrap in rows instead of a clipped scroll rail */
 @media(max-width:719px){.menu-bar .chips{flex-wrap:wrap!important;overflow:visible!important;scroll-snap-type:none!important}.menu-bar .chips .chip{flex:0 0 auto!important}}
 /* FIX9: hero photo stays sharp; legibility from bottom/side scrim only, no blur */
@@ -857,7 +860,7 @@ function renderMenu(){
     var showImg=!!x.img&&CATCOV[x.c]>=0.8;
     return '<div class="row'+(offer?' offrow-item':(showImg?'':(CATCOV[x.c]>=0.8?' noimg-card':' noimg-row')))+'" data-open="'+x.id+'">'+(offer||!showImg?'':'<img src="'+U(x.img,160,160)+'" alt="'+x.n+'" loading="lazy" width="160" height="160">')+''+
       '<div><h3>'+x.n+'</h3><p class="desc">'+x.d+'</p></div>'+
-      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'</span>'+'</div>'+
+      '<div class="side"><span class="price">'+(x.pmax?'من ':'')+ar(x.p)+'<i class="cur">ج.م</i></span>'+'</div>'+
       '</div>';
   }).join("");
 }
