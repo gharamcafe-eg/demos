@@ -540,7 +540,8 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .cat{width:auto!important;min-width:0!important;flex:none!important;padding:12px 8px!important}
 .cat img,.cat-ph{display:none!important}
 /* EDIFIX4 */
-.cine-stage .hero-bg{filter:blur(6px) brightness(.7) saturate(1) sepia(.1)!important}
+.cine-stage .hero-bg{filter:none!important}
+.cine-stage .hero-bg::after{background:linear-gradient(to top,rgba(6,5,4,.94) 0%,rgba(6,5,4,.62) 22%,rgba(6,5,4,.12) 52%,rgba(6,5,4,0) 70%),linear-gradient(to left,rgba(6,5,4,.72) 0%,rgba(6,5,4,.30) 42%,rgba(6,5,4,0) 68%)!important}
 .wa-bar{background:#12100E!important;color:#E8C27A!important;border-top:1px solid rgba(197,139,60,.45)}
 .wa-bar .wa-s{color:rgba(232,194,122,.75)!important}
 .util .grp:first-child .ar{display:none!important}
