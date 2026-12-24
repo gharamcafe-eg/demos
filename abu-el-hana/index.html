@@ -511,7 +511,22 @@ ul,dl,dd,dt{list-style:none;margin:0;padding:0}
 .enq-card.x{position:absolute;top:14px;inset-inline-end:14px}
 .enq-done{font-size:.95rem;line-height:1.8}
 .enq-done b{color:var(--gold)}
-<style id="railfix">.rail{display:flex;gap:12px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x mandatory}.rail::-webkit-scrollbar{display:none}</style></style>
+<style id="railfix">.rail{display:flex;gap:12px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x mandatory}.rail::-webkit-scrollbar{display:none}
+/* IMG512: 512px photos never appear big. Hero = gradient + type. Photos only in small cards. */
+#trayShot,#trayWrap,.h-arrow,#burgerImg,.edito-media{display:none!important}
+.hero-art{display:none!important}
+.story-grid figure img{width:190px;height:auto;max-width:190px}
+.card-media{max-width:190px;margin:0 auto;border-radius:12px}
+.card-media img{width:190px;height:auto;aspect-ratio:4/3;object-fit:cover}
+.grid{grid-template-columns:repeat(2,minmax(0,190px));justify-content:center}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,190px))}}
+@media(min-width:1080px){.grid{grid-template-columns:repeat(5,minmax(0,190px))}}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,190px);gap:12px;justify-content:center;margin-top:18px}
+.pgrid img{width:190px;height:143px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.cine-stage .hero-bg{position:absolute;inset:-40px;background-size:cover;background-position:50% 45%;filter:blur(12px) brightness(.7) saturate(1.15) sepia(.1);transform:scale(1.07);z-index:0;pointer-events:none}
+.cine-stage .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(6,5,4,.92) 0%,rgba(6,5,4,.55) 18%,rgba(6,5,4,0) 42%)}
+
+</style></style>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
 <style>.desc:empty{display:none}</style><style>
@@ -587,14 +602,14 @@ html,body{max-width:100%;overflow-x:hidden}
 <main id="top">
   <!-- ============ CINEMATIC OPENING · 5 SCENES ============ -->
   <section class="cine" id="cine" aria-label="افتتاحية مطعم ابو الهنا">
-    <div class="cine-stage" id="cineStage">
+    <div class="cine-stage" id="cineStage"><div class="hero-bg" id="heroBg" aria-hidden="true" style="background-image:url('assets/m600s/h01.jpg')"></div>
       <h1 class="sr-only">مطعم ابو الهنا — مشويات ومأكولات</h1>
 
       <!-- scene 01 : giant floating burger + smoke -->
       <div class="smoke" aria-hidden="true">
         <span class="sm s1"></span><span class="sm s2"></span><span class="sm s3"></span><span class="sm s4"></span>
       </div>
-      <img class="burger" id="burgerImg" src="assets/m600s/g01.jpg" alt="مطعم ابو الهنا — صورة من المكان"
+      <img class="burger" id="burgerImg" src="assets/m600s/h02.jpg" alt="مطعم ابو الهنا — صورة من المكان"
            width="1500" height="744" fetchpriority="high" decoding="async">
 
       <!-- scene 02 : geometric wipe panels -->
@@ -607,7 +622,7 @@ html,body{max-width:100%;overflow-x:hidden}
             <span class="tray-floor" aria-hidden="true"></span>
             <span class="tray-contact" aria-hidden="true"></span>
             <div class="tray-shot" id="trayShot">
-              <img class="h-shot on" id="trayImg" src="assets/m600s/g01.jpg" alt="مطعم ابو الهنا"
+              <img class="h-shot on" id="trayImg" src="assets/m600s/h02.jpg" alt="مطعم ابو الهنا"
                    width="1000" height="780" fetchpriority="high" decoding="async">
               <span class="tray-sweep" id="traySweep" aria-hidden="true"></span>
             </div>
@@ -648,7 +663,7 @@ html,body{max-width:100%;overflow-x:hidden}
       <span class="t3">MENU</span>
     </div>
     <div class="edito-media" id="editoMedia">
-      <img src="assets/m600s/g01.jpg" alt="مطعم ابو الهنا" loading="lazy" decoding="async" width="1400" height="933">
+      <img src="assets/m600s/h02.jpg" alt="مطعم ابو الهنا" loading="lazy" decoding="async" width="1400" height="933">
     </div>
     <div class="edito-copy">
       <p>الشوربة والسندوتشات — من منيو مطعم ابو الهنا.</p>
@@ -707,7 +722,7 @@ html,body{max-width:100%;overflow-x:hidden}
   <section class="story" id="about">
     <div class="wrap sec">
       <div class="story-grid">
-        <figure><img src="assets/m600s/g05.jpg" alt="مطعم ابو الهنا — صورة من المكان" loading="lazy" width="700" height="560"></figure>
+        <figure><img src="assets/m600s/h01.jpg" alt="مطعم ابو الهنا — صورة من المكان" loading="lazy" width="700" height="560"></figure>
       </div>
       <div class="story-body rv">
         <span class="kicker">عننا</span>
@@ -715,6 +730,27 @@ html,body{max-width:100%;overflow-x:hidden}
         <p>مطعم ابو الهنا من قسم مشويات ومأكولات.</p>
         <p>مطعم ابو الهنا. الشوربة، السندوتشات، الفتة، الاطباق. المنيو فيه 59 صنف في 9 قسم بأسعارها.</p>
         <a class="btn btn-ghost" href="#menu" style="margin-top:22px">اتفرج على المنيو</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="phgrid" aria-label="صور المكان">
+    <div class="wrap">
+      <div class="kicker">صور المكان</div>
+      <div class="pgrid">
+      <img src="assets/m600s/h01.jpg" alt="صورة من مطعم ابو الهنا" loading="lazy">
+      <img src="assets/m600s/h02.jpg" alt="صورة من مطعم ابو الهنا" loading="lazy">
+      <img src="assets/m600s/h03.jpg" alt="صورة من مطعم ابو الهنا" loading="lazy">
+      <img src="assets/m600s/h04.jpg" alt="صورة من مطعم ابو الهنا" loading="lazy">
+      <img src="assets/m600s/h05.jpg" alt="صورة من مطعم ابو الهنا" loading="lazy">
+      <img src="assets/m600s/h06.jpg" alt="صورة من مطعم ابو الهنا" loading="lazy">
+      <img src="assets/m600s/h07.jpg" alt="صورة من مطعم ابو الهنا" loading="lazy">
+      <img src="assets/m600s/h08.jpg" alt="صورة من مطعم ابو الهنا" loading="lazy">
+      <img src="assets/m600s/h09.jpg" alt="صورة من مطعم ابو الهنا" loading="lazy">
+      <img src="assets/m600s/h10.jpg" alt="صورة من مطعم ابو الهنا" loading="lazy">
+      <img src="assets/m600s/h11.jpg" alt="صورة من مطعم ابو الهنا" loading="lazy">
+      <img src="assets/m600s/h12.jpg" alt="صورة من مطعم ابو الهنا" loading="lazy">
+      <img src="assets/m600s/h13.jpg" alt="صورة من مطعم ابو الهنا" loading="lazy">
       </div>
     </div>
   </section>
