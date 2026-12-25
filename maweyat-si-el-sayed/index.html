@@ -37,9 +37,13 @@ h1,h2,h3,.brand{font-family:'Cairo',sans-serif}
 .hero.alt .hero-in{align-items:flex-start;text-align:start}
 .hero.alt .rule{margin-inline:0}
 .hero.alt .cue{align-self:flex-start}
+.hero.long h1{font-size:clamp(30px,9.2vw,62px);line-height:1.12}
+.hero.long .trio li{padding:8px 12px}
+.hero.long .tn{font-size:13.5px}
+.hero.long .tp{font-size:16px}
 .corner{position:absolute;top:22px;inset-inline-start:22px;width:26px;height:26px;border-top:1px solid rgba(201,162,39,.55);border-inline-start:1px solid rgba(201,162,39,.55);pointer-events:none}
 .kicker{font-size:11.5px;letter-spacing:.34em;color:var(--gold)}
-h1{font-weight:800;font-size:clamp(40px,12.4vw,86px);line-height:1.1;letter-spacing:.4px;display:flex;flex-direction:column;gap:2px}
+h1{font-weight:800;font-size:clamp(38px,11.4vw,80px);line-height:1.1;letter-spacing:.4px;display:flex;flex-direction:column;gap:2px}
 h1 span{display:block}
 .rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);width:0;margin:6px 0;animation:grow 1.3s .3s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes grow{to{width:min(220px,60vw)}}
@@ -128,7 +132,7 @@ footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;l
 
 
 
-<header class="hero ">
+<header class="hero  long">
   <span class="corner" aria-hidden="true"></span>
   <div class="hero-in">
     <div class="kicker">المنيو</div>
