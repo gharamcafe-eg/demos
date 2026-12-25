@@ -12,11 +12,11 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#0B0908;--ink:#F6EFE4;--dim:#A2957F;--gold:#C9A227;--line:rgba(246,239,228,.10)}
-html{scroll-behavior:smooth;background:var(--bg);scrollbar-width:none;-ms-overflow-style:none}
+html{scroll-behavior:smooth;background:var(--bg);scrollbar-width:none;-ms-overflow-style:none;overflow-x:hidden}
 html::-webkit-scrollbar{display:none;width:0}
 html::-webkit-scrollbar-thumb{background:transparent}
 html::-webkit-scrollbar-track{background:transparent}
-body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:190px}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:270px}
 h1,h2,h3,.brand{font-family:'Cairo',sans-serif}
 
 /* ---------------- DEMO NOTE (never removed) ---------------- */
@@ -70,7 +70,9 @@ main{width:min(880px,100%);margin-inline:auto;padding:26px 18px 60px}
 .sec h2 em{font-style:normal;font-family:'Tajawal';font-size:11.5px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
 .sec h2::after{content:"";flex:1;min-width:20px;height:1px;background:var(--line)}
 ul{list-style:none}
-.it{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(246,239,228,.055)}
+.it{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(246,239,228,.055);min-width:0}
+.txt{min-width:0}
+.txt h3{overflow-wrap:anywhere}
 .it:last-child{border-bottom:0}
 .it.pic{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:13px}
 .th{width:76px;height:76px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#151110}
@@ -140,7 +142,7 @@ footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;l
 </div>
 
 <main>
-<section class="sec" id="s0"><h2><b>الساندوتشات</b></h2><ul><li class="it"><div class="txt"><h3>كبدة</h3></div><div class="pr">‏١٠ – ٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مخ</h3></div><div class="pr">‏٢٠ – ٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جمبري كبير</h3></div><div class="pr">‏٢٠ – ٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جمبري وسط</h3></div><div class="pr">‏١٥ – ٢٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s0"><h2><b>الساندوتشات</b></h2><ul><li class="it"><div class="txt"><h3>كبدة</h3></div><div class="pr">من ١٠ لـ ٢٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مخ</h3></div><div class="pr">من ٢٠ لـ ٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جمبري كبير</h3></div><div class="pr">من ٢٠ لـ ٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جمبري وسط</h3></div><div class="pr">من ١٥ لـ ٢٥<em>ج.م</em></div></li></ul></section>
 <section class="sec" id="s1"><h2><b>كبدة</b></h2><ul><li class="it"><div class="txt"><h3>كيلو كبدة</h3></div><div class="pr">‏١٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ثلاث ارباع كيلو كبدة</h3></div><div class="pr">‏١١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>نصف كيلو كبدة</h3></div><div class="pr">‏٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ربع كيلو كبدة</h3></div><div class="pr">‏٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ثمن كيلو كبدة</h3></div><div class="pr">‏٢٠‏<em>ج.م</em></div></li></ul></section>
 <section class="sec" id="s2"><h2><b>مخ</b></h2><ul><li class="it"><div class="txt"><h3>كيلو مخ</h3></div><div class="pr">‏٣٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ثلاث أرباع كيلو مخ</h3></div><div class="pr">‏٢٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>نصف كيلو مخ</h3></div><div class="pr">‏١٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ربع كيلو مخ</h3></div><div class="pr">‏٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ثمن كيلو مخ</h3></div><div class="pr">‏٥٥‏<em>ج.م</em></div></li></ul></section>
 <section class="sec" id="s3"><h2><b>مشكل</b></h2><ul><li class="it"><div class="txt"><h3>كيلو مشكل</h3></div><div class="pr">‏٢٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ثلاث أرباع كيلو مشكل</h3></div><div class="pr">‏١٨٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>نصف كيلو مشكل</h3></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ربع كيلو مشكل</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ثمن كيلو مشكل</h3></div><div class="pr">‏٣٥‏<em>ج.م</em></div></li></ul></section>

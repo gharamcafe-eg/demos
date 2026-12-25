@@ -12,11 +12,11 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#0B0908;--ink:#F6EFE4;--dim:#A2957F;--gold:#C9A227;--line:rgba(246,239,228,.10)}
-html{scroll-behavior:smooth;background:var(--bg);scrollbar-width:none;-ms-overflow-style:none}
+html{scroll-behavior:smooth;background:var(--bg);scrollbar-width:none;-ms-overflow-style:none;overflow-x:hidden}
 html::-webkit-scrollbar{display:none;width:0}
 html::-webkit-scrollbar-thumb{background:transparent}
 html::-webkit-scrollbar-track{background:transparent}
-body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:190px}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:270px}
 h1,h2,h3,.brand{font-family:'Cairo',sans-serif}
 
 /* ---------------- DEMO NOTE (never removed) ---------------- */
@@ -70,7 +70,9 @@ main{width:min(880px,100%);margin-inline:auto;padding:26px 18px 60px}
 .sec h2 em{font-style:normal;font-family:'Tajawal';font-size:11.5px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
 .sec h2::after{content:"";flex:1;min-width:20px;height:1px;background:var(--line)}
 ul{list-style:none}
-.it{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(246,239,228,.055)}
+.it{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(246,239,228,.055);min-width:0}
+.txt{min-width:0}
+.txt h3{overflow-wrap:anywhere}
 .it:last-child{border-bottom:0}
 .it.pic{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:13px}
 .th{width:76px;height:76px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#151110}
@@ -129,7 +131,7 @@ footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;l
     <h1><span>حواوشى الربيع</span> <span>الأصلى</span></h1>
     <div class="rule"></div>
     <p class="sub"><b>مطعم</b> · إمبابة</p>
-    <ul class="trio"><li><span class="tn">ريش ضاني</span><span class="tp range"><span class="fr">يبدأ من</span><span class="pn">٣٠٠<em>ج.م</em></span></span></li><li><span class="tn">كباب</span><span class="tp range"><span class="fr">يبدأ من</span><span class="pn">٢٧٠<em>ج.م</em></span></span></li><li><span class="tn">ستيك</span><span class="tp range"><span class="fr">يبدأ من</span><span class="pn">٢٤٠<em>ج.م</em></span></span></li></ul>
+    <ul class="trio"><li><span class="tn">ريش ضاني</span><span class="tp"><span class="pn">من ٣٠٠ لـ ٦٠٠<em>ج.م</em></span></span></li><li><span class="tn">كباب</span><span class="tp"><span class="pn">من ٢٧٠ لـ ٥٤٠<em>ج.م</em></span></span></li><li><span class="tn">ستيك</span><span class="tp"><span class="pn">من ٢٤٠ لـ ٤٨٠<em>ج.م</em></span></span></li></ul>
     <div class="cue"><i></i></div>
   </div>
 </header>
@@ -152,7 +154,7 @@ footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;l
 <section class="sec" id="s9"><h2><b>الارز</b></h2><ul><li class="it"><div class="txt"><h3>ارز بالشعرية</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ارز بالسجق</h3></div><div class="pr">‏١٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ارز بالكبدة</h3></div><div class="pr">‏١٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ارز باللحمة</h3></div><div class="pr">‏١٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ارز بالطشة</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li></ul></section>
 <section class="sec" id="s10"><h2><b>الفتة</b></h2><ul><li class="it"><div class="txt"><h3>فتة سادة</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتة بالسجق</h3></div><div class="pr">‏١٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتة بالكبدة</h3></div><div class="pr">‏١٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتة باللحمة</h3></div><div class="pr">‏١٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتة بالكوارع</h3></div><div class="pr">‏٢٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتة موزة</h3></div><div class="pr">‏٤٢٥‏<em>ج.م</em></div></li></ul></section>
 <section class="sec" id="s11"><h2><b>الطاسات</b></h2><ul><li class="it"><div class="txt"><h3>طاسة ربع كفتة</h3></div><div class="pr">‏١٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة ربع لحمة</h3></div><div class="pr">‏٢٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة ربع كبدة</h3></div><div class="pr">‏٢٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة ربع كبدة جمل</h3></div><div class="pr">‏٢٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة ربع سجق</h3></div><div class="pr">‏٢٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة ربع مشكل</h3></div><div class="pr">‏٢٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طلب طاسة مخ</h3></div><div class="pr">‏١٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طلب كبدة بالردة</h3></div><div class="pr">‏٢٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة كبدة ومخ</h3></div><div class="pr">‏٢٢٠‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s12"><h2><b>بالكيلو</b></h2><ul><li class="it"><div class="txt"><h3>كباب</h3></div><div class="pr">‏٢٧٠ – ٥٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ريش ضاني</h3></div><div class="pr">‏٣٠٠ – ٦٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طرب</h3></div><div class="pr">‏٢١٠ – ٤٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كفتة</h3></div><div class="pr">‏١٩٠ – ٣٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشكل كباب وكفتة</h3></div><div class="pr">‏٢٧٠ – ٥٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سجق</h3></div><div class="pr">‏٢٠٠ – ٤٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ستيك</h3></div><div class="pr">‏٢٤٠ – ٤٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>١/٢ فرخة</h3></div><div class="pr">‏١٨٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s12"><h2><b>بالكيلو</b></h2><ul><li class="it"><div class="txt"><h3>كباب</h3></div><div class="pr">من ٢٧٠ لـ ٥٤٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ريش ضاني</h3></div><div class="pr">من ٣٠٠ لـ ٦٠٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طرب</h3></div><div class="pr">من ٢١٠ لـ ٤٢٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كفتة</h3></div><div class="pr">من ١٩٠ لـ ٣٨٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشكل كباب وكفتة</h3></div><div class="pr">من ٢٧٠ لـ ٥٤٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سجق</h3></div><div class="pr">من ٢٠٠ لـ ٤٠٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ستيك</h3></div><div class="pr">من ٢٤٠ لـ ٤٨٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>١/٢ فرخة</h3></div><div class="pr">‏١٨٠‏<em>ج.م</em></div></li></ul></section>
 </main>
 
 <div class="cta">

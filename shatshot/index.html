@@ -12,11 +12,11 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#0B0908;--ink:#F6EFE4;--dim:#A2957F;--gold:#C9A227;--line:rgba(246,239,228,.10)}
-html{scroll-behavior:smooth;background:var(--bg);scrollbar-width:none;-ms-overflow-style:none}
+html{scroll-behavior:smooth;background:var(--bg);scrollbar-width:none;-ms-overflow-style:none;overflow-x:hidden}
 html::-webkit-scrollbar{display:none;width:0}
 html::-webkit-scrollbar-thumb{background:transparent}
 html::-webkit-scrollbar-track{background:transparent}
-body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:190px}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:270px}
 h1,h2,h3,.brand{font-family:'Cairo',sans-serif}
 
 /* ---------------- DEMO NOTE (never removed) ---------------- */
@@ -70,7 +70,9 @@ main{width:min(880px,100%);margin-inline:auto;padding:26px 18px 60px}
 .sec h2 em{font-style:normal;font-family:'Tajawal';font-size:11.5px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
 .sec h2::after{content:"";flex:1;min-width:20px;height:1px;background:var(--line)}
 ul{list-style:none}
-.it{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(246,239,228,.055)}
+.it{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(246,239,228,.055);min-width:0}
+.txt{min-width:0}
+.txt h3{overflow-wrap:anywhere}
 .it:last-child{border-bottom:0}
 .it.pic{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:13px}
 .th{width:76px;height:76px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#151110}
@@ -129,7 +131,7 @@ footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;l
     <h1><span>شطشوط</span></h1>
     <div class="rule"></div>
     <p class="sub"><b>مطعم</b> · القاهرة</p>
-    <ul class="trio"><li><span class="tn">مكرونه مكس لحوم</span><span class="tp range"><span class="fr">يبدأ من</span><span class="pn">٤٠<em>ج.م</em></span></span></li><li><span class="tn">مكرونه فراخ وتركى</span><span class="tp"><span class="pn">‏٤٢‏<em>ج.م</em></span></span></li><li><span class="tn">مكرونه لحمة وسوسيس</span><span class="tp"><span class="pn">‏٤٠‏<em>ج.م</em></span></span></li></ul>
+    <ul class="trio"><li><span class="tn">مكرونه مكس لحوم</span><span class="tp"><span class="pn">من ٤٠ لـ ٤٢<em>ج.م</em></span></span></li><li><span class="tn">مكرونه فراخ وتركى</span><span class="tp"><span class="pn">‏٤٢‏<em>ج.م</em></span></span></li><li><span class="tn">مكرونه لحمة وسوسيس</span><span class="tp"><span class="pn">‏٤٠‏<em>ج.م</em></span></span></li></ul>
     <div class="cue"><i></i></div>
   </div>
 </header>
@@ -141,7 +143,7 @@ footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;l
 
 <main>
 <section class="sec" id="s0"><h2><b>المقبلات</b></h2><ul><li class="it"><div class="txt"><h3>علبة جبنة قديمة</h3></div><div class="pr">‏٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>باكيت بطاطس</h3></div><div class="pr">‏١٠‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s1"><h2><b>المكرونة</b></h2><ul><li class="it"><div class="txt"><h3>مكرونة</h3><p>اسباجتي، موتزاريلا</p></div><div class="pr">‏٢٦ – ٢٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشروم وخضروات</h3><p>اسباجتي، موتزاريلا</p></div><div class="pr">‏٢٨ – ٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سجق اسكندرانى</h3><p>اسباجتي، موتزاريلا</p></div><div class="pr">‏٣٠ – ٣٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>لحمة مفرومة</h3><p>اسباجتي، موتزاريلا</p></div><div class="pr">‏٣٢ – ٣٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكس لحوم</h3><p>اسباجتي، موتزاريلا</p></div><div class="pr">‏٤٠ – ٤٢‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s1"><h2><b>المكرونة</b></h2><ul><li class="it"><div class="txt"><h3>مكرونة</h3><p>اسباجتي، موتزاريلا</p></div><div class="pr">من ٢٦ لـ ٢٨<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشروم وخضروات</h3><p>اسباجتي، موتزاريلا</p></div><div class="pr">من ٢٨ لـ ٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سجق اسكندرانى</h3><p>اسباجتي، موتزاريلا</p></div><div class="pr">من ٣٠ لـ ٣٢<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>لحمة مفرومة</h3><p>اسباجتي، موتزاريلا</p></div><div class="pr">من ٣٢ لـ ٣٤<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكس لحوم</h3><p>اسباجتي، موتزاريلا</p></div><div class="pr">من ٤٠ لـ ٤٢<em>ج.م</em></div></li></ul></section>
 <section class="sec" id="s2"><h2><b>مكرونة ميكس</b></h2><ul><li class="it"><div class="txt"><h3>لحمة وسوسيس</h3></div><div class="pr">‏٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فراخ وتركى</h3></div><div class="pr">‏٤٢‏<em>ج.م</em></div></li></ul></section>
 <section class="sec" id="s3"><h2><b>حواوشى</b></h2><ul><li class="it"><div class="txt"><h3>لحمة</h3></div><div class="pr">‏٣٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فراخ كرسبى</h3></div><div class="pr">‏٣٦‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشكل جبن</h3></div><div class="pr">‏٣٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشكل لحوم</h3></div><div class="pr">‏٣٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شطشوط</h3></div><div class="pr">‏٤٣‏<em>ج.م</em></div></li></ul></section>
 <section class="sec" id="s4"><h2><b>ميكس حواوشى</b></h2><ul><li class="it"><div class="txt"><h3>لحمة و سوسيس</h3></div><div class="pr">‏٣٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فراخ و مشروم</h3></div><div class="pr">‏٣٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فراخ و تركى</h3></div><div class="pr">‏٣٩‏<em>ج.م</em></div></li></ul></section>
@@ -149,7 +151,7 @@ footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;l
 <section class="sec" id="s6"><h2><b>كريب الفراخ</b></h2><ul><li class="it"><div class="txt"><h3>بانيه</h3></div><div class="pr">‏٣١‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شيش</h3></div><div class="pr">‏٣١‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فاهيتا</h3></div><div class="pr">‏٣٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كرسبى</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>استربس</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li></ul></section>
 <section class="sec" id="s7"><h2><b>كريب الجبن</b></h2><ul><li class="it"><div class="txt"><h3>بطاطس</h3></div><div class="pr">‏٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشروم</h3></div><div class="pr">‏٢٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جبنة موتزاريلا</h3></div><div class="pr">‏٢٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جبنة رومى</h3></div><div class="pr">‏٢٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جبنة شيدر</h3></div><div class="pr">‏٢٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ميكس جبن</h3></div><div class="pr">‏٣٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>تشيز لافرز</h3></div><div class="pr">‏٣٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جبنة كيرى</h3></div><div class="pr">‏٢٩‏<em>ج.م</em></div></li></ul></section>
 <section class="sec" id="s8"><h2><b>كريب ميكس</b></h2><ul><li class="it"><div class="txt"><h3>ميكس شاورما</h3></div><div class="pr">‏٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ميكس فراخ</h3></div><div class="pr">‏٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ميكس لحوم</h3></div><div class="pr">‏٣٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بانيه وبرجر</h3></div><div class="pr">‏٣٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>استربس و سوسيس</h3></div><div class="pr">‏٣٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سوبر كرانشى</h3></div><div class="pr">‏٣٦‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ميكس شطشوط</h3></div><div class="pr">‏٤٠‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s9"><h2><b>كريب حلو</b></h2><ul><li class="it"><div class="txt"><h3>شيكولاتة داكنة</h3></div><div class="pr">‏٢٢ – ٢٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شيكولاتة بيضاء</h3></div><div class="pr">‏٢٢ – ٢٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شيكولاتة بالبندق</h3></div><div class="pr">‏٣٢ – ٣٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ميكس شيكولاتة</h3></div><div class="pr">‏٢٦ – ٢٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شيكولاتة شطشوط</h3></div><div class="pr">‏٣٦‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شيكولاتة سبيشيال</h3></div><div class="pr">‏٣٨‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s9"><h2><b>كريب حلو</b></h2><ul><li class="it"><div class="txt"><h3>شيكولاتة داكنة</h3></div><div class="pr">من ٢٢ لـ ٢٤<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شيكولاتة بيضاء</h3></div><div class="pr">من ٢٢ لـ ٢٤<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شيكولاتة بالبندق</h3></div><div class="pr">من ٣٢ لـ ٣٤<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ميكس شيكولاتة</h3></div><div class="pr">من ٢٦ لـ ٢٨<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شيكولاتة شطشوط</h3></div><div class="pr">‏٣٦‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شيكولاتة سبيشيال</h3></div><div class="pr">‏٣٨‏<em>ج.م</em></div></li></ul></section>
 </main>
 
 <div class="cta">
