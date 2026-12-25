@@ -123,7 +123,9 @@ footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;l
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<style>:root{--bg:#14100E;--gold:#C4553B;--acc2:#E0A063}body{--tone:clay}</style>
+<style>:root{--bg:#14100E;--gold:#C4553B;--acc2:#E0A063}body{--tone:clay}.hero{padding-bottom:calc(var(--barh,150px) + 20px)}
+body{padding-bottom:calc(var(--barh,150px) + 16px)}
+</style>
 </head>
 <body>
 
@@ -171,5 +173,6 @@ footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;l
 </footer>
 
 <script>(function(){var b=document.querySelector('.demoNote');function s(){document.documentElement.style.setProperty('--bh',(b?b.offsetHeight:40)+'px')}s();addEventListener('resize',s)})();</script>
+<script>function _bh(){var b=document.querySelector('.cta');if(b)document.documentElement.style.setProperty('--barh',b.offsetHeight+'px')}_bh();addEventListener('load',_bh);addEventListener('resize',_bh);</script>
 </body>
 </html>
