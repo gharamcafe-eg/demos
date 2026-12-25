@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>السلطان — المنيو والأسعار</title>
+<meta name="description" content="منيو السلطان بأسعاره — مطعم في القاهرة.">
+<meta name="theme-color" content="#0B0908">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0B0908;--ink:#F6EFE4;--dim:#A2957F;--gold:#C9A227;--line:rgba(246,239,228,.10)}
+html{scroll-behavior:smooth;background:var(--bg);scrollbar-width:none;-ms-overflow-style:none}
+html::-webkit-scrollbar{display:none;width:0}
+html::-webkit-scrollbar-thumb{background:transparent}
+html::-webkit-scrollbar-track{background:transparent}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:190px}
+h1,h2,h3,.brand{font-family:'Cairo',sans-serif}
+
+/* ---------------- DEMO NOTE (never removed) ---------------- */
+.demoNote{position:sticky;top:0;z-index:60;background:#C9A227;color:#1A1204;font-family:'Tajawal',system-ui,sans-serif;font-size:13px;font-weight:500;line-height:1.55;padding:9px 16px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.demoNote b{font-family:'Cairo',sans-serif;font-weight:900}
+
+/* ---------------- PHOTO BAND ---------------- */
+.band{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px}
+.band img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;background:#151110}
+.band.one{grid-template-columns:1fr}
+.band.one img{aspect-ratio:16/10;border-radius:10px}
+.band.two{grid-template-columns:repeat(2,1fr)}
+
+/* ---------------- HERO : type only ---------------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:stretch;padding:30px 20px 132px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 460px at 50% 34%,rgba(201,162,39,.10),transparent 70%);pointer-events:none}
+.hero-in{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;text-align:center;max-width:760px;margin-inline:auto;gap:10px}
+.corner{position:absolute;top:22px;inset-inline-start:22px;width:26px;height:26px;border-top:1px solid rgba(201,162,39,.55);border-inline-start:1px solid rgba(201,162,39,.55);pointer-events:none}
+.kicker{font-size:11.5px;letter-spacing:.34em;color:var(--gold)}
+h1{font-weight:800;font-size:clamp(40px,12.4vw,86px);line-height:1.1;letter-spacing:.4px;display:flex;flex-direction:column;gap:2px}
+h1 span{display:block}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);width:0;margin:6px 0;animation:grow 1.3s .3s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes grow{to{width:min(220px,60vw)}}
+.sub{color:var(--dim);font-size:15px;font-weight:400}
+.sub b{color:var(--ink);font-weight:500}
+.trio{list-style:none;margin-top:0;display:flex;flex-direction:column;gap:9px;width:100%;max-width:420px}
+.trio li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:12px;padding:11px 14px;background:rgba(246,239,228,.02)}
+.tn{font-size:14.5px;font-weight:500;text-align:start}
+.tp{flex:0 0 auto;font-family:'Cairo';font-size:18px;font-weight:800;color:var(--ink);display:flex;align-items:baseline;gap:4px}
+.tp em{font-style:normal;font-family:'Tajawal';font-size:12px;font-weight:500;color:var(--gold)}
+.tp.range{flex-direction:column;align-items:flex-start;gap:2px}
+.tp.range .fr{font-family:'Tajawal';font-size:11px;font-weight:500;color:var(--gold);letter-spacing:.02em;unicode-bidi:plaintext}
+.tp .pn{display:flex;align-items:baseline;gap:4px;font-family:'Cairo';font-weight:800;unicode-bidi:plaintext}
+#cue,.cue{margin-top:0;display:flex;flex-direction:column;align-items:center}
+.cue i{width:9px;height:9px;border-right:1.6px solid var(--gold);border-bottom:1.6px solid var(--gold);transform:rotate(45deg);animation:drop 1.9s ease-in-out infinite}
+@keyframes drop{0%,100%{transform:translateY(0) rotate(45deg);opacity:.5}50%{transform:translateY(6px) rotate(45deg);opacity:1}}
+
+/* ---------------- MENU ---------------- */
+.topbar{position:sticky;top:var(--bh,40px);z-index:20;background:rgba(11,9,8,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topbar .in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 18px;width:min(880px,100%);margin-inline:auto}
+.brand{font-size:16px;font-weight:800}
+.count{font-size:12.5px;color:var(--dim)}
+nav.rail{display:flex;gap:9px;overflow-x:auto;padding:0 18px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch;width:min(880px,100%);margin-inline:auto}
+nav.rail::-webkit-scrollbar{display:none}
+nav.rail a{flex:0 0 auto;font-size:13px;color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 13px;white-space:nowrap;transition:.25s}
+nav.rail a:hover,nav.rail a:active{color:var(--ink);border-color:rgba(201,162,39,.5)}
+main{width:min(880px,100%);margin-inline:auto;padding:26px 18px 60px}
+.sec{margin-bottom:36px;scroll-margin-top:120px}
+.sec h2{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;color:var(--gold);margin-bottom:12px}
+.sec h2 b{font-weight:800}
+.sec h2 em{font-style:normal;font-family:'Tajawal';font-size:11.5px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.sec h2::after{content:"";flex:1;min-width:20px;height:1px;background:var(--line)}
+ul{list-style:none}
+.it{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(246,239,228,.055)}
+.it:last-child{border-bottom:0}
+.it.pic{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:13px}
+.th{width:76px;height:76px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#151110}
+.txt h3{font-size:18px;font-weight:600;line-height:1.4}
+.txt p{margin-top:4px;font-size:12.5px;color:var(--dim);font-weight:300;line-height:1.6;max-width:34ch}
+.pr{flex:0 0 auto;font-family:'Cairo';font-size:21px;font-weight:800;color:var(--ink);letter-spacing:-.2px;white-space:nowrap;display:flex;align-items:baseline;gap:5px}
+.pr em{font-style:normal;font-family:'Tajawal';font-size:12.5px;font-weight:500;color:var(--gold)}
+
+/* ---------------- CTA + FOOTER ---------------- */
+.cta{position:fixed;inset-inline:0;bottom:0;z-index:30;padding:10px 16px calc(44px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 62%,rgba(11,9,8,0));display:flex;flex-direction:column;align-items:center;gap:7px}
+.cta .waBar{display:flex;flex-direction:column;align-items:center;gap:1px;background:none!important;padding:0!important;border-radius:0!important;box-shadow:none!important;width:auto!important;max-width:none!important;text-decoration:none}
+.cta .waBar .q{font-family:'Tajawal';font-size:12.5px;font-weight:400;color:var(--dim)}
+.cta .waBar .c{font-family:'Tajawal';font-size:14px;font-weight:700;color:var(--gold);letter-spacing:.01em}
+.cta .waBar .c b{font-family:'Cairo';font-weight:800;color:var(--ink);letter-spacing:.03em}
+.cta a{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:420px;margin-inline:auto;background:var(--gold);color:#1A1204;text-decoration:none;font-family:'Cairo';font-weight:800;font-size:16px;padding:15px 18px;border-radius:14px}
+.cta a svg{width:20px;height:20px;flex:0 0 auto}
+footer{padding:0 18px 46px;text-align:center;color:var(--dim);font-size:12px;line-height:1.9}
+footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;letter-spacing:.04em}
+
+/* ---------------- DESKTOP ---------------- */
+@media(min-width:900px){
+  .hero{min-height:100vh;padding:40px 24px 124px}
+  .hero-in{max-width:820px}
+  h1{font-size:clamp(54px,6.4vw,92px);letter-spacing:.4px}
+  .rule{margin:8px 0}
+  .sub{font-size:16.5px}
+  .trio{flex-direction:row;max-width:none;gap:12px;margin-top:0;justify-content:center}
+  .trio li{flex:1 1 0;max-width:250px;flex-direction:column;align-items:flex-start;text-align:start;gap:8px;padding:14px 16px}
+  .tn{font-size:15px}
+  .tp{font-size:17px}
+  .cue{margin-top:0}
+  main{padding:34px 24px 60px}
+  .cta{padding:12px 24px calc(18px + env(safe-area-inset-bottom));background:rgba(11,9,8,.97);border-top:1px solid var(--line);backdrop-filter:blur(10px);flex-direction:row;justify-content:center;align-items:center;gap:18px}
+  .cta a{max-width:360px;margin:0}
+  .cta .waBar{align-items:flex-start}
+  body{padding-bottom:120px}
+  .topbar .in,nav.rail{width:min(980px,100%)}
+  main{width:min(980px,100%)}
+  .sec h2{font-size:16px}
+  .it{padding:15px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+
+<div class="demoNote" role="note"><b>نسخة تجريبية</b> — دي صفحة عملها فريق سايتلي عشان المطعم يشوف شكل المنيو. مش الموقع الرسمي.</div>
+
+<section class="band"><img src="assets/m600s/d037.jpg" alt="السلطان" loading="lazy"><img src="assets/m600s/d038.jpg" alt="السلطان" loading="lazy"><img src="assets/m600s/d042.jpg" alt="السلطان" loading="lazy"></section>
+<section class="band gmg"><img src="assets/gm/g01.jpg" alt="السلطان" loading="lazy"><img src="assets/gm/g02.jpg" alt="السلطان" loading="lazy"><img src="assets/gm/g03.jpg" alt="السلطان" loading="lazy"><img src="assets/gm/g04.jpg" alt="السلطان" loading="lazy"><img src="assets/gm/g05.jpg" alt="السلطان" loading="lazy"><img src="assets/gm/g06.jpg" alt="السلطان" loading="lazy"></section>
+
+<header class="hero">
+  <span class="corner" aria-hidden="true"></span>
+  <div class="hero-in">
+    <div class="kicker">المنيو</div>
+    <h1><span>السلطان</span></h1>
+    <div class="rule"></div>
+    <p class="sub"><b>مطعم</b> · القاهرة</p>
+    <ul class="trio"><li><span class="tn">كفتة كندوز</span><span class="tp range"><span class="fr">يبدأ من</span><span class="pn">١٠٠<em>ج.م</em></span></span></li><li><span class="tn">دجاج تكا</span><span class="tp"><span class="pn">‏٣٢٠‏<em>ج.م</em></span></span></li><li><span class="tn">دجاجة شيش</span><span class="tp"><span class="pn">‏٣٢٠‏<em>ج.م</em></span></span></li></ul>
+    <div class="cue"><i></i></div>
+  </div>
+</header>
+
+<div class="topbar">
+  <div class="in"><span class="brand">السلطان</span><span class="count">٥٤ صنف</span></div>
+  <nav class="rail"><a href="#s0">سلطات</a><a href="#s1">الساندوتشات</a><a href="#s2">مكس كريب</a><a href="#s3">كريب</a><a href="#s4">مشويات</a><a href="#s5">فراخ بروست</a><a href="#s6">المطبخ</a></nav>
+</div>
+
+<main>
+<section class="sec" id="s0"><h2><b>سلطات</b></h2><ul><li class="it"><div class="txt"><h3>سلطة خضراء</h3><p>السلطة الخضراء هي طبق مكون من خضروات ورقية طازجة نيئة، مغطاة بدريسينج</p></div><div class="pr">‏١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سلطة طحينة</h3><p>مزيج ملون، مغذي من الخضروات المقرمشة، الطماطم الكرزية اللذيذة، رشة سخية من صوص طحينة</p></div><div class="pr">‏١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سلطة كول سلو</h3><p>مصنوع من الملفوف الطازج المبشور، ممزوج بصوص المايونيز اللذيذة</p></div><div class="pr">‏١٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ثومية</h3><p>مصنوع من الثوم الطازج، يقدم كصوص</p></div><div class="pr">‏١٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s1"><h2><b>الساندوتشات</b></h2><ul><li class="it"><div class="txt"><h3>ساندوتش شاورما دجاج</h3><p>قطع صدور الدجاج مع الخضراوات تقدم في العيش الفرنساوي</p></div><div class="pr">‏٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فاهيتا دجاج</h3><p>قطع صدور الدجاج مع المشروم والزيتون</p></div><div class="pr">‏٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش ناجتس</h3><p>قطع الناجتس بالتتبيله المميزه</p></div><div class="pr">‏٢٨ – ٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش سجق</h3><p>قطع السجق الشرقي مع الخضراوات الطازجة</p></div><div class="pr">‏٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بطاطس سادة</h3><p>اصابع البطاطس المقليه مع الخضراوات الطازجة</p></div><div class="pr">‏٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش بطاطس بالجبنة</h3><p>استمتع بمزيج رائع من البطاطس المقلية الذهبية المقرمشة المغطاة بدفء الجبن، مما يخلق سيمفونية شهية من النكهات التي ستجعلك تتوق إلى المزيد</p></div><div class="pr">‏٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش برجر جامبو</h3><p>بالبيض و الجبنة</p></div><div class="pr">‏٥٥ – ٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش استربس</h3><p>قطع صدور الدجاج المقرمشه مع الخضراوات الطازجة</p></div><div class="pr">‏٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش كرسبي</h3><p>صدور دجاج مقرمشة، خضروات، كاتشب و مايونيز</p></div><div class="pr">‏٤٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s2"><h2><b>مكس كريب</b></h2><ul><li class="it"><div class="txt"><h3>كريب السلطان</h3><p>شيش، استربس، بانيه</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب الديزل</h3><p>برجر، كوردون بلو</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب الاسطورة</h3><p>كوردون بلو، استربس، شيش</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب مكس</h3><p>شيدر، رومى، موتزاريلا</p></div><div class="pr">‏٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب الصاروخ</h3><p>كرسبي، استربس، كفتة، برجر</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب شوكولاتة</h3><p>شوكولاتة بندق، هوهوز، اوريو</p></div><div class="pr">‏٥٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s3"><h2><b>كريب</b></h2><ul><li class="it"><div class="txt"><h3>كريب دجاج ناجتس</h3><p>دجاج ناجتس، خضروات و جبنة</p></div><div class="pr">‏٦٠ – ٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب كرسبي</h3><p>دجاج مقرمش، خضروات و جبنة</p></div><div class="pr">‏٧٥ – ٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب شاورما دجاج</h3><p>شرائح دجاج، خضروات و جبنة</p></div><div class="pr">‏٧٥ – ٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب فاهيتا دجاج</h3><p>شرائح دجاج مع توابل فاهيتا، خضروات، زيتون، مشروم و جبنة موتزاريلا</p></div><div class="pr">‏٧٥ – ٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب استربس</h3><p>قطع صدور دجاج مع تتبيلة دجاج إستربس، خضروات و جبنة مبشورة</p></div><div class="pr">‏٧٥ – ٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب بسطرمة</h3><p>قطع لحم بسطرمه مع الخضراوات والجبن</p></div><div class="pr">‏٨٥ – ١٠٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب شيش طاووق</h3><p>قطع الشيش طاووق مع الخضراوات والجبن</p></div><div class="pr">‏٧٥ – ٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب كفتة</h3><p>كفتة مشوية علي الفحم، خضروات و جبنة موتزاريلا</p></div><div class="pr">‏٧٥ – ٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب برجر سادة</h3><p>كريب مع قطعة برجر لحم بقرى مع صوص كاتشب ومايونيز</p></div><div class="pr">‏٨٠ – ٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب برجر بالبيض</h3><p>قطع البرجر مع الخضراوات، جبن مبشور وبيض</p></div><div class="pr">‏٨٥ – ٩٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب هوت دوج</h3><p>هوت دوج، خضروات و جبنة مبشورة</p></div><div class="pr">‏٧٥ – ٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب برجر بالجبنة</h3><p>قطع البرجر الفاخر مع الخضراوات والجبن الشيدر</p></div><div class="pr">‏٧٥ – ٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب بطاطس</h3><p>كريب بطاطس، خضروات وجبنة موتزاريلا</p></div><div class="pr">‏٥٥ – ٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب تونة</h3><p>تونة، خضروات، زيتون و جبنة</p></div><div class="pr">‏١٠٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب زنجر</h3><p>صدور دجاج حارة، خضروات و جبنة</p></div><div class="pr">‏٧٥ – ٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب مشروم</h3><p>قطع المشروم، الزيتون مع الخضراوات، الجبن</p></div><div class="pr">‏٧٥ – ٩٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s4"><h2><b>مشويات</b></h2><ul><li class="it"><div class="txt"><h3>كفتة كندوز</h3><p>مشوى</p></div><div class="pr">‏١٠٠ – ٤٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ربع دجاجة و تمن كفته وارز</h3><p>ربع دجاجة مشويه مع تمن كفته، سلطه، طحينه، عيش وارز</p></div><div class="pr">‏١٧٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d037.jpg" alt="دجاج تكا" loading="lazy" width="76" height="76"><div class="txt"><h3>دجاج تكا</h3><p>دجاج محمص أو مشوي متبل ببهارات تكا</p></div><div class="pr">‏٣٢٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d038.jpg" alt="دجاجة شيش" loading="lazy" width="76" height="76"><div class="txt"><h3>دجاجة شيش</h3></div><div class="pr">‏٣٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>حواوشي بالجبنة</h3><p>ساندوتش لحم مفروم مصري بالجبنة</p></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ربع فرخه مشويه مع تمن كفته وقطعة بروست وارز</h3><p>ساق لحم ضأن طرية ومطبوخة ببطء، قطعة دجاج مقلية، أرز</p></div><div class="pr">‏١٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>حواوشي بلدي</h3><p>مشوى</p></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s5"><h2><b>فراخ بروست</b></h2><ul><li class="it pic"><img class="th" src="assets/m600s/d042.jpg" alt="وجبة قطعة بروست" loading="lazy" width="76" height="76"><div class="txt"><h3>وجبة قطعة بروست</h3><p>قطعة دجاج مقرمش مع بطاطس، ٢ كيزر، كاتشب، صوص ثومية</p></div><div class="pr">‏٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة ٢ قطعة بروست</h3><p>٢قطعة دجاج مقرمش مع بطاطس، ٢ كيزر، كاتشب، ثومية</p></div><div class="pr">‏١١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة ٣ قطعة بروست</h3><p>٣ قطع دجاج بروستد مع بطاطس، خبز كيزر، كاتشب، ثومية</p></div><div class="pr">‏١٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة ٤ قطعة بروست</h3><p>٤ قطع دجاج بروستد مع بطاطس، خبز كيزر، كاتشب، ثومية، كول سلو</p></div><div class="pr">‏١٨٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة ٩ قطعة بروست</h3><p>وجبه ٩ قطع دجاج بروستد مع بطاطس، خبز كيزر، كاتشب، ثومية، كول سلو</p></div><div class="pr">‏٤٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة ١٣ قطعة بروست</h3><p>١٣قطعة دجاج بروستد مع بطاطس، خبز كيزر، كاتشب، ثومية، كول سلو</p></div><div class="pr">‏٥٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة ١٨ قطعة بروست</h3></div><div class="pr">‏٧٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة ٢٠ قطعة بروست</h3><p>٢٠ قطعة دجاج بروستد مع بطاطس، خبز كيزر، كاتشب، ثومية وكول سلو مع ١ لتر بيبسي</p></div><div class="pr">‏٩٠٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s6"><h2><b>المطبخ</b></h2><ul><li class="it"><div class="txt"><h3>ارز بسمتي سادة</h3><p>أرز طويل الحبة معطر بدون أي نكهات إضافية</p></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ريزو حار</h3><p>طبق أرز حار ومالح</p></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ارز بسمتي بالشاورما دجاج</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ريزو عادي</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li></ul></section>
+</main>
+
+<div class="cta">
+  <a class="ord" href="https://wa.me/201113819118" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6 0-1.2.6-1.8.9-2.1.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.2.1.6-.1 1.1Z"/></svg>
+    اطلب من السلطان
+  </a>
+  <a class="waBar" id="waBar" href="https://wa.me/201229137671?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D8%AF%D9%87%20%D9%84%D9%85%D8%B7%D8%B9%D9%85%D9%8A" target="_blank" rel="noopener"><span class="q">عايز موقع زي ده لمطعمك؟</span><span class="c">كلمني واتساب · <b>٠١٢٢٩١٣٧٦٧١</b></span></a>
+</div>
+
+<footer>
+  <div class="ph">هاتف المطعم: ٠١١١٣٨١٩١١٨</div>
+  الأسعار والمنيو من مطعم السلطان<br>
+  صفحة تجريبية من إنستنكت
+</footer>
+
+<script>(function(){var b=document.querySelector('.demoNote');function s(){document.documentElement.style.setProperty('--bh',(b?b.offsetHeight:40)+'px')}s();addEventListener('resize',s)})();</script>
+</body>
+</html>
