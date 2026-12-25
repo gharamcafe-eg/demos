@@ -16,7 +16,7 @@ html{scroll-behavior:smooth;background:var(--bg);scrollbar-width:none;-ms-overfl
 html::-webkit-scrollbar{display:none;width:0}
 html::-webkit-scrollbar-thumb{background:transparent}
 html::-webkit-scrollbar-track{background:transparent}
-body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:150px}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:190px}
 h1,h2,h3,.brand{font-family:'Cairo',sans-serif}
 
 /* ---------------- DEMO NOTE (never removed) ---------------- */
@@ -63,7 +63,7 @@ nav.rail{display:flex;gap:9px;overflow-x:auto;padding:0 18px 12px;scrollbar-widt
 nav.rail::-webkit-scrollbar{display:none}
 nav.rail a{flex:0 0 auto;font-size:13px;color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 13px;white-space:nowrap;transition:.25s}
 nav.rail a:hover,nav.rail a:active{color:var(--ink);border-color:rgba(201,162,39,.5)}
-main{width:min(880px,100%);margin-inline:auto;padding:26px 18px 140px}
+main{width:min(880px,100%);margin-inline:auto;padding:26px 18px 60px}
 .sec{margin-bottom:36px;scroll-margin-top:120px}
 .sec h2{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;color:var(--gold);margin-bottom:12px}
 .sec h2 b{font-weight:800}
@@ -102,8 +102,11 @@ footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;l
   .tn{font-size:15px}
   .tp{font-size:17px}
   .cue{margin-top:0}
-  main{padding:34px 24px 150px}
-  .cta a{max-width:320px}
+  main{padding:34px 24px 60px}
+  .cta{padding:12px 24px calc(18px + env(safe-area-inset-bottom));background:rgba(11,9,8,.97);border-top:1px solid var(--line);backdrop-filter:blur(10px);flex-direction:row;justify-content:center;align-items:center;gap:18px}
+  .cta a{max-width:360px;margin:0}
+  .cta .waBar{align-items:flex-start}
+  body{padding-bottom:120px}
   .topbar .in,nav.rail{width:min(980px,100%)}
   main{width:min(980px,100%)}
   .sec h2{font-size:16px}
