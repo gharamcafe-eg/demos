@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كنجدم بيتزا — المنيو والأسعار</title>
+<meta name="description" content="منيو كنجدم بيتزا بأسعاره — بيتزا في المنصورة.">
+<meta name="theme-color" content="#0B0908">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0B0908;--ink:#F6EFE4;--dim:#A2957F;--gold:#C9A227;--line:rgba(246,239,228,.10)}
+html{scroll-behavior:smooth;background:var(--bg);scrollbar-width:none;-ms-overflow-style:none;overflow-x:hidden}
+html::-webkit-scrollbar{display:none;width:0}
+html::-webkit-scrollbar-thumb{background:transparent}
+html::-webkit-scrollbar-track{background:transparent}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:270px}
+h1,h2,h3,.brand{font-family:'Cairo',sans-serif}
+
+/* ---------------- DEMO NOTE (never removed) ---------------- */
+.demoNote{position:sticky;top:0;z-index:60;background:#C9A227;color:#1A1204;font-family:'Tajawal',system-ui,sans-serif;font-size:13px;font-weight:500;line-height:1.55;padding:9px 16px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.demoNote b{font-family:'Cairo',sans-serif;font-weight:900}
+
+/* ---------------- PHOTO BAND ---------------- */
+.band{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px}
+.band img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;background:#151110}
+.band.one{grid-template-columns:1fr}
+.band.one img{aspect-ratio:16/10;border-radius:10px}
+.band.two{grid-template-columns:repeat(2,1fr)}
+
+/* ---------------- HERO : type only ---------------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:stretch;padding:30px 20px 132px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 460px at 50% 34%,rgba(201,162,39,.10),transparent 70%);pointer-events:none}
+.hero-in{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;text-align:center;max-width:760px;margin-inline:auto;gap:10px}
+.hero.alt .hero-in{align-items:center;text-align:center}
+.hero.alt .rule{margin-inline:auto}
+.hero.alt .cue{align-self:center}
+.hero.long h1{font-size:clamp(30px,9.2vw,62px);line-height:1.12}
+.hero.long .trio li{padding:8px 12px}
+.hero.long .tn{font-size:13.5px}
+.hero.long .tp{font-size:16px}
+.corner{position:absolute;top:22px;inset-inline-start:22px;width:26px;height:26px;border-top:1px solid rgba(201,162,39,.55);border-inline-start:1px solid rgba(201,162,39,.55);pointer-events:none}
+.kicker{font-size:11.5px;letter-spacing:.34em;color:var(--gold)}
+h1{font-weight:800;font-size:clamp(38px,11.4vw,80px);line-height:1.1;letter-spacing:.4px;display:flex;flex-direction:column;gap:2px}
+h1 span{display:block}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);width:0;margin:6px 0;animation:grow 1.3s .3s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes grow{to{width:min(220px,60vw)}}
+.sub{color:var(--dim);font-size:15px;font-weight:400}
+.sub b{color:var(--ink);font-weight:500}
+.trio{list-style:none;margin-top:0;display:flex;flex-direction:column;gap:9px;width:100%;max-width:420px}
+.trio li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:12px;padding:11px 14px;background:rgba(246,239,228,.02)}
+.tn{font-size:14.5px;font-weight:500;text-align:start}
+.tp{flex:0 0 auto;font-family:'Cairo';font-size:18px;font-weight:800;color:var(--ink);display:flex;align-items:baseline;gap:4px}
+.tp em{font-style:normal;font-family:'Tajawal';font-size:12px;font-weight:500;color:var(--gold)}
+.tp.range{flex-direction:column;align-items:flex-start;gap:2px}
+.tp.range .fr{font-family:'Tajawal';font-size:11px;font-weight:500;color:var(--gold);letter-spacing:.02em;unicode-bidi:plaintext}
+.tp .pn{display:flex;align-items:baseline;gap:4px;font-family:'Cairo';font-weight:800;unicode-bidi:plaintext}
+#cue,.cue{margin-top:0;display:flex;flex-direction:column;align-items:center}
+.cue i{width:9px;height:9px;border-right:1.6px solid var(--gold);border-bottom:1.6px solid var(--gold);transform:rotate(45deg);animation:drop 1.9s ease-in-out infinite}
+@keyframes drop{0%,100%{transform:translateY(0) rotate(45deg);opacity:.5}50%{transform:translateY(6px) rotate(45deg);opacity:1}}
+
+/* ---------------- MENU ---------------- */
+.topbar{position:sticky;top:var(--bh,40px);z-index:20;background:rgba(11,9,8,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topbar .in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 18px;width:min(880px,100%);margin-inline:auto}
+.brand{font-size:16px;font-weight:800}
+.count{font-size:12.5px;color:var(--dim)}
+nav.rail{display:flex;gap:9px;overflow-x:auto;padding:0 18px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch;width:min(880px,100%);margin-inline:auto}
+nav.rail::-webkit-scrollbar{display:none}
+nav.rail a{flex:0 0 auto;font-size:13px;color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 13px;white-space:nowrap;transition:.25s}
+nav.rail a:hover,nav.rail a:active{color:var(--ink);border-color:rgba(201,162,39,.5)}
+main{width:min(880px,100%);margin-inline:auto;padding:26px 18px 60px}
+.sec{margin-bottom:36px;scroll-margin-top:120px}
+.sec h2{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;color:var(--gold);margin-bottom:12px}
+.sec h2 b{font-weight:800}
+.sec h2 em{font-style:normal;font-family:'Tajawal';font-size:11.5px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.sec h2::after{content:"";flex:1;min-width:20px;height:1px;background:var(--line)}
+ul{list-style:none}
+.it{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(246,239,228,.055);min-width:0}
+.txt{min-width:0}
+.txt h3{overflow-wrap:anywhere}
+.it:last-child{border-bottom:0}
+.it.pic{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:13px}
+.th{width:76px;height:76px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#151110}
+.txt h3{font-size:18px;font-weight:600;line-height:1.4}
+.txt p{margin-top:4px;font-size:12.5px;color:var(--dim);font-weight:300;line-height:1.6;max-width:34ch}
+.pr{flex:0 0 auto;font-family:'Cairo';font-size:21px;font-weight:800;color:var(--ink);letter-spacing:-.2px;white-space:nowrap;display:flex;align-items:baseline;gap:5px}
+.pr em{font-style:normal;font-family:'Tajawal';font-size:12.5px;font-weight:500;color:var(--gold)}
+
+/* ---------------- CTA + FOOTER ---------------- */
+.cta{position:fixed;inset-inline:0;bottom:0;z-index:30;padding:10px 16px calc(44px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 62%,rgba(11,9,8,0));display:flex;flex-direction:column;align-items:center;gap:7px}
+.cta .waBar{display:flex;flex-direction:column;align-items:center;gap:1px;background:none!important;padding:0!important;border-radius:0!important;box-shadow:none!important;width:auto!important;max-width:none!important;text-decoration:none}
+.cta .waBar .q{font-family:'Tajawal';font-size:12.5px;font-weight:400;color:var(--dim)}
+.cta .waBar .c{font-family:'Tajawal';font-size:14px;font-weight:700;color:var(--gold);letter-spacing:.01em}
+.cta .waBar .c b{font-family:'Cairo';font-weight:800;color:var(--ink);letter-spacing:.03em}
+.cta a{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:420px;margin-inline:auto;background:var(--gold);color:#1A1204;text-decoration:none;font-family:'Cairo';font-weight:800;font-size:16px;padding:15px 18px;border-radius:14px}
+.cta a svg{width:20px;height:20px;flex:0 0 auto}
+footer{padding:0 18px 46px;text-align:center;color:var(--dim);font-size:12px;line-height:1.9}
+footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;letter-spacing:.04em}
+
+/* ---------------- DESKTOP ---------------- */
+@media(min-width:900px){
+  .hero{min-height:100vh;padding:40px 24px 124px}
+  .hero-in{max-width:820px}
+  h1{font-size:clamp(54px,6.4vw,92px);letter-spacing:.4px}
+  .rule{margin:8px 0}
+  .sub{font-size:16.5px}
+  .trio{flex-direction:row;max-width:none;gap:12px;margin-top:0;justify-content:center}
+  .trio li{flex:1 1 0;max-width:250px;flex-direction:column;align-items:flex-start;text-align:start;gap:8px;padding:14px 16px}
+  .tn{font-size:15px}
+  .tp{font-size:17px}
+  .cue{margin-top:0}
+  main{padding:34px 24px 60px}
+  .cta{padding:12px 24px calc(18px + env(safe-area-inset-bottom));background:rgba(11,9,8,.97);border-top:1px solid var(--line);backdrop-filter:blur(10px);flex-direction:row;justify-content:center;align-items:center;gap:18px}
+  .cta a{max-width:360px;margin:0}
+  .cta .waBar{align-items:flex-start}
+  body{padding-bottom:120px}
+  .topbar .in,nav.rail{width:min(980px,100%)}
+  main{width:min(980px,100%)}
+  .sec h2{font-size:16px}
+  .it{padding:15px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<style>:root{--bg:#0E120D;--gold:#8FA05A;--acc2:#C6D18A}body{--tone:olive}.hero{padding-bottom:calc(var(--barh,150px) + 20px)}
+body{padding-bottom:calc(var(--barh,150px) + 100px)}
+</style>
+</head>
+<body>
+
+<div class="demoNote" role="note"><b>نسخة تجريبية</b> — دي صفحة عملها فريق سايتلي عشان المطعم يشوف شكل المنيو. مش الموقع الرسمي.</div>
+
+<section class="band"><img src="assets/m600s/d000.jpg" alt="كنجدم بيتزا" loading="lazy"><img src="assets/m600s/d001.jpg" alt="كنجدم بيتزا" loading="lazy"><img src="assets/m600s/d002.jpg" alt="كنجدم بيتزا" loading="lazy"></section>
+
+
+<header class="hero ">
+  <span class="corner" aria-hidden="true"></span>
+  <div class="hero-in">
+    <div class="kicker">المنيو</div>
+    <h1><span>كنجدم بيتزا</span></h1>
+    <div class="rule"></div>
+    <p class="sub"><b>بيتزا</b> · المنصورة</p>
+    <ul class="trio"><li><span class="tn">بيتزا مملكة اسيا</span><span class="tp"><span class="pn">من ٣٩٠ لـ ٤٩٠<em>ج.م</em></span></span></li><li><span class="tn">تربيل كينجدام</span><span class="tp"><span class="pn">من ٧٦٣.٤٠ لـ ١١٤٥.١٠<em>ج.م</em></span></span></li><li><span class="tn">كراست كومبو</span><span class="tp"><span class="pn">من ٥٥٥.٥٠ لـ ٨٣٣.٢٥<em>ج.م</em></span></span></li></ul>
+    <div class="cue"><i></i></div>
+  </div>
+</header>
+
+
+<div class="topbar">
+  <div class="in"><span class="brand">كنجدم بيتزا</span><span class="count">٧٣ صنف</span></div>
+  <nav class="rail"><a href="#s0">العروض</a><a href="#s1">وجبات التوفير</a><a href="#s2">السلطات</a><a href="#s3">المقبلات</a><a href="#s4">بيتزا كينجدام</a><a href="#s5">فولد بيتزا</a><a href="#s6">مكرونة</a><a href="#s7">كالزوني</a><a href="#s8">وجبة اطفال</a></nav>
+</div>
+
+<main>
+<section class="sec" id="s0"><h2><b>العروض</b></h2><ul><li class="it pic"><img class="th" src="assets/m600s/d000.jpg" alt="تربيل كينجدام" loading="lazy" width="76" height="76"><div class="txt"><h3>تربيل كينجدام</h3><p>٣ بيتزا وسط تشيزى بايتس مع طبق سلطة كبير ولتر كوكاكولا</p></div><div class="pr">من ٧٦٣.٤٠ لـ ١١٤٥.١٠<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d001.jpg" alt="دوبل لارج كينجدام" loading="lazy" width="76" height="76"><div class="txt"><h3>دوبل لارج كينجدام</h3><p>٢ بيتزا كبيرة تشيزى بايتس مع طبق سلطة كبير ولتر كوكاكولا</p></div><div class="pr">من ٧٣١.٥٠ لـ ١٠٩٧.٢٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d002.jpg" alt="عرض كومبو بيتزا كينجدام" loading="lazy" width="76" height="76"><div class="txt"><h3>عرض كومبو بيتزا كينجدام</h3><p>بيتزا كبيرة تشيزي بايتس، بطاطس ويدجز، كوب سلطة، ٦ قطع اجنحة كينج و لتر كوكاكولا</p></div><div class="pr">من ٤٨٩.٥٠ لـ ٧٣٤.٢٤<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d003.jpg" alt="كراست كومبو" loading="lazy" width="76" height="76"><div class="txt"><h3>كراست كومبو</h3><p>بيتزا كبيرة تشيزي بايتس، بيتزا وسط تشيزي بايتس، لتر كوكاكولا</p></div><div class="pr">من ٥٥٥.٥٠ لـ ٨٣٣.٢٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d004.jpg" alt="بيتزا كبير كومبو" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا كبير كومبو</h3></div><div class="pr">من ٥٧٢ لـ ٨٥٨<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s1"><h2><b>وجبات التوفير</b></h2><ul><li class="it pic"><img class="th" src="assets/m600s/d005.jpg" alt="تربيل كينجدام" loading="lazy" width="76" height="76"><div class="txt"><h3>تربيل كينجدام</h3><p>٣ بيتزا وسط تشيزى بايتس مع طبق سلطة كبير ولتر كوكاكولا</p></div><div class="pr">من ٧٦٣.٤٠ لـ ١١٤٥.١٠<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d006.jpg" alt="دوبل لارج كينجدام" loading="lazy" width="76" height="76"><div class="txt"><h3>دوبل لارج كينجدام</h3><p>٢ بيتزا كبيرة تشيزى بايتس مع طبق سلطة كبير ولتر كوكاكولا</p></div><div class="pr">من ٧٣١.٥٠ لـ ١٠٩٧.٢٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d007.jpg" alt="عرض كومبو بيتزا كينجدام" loading="lazy" width="76" height="76"><div class="txt"><h3>عرض كومبو بيتزا كينجدام</h3><p>بيتزا كبيرة تشيزي بايتس، بطاطس ويدجز، كوب سلطة، ٦ قطع اجنحة كينج و لتر كوكاكولا</p></div><div class="pr">من ٤٨٩.٥٠ لـ ٧٣٤.٢٤<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d008.jpg" alt="كراست كومبو" loading="lazy" width="76" height="76"><div class="txt"><h3>كراست كومبو</h3><p>بيتزا كبيرة تشيزي بايتس، بيتزا وسط تشيزي بايتس، لتر كوكاكولا</p></div><div class="pr">من ٥٥٥.٥٠ لـ ٨٣٣.٢٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d009.jpg" alt="بيتزا كبير كومبو" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا كبير كومبو</h3></div><div class="pr">من ٥٧٢ لـ ٨٥٨<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s2"><h2><b>السلطات</b></h2><ul><li class="it pic"><img class="th" src="assets/m600s/d010.jpg" alt="علبة صوص" loading="lazy" width="76" height="76"><div class="txt"><h3>علبة صوص</h3></div><div class="pr">‏١١‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d011.jpg" alt="سلطة خضراء" loading="lazy" width="76" height="76"><div class="txt"><h3>سلطة خضراء</h3></div><div class="pr">‏٤٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كول سلو عائلي</h3></div><div class="pr">‏٥٥‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d013.jpg" alt="طبق سلطة" loading="lazy" width="76" height="76"><div class="txt"><h3>طبق سلطة</h3></div><div class="pr">‏١٣٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d014.jpg" alt="كوب سلطة صغير" loading="lazy" width="76" height="76"><div class="txt"><h3>كوب سلطة صغير</h3></div><div class="pr">‏٤٥‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d015.jpg" alt="مخلل" loading="lazy" width="76" height="76"><div class="txt"><h3>مخلل</h3></div><div class="pr">‏١٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s3"><h2><b>المقبلات</b></h2><ul><li class="it pic"><img class="th" src="assets/m600s/d016.jpg" alt="خبز بالثوم" loading="lazy" width="76" height="76"><div class="txt"><h3>خبز بالثوم</h3></div><div class="pr">‏٦٠.٤٩‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d017.jpg" alt="كينج وينجز" loading="lazy" width="76" height="76"><div class="txt"><h3>كينج وينجز</h3></div><div class="pr">من ٨٥ لـ ١٣٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d018.jpg" alt="صوص باربيكيو" loading="lazy" width="76" height="76"><div class="txt"><h3>صوص باربيكيو</h3></div><div class="pr">‏١٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بطاطس باربيكيو بصوص بالجبنة</h3></div><div class="pr">‏٧٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d020.jpg" alt="خبز بالثوم" loading="lazy" width="76" height="76"><div class="txt"><h3>خبز بالثوم</h3></div><div class="pr">‏٣٥‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d021.jpg" alt="خبز بالثوم والجبنة" loading="lazy" width="76" height="76"><div class="txt"><h3>خبز بالثوم والجبنة</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d022.jpg" alt="بطاطس ويدجز" loading="lazy" width="76" height="76"><div class="txt"><h3>بطاطس ويدجز</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d023.jpg" alt="مقبلات رويال" loading="lazy" width="76" height="76"><div class="txt"><h3>مقبلات رويال</h3></div><div class="pr">‏١٤٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d024.jpg" alt="استربس" loading="lazy" width="76" height="76"><div class="txt"><h3>استربس</h3></div><div class="pr">من ١٢٥.٤٠ لـ ١٤٣<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d025.jpg" alt="حلقات بصل" loading="lazy" width="76" height="76"><div class="txt"><h3>حلقات بصل</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d026.jpg" alt="اصابع موتزاريلا" loading="lazy" width="76" height="76"><div class="txt"><h3>اصابع موتزاريلا</h3></div><div class="pr">‏٨٥‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d027.jpg" alt="اصابع شيدر" loading="lazy" width="76" height="76"><div class="txt"><h3>اصابع شيدر</h3></div><div class="pr">‏٨٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بطاطس ودجز مع الهالبينو وصوص الجبن</h3></div><div class="pr">‏٨٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d029.jpg" alt="بطاطس فارم بالهالبينو وصوص الجبنة" loading="lazy" width="76" height="76"><div class="txt"><h3>بطاطس فارم بالهالبينو وصوص الجبنة</h3></div><div class="pr">‏٨٢.٥٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d030.jpg" alt="صوص مشروم" loading="lazy" width="76" height="76"><div class="txt"><h3>صوص مشروم</h3></div><div class="pr">‏٢٢‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d031.jpg" alt="صوص جبنة" loading="lazy" width="76" height="76"><div class="txt"><h3>صوص جبنة</h3></div><div class="pr">‏٢٢‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d032.jpg" alt="صوص رانش" loading="lazy" width="76" height="76"><div class="txt"><h3>صوص رانش</h3></div><div class="pr">‏٢٢‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d033.jpg" alt="صوص بوافر" loading="lazy" width="76" height="76"><div class="txt"><h3>صوص بوافر</h3></div><div class="pr">‏١٦.٥٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d034.jpg" alt="صوص بافلو" loading="lazy" width="76" height="76"><div class="txt"><h3>صوص بافلو</h3></div><div class="pr">‏١٦.٥٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d035.jpg" alt="بطاطس محمرة" loading="lazy" width="76" height="76"><div class="txt"><h3>بطاطس محمرة</h3></div><div class="pr">من ٤٥ لـ ٥٠<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d036.jpg" alt="خبز كايزر" loading="lazy" width="76" height="76"><div class="txt"><h3>خبز كايزر</h3></div><div class="pr">‏٥‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d037.jpg" alt="تشيكن رايز" loading="lazy" width="76" height="76"><div class="txt"><h3>تشيكن رايز</h3></div><div class="pr">‏١٠٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d038.jpg" alt="أرز بالدجاج" loading="lazy" width="76" height="76"><div class="txt"><h3>أرز بالدجاج</h3></div><div class="pr">‏١٠٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d039.jpg" alt="أرز بالبحريات" loading="lazy" width="76" height="76"><div class="txt"><h3>أرز بالبحريات</h3></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d040.jpg" alt="ارز بالكفتة" loading="lazy" width="76" height="76"><div class="txt"><h3>ارز بالكفتة</h3></div><div class="pr">‏١٥٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d041.jpg" alt="بطاطس بصوص الجبنة" loading="lazy" width="76" height="76"><div class="txt"><h3>بطاطس بصوص الجبنة</h3></div><div class="pr">‏٧٤‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s4"><h2><b>بيتزا كينجدام</b></h2><ul><li class="it pic"><img class="th" src="assets/m600s/d042.jpg" alt="بيتزا مملكة ايطاليا" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا مملكة ايطاليا</h3><p>بيبروني</p></div><div class="pr">من ٢٧٥ لـ ٣٨٠<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d043.jpg" alt="بيتزا مملكة اليونان" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا مملكة اليونان</h3></div><div class="pr">من ٢٦٠ لـ ٣٣٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d044.jpg" alt="بيتزا مملكة اوروبا" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا مملكة اوروبا</h3></div><div class="pr">من ٢٧٥ لـ ٣٨٠<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d045.jpg" alt="بيتزا مملكة اسيا" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا مملكة اسيا</h3></div><div class="pr">من ٣٩٠ لـ ٤٩٠<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d046.jpg" alt="بيتزا مملكة مصر" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا مملكة مصر</h3></div><div class="pr">من ٢٨٠ لـ ٣٨٠<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d047.jpg" alt="بيتزا مملكة المكسيك" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا مملكة المكسيك</h3></div><div class="pr">من ٢٧٥ لـ ٣٥٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d048.jpg" alt="بيتزا اكسترا سوبريم" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا اكسترا سوبريم</h3></div><div class="pr">من ٢٧٠ لـ ٣٥٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d049.jpg" alt="بيتزا دجاج باربيكيو" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا دجاج باربيكيو</h3></div><div class="pr">من ٢٦٠ لـ ٣٥٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d050.jpg" alt="بيتزا دجاج رانش" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا دجاج رانش</h3></div><div class="pr">من ٢٧٥ لـ ٣٩٠<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d051.jpg" alt="بيتزا دجاج سوبريم" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا دجاج سوبريم</h3></div><div class="pr">من ٢٦٠ لـ ٣٣٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d052.jpg" alt="بيتزا تريبل تشيز كينجدام" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا تريبل تشيز كينجدام</h3></div><div class="pr">من ٢٣٠ لـ ٣١٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d053.jpg" alt="بيتزا بيبروني لافرز كينجدام" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا بيبروني لافرز كينجدام</h3></div><div class="pr">من ٢٦٠ لـ ٣٥٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d054.jpg" alt="بيتزا خضراوات كينجدام" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا خضراوات كينجدام</h3></div><div class="pr">من ٢٢٥ لـ ٣٠٠<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d055.jpg" alt="بيتزا جمبري كينجدام" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا جمبري كينجدام</h3></div><div class="pr">من ٣٦٥ لـ ٤٩٠<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d056.jpg" alt="بيتزا سجق اسكندراني" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا سجق اسكندراني</h3></div><div class="pr">من ٢٤٨ لـ ٣١٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d057.jpg" alt="بيتزا بسطرمة كينجدم" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا بسطرمة كينجدم</h3></div><div class="pr">من ٢٤٥ لـ ٣٦٨.٥٠<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d058.jpg" alt="بيتزا جريك" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا جريك</h3></div><div class="pr">من ١٩٧ لـ ٢٧٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d059.jpg" alt="بيتزا مكسيكان" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا مكسيكان</h3></div><div class="pr">من ٢٠٧ لـ ٢٥٣<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d060.jpg" alt="بيتزا بيبروني كنجدم" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا بيبروني كنجدم</h3></div><div class="pr">من ٢٣١ لـ ٢٩٧<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا بيف بيكون</h3></div><div class="pr">من ٢١٢ لـ ٢٧٤<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا صيامي</h3></div><div class="pr">من ١٤٨.٥٠ لـ ١٩٧.٩٩<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا كرسبى جمبرى ايطالى</h3></div><div class="pr">‏٤٤٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s5"><h2><b>فولد بيتزا</b></h2><ul><li class="it"><div class="txt"><h3>فولد بيتزا دجاج باربيكيو</h3><p>نصف عجين بان وسط، صوص باربيكيو، جبنة موتزاريلا، بيتزا دجاج، خضروات مشكلة، مشروم، زبدة و زعتر</p></div><div class="pr">‏١٤٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فولد بيتزا دجاج رانش</h3><p>نصف عجين بان وسط، صوص رانش، جبنة موتزاريلا، بيتزا دجاج، طماطم، فلفل حار، مشروم، زبدة وزعتر</p></div><div class="pr">‏١٤٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فولد بيتزا مكس لحوم</h3><p>نصف عجين بان وسط، صوص بيتزا، جبنة موتزاريلا، ٤ قطع بيبروني، لحم، فلفل رومي أخضر، مشروم، زبدة و زعتر</p></div><div class="pr">‏١٤٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فولد بيتزا دجاج كرسبي</h3></div><div class="pr">‏١٤٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s6"><h2><b>مكرونة</b></h2><ul><li class="it"><div class="txt"><h3>مكرونة دجاج بصوص الكاجن</h3></div><div class="pr">‏١٤٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة دجاج بصوص البيستو</h3></div><div class="pr">‏١٤٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة مكس لحوم بصوص البيستو</h3></div><div class="pr">‏١٤٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة مكس لحوم بصوص الكاجن</h3></div><div class="pr">‏١٤٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة جمبري بصوص البيستو</h3></div><div class="pr">‏١٨١.٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة جمبري بصوص الكاجن</h3></div><div class="pr">‏١٨١.٥٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s7"><h2><b>كالزوني</b></h2><ul><li class="it"><div class="txt"><h3>كالزوني اللحوم الحارة</h3></div><div class="pr">‏٩٩‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كالزوني بيبروني</h3></div><div class="pr">‏٩٩‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s8"><h2><b>وجبة اطفال</b></h2><ul><li class="it"><div class="txt"><h3>بيتزا صغيرة مارجريتا اطفال</h3></div><div class="pr">من ١٠٠ لـ ١٢٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا صغيرة هوت دوج اطفال</h3></div><div class="pr">من ١١٥ لـ ١٤٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا صغيرة دجاج اطفال</h3></div><div class="pr">من ١٢٠ لـ ١٥٠<em>ج.م</em></div></li></ul></section>
+</main>
+
+<div class="cta">
+  <a class="ord" href="https://wa.me/201055430229" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6 0-1.2.6-1.8.9-2.1.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.2.1.6-.1 1.1Z"/></svg>
+    اطلب من كنجدم بيتزا
+  </a>
+  <a class="waBar" id="waBar" href="https://wa.me/201229137671?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D8%AF%D9%87%20%D9%84%D9%85%D8%B7%D8%B9%D9%85%D9%8A" target="_blank" rel="noopener"><span class="q">عايز موقع زي ده لمطعمك؟</span><span class="c">كلمني واتساب · <b>٠١٢٢٩١٣٧٦٧١</b></span></a>
+</div>
+
+<footer>
+  <div class="ph">هاتف المطعم: ٠١٠٥٥٤٣٠٢٢٩</div>
+  الأسعار والمنيو من مطعم كنجدم بيتزا<br>
+  صفحة تجريبية من إنستنكت
+</footer>
+
+<script>(function(){var b=document.querySelector('.demoNote');function s(){document.documentElement.style.setProperty('--bh',(b?b.offsetHeight:40)+'px')}s();addEventListener('resize',s)})();</script>
+<script>function _bh(){var b=document.querySelector('.cta');if(b)document.documentElement.style.setProperty('--barh',b.offsetHeight+'px')}_bh();addEventListener('load',_bh);addEventListener('resize',_bh);</script>
+</body>
+</html>
