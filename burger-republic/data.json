@@ -1,1 +1,621 @@
-{"slug": "burger-republic", "name": "Burger Republic", "name_en": "BURGER REPUBLIC", "cuisine": "برجر", "cuisine_en": "BURGERS", "city": "cairo", "ig": "", "sections": [{"section": "العروض", "items": [{"n": "عرض لانش بريك", "d": "Republic sandwich,1 v.cola and 1 coleslaw", "p": 240, "full": "", "thumb": "", "img": "", "lt": 235}, {"n": "عرض شيت داى", "d": "1 mushroom beef or chicken sandwich, 1 cheese fries and 1 v.cola", "p": 305, "full": "", "thumb": "", "img": "", "lt": 237}, {"n": "عرض الأصدقاء", "d": "2 juicy beef sandwich, 1 chili cheese, 2 v.cola and 1 coleslaw", "p": 610, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c2452295-dfd3-4e14-94cc-97140a2ad440.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c2452295-dfd3-4e14-94cc-97140a2ad440.jpg", "img": "003", "lt": 225}, {"n": "عرض بداية الحفلة", "d": "1 mushroom beef sandwich, 1 mushroom chicken sandwich, 1 Republic beef sandwich, 1 original chicken sandwich, 1 cheese fries, 1 chili cheese and 4 v.cola", "p": 1045, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1fd94ae8-62fc-469b-b771-6793210a9971.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1fd94ae8-62fc-469b-b771-6793210a9971.jpg", "img": "004", "lt": 228}, {"n": "العرض المتكامل", "d": "1 word beef or chicken sandwich, 1 inferno sandwich, 1 cheese fries, 1 junior single beef combo, 2 v.cola and 1 coleslaw", "p": 735, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/28950cd1-8d5b-46aa-8402-0745146662ff.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/28950cd1-8d5b-46aa-8402-0745146662ff.jpg", "img": "005", "lt": 232}]}, {"section": "أحسن الأطباق", "items": [{"n": "ساندوتش برجر وورلد وور", "d": "Charcoal grilled burger stuffed with cheese, mozzarella sticks, bacon slices, creamy cheddar sauce, Texas sauce", "p": 200, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0d3d68cd-3c55-4da2-855b-bbf0f67915c8.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0d3d68cd-3c55-4da2-855b-bbf0f67915c8.jpg", "img": "006", "lt": 216}, {"n": "ساندوتش برجر جوسي لوسي", "d": "Charcoal grilled burger stuffed with cheese and mozzarella sticks, creamy cheddar sauce, Texas sauce", "p": 195, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/00edc4b7-621d-4d86-b9a8-d3e3508b9043.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/00edc4b7-621d-4d86-b9a8-d3e3508b9043.jpg", "img": "007", "lt": 189}, {"n": "ساندوتش برجر مشروم رانش", "d": "Charcoal grilled burger stuffed with Swiss cheese and mushrooms, creamy ranch sauce", "p": 185, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/94006ca6-d800-4182-936f-4c2d5bbc8b18.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/94006ca6-d800-4182-936f-4c2d5bbc8b18.jpg", "img": "008", "lt": 216}, {"n": "ساندويتش برجر دجاج ناش أليرت", "d": "Nashville spicy chicken breast pieces with bacon strips and sweet chili sauce", "p": 195, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3a9cf6ac-e454-4fce-b537-05cdcc0c3502.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3a9cf6ac-e454-4fce-b537-05cdcc0c3502.jpg", "img": "009", "lt": 203}, {"n": "ساندوتش برجر دجاج وورلد وور", "d": "Crispy chicken burger stuffed with cheese, mozzarella sticks, smoked turkey, creamy cheddar sauce, Texas sauce, ketchup", "p": 200, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7607d8ec-6b26-4b07-a9da-112edea745a1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7607d8ec-6b26-4b07-a9da-112edea745a1.jpg", "img": "010", "lt": 226}, {"n": "ساندوتش برجر ريبابليك", "d": "Charcoal grilled burger stuffed with cheese, creamy cheddar sauce, Texas sauce", "p": 170, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5ca59acf-6a19-4e7a-8077-f97160c6ee42.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5ca59acf-6a19-4e7a-8077-f97160c6ee42.jpg", "img": "011", "lt": 195}, {"n": "ساندوتش برجر انفرنو", "d": "Charcoal grilled burger stuffed with cheese, two cheddar jalapeno slices, buffalo sauce, smoked beef", "p": 195, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c468c2ea-7588-49cb-a828-df4583ed4c39.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c468c2ea-7588-49cb-a828-df4583ed4c39.jpg", "img": "012", "lt": 183}, {"n": "ساندوتش برجر دجاج جوسي لوسي", "d": "Crispy chicken burger stuffed with cheese, mozzarella sticks, creamy cheddar sauce, Texas sauce", "p": 195, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6b87f214-cf72-488d-a797-7a574aaa4df2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6b87f214-cf72-488d-a797-7a574aaa4df2.jpg", "img": "013", "lt": 221}, {"n": "ساندويتش برجر دجاج بيرني", "d": "Spicy chicken breast pieces, bacon strips, cheddar jalapeno bites with sweet chili sauce", "p": 195, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a8425a13-82cd-4d01-b698-ab500bbbb5af.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a8425a13-82cd-4d01-b698-ab500bbbb5af.jpg", "img": "014", "lt": 209}, {"n": "ساندوتش برجر اوريجنال", "d": "Charcoal grilled burger stuffed with cheese, Texas sauce, ketchup", "p": 165, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0f50d293-a839-4a60-8e40-a0e7c52d1b82.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0f50d293-a839-4a60-8e40-a0e7c52d1b82.jpg", "img": "015", "lt": 212}]}, {"section": "عروض التوفير", "items": [{"n": "عرض لانش بريك", "d": "Republic sandwich,1 v.cola and 1 coleslaw", "p": 240, "full": "", "thumb": "", "img": "", "lt": 235}, {"n": "عرض شيت داى", "d": "1 mushroom beef or chicken sandwich, 1 cheese fries and 1 v.cola", "p": 305, "full": "", "thumb": "", "img": "", "lt": 237}, {"n": "عرض الأصدقاء", "d": "2 juicy beef sandwich, 1 chili cheese, 2 v.cola and 1 coleslaw", "p": 610, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c2452295-dfd3-4e14-94cc-97140a2ad440.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c2452295-dfd3-4e14-94cc-97140a2ad440.jpg", "img": "003", "lt": 225}, {"n": "عرض بداية الحفلة", "d": "1 mushroom beef sandwich, 1 mushroom chicken sandwich, 1 Republic beef sandwich, 1 original chicken sandwich, 1 cheese fries, 1 chili cheese and 4 v.cola", "p": 1045, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1fd94ae8-62fc-469b-b771-6793210a9971.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1fd94ae8-62fc-469b-b771-6793210a9971.jpg", "img": "004", "lt": 228}, {"n": "العرض المتكامل", "d": "1 word beef or chicken sandwich, 1 inferno sandwich, 1 cheese fries, 1 junior single beef combo, 2 v.cola and 1 coleslaw", "p": 735, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/28950cd1-8d5b-46aa-8402-0745146662ff.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/28950cd1-8d5b-46aa-8402-0745146662ff.jpg", "img": "005", "lt": 232}]}, {"section": "مقبلات", "items": [{"n": "حلقات البصل", "d": "Served with BBQ sauce", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/380bdd08-206a-4d5d-a356-3590859caeb2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/380bdd08-206a-4d5d-a356-3590859caeb2.jpg", "img": "016", "lt": 176}, {"n": "اصابع موتزاريلا", "d": "Served with thousand island sauce", "p": 75, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/61c9b62a-ee18-444c-9204-38c190625d1c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/61c9b62a-ee18-444c-9204-38c190625d1c.jpg", "img": "017", "lt": 189}, {"n": "دجاج استربس", "d": "Served with BBQ sauce", "p": 100, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/81248d1b-d100-43c1-87b9-8aa6f2b0721f.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/81248d1b-d100-43c1-87b9-8aa6f2b0721f.jpg", "img": "018", "lt": 188}, {"n": "ناجتس", "d": "Served with cheese sauce", "p": 75, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/db496996-95e2-4997-9150-ab52cc6a6071.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/db496996-95e2-4997-9150-ab52cc6a6071.jpg", "img": "019", "lt": 191}, {"n": "شيدر هالبينو بايتس", "d": "Served with thousand island sauce", "p": 80, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7752e046-b16c-4ed0-958e-51d6fd8684b2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7752e046-b16c-4ed0-958e-51d6fd8684b2.jpg", "img": "020", "lt": 191}, {"n": "كول سلو", "d": "", "p": 35, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/adce54e3-311f-44f6-8673-19257a4f1cd3.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/adce54e3-311f-44f6-8673-19257a4f1cd3.jpg", "img": "021", "lt": 217}]}, {"section": "ساندوتشات برجر لحم", "items": [{"n": "ساندوتش برجر اوريجنال", "d": "Charcoal grilled burger stuffed with cheese, Texas sauce, ketchup", "p": 165, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0f50d293-a839-4a60-8e40-a0e7c52d1b82.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0f50d293-a839-4a60-8e40-a0e7c52d1b82.jpg", "img": "015", "lt": 212}, {"n": "ساندوتش برجر ريبابليك", "d": "Charcoal grilled burger stuffed with cheese, creamy cheddar sauce, Texas sauce", "p": 170, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5ca59acf-6a19-4e7a-8077-f97160c6ee42.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5ca59acf-6a19-4e7a-8077-f97160c6ee42.jpg", "img": "011", "lt": 195}, {"n": "ساندوتش برجر جوسي لوسي", "d": "Charcoal grilled burger stuffed with cheese and mozzarella sticks, creamy cheddar sauce, Texas sauce", "p": 195, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/00edc4b7-621d-4d86-b9a8-d3e3508b9043.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/00edc4b7-621d-4d86-b9a8-d3e3508b9043.jpg", "img": "007", "lt": 189}, {"n": "ساندوتش برجر مشروم رانش", "d": "Charcoal grilled burger stuffed with Swiss cheese and mushrooms, creamy ranch sauce", "p": 185, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/94006ca6-d800-4182-936f-4c2d5bbc8b18.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/94006ca6-d800-4182-936f-4c2d5bbc8b18.jpg", "img": "008", "lt": 216}, {"n": "ساندوتش برجر وورلد وور", "d": "Charcoal grilled burger stuffed with cheese, mozzarella sticks, bacon slices, creamy cheddar sauce, Texas sauce", "p": 200, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0d3d68cd-3c55-4da2-855b-bbf0f67915c8.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0d3d68cd-3c55-4da2-855b-bbf0f67915c8.jpg", "img": "006", "lt": 216}, {"n": "ساندوتش برجر ديناميت حلو", "d": "Charcoal grilled burger stuffed with cheese, hot dog, sweet corn, dynamite sauce, creamy cheddar", "p": 185, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b95676cb-0219-4975-bb4b-39dc3f344b05.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b95676cb-0219-4975-bb4b-39dc3f344b05.jpg", "img": "022", "lt": 184}, {"n": "ساندوتش برجر انفرنو", "d": "Charcoal grilled burger stuffed with cheese, two cheddar jalapeno slices, buffalo sauce, smoked beef", "p": 195, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c468c2ea-7588-49cb-a828-df4583ed4c39.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c468c2ea-7588-49cb-a828-df4583ed4c39.jpg", "img": "012", "lt": 183}]}, {"section": "ساندوتشات برجر دجاج", "items": [{"n": "ساندوتش برجر دجاج اوريجينال", "d": "Crispy chicken burger stuffed with cheese, Texas sauce, ketchup", "p": 165, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/074aa033-0cf8-46b4-8d2e-e71f613ee03a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/074aa033-0cf8-46b4-8d2e-e71f613ee03a.jpg", "img": "023", "lt": 205}, {"n": "ساندوتش برجر دجاج سموكد هاوس", "d": "Burger stuffed cheese, smoked turkey, cheddar sauce, big tasty sauce, lettuce, cucumber, ketchup, BBQ", "p": 175, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/09ead5ad-a839-428f-b8d6-6ed4e853e26d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/09ead5ad-a839-428f-b8d6-6ed4e853e26d.jpg", "img": "024", "lt": 225}, {"n": "ساندوتش برجر دجاج جوسي لوسي", "d": "Crispy chicken burger stuffed with cheese, mozzarella sticks, creamy cheddar sauce, Texas sauce", "p": 195, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6b87f214-cf72-488d-a797-7a574aaa4df2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6b87f214-cf72-488d-a797-7a574aaa4df2.jpg", "img": "013", "lt": 221}, {"n": "ساندوتش برجر دجاج مشروم رانش", "d": "Crispy chicken burger stuffed with cheese, Swiss mushrooms, creamy ranch sauce", "p": 185, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4892de17-6449-4201-9e47-0463eda8ba75.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4892de17-6449-4201-9e47-0463eda8ba75.jpg", "img": "025", "lt": 220}, {"n": "ساندوتش برجر دجاج وورلد وور", "d": "Crispy chicken burger stuffed with cheese, mozzarella sticks, smoked turkey, creamy cheddar sauce, Texas sauce, ketchup", "p": 200, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7607d8ec-6b26-4b07-a9da-112edea745a1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7607d8ec-6b26-4b07-a9da-112edea745a1.jpg", "img": "010", "lt": 226}, {"n": "ساندويتش برجر دجاج او جى", "d": "Crispy chicken breast pieces with pepperoni, American cheese slices, honey mustard sauce, pickles", "p": 190, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d47efe4f-f398-4fc7-ba50-c1c02b57147a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d47efe4f-f398-4fc7-ba50-c1c02b57147a.jpg", "img": "026", "lt": 212}, {"n": "ساندويتش برجر دجاج بيرني", "d": "Spicy chicken breast pieces, bacon strips, cheddar jalapeno bites with sweet chili sauce", "p": 195, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a8425a13-82cd-4d01-b698-ab500bbbb5af.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a8425a13-82cd-4d01-b698-ab500bbbb5af.jpg", "img": "014", "lt": 209}, {"n": "ساندويتش برجر دجاج ناش أليرت", "d": "Nashville spicy chicken breast pieces with bacon strips and sweet chili sauce", "p": 195, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3a9cf6ac-e454-4fce-b537-05cdcc0c3502.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3a9cf6ac-e454-4fce-b537-05cdcc0c3502.jpg", "img": "009", "lt": 203}]}, {"section": "بطاطس", "items": [{"n": "بطاطس كلاسيك", "d": "", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/cd86f750-51b0-4767-a379-f0e4a529a6be.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/cd86f750-51b0-4767-a379-f0e4a529a6be.jpg", "img": "027", "lt": 213}, {"n": "بطاطس بالجبنة", "d": "", "p": 85, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7944f342-0f52-4f59-8d5e-7aded23e073f.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7944f342-0f52-4f59-8d5e-7aded23e073f.jpg", "img": "028", "lt": 219}, {"n": "بطاطس بالجبنة الحارة", "d": "Chili beef, jalapenos and creamy cheddar sauce", "p": 115, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/74a82779-8e90-47a6-b1c1-f254b1bf1749.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/74a82779-8e90-47a6-b1c1-f254b1bf1749.jpg", "img": "029", "lt": 210}, {"n": "بطاطس ميسي", "d": "Chili beef, jalapenos, hot dog, hot buffalo sauce and creamy cheddar sauce", "p": 125, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8d98d215-2aa1-43fb-a194-173268b248dd.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8d98d215-2aa1-43fb-a194-173268b248dd.jpg", "img": "030", "lt": 212}, {"n": "رقائق الدجاج", "d": "Crispy chicken strips with dynamite sauce and creamy cheddar sauce", "p": 115, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/490cc805-979a-43bd-bb5a-ce42e786d4bb.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/490cc805-979a-43bd-bb5a-ce42e786d4bb.jpg", "img": "031", "lt": 215}]}, {"section": "الصوصات", "items": [{"n": "صوص تكساس", "d": "", "p": 20, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/e48b4711-4da3-4395-bd03-6f25b4dc7a98.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/e48b4711-4da3-4395-bd03-6f25b4dc7a98.jpg", "img": "032", "lt": 211}, {"n": "صوص باربيكيو", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/32984009-b23d-4b4b-8936-78da189ca962.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/32984009-b23d-4b4b-8936-78da189ca962.jpg", "img": "033", "lt": 215}, {"n": "صوص بافلو", "d": "", "p": 25, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/59973080-57cc-4b6d-b555-0ed534aca250.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/59973080-57cc-4b6d-b555-0ed534aca250.jpg", "img": "034", "lt": 230}, {"n": "صوص ثاوزند ايلاند", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/22253aaa-3ae4-42d4-b1b6-53177ae9ce36.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/22253aaa-3ae4-42d4-b1b6-53177ae9ce36.jpg", "img": "035", "lt": 215}, {"n": "صوص رانش", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/84ca33d9-5fdf-460c-9f42-58ab6dffe052.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/84ca33d9-5fdf-460c-9f42-58ab6dffe052.jpg", "img": "036", "lt": 229}, {"n": "صوص ديناميت", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/374718a8-3195-43f0-91e8-d5025d0ae0a3.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/374718a8-3195-43f0-91e8-d5025d0ae0a3.jpg", "img": "037", "lt": 214}, {"n": "صوص مستردة حار", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3681a03c-30e0-4a29-8ee4-5595e79da8e7.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3681a03c-30e0-4a29-8ee4-5595e79da8e7.jpg", "img": "038", "lt": 222}, {"n": "صوص جبنة", "d": "", "p": 25, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/97b4bdbb-79a9-4d3f-81c7-dcea3bb0a0cb.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/97b4bdbb-79a9-4d3f-81c7-dcea3bb0a0cb.jpg", "img": "039", "lt": 230}, {"n": "كاتشب", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9686588a-666d-41a0-96d0-f3c0307ebdbf.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9686588a-666d-41a0-96d0-f3c0307ebdbf.jpg", "img": "040", "lt": 229}]}, {"section": "وجبات الاطفال", "items": [{"n": "وجبة جونيور سينجل بيف", "d": "Single beef burger, marinted fries, juice, toy of your choice", "p": 150, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ebbd9688-13fc-4677-84cf-425ab5228025.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ebbd9688-13fc-4677-84cf-425ab5228025.jpg", "img": "041", "lt": 218}, {"n": "وجبة جونيور دبل بيف", "d": "Double beef burger, marinted fries, juice, toy of your choice", "p": 185, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/efbbcc71-ee6c-4ea5-b766-bf566a3f0b8a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/efbbcc71-ee6c-4ea5-b766-bf566a3f0b8a.jpg", "img": "042", "lt": 215}, {"n": "وجبة جونيور سينجل دجاج", "d": "Single chicken burger, marinted fries, juice, toy of your choice", "p": 150, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7ce767ff-0f4c-4a60-bc18-3f86b87781f2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7ce767ff-0f4c-4a60-bc18-3f86b87781f2.jpg", "img": "043", "lt": 219}, {"n": "وجبة جونيور 5 قطع ناجتس", "d": "5 pieces of nuggets, marinted fries, juice, toy of your choice", "p": 150, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a8ae8e6c-7d91-42d9-a1ab-fca85966aaa3.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a8ae8e6c-7d91-42d9-a1ab-fca85966aaa3.jpg", "img": "044", "lt": 224}]}, {"section": "مشروبات", "items": [{"n": "في كولا", "d": "", "p": 35, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/64ed0a08-9a1f-4446-9548-a600d1378fed.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/64ed0a08-9a1f-4446-9548-a600d1378fed.jpg", "img": "045", "lt": 224}, {"n": "عصير", "d": "", "p": 25, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4b4f3f0d-3a73-456f-a9c4-6623671a5f4f.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4b4f3f0d-3a73-456f-a9c4-6623671a5f4f.jpg", "img": "046", "lt": 243}, {"n": "مياه", "d": "", "p": 20, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c7c41a4f-e14c-4f6b-811c-ea05a759d3a5.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c7c41a4f-e14c-4f6b-811c-ea05a759d3a5.jpg", "img": "047", "lt": 251}]}], "og": true, "phone": "01000673633"}
+{
+ "slug": "burger-republic",
+ "name": "Burger Republic",
+ "name_en": "BURGER REPUBLIC",
+ "cuisine": "برجر",
+ "cuisine_en": "BURGERS",
+ "city": "القاهرة",
+ "ig": "",
+ "sections": [
+  {
+   "section": "العروض",
+   "items": [
+    {
+     "n": "عرض لانش بريك",
+     "d": "Republic sandwich,1 v.cola and 1 coleslaw",
+     "p": 240,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 235
+    },
+    {
+     "n": "عرض شيت داى",
+     "d": "1 mushroom beef or chicken sandwich, 1 cheese fries and 1 v.cola",
+     "p": 305,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 237
+    },
+    {
+     "n": "عرض الأصدقاء",
+     "d": "2 juicy beef sandwich, 1 chili cheese, 2 v.cola and 1 coleslaw",
+     "p": 610,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c2452295-dfd3-4e14-94cc-97140a2ad440.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c2452295-dfd3-4e14-94cc-97140a2ad440.jpg",
+     "img": "003",
+     "lt": 225
+    },
+    {
+     "n": "عرض بداية الحفلة",
+     "d": "1 mushroom beef sandwich, 1 mushroom chicken sandwich, 1 Republic beef sandwich, 1 original chicken sandwich, 1 cheese fries, 1 chili cheese and 4 v.cola",
+     "p": 1045,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1fd94ae8-62fc-469b-b771-6793210a9971.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1fd94ae8-62fc-469b-b771-6793210a9971.jpg",
+     "img": "004",
+     "lt": 228
+    },
+    {
+     "n": "العرض المتكامل",
+     "d": "1 word beef or chicken sandwich, 1 inferno sandwich, 1 cheese fries, 1 junior single beef combo, 2 v.cola and 1 coleslaw",
+     "p": 735,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/28950cd1-8d5b-46aa-8402-0745146662ff.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/28950cd1-8d5b-46aa-8402-0745146662ff.jpg",
+     "img": "005",
+     "lt": 232
+    }
+   ]
+  },
+  {
+   "section": "أحسن الأطباق",
+   "items": [
+    {
+     "n": "ساندوتش برجر وورلد وور",
+     "d": "Charcoal grilled burger stuffed with cheese, mozzarella sticks, bacon slices, creamy cheddar sauce, Texas sauce",
+     "p": 200,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0d3d68cd-3c55-4da2-855b-bbf0f67915c8.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0d3d68cd-3c55-4da2-855b-bbf0f67915c8.jpg",
+     "img": "006",
+     "lt": 216
+    },
+    {
+     "n": "ساندوتش برجر جوسي لوسي",
+     "d": "Charcoal grilled burger stuffed with cheese and mozzarella sticks, creamy cheddar sauce, Texas sauce",
+     "p": 195,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/00edc4b7-621d-4d86-b9a8-d3e3508b9043.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/00edc4b7-621d-4d86-b9a8-d3e3508b9043.jpg",
+     "img": "007",
+     "lt": 189
+    },
+    {
+     "n": "ساندوتش برجر مشروم رانش",
+     "d": "Charcoal grilled burger stuffed with Swiss cheese and mushrooms, creamy ranch sauce",
+     "p": 185,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/94006ca6-d800-4182-936f-4c2d5bbc8b18.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/94006ca6-d800-4182-936f-4c2d5bbc8b18.jpg",
+     "img": "008",
+     "lt": 216
+    },
+    {
+     "n": "ساندويتش برجر دجاج ناش أليرت",
+     "d": "Nashville spicy chicken breast pieces with bacon strips and sweet chili sauce",
+     "p": 195,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3a9cf6ac-e454-4fce-b537-05cdcc0c3502.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3a9cf6ac-e454-4fce-b537-05cdcc0c3502.jpg",
+     "img": "009",
+     "lt": 203
+    },
+    {
+     "n": "ساندوتش برجر دجاج وورلد وور",
+     "d": "Crispy chicken burger stuffed with cheese, mozzarella sticks, smoked turkey, creamy cheddar sauce, Texas sauce, ketchup",
+     "p": 200,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7607d8ec-6b26-4b07-a9da-112edea745a1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7607d8ec-6b26-4b07-a9da-112edea745a1.jpg",
+     "img": "010",
+     "lt": 226
+    },
+    {
+     "n": "ساندوتش برجر ريبابليك",
+     "d": "Charcoal grilled burger stuffed with cheese, creamy cheddar sauce, Texas sauce",
+     "p": 170,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5ca59acf-6a19-4e7a-8077-f97160c6ee42.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5ca59acf-6a19-4e7a-8077-f97160c6ee42.jpg",
+     "img": "011",
+     "lt": 195
+    },
+    {
+     "n": "ساندوتش برجر انفرنو",
+     "d": "Charcoal grilled burger stuffed with cheese, two cheddar jalapeno slices, buffalo sauce, smoked beef",
+     "p": 195,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c468c2ea-7588-49cb-a828-df4583ed4c39.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c468c2ea-7588-49cb-a828-df4583ed4c39.jpg",
+     "img": "012",
+     "lt": 183
+    },
+    {
+     "n": "ساندوتش برجر دجاج جوسي لوسي",
+     "d": "Crispy chicken burger stuffed with cheese, mozzarella sticks, creamy cheddar sauce, Texas sauce",
+     "p": 195,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6b87f214-cf72-488d-a797-7a574aaa4df2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6b87f214-cf72-488d-a797-7a574aaa4df2.jpg",
+     "img": "013",
+     "lt": 221
+    },
+    {
+     "n": "ساندويتش برجر دجاج بيرني",
+     "d": "Spicy chicken breast pieces, bacon strips, cheddar jalapeno bites with sweet chili sauce",
+     "p": 195,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a8425a13-82cd-4d01-b698-ab500bbbb5af.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a8425a13-82cd-4d01-b698-ab500bbbb5af.jpg",
+     "img": "014",
+     "lt": 209
+    },
+    {
+     "n": "ساندوتش برجر اوريجنال",
+     "d": "Charcoal grilled burger stuffed with cheese, Texas sauce, ketchup",
+     "p": 165,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0f50d293-a839-4a60-8e40-a0e7c52d1b82.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0f50d293-a839-4a60-8e40-a0e7c52d1b82.jpg",
+     "img": "015",
+     "lt": 212
+    }
+   ]
+  },
+  {
+   "section": "عروض التوفير",
+   "items": [
+    {
+     "n": "عرض لانش بريك",
+     "d": "Republic sandwich,1 v.cola and 1 coleslaw",
+     "p": 240,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 235
+    },
+    {
+     "n": "عرض شيت داى",
+     "d": "1 mushroom beef or chicken sandwich, 1 cheese fries and 1 v.cola",
+     "p": 305,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 237
+    },
+    {
+     "n": "عرض الأصدقاء",
+     "d": "2 juicy beef sandwich, 1 chili cheese, 2 v.cola and 1 coleslaw",
+     "p": 610,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c2452295-dfd3-4e14-94cc-97140a2ad440.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c2452295-dfd3-4e14-94cc-97140a2ad440.jpg",
+     "img": "003",
+     "lt": 225
+    },
+    {
+     "n": "عرض بداية الحفلة",
+     "d": "1 mushroom beef sandwich, 1 mushroom chicken sandwich, 1 Republic beef sandwich, 1 original chicken sandwich, 1 cheese fries, 1 chili cheese and 4 v.cola",
+     "p": 1045,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1fd94ae8-62fc-469b-b771-6793210a9971.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1fd94ae8-62fc-469b-b771-6793210a9971.jpg",
+     "img": "004",
+     "lt": 228
+    },
+    {
+     "n": "العرض المتكامل",
+     "d": "1 word beef or chicken sandwich, 1 inferno sandwich, 1 cheese fries, 1 junior single beef combo, 2 v.cola and 1 coleslaw",
+     "p": 735,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/28950cd1-8d5b-46aa-8402-0745146662ff.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/28950cd1-8d5b-46aa-8402-0745146662ff.jpg",
+     "img": "005",
+     "lt": 232
+    }
+   ]
+  },
+  {
+   "section": "مقبلات",
+   "items": [
+    {
+     "n": "حلقات البصل",
+     "d": "Served with BBQ sauce",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/380bdd08-206a-4d5d-a356-3590859caeb2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/380bdd08-206a-4d5d-a356-3590859caeb2.jpg",
+     "img": "016",
+     "lt": 176
+    },
+    {
+     "n": "اصابع موتزاريلا",
+     "d": "Served with thousand island sauce",
+     "p": 75,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/61c9b62a-ee18-444c-9204-38c190625d1c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/61c9b62a-ee18-444c-9204-38c190625d1c.jpg",
+     "img": "017",
+     "lt": 189
+    },
+    {
+     "n": "دجاج استربس",
+     "d": "Served with BBQ sauce",
+     "p": 100,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/81248d1b-d100-43c1-87b9-8aa6f2b0721f.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/81248d1b-d100-43c1-87b9-8aa6f2b0721f.jpg",
+     "img": "018",
+     "lt": 188
+    },
+    {
+     "n": "ناجتس",
+     "d": "Served with cheese sauce",
+     "p": 75,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/db496996-95e2-4997-9150-ab52cc6a6071.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/db496996-95e2-4997-9150-ab52cc6a6071.jpg",
+     "img": "019",
+     "lt": 191
+    },
+    {
+     "n": "شيدر هالبينو بايتس",
+     "d": "Served with thousand island sauce",
+     "p": 80,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7752e046-b16c-4ed0-958e-51d6fd8684b2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7752e046-b16c-4ed0-958e-51d6fd8684b2.jpg",
+     "img": "020",
+     "lt": 191
+    },
+    {
+     "n": "كول سلو",
+     "d": "",
+     "p": 35,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/adce54e3-311f-44f6-8673-19257a4f1cd3.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/adce54e3-311f-44f6-8673-19257a4f1cd3.jpg",
+     "img": "021",
+     "lt": 217
+    }
+   ]
+  },
+  {
+   "section": "ساندوتشات برجر لحم",
+   "items": [
+    {
+     "n": "ساندوتش برجر اوريجنال",
+     "d": "Charcoal grilled burger stuffed with cheese, Texas sauce, ketchup",
+     "p": 165,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0f50d293-a839-4a60-8e40-a0e7c52d1b82.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0f50d293-a839-4a60-8e40-a0e7c52d1b82.jpg",
+     "img": "015",
+     "lt": 212
+    },
+    {
+     "n": "ساندوتش برجر ريبابليك",
+     "d": "Charcoal grilled burger stuffed with cheese, creamy cheddar sauce, Texas sauce",
+     "p": 170,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5ca59acf-6a19-4e7a-8077-f97160c6ee42.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5ca59acf-6a19-4e7a-8077-f97160c6ee42.jpg",
+     "img": "011",
+     "lt": 195
+    },
+    {
+     "n": "ساندوتش برجر جوسي لوسي",
+     "d": "Charcoal grilled burger stuffed with cheese and mozzarella sticks, creamy cheddar sauce, Texas sauce",
+     "p": 195,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/00edc4b7-621d-4d86-b9a8-d3e3508b9043.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/00edc4b7-621d-4d86-b9a8-d3e3508b9043.jpg",
+     "img": "007",
+     "lt": 189
+    },
+    {
+     "n": "ساندوتش برجر مشروم رانش",
+     "d": "Charcoal grilled burger stuffed with Swiss cheese and mushrooms, creamy ranch sauce",
+     "p": 185,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/94006ca6-d800-4182-936f-4c2d5bbc8b18.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/94006ca6-d800-4182-936f-4c2d5bbc8b18.jpg",
+     "img": "008",
+     "lt": 216
+    },
+    {
+     "n": "ساندوتش برجر وورلد وور",
+     "d": "Charcoal grilled burger stuffed with cheese, mozzarella sticks, bacon slices, creamy cheddar sauce, Texas sauce",
+     "p": 200,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0d3d68cd-3c55-4da2-855b-bbf0f67915c8.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0d3d68cd-3c55-4da2-855b-bbf0f67915c8.jpg",
+     "img": "006",
+     "lt": 216
+    },
+    {
+     "n": "ساندوتش برجر ديناميت حلو",
+     "d": "Charcoal grilled burger stuffed with cheese, hot dog, sweet corn, dynamite sauce, creamy cheddar",
+     "p": 185,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b95676cb-0219-4975-bb4b-39dc3f344b05.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b95676cb-0219-4975-bb4b-39dc3f344b05.jpg",
+     "img": "022",
+     "lt": 184
+    },
+    {
+     "n": "ساندوتش برجر انفرنو",
+     "d": "Charcoal grilled burger stuffed with cheese, two cheddar jalapeno slices, buffalo sauce, smoked beef",
+     "p": 195,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c468c2ea-7588-49cb-a828-df4583ed4c39.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c468c2ea-7588-49cb-a828-df4583ed4c39.jpg",
+     "img": "012",
+     "lt": 183
+    }
+   ]
+  },
+  {
+   "section": "ساندوتشات برجر دجاج",
+   "items": [
+    {
+     "n": "ساندوتش برجر دجاج اوريجينال",
+     "d": "Crispy chicken burger stuffed with cheese, Texas sauce, ketchup",
+     "p": 165,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/074aa033-0cf8-46b4-8d2e-e71f613ee03a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/074aa033-0cf8-46b4-8d2e-e71f613ee03a.jpg",
+     "img": "023",
+     "lt": 205
+    },
+    {
+     "n": "ساندوتش برجر دجاج سموكد هاوس",
+     "d": "Burger stuffed cheese, smoked turkey, cheddar sauce, big tasty sauce, lettuce, cucumber, ketchup, BBQ",
+     "p": 175,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/09ead5ad-a839-428f-b8d6-6ed4e853e26d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/09ead5ad-a839-428f-b8d6-6ed4e853e26d.jpg",
+     "img": "024",
+     "lt": 225
+    },
+    {
+     "n": "ساندوتش برجر دجاج جوسي لوسي",
+     "d": "Crispy chicken burger stuffed with cheese, mozzarella sticks, creamy cheddar sauce, Texas sauce",
+     "p": 195,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6b87f214-cf72-488d-a797-7a574aaa4df2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6b87f214-cf72-488d-a797-7a574aaa4df2.jpg",
+     "img": "013",
+     "lt": 221
+    },
+    {
+     "n": "ساندوتش برجر دجاج مشروم رانش",
+     "d": "Crispy chicken burger stuffed with cheese, Swiss mushrooms, creamy ranch sauce",
+     "p": 185,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4892de17-6449-4201-9e47-0463eda8ba75.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4892de17-6449-4201-9e47-0463eda8ba75.jpg",
+     "img": "025",
+     "lt": 220
+    },
+    {
+     "n": "ساندوتش برجر دجاج وورلد وور",
+     "d": "Crispy chicken burger stuffed with cheese, mozzarella sticks, smoked turkey, creamy cheddar sauce, Texas sauce, ketchup",
+     "p": 200,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7607d8ec-6b26-4b07-a9da-112edea745a1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7607d8ec-6b26-4b07-a9da-112edea745a1.jpg",
+     "img": "010",
+     "lt": 226
+    },
+    {
+     "n": "ساندويتش برجر دجاج او جى",
+     "d": "Crispy chicken breast pieces with pepperoni, American cheese slices, honey mustard sauce, pickles",
+     "p": 190,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d47efe4f-f398-4fc7-ba50-c1c02b57147a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d47efe4f-f398-4fc7-ba50-c1c02b57147a.jpg",
+     "img": "026",
+     "lt": 212
+    },
+    {
+     "n": "ساندويتش برجر دجاج بيرني",
+     "d": "Spicy chicken breast pieces, bacon strips, cheddar jalapeno bites with sweet chili sauce",
+     "p": 195,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a8425a13-82cd-4d01-b698-ab500bbbb5af.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a8425a13-82cd-4d01-b698-ab500bbbb5af.jpg",
+     "img": "014",
+     "lt": 209
+    },
+    {
+     "n": "ساندويتش برجر دجاج ناش أليرت",
+     "d": "Nashville spicy chicken breast pieces with bacon strips and sweet chili sauce",
+     "p": 195,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3a9cf6ac-e454-4fce-b537-05cdcc0c3502.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3a9cf6ac-e454-4fce-b537-05cdcc0c3502.jpg",
+     "img": "009",
+     "lt": 203
+    }
+   ]
+  },
+  {
+   "section": "بطاطس",
+   "items": [
+    {
+     "n": "بطاطس كلاسيك",
+     "d": "",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/cd86f750-51b0-4767-a379-f0e4a529a6be.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/cd86f750-51b0-4767-a379-f0e4a529a6be.jpg",
+     "img": "027",
+     "lt": 213
+    },
+    {
+     "n": "بطاطس بالجبنة",
+     "d": "",
+     "p": 85,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7944f342-0f52-4f59-8d5e-7aded23e073f.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7944f342-0f52-4f59-8d5e-7aded23e073f.jpg",
+     "img": "028",
+     "lt": 219
+    },
+    {
+     "n": "بطاطس بالجبنة الحارة",
+     "d": "Chili beef, jalapenos and creamy cheddar sauce",
+     "p": 115,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/74a82779-8e90-47a6-b1c1-f254b1bf1749.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/74a82779-8e90-47a6-b1c1-f254b1bf1749.jpg",
+     "img": "029",
+     "lt": 210
+    },
+    {
+     "n": "بطاطس ميسي",
+     "d": "Chili beef, jalapenos, hot dog, hot buffalo sauce and creamy cheddar sauce",
+     "p": 125,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8d98d215-2aa1-43fb-a194-173268b248dd.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8d98d215-2aa1-43fb-a194-173268b248dd.jpg",
+     "img": "030",
+     "lt": 212
+    },
+    {
+     "n": "رقائق الدجاج",
+     "d": "Crispy chicken strips with dynamite sauce and creamy cheddar sauce",
+     "p": 115,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/490cc805-979a-43bd-bb5a-ce42e786d4bb.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/490cc805-979a-43bd-bb5a-ce42e786d4bb.jpg",
+     "img": "031",
+     "lt": 215
+    }
+   ]
+  },
+  {
+   "section": "الصوصات",
+   "items": [
+    {
+     "n": "صوص تكساس",
+     "d": "",
+     "p": 20,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/e48b4711-4da3-4395-bd03-6f25b4dc7a98.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/e48b4711-4da3-4395-bd03-6f25b4dc7a98.jpg",
+     "img": "032",
+     "lt": 211
+    },
+    {
+     "n": "صوص باربيكيو",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/32984009-b23d-4b4b-8936-78da189ca962.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/32984009-b23d-4b4b-8936-78da189ca962.jpg",
+     "img": "033",
+     "lt": 215
+    },
+    {
+     "n": "صوص بافلو",
+     "d": "",
+     "p": 25,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/59973080-57cc-4b6d-b555-0ed534aca250.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/59973080-57cc-4b6d-b555-0ed534aca250.jpg",
+     "img": "034",
+     "lt": 230
+    },
+    {
+     "n": "صوص ثاوزند ايلاند",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/22253aaa-3ae4-42d4-b1b6-53177ae9ce36.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/22253aaa-3ae4-42d4-b1b6-53177ae9ce36.jpg",
+     "img": "035",
+     "lt": 215
+    },
+    {
+     "n": "صوص رانش",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/84ca33d9-5fdf-460c-9f42-58ab6dffe052.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/84ca33d9-5fdf-460c-9f42-58ab6dffe052.jpg",
+     "img": "036",
+     "lt": 229
+    },
+    {
+     "n": "صوص ديناميت",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/374718a8-3195-43f0-91e8-d5025d0ae0a3.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/374718a8-3195-43f0-91e8-d5025d0ae0a3.jpg",
+     "img": "037",
+     "lt": 214
+    },
+    {
+     "n": "صوص مستردة حار",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3681a03c-30e0-4a29-8ee4-5595e79da8e7.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3681a03c-30e0-4a29-8ee4-5595e79da8e7.jpg",
+     "img": "038",
+     "lt": 222
+    },
+    {
+     "n": "صوص جبنة",
+     "d": "",
+     "p": 25,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/97b4bdbb-79a9-4d3f-81c7-dcea3bb0a0cb.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/97b4bdbb-79a9-4d3f-81c7-dcea3bb0a0cb.jpg",
+     "img": "039",
+     "lt": 230
+    },
+    {
+     "n": "كاتشب",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9686588a-666d-41a0-96d0-f3c0307ebdbf.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9686588a-666d-41a0-96d0-f3c0307ebdbf.jpg",
+     "img": "040",
+     "lt": 229
+    }
+   ]
+  },
+  {
+   "section": "وجبات الاطفال",
+   "items": [
+    {
+     "n": "وجبة جونيور سينجل بيف",
+     "d": "Single beef burger, marinted fries, juice, toy of your choice",
+     "p": 150,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ebbd9688-13fc-4677-84cf-425ab5228025.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ebbd9688-13fc-4677-84cf-425ab5228025.jpg",
+     "img": "041",
+     "lt": 218
+    },
+    {
+     "n": "وجبة جونيور دبل بيف",
+     "d": "Double beef burger, marinted fries, juice, toy of your choice",
+     "p": 185,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/efbbcc71-ee6c-4ea5-b766-bf566a3f0b8a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/efbbcc71-ee6c-4ea5-b766-bf566a3f0b8a.jpg",
+     "img": "042",
+     "lt": 215
+    },
+    {
+     "n": "وجبة جونيور سينجل دجاج",
+     "d": "Single chicken burger, marinted fries, juice, toy of your choice",
+     "p": 150,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7ce767ff-0f4c-4a60-bc18-3f86b87781f2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7ce767ff-0f4c-4a60-bc18-3f86b87781f2.jpg",
+     "img": "043",
+     "lt": 219
+    },
+    {
+     "n": "وجبة جونيور 5 قطع ناجتس",
+     "d": "5 pieces of nuggets, marinted fries, juice, toy of your choice",
+     "p": 150,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a8ae8e6c-7d91-42d9-a1ab-fca85966aaa3.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a8ae8e6c-7d91-42d9-a1ab-fca85966aaa3.jpg",
+     "img": "044",
+     "lt": 224
+    }
+   ]
+  },
+  {
+   "section": "مشروبات",
+   "items": [
+    {
+     "n": "في كولا",
+     "d": "",
+     "p": 35,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/64ed0a08-9a1f-4446-9548-a600d1378fed.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/64ed0a08-9a1f-4446-9548-a600d1378fed.jpg",
+     "img": "045",
+     "lt": 224
+    },
+    {
+     "n": "عصير",
+     "d": "",
+     "p": 25,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4b4f3f0d-3a73-456f-a9c4-6623671a5f4f.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4b4f3f0d-3a73-456f-a9c4-6623671a5f4f.jpg",
+     "img": "046",
+     "lt": 243
+    },
+    {
+     "n": "مياه",
+     "d": "",
+     "p": 20,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c7c41a4f-e14c-4f6b-811c-ea05a759d3a5.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c7c41a4f-e14c-4f6b-811c-ea05a759d3a5.jpg",
+     "img": "047",
+     "lt": 251
+    }
+   ]
+  }
+ ],
+ "og": true,
+ "phone": "01000673633"
+}

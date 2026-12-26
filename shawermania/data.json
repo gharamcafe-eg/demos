@@ -1,1 +1,729 @@
-{"slug": "shawermania", "name": "Shawermania", "name_en": "SHAWERMANIA", "cuisine": "شاورما", "cuisine_en": "SHAWERMA", "city": "alexandria", "ig": "", "sections": [{"section": "Top Dishes", "items": [{"n": "Chicken Shawerma Fattah", "d": "", "p": 95, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a9c474a4-f8c7-43a0-a7c3-5844ff5cb752.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a9c474a4-f8c7-43a0-a7c3-5844ff5cb752.jpg", "img": "001", "lt": 189}]}, {"section": "Salads", "items": [{"n": "Garlic Dip", "d": "", "p": 10, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bdaea887-a146-4c69-b36f-ff8b42a31e73.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bdaea887-a146-4c69-b36f-ff8b42a31e73.jpg", "img": "003", "lt": 182}, {"n": "Spicy Garlic Dip", "d": "", "p": 10, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Tehina Salad", "d": "", "p": 10, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/471ff82e-e804-40c1-95c4-3b7740b4c063.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/471ff82e-e804-40c1-95c4-3b7740b4c063.jpg", "img": "004", "lt": 178}, {"n": "Fattoush Salad", "d": "", "p": 30, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Tabbouleh", "d": "", "p": 30, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Pickles", "d": "", "p": 30, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "Appetizers", "items": [{"n": "Fries", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f2aed662-383f-4e56-a637-a46c04056213.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f2aed662-383f-4e56-a637-a46c04056213.jpg", "img": "005", "lt": 187}, {"n": "Cheesy Fries", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/755c7099-61cf-47c0-a298-cdb48d8453e2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/755c7099-61cf-47c0-a298-cdb48d8453e2.jpg", "img": "006", "lt": 205}, {"n": "Cheesy Fries with Jalapeno", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3a466526-4a4e-4a5c-b544-d0952a5b4959.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3a466526-4a4e-4a5c-b544-d0952a5b4959.jpg", "img": "007", "lt": 177}, {"n": "Potato wedges", "d": "", "p": 28, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/88d25380-de27-491b-8c92-52f1b46af067.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/88d25380-de27-491b-8c92-52f1b46af067.jpg", "img": "008", "lt": 199}, {"n": "Basmati Rice", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/49a82ba4-9d15-41c9-851b-f350bed8e016.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/49a82ba4-9d15-41c9-851b-f350bed8e016.jpg", "img": "009", "lt": 175}, {"n": "3 Pieces of Kobeba", "d": "", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/82d4d284-231c-4641-9dfe-8aa9d6e6ee9d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/82d4d284-231c-4641-9dfe-8aa9d6e6ee9d.jpg", "img": "010", "lt": 204}, {"n": "4 Pieces of Cheese Sambousek", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5e126ed5-11d8-45ab-93e2-8df0e60a0350.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5e126ed5-11d8-45ab-93e2-8df0e60a0350.jpg", "img": "011", "lt": 173}, {"n": "4 Pieces of Meat Sambousek", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a66eaa83-becb-4aee-9eff-f018a4b2f4ba.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a66eaa83-becb-4aee-9eff-f018a4b2f4ba.jpg", "img": "012", "lt": 178}, {"n": "10 Pieces of Vine Leaves", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9189d202-f767-4ff7-876d-bb5d76f29eae.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9189d202-f767-4ff7-876d-bb5d76f29eae.jpg", "img": "013", "lt": 199}, {"n": "Mix Appetizer", "d": "", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6287e482-f221-42b3-8e11-add8fec509b2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6287e482-f221-42b3-8e11-add8fec509b2.jpg", "img": "014", "lt": 165}]}, {"section": "Sandwiches", "items": [{"n": "Chicken Shawarma Saj Sandwich", "d": "", "p": 38, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Meat Shawarma Saj Sandwich", "d": "", "p": 43, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Mix Shawarma Saj Sandwich", "d": "", "p": 95, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Fries Sandwich Saj", "d": "", "p": 22, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Fries with Mozzarella Sandwich Saj", "d": "", "p": 40, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Shish Tawook Sandwich Saj", "d": "", "p": 38, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Crispy Chicken Sandwich Saj", "d": "", "p": 38, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Chicken Fajita Sandwich Saj", "d": "", "p": 38, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Chicekn Kofta Sandwich Saj", "d": "", "p": 38, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Meat Kofta Sandwich Saj", "d": "", "p": 38, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Chicken Shawerma Sandwich", "d": "", "p": 155, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Meat Shawerma Sandwich", "d": "", "p": 175, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "Shawerma Fattah", "items": [{"n": "Chicken Shawerma Fattah", "d": "", "p": 95, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a9c474a4-f8c7-43a0-a7c3-5844ff5cb752.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a9c474a4-f8c7-43a0-a7c3-5844ff5cb752.jpg", "img": "001", "lt": 189}, {"n": "Meat Shawerma Fattah", "d": "", "p": 105, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c9f6c306-cb3b-427c-afd2-f66eed90f1d3.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c9f6c306-cb3b-427c-afd2-f66eed90f1d3.jpg", "img": "015", "lt": 170}, {"n": "Mix Shawerma Fattah", "d": "", "p": 95, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/eec93dbd-91f3-46a2-a845-8713ceddcc47.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/eec93dbd-91f3-46a2-a845-8713ceddcc47.jpg", "img": "016", "lt": 140}, {"n": "Crispy Chicken Fattah", "d": "", "p": 95, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Chicken Fajita Fattah", "d": "", "p": 85, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "By Weight", "items": [{"n": "Shish Tawook", "d": "", "p": 160, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Chicken Kofta", "d": "", "p": 95, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Meat Kofta", "d": "", "p": 140, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Chicken Shawerma", "d": "", "p": 200, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Meat Shawerma", "d": "", "p": 220, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "Shawerma Meals", "items": [{"n": "8 Pieces Chicken Shawarma Meal", "d": "", "p": 125, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "8 Pieces Meat Shawarma Meal", "d": "", "p": 140, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "8 Pieces Mix Shawarma Meal", "d": "", "p": 151, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Maria Chicken Meal", "d": "", "p": 116, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Maria Meat Meal", "d": "", "p": 127, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Maria Mix Meal", "d": "", "p": 132, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "Trays", "items": [{"n": "Regular Tray", "d": "Boneless chicken, 3 meat kofta, 3 shish pieces, 3 chicken kofta, 5 grape leaves, 2 meat sambousek, 2 cheese sambousek, 2 kobeba, 3 bread, 500 gm rice, garlic dip, pickles, tahini, pepsi liter", "p": 605, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Al Ezz Tray", "d": "1/2 boneless chicken, 2 chicken kofta, 2 meat kofta, 4 shish pieces, 4 grape leaves, 2 meat sambousek, 2 cheese sambousek, 3 bread, 500 gm rice, 2 garlic dip, 2 pickles", "p": 385, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "El Karam Tray", "d": "2 chicken kofta, 2 meat kofta, 4 shish tawook, 4 crispy, 500 gm rice, fries, 2 bread, 2 pickles, 2 garlic dip", "p": 285, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "Economical Meals", "items": [{"n": "1/2 Boneless Chicken Meal", "d": "", "p": 200, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "1/2 Chicken Meal", "d": "", "p": 220, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "1/4 Chicken Meal", "d": "", "p": 120, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "6 Pieces Shish Tawook Meal", "d": "", "p": 165, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "4 Pieces Crispy Chicken Meal", "d": "", "p": 165, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "5 Pieces Chicken Kofta Meal", "d": "", "p": 140, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "5 Pieces Meat Kofta Meal", "d": "", "p": 150, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Mix Grill Meal", "d": "", "p": 210, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "Kids Meal", "items": [{"n": "Meat Burger Sandwich", "d": "", "p": 75, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Chicken Burger Sandwich", "d": "", "p": 75, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Nuggets Meal", "d": "", "p": 75, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Crispy Meal", "d": "", "p": 75, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "Extras", "items": [{"n": "Cheddar Cheese", "d": "", "p": 15, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Mozzarella Cheese", "d": "", "p": 15, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Pomegranate Molasses", "d": "", "p": 7, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Hot Sauce", "d": "", "p": 15, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Saj Bread", "d": "", "p": 7, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "Lebanese Bread", "d": "", "p": 3, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "Soft Drinks", "items": [{"n": "Pepsi", "d": "", "p": 22, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5c47be42-8b1b-4d1e-8452-a741d0524e4c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5c47be42-8b1b-4d1e-8452-a741d0524e4c.jpg", "img": "017", "lt": 224}, {"n": "Diet Pepsi", "d": "", "p": 22, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/879086eb-9a80-4175-aa5c-718a32a89d89.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/879086eb-9a80-4175-aa5c-718a32a89d89.jpg", "img": "018", "lt": 240}, {"n": "7 Up", "d": "", "p": 22, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9edf61ae-6297-47ed-9fa3-f0c962f1e379.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9edf61ae-6297-47ed-9fa3-f0c962f1e379.jpg", "img": "019", "lt": 229}, {"n": "Mirinda Orange", "d": "", "p": 22, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6de41395-df39-4d29-96c6-44efb3d60a3e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6de41395-df39-4d29-96c6-44efb3d60a3e.jpg", "img": "020", "lt": 236}, {"n": "Diet 7 Up", "d": "", "p": 22, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8af153d1-20cd-4f97-b3bb-c35647811ce8.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8af153d1-20cd-4f97-b3bb-c35647811ce8.jpg", "img": "021", "lt": 240}, {"n": "Mineral Water", "d": "", "p": 12, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8eb45cde-0281-4a49-9dcb-4d2d1124a051.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8eb45cde-0281-4a49-9dcb-4d2d1124a051.jpg", "img": "022", "lt": 246}, {"n": "Juice", "d": "", "p": 17, "full": "", "thumb": "", "img": "", "lt": 999}]}], "og": true}
+{
+ "slug": "shawermania",
+ "name": "Shawermania",
+ "name_en": "SHAWERMANIA",
+ "cuisine": "شاورما",
+ "cuisine_en": "SHAWERMA",
+ "city": "الإسكندرية",
+ "ig": "",
+ "sections": [
+  {
+   "section": "Top Dishes",
+   "items": [
+    {
+     "n": "Chicken Shawerma Fattah",
+     "d": "",
+     "p": 95,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a9c474a4-f8c7-43a0-a7c3-5844ff5cb752.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a9c474a4-f8c7-43a0-a7c3-5844ff5cb752.jpg",
+     "img": "001",
+     "lt": 189
+    }
+   ]
+  },
+  {
+   "section": "Salads",
+   "items": [
+    {
+     "n": "Garlic Dip",
+     "d": "",
+     "p": 10,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bdaea887-a146-4c69-b36f-ff8b42a31e73.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bdaea887-a146-4c69-b36f-ff8b42a31e73.jpg",
+     "img": "003",
+     "lt": 182
+    },
+    {
+     "n": "Spicy Garlic Dip",
+     "d": "",
+     "p": 10,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Tehina Salad",
+     "d": "",
+     "p": 10,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/471ff82e-e804-40c1-95c4-3b7740b4c063.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/471ff82e-e804-40c1-95c4-3b7740b4c063.jpg",
+     "img": "004",
+     "lt": 178
+    },
+    {
+     "n": "Fattoush Salad",
+     "d": "",
+     "p": 30,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Tabbouleh",
+     "d": "",
+     "p": 30,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Pickles",
+     "d": "",
+     "p": 30,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "Appetizers",
+   "items": [
+    {
+     "n": "Fries",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f2aed662-383f-4e56-a637-a46c04056213.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f2aed662-383f-4e56-a637-a46c04056213.jpg",
+     "img": "005",
+     "lt": 187
+    },
+    {
+     "n": "Cheesy Fries",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/755c7099-61cf-47c0-a298-cdb48d8453e2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/755c7099-61cf-47c0-a298-cdb48d8453e2.jpg",
+     "img": "006",
+     "lt": 205
+    },
+    {
+     "n": "Cheesy Fries with Jalapeno",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3a466526-4a4e-4a5c-b544-d0952a5b4959.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3a466526-4a4e-4a5c-b544-d0952a5b4959.jpg",
+     "img": "007",
+     "lt": 177
+    },
+    {
+     "n": "Potato wedges",
+     "d": "",
+     "p": 28,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/88d25380-de27-491b-8c92-52f1b46af067.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/88d25380-de27-491b-8c92-52f1b46af067.jpg",
+     "img": "008",
+     "lt": 199
+    },
+    {
+     "n": "Basmati Rice",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/49a82ba4-9d15-41c9-851b-f350bed8e016.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/49a82ba4-9d15-41c9-851b-f350bed8e016.jpg",
+     "img": "009",
+     "lt": 175
+    },
+    {
+     "n": "3 Pieces of Kobeba",
+     "d": "",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/82d4d284-231c-4641-9dfe-8aa9d6e6ee9d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/82d4d284-231c-4641-9dfe-8aa9d6e6ee9d.jpg",
+     "img": "010",
+     "lt": 204
+    },
+    {
+     "n": "4 Pieces of Cheese Sambousek",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5e126ed5-11d8-45ab-93e2-8df0e60a0350.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5e126ed5-11d8-45ab-93e2-8df0e60a0350.jpg",
+     "img": "011",
+     "lt": 173
+    },
+    {
+     "n": "4 Pieces of Meat Sambousek",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a66eaa83-becb-4aee-9eff-f018a4b2f4ba.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a66eaa83-becb-4aee-9eff-f018a4b2f4ba.jpg",
+     "img": "012",
+     "lt": 178
+    },
+    {
+     "n": "10 Pieces of Vine Leaves",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9189d202-f767-4ff7-876d-bb5d76f29eae.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9189d202-f767-4ff7-876d-bb5d76f29eae.jpg",
+     "img": "013",
+     "lt": 199
+    },
+    {
+     "n": "Mix Appetizer",
+     "d": "",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6287e482-f221-42b3-8e11-add8fec509b2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6287e482-f221-42b3-8e11-add8fec509b2.jpg",
+     "img": "014",
+     "lt": 165
+    }
+   ]
+  },
+  {
+   "section": "Sandwiches",
+   "items": [
+    {
+     "n": "Chicken Shawarma Saj Sandwich",
+     "d": "",
+     "p": 38,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Meat Shawarma Saj Sandwich",
+     "d": "",
+     "p": 43,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Mix Shawarma Saj Sandwich",
+     "d": "",
+     "p": 95,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Fries Sandwich Saj",
+     "d": "",
+     "p": 22,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Fries with Mozzarella Sandwich Saj",
+     "d": "",
+     "p": 40,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Shish Tawook Sandwich Saj",
+     "d": "",
+     "p": 38,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Crispy Chicken Sandwich Saj",
+     "d": "",
+     "p": 38,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Chicken Fajita Sandwich Saj",
+     "d": "",
+     "p": 38,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Chicekn Kofta Sandwich Saj",
+     "d": "",
+     "p": 38,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Meat Kofta Sandwich Saj",
+     "d": "",
+     "p": 38,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Chicken Shawerma Sandwich",
+     "d": "",
+     "p": 155,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Meat Shawerma Sandwich",
+     "d": "",
+     "p": 175,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "Shawerma Fattah",
+   "items": [
+    {
+     "n": "Chicken Shawerma Fattah",
+     "d": "",
+     "p": 95,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a9c474a4-f8c7-43a0-a7c3-5844ff5cb752.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a9c474a4-f8c7-43a0-a7c3-5844ff5cb752.jpg",
+     "img": "001",
+     "lt": 189
+    },
+    {
+     "n": "Meat Shawerma Fattah",
+     "d": "",
+     "p": 105,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c9f6c306-cb3b-427c-afd2-f66eed90f1d3.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c9f6c306-cb3b-427c-afd2-f66eed90f1d3.jpg",
+     "img": "015",
+     "lt": 170
+    },
+    {
+     "n": "Mix Shawerma Fattah",
+     "d": "",
+     "p": 95,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/eec93dbd-91f3-46a2-a845-8713ceddcc47.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/eec93dbd-91f3-46a2-a845-8713ceddcc47.jpg",
+     "img": "016",
+     "lt": 140
+    },
+    {
+     "n": "Crispy Chicken Fattah",
+     "d": "",
+     "p": 95,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Chicken Fajita Fattah",
+     "d": "",
+     "p": 85,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "By Weight",
+   "items": [
+    {
+     "n": "Shish Tawook",
+     "d": "",
+     "p": 160,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Chicken Kofta",
+     "d": "",
+     "p": 95,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Meat Kofta",
+     "d": "",
+     "p": 140,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Chicken Shawerma",
+     "d": "",
+     "p": 200,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Meat Shawerma",
+     "d": "",
+     "p": 220,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "Shawerma Meals",
+   "items": [
+    {
+     "n": "8 Pieces Chicken Shawarma Meal",
+     "d": "",
+     "p": 125,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "8 Pieces Meat Shawarma Meal",
+     "d": "",
+     "p": 140,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "8 Pieces Mix Shawarma Meal",
+     "d": "",
+     "p": 151,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Maria Chicken Meal",
+     "d": "",
+     "p": 116,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Maria Meat Meal",
+     "d": "",
+     "p": 127,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Maria Mix Meal",
+     "d": "",
+     "p": 132,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "Trays",
+   "items": [
+    {
+     "n": "Regular Tray",
+     "d": "Boneless chicken, 3 meat kofta, 3 shish pieces, 3 chicken kofta, 5 grape leaves, 2 meat sambousek, 2 cheese sambousek, 2 kobeba, 3 bread, 500 gm rice, garlic dip, pickles, tahini, pepsi liter",
+     "p": 605,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Al Ezz Tray",
+     "d": "1/2 boneless chicken, 2 chicken kofta, 2 meat kofta, 4 shish pieces, 4 grape leaves, 2 meat sambousek, 2 cheese sambousek, 3 bread, 500 gm rice, 2 garlic dip, 2 pickles",
+     "p": 385,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "El Karam Tray",
+     "d": "2 chicken kofta, 2 meat kofta, 4 shish tawook, 4 crispy, 500 gm rice, fries, 2 bread, 2 pickles, 2 garlic dip",
+     "p": 285,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "Economical Meals",
+   "items": [
+    {
+     "n": "1/2 Boneless Chicken Meal",
+     "d": "",
+     "p": 200,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "1/2 Chicken Meal",
+     "d": "",
+     "p": 220,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "1/4 Chicken Meal",
+     "d": "",
+     "p": 120,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "6 Pieces Shish Tawook Meal",
+     "d": "",
+     "p": 165,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "4 Pieces Crispy Chicken Meal",
+     "d": "",
+     "p": 165,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "5 Pieces Chicken Kofta Meal",
+     "d": "",
+     "p": 140,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "5 Pieces Meat Kofta Meal",
+     "d": "",
+     "p": 150,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Mix Grill Meal",
+     "d": "",
+     "p": 210,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "Kids Meal",
+   "items": [
+    {
+     "n": "Meat Burger Sandwich",
+     "d": "",
+     "p": 75,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Chicken Burger Sandwich",
+     "d": "",
+     "p": 75,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Nuggets Meal",
+     "d": "",
+     "p": 75,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Crispy Meal",
+     "d": "",
+     "p": 75,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "Extras",
+   "items": [
+    {
+     "n": "Cheddar Cheese",
+     "d": "",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Mozzarella Cheese",
+     "d": "",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Pomegranate Molasses",
+     "d": "",
+     "p": 7,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Hot Sauce",
+     "d": "",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Saj Bread",
+     "d": "",
+     "p": 7,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "Lebanese Bread",
+     "d": "",
+     "p": 3,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "Soft Drinks",
+   "items": [
+    {
+     "n": "Pepsi",
+     "d": "",
+     "p": 22,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5c47be42-8b1b-4d1e-8452-a741d0524e4c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5c47be42-8b1b-4d1e-8452-a741d0524e4c.jpg",
+     "img": "017",
+     "lt": 224
+    },
+    {
+     "n": "Diet Pepsi",
+     "d": "",
+     "p": 22,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/879086eb-9a80-4175-aa5c-718a32a89d89.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/879086eb-9a80-4175-aa5c-718a32a89d89.jpg",
+     "img": "018",
+     "lt": 240
+    },
+    {
+     "n": "7 Up",
+     "d": "",
+     "p": 22,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9edf61ae-6297-47ed-9fa3-f0c962f1e379.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9edf61ae-6297-47ed-9fa3-f0c962f1e379.jpg",
+     "img": "019",
+     "lt": 229
+    },
+    {
+     "n": "Mirinda Orange",
+     "d": "",
+     "p": 22,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6de41395-df39-4d29-96c6-44efb3d60a3e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6de41395-df39-4d29-96c6-44efb3d60a3e.jpg",
+     "img": "020",
+     "lt": 236
+    },
+    {
+     "n": "Diet 7 Up",
+     "d": "",
+     "p": 22,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8af153d1-20cd-4f97-b3bb-c35647811ce8.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8af153d1-20cd-4f97-b3bb-c35647811ce8.jpg",
+     "img": "021",
+     "lt": 240
+    },
+    {
+     "n": "Mineral Water",
+     "d": "",
+     "p": 12,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8eb45cde-0281-4a49-9dcb-4d2d1124a051.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8eb45cde-0281-4a49-9dcb-4d2d1124a051.jpg",
+     "img": "022",
+     "lt": 246
+    },
+    {
+     "n": "Juice",
+     "d": "",
+     "p": 17,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  }
+ ],
+ "og": true
+}

@@ -1,1 +1,919 @@
-{"slug": "el-gamil-grills", "name": "الجميل جريلز", "name_en": "EL GAMIL GRILLS", "cuisine": "مشويات", "cuisine_en": "GRILLS", "city": "alexandria", "ig": "", "sections": [{"section": "أحسن الأطباق", "items": [{"n": "فرخة مشوية", "d": "", "p": 120, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/095f1887-0475-484b-b9d7-93c3ffdd3ed8.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/095f1887-0475-484b-b9d7-93c3ffdd3ed8.jpg", "img": "001", "lt": 176}, {"n": "نصف فرخة", "d": "", "p": 75, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/21580e1d-e966-4d9f-a0ee-962753fabd5e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/21580e1d-e966-4d9f-a0ee-962753fabd5e.jpg", "img": "002", "lt": 150}, {"n": "كفتة", "d": "", "p": 85, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9d10ce7d-b616-47c6-9e97-b1355efc2044.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9d10ce7d-b616-47c6-9e97-b1355efc2044.jpg", "img": "003", "lt": 97}, {"n": "مياه معدنية صغيرة", "d": "", "p": 7, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/85e076db-3f95-4228-b5cc-c3252f740dd9.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/85e076db-3f95-4228-b5cc-c3252f740dd9.jpg", "img": "004", "lt": 248}, {"n": "كفتة شامي", "d": "", "p": 95, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "حمام محشي", "d": "", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/85b9fdd8-931a-4a87-b236-05c5a0aca817.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/85b9fdd8-931a-4a87-b236-05c5a0aca817.jpg", "img": "005", "lt": 107}, {"n": "ورق عنب", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b0c78b35-5279-4418-a3b2-30d2d9242c6a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b0c78b35-5279-4418-a3b2-30d2d9242c6a.jpg", "img": "006", "lt": 180}]}, {"section": "الشوربة", "items": [{"n": "شوربة كوارع", "d": "", "p": 40, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "شوربة لسان عصفور", "d": "", "p": 20, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/185c67b2-d60a-4638-9a2a-8d5251cf681f.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/185c67b2-d60a-4638-9a2a-8d5251cf681f.jpg", "img": "007", "lt": 186}, {"n": "شوربة حمام", "d": "", "p": 30, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "شوربة كريمة فراخ", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/27ecb6c1-64dd-4e01-89ee-fcdedf159f5b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/27ecb6c1-64dd-4e01-89ee-fcdedf159f5b.jpg", "img": "008", "lt": 119}, {"n": "شوربة عدس", "d": "", "p": 20, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "برام ملوخية سادة", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/43c47a3f-2f5c-43f7-b56a-f3ba0bd4ff21.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/43c47a3f-2f5c-43f7-b56a-f3ba0bd4ff21.jpg", "img": "009", "lt": 131}]}, {"section": "السلطات", "items": [{"n": "طحينة", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2310fdc0-85af-49d2-abda-5c52d2ca67e7.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2310fdc0-85af-49d2-abda-5c52d2ca67e7.jpg", "img": "010", "lt": 193}, {"n": "بابا غنوج", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/55b5e01c-eb32-4c93-a820-0b36e8d743e1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/55b5e01c-eb32-4c93-a820-0b36e8d743e1.jpg", "img": "011", "lt": 158}, {"n": "بنجر", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f3b2e588-439c-4c07-ba06-abe13cb6f102.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f3b2e588-439c-4c07-ba06-abe13cb6f102.jpg", "img": "012", "lt": 77}, {"n": "بطاطس", "d": "", "p": 15, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "باذنجان مخلل", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/567c9f99-2da4-4e7f-bd3a-e9d3c6238a2e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/567c9f99-2da4-4e7f-bd3a-e9d3c6238a2e.jpg", "img": "013", "lt": 137}, {"n": "مخلل", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/99e55858-b551-4ac5-9b13-15cacea31967.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/99e55858-b551-4ac5-9b13-15cacea31967.jpg", "img": "014", "lt": 201}, {"n": "راهب", "d": "", "p": 15, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "جبنة قديمة متبل", "d": "", "p": 15, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "سلطة خضراء", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/73609ecf-d78c-4cea-ba96-70efd2eb0297.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/73609ecf-d78c-4cea-ba96-70efd2eb0297.jpg", "img": "015", "lt": 147}, {"n": "حمص", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bfbfa543-5e4c-4a90-981e-fdcfa8d62831.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bfbfa543-5e4c-4a90-981e-fdcfa8d62831.jpg", "img": "016", "lt": 107}, {"n": "ثومية", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/102f32ba-a2fa-4efc-b7a1-ec16f1dc763e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/102f32ba-a2fa-4efc-b7a1-ec16f1dc763e.jpg", "img": "017", "lt": 237}, {"n": "لاروس", "d": "", "p": 15, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "بطاطس بوم فريت", "d": "", "p": 15, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "المشويات", "items": [{"n": "كباب بتلو", "d": "", "p": 120, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كباب ضاني", "d": "", "p": 120, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "ريش بتلو", "d": "", "p": 120, "full": "", "thumb": "", "img": "", "lt": 102}, {"n": "ريش ضاني", "d": "", "p": 120, "full": "", "thumb": "", "img": "", "lt": 101}, {"n": "مشكل كباب و ضاني", "d": "", "p": 120, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كفتة", "d": "", "p": 85, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9d10ce7d-b616-47c6-9e97-b1355efc2044.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9d10ce7d-b616-47c6-9e97-b1355efc2044.jpg", "img": "003", "lt": 97}, {"n": "كفتة شامي", "d": "", "p": 95, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "شيش طاووق", "d": "", "p": 95, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "انتركوت", "d": "", "p": 120, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فلتو", "d": "", "p": 120, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كبدة", "d": "", "p": 120, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "مزاليكا", "d": "", "p": 120, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "سجق", "d": "", "p": 90, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9f44be94-1527-4d14-bdbf-21d8d667d720.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9f44be94-1527-4d14-bdbf-21d8d667d720.jpg", "img": "020", "lt": 99}]}, {"section": "الطيور", "items": [{"n": "حمام مشوي", "d": "", "p": 60, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "حمام محشي", "d": "", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/85b9fdd8-931a-4a87-b236-05c5a0aca817.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/85b9fdd8-931a-4a87-b236-05c5a0aca817.jpg", "img": "005", "lt": 107}, {"n": "فرخة مشوية", "d": "", "p": 120, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/095f1887-0475-484b-b9d7-93c3ffdd3ed8.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/095f1887-0475-484b-b9d7-93c3ffdd3ed8.jpg", "img": "001", "lt": 176}, {"n": "نصف فرخة مشوية", "d": "مع السلطات و الخبز", "p": 70, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/df60b793-b661-4c60-9bef-be18b3d977a4.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/df60b793-b661-4c60-9bef-be18b3d977a4.jpg", "img": "021", "lt": 150}]}, {"section": "وجبات الجميل", "items": [{"n": "ربع فرخة", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7114bd70-0924-42ff-b55c-195cbf22cc06.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7114bd70-0924-42ff-b55c-195cbf22cc06.jpg", "img": "022", "lt": 146}, {"n": "نصف فرخة", "d": "", "p": 75, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/21580e1d-e966-4d9f-a0ee-962753fabd5e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/21580e1d-e966-4d9f-a0ee-962753fabd5e.jpg", "img": "002", "lt": 150}, {"n": "كفتة", "d": "", "p": 90, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fed7b236-7d5e-4dde-916e-6296c68ab2c8.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fed7b236-7d5e-4dde-916e-6296c68ab2c8.jpg", "img": "023", "lt": 141}, {"n": "فراخ بانيه", "d": "", "p": 90, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/719fa018-41af-4054-b428-7f88b6ab5ae2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/719fa018-41af-4054-b428-7f88b6ab5ae2.jpg", "img": "024", "lt": 168}, {"n": "شيش طاووق", "d": "", "p": 90, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/00ba9d48-c35d-4942-9d88-20ac8c46fc06.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/00ba9d48-c35d-4942-9d88-20ac8c46fc06.jpg", "img": "025", "lt": 147}, {"n": "فاهيتا فراخ", "d": "", "p": 90, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فراخ فيليه", "d": "", "p": 90, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فراخ كرسبي", "d": "", "p": 90, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "زنجر سبايسي", "d": "", "p": 90, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "مكس جريل", "d": "كباب، كفتة، شيش طاووق و انتركوت", "p": 145, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/43c52dc0-0775-4c43-be38-1cca6661f66b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/43c52dc0-0775-4c43-be38-1cca6661f66b.jpg", "img": "026", "lt": 137}]}, {"section": "المحاشى", "items": [{"n": "باذنجان", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d761743c-f80a-4fe1-906a-a9e1f0702c98.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d761743c-f80a-4fe1-906a-a9e1f0702c98.jpg", "img": "027", "lt": 135}, {"n": "كوسة", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5186b15f-b9c3-45ed-b568-ac46c154e85a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5186b15f-b9c3-45ed-b568-ac46c154e85a.jpg", "img": "028", "lt": 102}, {"n": "ورق عنب", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b0c78b35-5279-4418-a3b2-30d2d9242c6a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b0c78b35-5279-4418-a3b2-30d2d9242c6a.jpg", "img": "006", "lt": 180}, {"n": "ممبار", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3e3379d3-ecc2-41f6-bd2a-dbc8df7878b3.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3e3379d3-ecc2-41f6-bd2a-dbc8df7878b3.jpg", "img": "029", "lt": 126}, {"n": "فلفل رومي", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6d058ea1-d32e-4f76-9c9c-b9868e3e7c49.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6d058ea1-d32e-4f76-9c9c-b9868e3e7c49.jpg", "img": "030", "lt": 119}, {"n": "رقاق لحم", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6e125ac1-81d3-42a7-8edd-16a4b3d5192e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6e125ac1-81d3-42a7-8edd-16a4b3d5192e.jpg", "img": "031", "lt": 119}, {"n": "سمبوسك لحم", "d": "", "p": 55, "full": "", "thumb": "", "img": "", "lt": 113}, {"n": "سمبوسك جبنة", "d": "", "p": 55, "full": "", "thumb": "", "img": "", "lt": 111}]}, {"section": "عرض القصعة", "items": [{"n": "مشويات الجميل قصعة", "d": "فراخ مشوية، روز بيف، كفتة مشوية، طرب، حواوشي باللحم البلدي مع الارز، بطاطس، سلطة و عيش", "p": 365, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/14b647ae-4b72-46c3-991b-2b46e064167b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/14b647ae-4b72-46c3-991b-2b46e064167b.jpg", "img": "034", "lt": 106}]}, {"section": "الحلويات", "items": [{"n": "سلطة فواكه", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/47a8be02-9896-4ebf-8120-822587eec019.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/47a8be02-9896-4ebf-8120-822587eec019.jpg", "img": "035", "lt": 123}, {"n": "ارز باللبن بالمكسرات", "d": "", "p": 35, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "ايس كريم", "d": "", "p": 30, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كريم كراميل", "d": "", "p": 25, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق فاكهة موسمية", "d": "", "p": 50, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "جيلي فواكه", "d": "", "p": 25, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "ارز باللبن بالايس كريم و الفواكه", "d": "", "p": 50, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "المشروبات الساخنة", "items": [{"n": "شاي", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/83b35d6c-c589-46a1-89e5-c028a13cec84.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/83b35d6c-c589-46a1-89e5-c028a13cec84.jpg", "img": "036", "lt": 72}, {"n": "شاي زردة", "d": "احمر او اخضر", "p": 15, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "نسكافيه", "d": "", "p": 22, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كابتشينو", "d": "", "p": 27, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/81ffe266-ed64-46f4-8389-df9b12849090.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/81ffe266-ed64-46f4-8389-df9b12849090.jpg", "img": "037", "lt": 170}, {"n": "موكا", "d": "", "p": 30, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "شوكولاتة ساخنة", "d": "", "p": 25, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "هوت سيدر", "d": "", "p": 25, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "عصائر طازجة", "items": [{"n": "مانجو", "d": "", "p": 35, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1220fc24-f0a1-4b2c-b6bd-ebe8e7e4ca44.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1220fc24-f0a1-4b2c-b6bd-ebe8e7e4ca44.jpg", "img": "038", "lt": 199}, {"n": "فراولة", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ba2ae70d-469b-49fa-914e-914b6432e1f4.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ba2ae70d-469b-49fa-914e-914b6432e1f4.jpg", "img": "039", "lt": 202}, {"n": "جوافة", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0b9ef453-c909-4093-9e34-1428b3754576.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0b9ef453-c909-4093-9e34-1428b3754576.jpg", "img": "040", "lt": 209}, {"n": "موز", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a6808389-ccdc-46de-b550-33a824288d2d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a6808389-ccdc-46de-b550-33a824288d2d.jpg", "img": "041", "lt": 171}, {"n": "ليمون", "d": "", "p": 25, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b8329352-aa5c-45d1-bcc7-e2797c7a3087.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b8329352-aa5c-45d1-bcc7-e2797c7a3087.jpg", "img": "042", "lt": 131}, {"n": "ليمون نعناع", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/24fa9538-2e79-430a-bdef-36fde899fe57.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/24fa9538-2e79-430a-bdef-36fde899fe57.jpg", "img": "043", "lt": 169}, {"n": "برتقال", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8d71e354-2b1a-42ff-aea7-f64a2e47aaa9.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8d71e354-2b1a-42ff-aea7-f64a2e47aaa9.jpg", "img": "044", "lt": 229}, {"n": "كيوى", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4d7584f4-4a35-4754-9e79-e97c1ef5e23c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4d7584f4-4a35-4754-9e79-e97c1ef5e23c.jpg", "img": "045", "lt": 206}, {"n": "بطيخ", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/63542fed-4c99-40ff-a927-130d5533ff9a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/63542fed-4c99-40ff-a927-130d5533ff9a.jpg", "img": "046", "lt": 117}]}, {"section": "المشروبات الغازية", "items": [{"n": "كوكا كولا", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/19099a64-35c0-44cc-a71d-551db2524315.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/19099a64-35c0-44cc-a71d-551db2524315.jpg", "img": "047", "lt": 231}, {"n": "سبرايت", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a66180c9-2693-42c8-b4cc-5cf5b882ec4e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a66180c9-2693-42c8-b4cc-5cf5b882ec4e.jpg", "img": "048", "lt": 237}, {"n": "فانتا برتقال", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a8e9130d-be8f-462b-b747-aa5a45bf01ab.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a8e9130d-be8f-462b-b747-aa5a45bf01ab.jpg", "img": "049", "lt": 236}, {"n": "فانتا تفاح", "d": "", "p": 15, "full": "", "thumb": "", "img": "", "lt": 237}, {"n": "بيريل", "d": "", "p": 17, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0746c9a7-6731-45d9-8f65-24043b54c09c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0746c9a7-6731-45d9-8f65-24043b54c09c.jpg", "img": "051", "lt": 220}, {"n": "فيروز", "d": "", "p": 17, "full": "", "thumb": "", "img": "", "lt": 233}, {"n": "شويبس جولد", "d": "", "p": 17, "full": "", "thumb": "", "img": "", "lt": 236}, {"n": "مياه معدنية صغيرة", "d": "", "p": 7, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/85e076db-3f95-4228-b5cc-c3252f740dd9.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/85e076db-3f95-4228-b5cc-c3252f740dd9.jpg", "img": "004", "lt": 248}, {"n": "مياه معدنية كبيرة", "d": "", "p": 15, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ca042a1e-a592-4db1-ac33-d2aa40e21c6c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ca042a1e-a592-4db1-ac33-d2aa40e21c6c.jpg", "img": "054", "lt": 248}]}], "og": true, "phone": "01011191005"}
+{
+ "slug": "el-gamil-grills",
+ "name": "الجميل جريلز",
+ "name_en": "EL GAMIL GRILLS",
+ "cuisine": "مشويات",
+ "cuisine_en": "GRILLS",
+ "city": "الإسكندرية",
+ "ig": "",
+ "sections": [
+  {
+   "section": "أحسن الأطباق",
+   "items": [
+    {
+     "n": "فرخة مشوية",
+     "d": "",
+     "p": 120,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/095f1887-0475-484b-b9d7-93c3ffdd3ed8.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/095f1887-0475-484b-b9d7-93c3ffdd3ed8.jpg",
+     "img": "001",
+     "lt": 176
+    },
+    {
+     "n": "نصف فرخة",
+     "d": "",
+     "p": 75,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/21580e1d-e966-4d9f-a0ee-962753fabd5e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/21580e1d-e966-4d9f-a0ee-962753fabd5e.jpg",
+     "img": "002",
+     "lt": 150
+    },
+    {
+     "n": "كفتة",
+     "d": "",
+     "p": 85,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9d10ce7d-b616-47c6-9e97-b1355efc2044.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9d10ce7d-b616-47c6-9e97-b1355efc2044.jpg",
+     "img": "003",
+     "lt": 97
+    },
+    {
+     "n": "مياه معدنية صغيرة",
+     "d": "",
+     "p": 7,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/85e076db-3f95-4228-b5cc-c3252f740dd9.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/85e076db-3f95-4228-b5cc-c3252f740dd9.jpg",
+     "img": "004",
+     "lt": 248
+    },
+    {
+     "n": "كفتة شامي",
+     "d": "",
+     "p": 95,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "حمام محشي",
+     "d": "",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/85b9fdd8-931a-4a87-b236-05c5a0aca817.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/85b9fdd8-931a-4a87-b236-05c5a0aca817.jpg",
+     "img": "005",
+     "lt": 107
+    },
+    {
+     "n": "ورق عنب",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b0c78b35-5279-4418-a3b2-30d2d9242c6a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b0c78b35-5279-4418-a3b2-30d2d9242c6a.jpg",
+     "img": "006",
+     "lt": 180
+    }
+   ]
+  },
+  {
+   "section": "الشوربة",
+   "items": [
+    {
+     "n": "شوربة كوارع",
+     "d": "",
+     "p": 40,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "شوربة لسان عصفور",
+     "d": "",
+     "p": 20,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/185c67b2-d60a-4638-9a2a-8d5251cf681f.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/185c67b2-d60a-4638-9a2a-8d5251cf681f.jpg",
+     "img": "007",
+     "lt": 186
+    },
+    {
+     "n": "شوربة حمام",
+     "d": "",
+     "p": 30,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "شوربة كريمة فراخ",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/27ecb6c1-64dd-4e01-89ee-fcdedf159f5b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/27ecb6c1-64dd-4e01-89ee-fcdedf159f5b.jpg",
+     "img": "008",
+     "lt": 119
+    },
+    {
+     "n": "شوربة عدس",
+     "d": "",
+     "p": 20,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "برام ملوخية سادة",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/43c47a3f-2f5c-43f7-b56a-f3ba0bd4ff21.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/43c47a3f-2f5c-43f7-b56a-f3ba0bd4ff21.jpg",
+     "img": "009",
+     "lt": 131
+    }
+   ]
+  },
+  {
+   "section": "السلطات",
+   "items": [
+    {
+     "n": "طحينة",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2310fdc0-85af-49d2-abda-5c52d2ca67e7.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2310fdc0-85af-49d2-abda-5c52d2ca67e7.jpg",
+     "img": "010",
+     "lt": 193
+    },
+    {
+     "n": "بابا غنوج",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/55b5e01c-eb32-4c93-a820-0b36e8d743e1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/55b5e01c-eb32-4c93-a820-0b36e8d743e1.jpg",
+     "img": "011",
+     "lt": 158
+    },
+    {
+     "n": "بنجر",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f3b2e588-439c-4c07-ba06-abe13cb6f102.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f3b2e588-439c-4c07-ba06-abe13cb6f102.jpg",
+     "img": "012",
+     "lt": 77
+    },
+    {
+     "n": "بطاطس",
+     "d": "",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "باذنجان مخلل",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/567c9f99-2da4-4e7f-bd3a-e9d3c6238a2e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/567c9f99-2da4-4e7f-bd3a-e9d3c6238a2e.jpg",
+     "img": "013",
+     "lt": 137
+    },
+    {
+     "n": "مخلل",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/99e55858-b551-4ac5-9b13-15cacea31967.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/99e55858-b551-4ac5-9b13-15cacea31967.jpg",
+     "img": "014",
+     "lt": 201
+    },
+    {
+     "n": "راهب",
+     "d": "",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "جبنة قديمة متبل",
+     "d": "",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "سلطة خضراء",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/73609ecf-d78c-4cea-ba96-70efd2eb0297.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/73609ecf-d78c-4cea-ba96-70efd2eb0297.jpg",
+     "img": "015",
+     "lt": 147
+    },
+    {
+     "n": "حمص",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bfbfa543-5e4c-4a90-981e-fdcfa8d62831.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bfbfa543-5e4c-4a90-981e-fdcfa8d62831.jpg",
+     "img": "016",
+     "lt": 107
+    },
+    {
+     "n": "ثومية",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/102f32ba-a2fa-4efc-b7a1-ec16f1dc763e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/102f32ba-a2fa-4efc-b7a1-ec16f1dc763e.jpg",
+     "img": "017",
+     "lt": 237
+    },
+    {
+     "n": "لاروس",
+     "d": "",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "بطاطس بوم فريت",
+     "d": "",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "المشويات",
+   "items": [
+    {
+     "n": "كباب بتلو",
+     "d": "",
+     "p": 120,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كباب ضاني",
+     "d": "",
+     "p": 120,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "ريش بتلو",
+     "d": "",
+     "p": 120,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 102
+    },
+    {
+     "n": "ريش ضاني",
+     "d": "",
+     "p": 120,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 101
+    },
+    {
+     "n": "مشكل كباب و ضاني",
+     "d": "",
+     "p": 120,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كفتة",
+     "d": "",
+     "p": 85,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9d10ce7d-b616-47c6-9e97-b1355efc2044.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9d10ce7d-b616-47c6-9e97-b1355efc2044.jpg",
+     "img": "003",
+     "lt": 97
+    },
+    {
+     "n": "كفتة شامي",
+     "d": "",
+     "p": 95,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "شيش طاووق",
+     "d": "",
+     "p": 95,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "انتركوت",
+     "d": "",
+     "p": 120,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فلتو",
+     "d": "",
+     "p": 120,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كبدة",
+     "d": "",
+     "p": 120,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "مزاليكا",
+     "d": "",
+     "p": 120,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "سجق",
+     "d": "",
+     "p": 90,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9f44be94-1527-4d14-bdbf-21d8d667d720.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9f44be94-1527-4d14-bdbf-21d8d667d720.jpg",
+     "img": "020",
+     "lt": 99
+    }
+   ]
+  },
+  {
+   "section": "الطيور",
+   "items": [
+    {
+     "n": "حمام مشوي",
+     "d": "",
+     "p": 60,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "حمام محشي",
+     "d": "",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/85b9fdd8-931a-4a87-b236-05c5a0aca817.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/85b9fdd8-931a-4a87-b236-05c5a0aca817.jpg",
+     "img": "005",
+     "lt": 107
+    },
+    {
+     "n": "فرخة مشوية",
+     "d": "",
+     "p": 120,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/095f1887-0475-484b-b9d7-93c3ffdd3ed8.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/095f1887-0475-484b-b9d7-93c3ffdd3ed8.jpg",
+     "img": "001",
+     "lt": 176
+    },
+    {
+     "n": "نصف فرخة مشوية",
+     "d": "مع السلطات و الخبز",
+     "p": 70,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/df60b793-b661-4c60-9bef-be18b3d977a4.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/df60b793-b661-4c60-9bef-be18b3d977a4.jpg",
+     "img": "021",
+     "lt": 150
+    }
+   ]
+  },
+  {
+   "section": "وجبات الجميل",
+   "items": [
+    {
+     "n": "ربع فرخة",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7114bd70-0924-42ff-b55c-195cbf22cc06.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7114bd70-0924-42ff-b55c-195cbf22cc06.jpg",
+     "img": "022",
+     "lt": 146
+    },
+    {
+     "n": "نصف فرخة",
+     "d": "",
+     "p": 75,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/21580e1d-e966-4d9f-a0ee-962753fabd5e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/21580e1d-e966-4d9f-a0ee-962753fabd5e.jpg",
+     "img": "002",
+     "lt": 150
+    },
+    {
+     "n": "كفتة",
+     "d": "",
+     "p": 90,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fed7b236-7d5e-4dde-916e-6296c68ab2c8.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fed7b236-7d5e-4dde-916e-6296c68ab2c8.jpg",
+     "img": "023",
+     "lt": 141
+    },
+    {
+     "n": "فراخ بانيه",
+     "d": "",
+     "p": 90,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/719fa018-41af-4054-b428-7f88b6ab5ae2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/719fa018-41af-4054-b428-7f88b6ab5ae2.jpg",
+     "img": "024",
+     "lt": 168
+    },
+    {
+     "n": "شيش طاووق",
+     "d": "",
+     "p": 90,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/00ba9d48-c35d-4942-9d88-20ac8c46fc06.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/00ba9d48-c35d-4942-9d88-20ac8c46fc06.jpg",
+     "img": "025",
+     "lt": 147
+    },
+    {
+     "n": "فاهيتا فراخ",
+     "d": "",
+     "p": 90,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فراخ فيليه",
+     "d": "",
+     "p": 90,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فراخ كرسبي",
+     "d": "",
+     "p": 90,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "زنجر سبايسي",
+     "d": "",
+     "p": 90,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "مكس جريل",
+     "d": "كباب، كفتة، شيش طاووق و انتركوت",
+     "p": 145,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/43c52dc0-0775-4c43-be38-1cca6661f66b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/43c52dc0-0775-4c43-be38-1cca6661f66b.jpg",
+     "img": "026",
+     "lt": 137
+    }
+   ]
+  },
+  {
+   "section": "المحاشى",
+   "items": [
+    {
+     "n": "باذنجان",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d761743c-f80a-4fe1-906a-a9e1f0702c98.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d761743c-f80a-4fe1-906a-a9e1f0702c98.jpg",
+     "img": "027",
+     "lt": 135
+    },
+    {
+     "n": "كوسة",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5186b15f-b9c3-45ed-b568-ac46c154e85a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5186b15f-b9c3-45ed-b568-ac46c154e85a.jpg",
+     "img": "028",
+     "lt": 102
+    },
+    {
+     "n": "ورق عنب",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b0c78b35-5279-4418-a3b2-30d2d9242c6a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b0c78b35-5279-4418-a3b2-30d2d9242c6a.jpg",
+     "img": "006",
+     "lt": 180
+    },
+    {
+     "n": "ممبار",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3e3379d3-ecc2-41f6-bd2a-dbc8df7878b3.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3e3379d3-ecc2-41f6-bd2a-dbc8df7878b3.jpg",
+     "img": "029",
+     "lt": 126
+    },
+    {
+     "n": "فلفل رومي",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6d058ea1-d32e-4f76-9c9c-b9868e3e7c49.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6d058ea1-d32e-4f76-9c9c-b9868e3e7c49.jpg",
+     "img": "030",
+     "lt": 119
+    },
+    {
+     "n": "رقاق لحم",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6e125ac1-81d3-42a7-8edd-16a4b3d5192e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6e125ac1-81d3-42a7-8edd-16a4b3d5192e.jpg",
+     "img": "031",
+     "lt": 119
+    },
+    {
+     "n": "سمبوسك لحم",
+     "d": "",
+     "p": 55,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 113
+    },
+    {
+     "n": "سمبوسك جبنة",
+     "d": "",
+     "p": 55,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 111
+    }
+   ]
+  },
+  {
+   "section": "عرض القصعة",
+   "items": [
+    {
+     "n": "مشويات الجميل قصعة",
+     "d": "فراخ مشوية، روز بيف، كفتة مشوية، طرب، حواوشي باللحم البلدي مع الارز، بطاطس، سلطة و عيش",
+     "p": 365,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/14b647ae-4b72-46c3-991b-2b46e064167b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/14b647ae-4b72-46c3-991b-2b46e064167b.jpg",
+     "img": "034",
+     "lt": 106
+    }
+   ]
+  },
+  {
+   "section": "الحلويات",
+   "items": [
+    {
+     "n": "سلطة فواكه",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/47a8be02-9896-4ebf-8120-822587eec019.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/47a8be02-9896-4ebf-8120-822587eec019.jpg",
+     "img": "035",
+     "lt": 123
+    },
+    {
+     "n": "ارز باللبن بالمكسرات",
+     "d": "",
+     "p": 35,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "ايس كريم",
+     "d": "",
+     "p": 30,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كريم كراميل",
+     "d": "",
+     "p": 25,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق فاكهة موسمية",
+     "d": "",
+     "p": 50,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "جيلي فواكه",
+     "d": "",
+     "p": 25,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "ارز باللبن بالايس كريم و الفواكه",
+     "d": "",
+     "p": 50,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "المشروبات الساخنة",
+   "items": [
+    {
+     "n": "شاي",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/83b35d6c-c589-46a1-89e5-c028a13cec84.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/83b35d6c-c589-46a1-89e5-c028a13cec84.jpg",
+     "img": "036",
+     "lt": 72
+    },
+    {
+     "n": "شاي زردة",
+     "d": "احمر او اخضر",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "نسكافيه",
+     "d": "",
+     "p": 22,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كابتشينو",
+     "d": "",
+     "p": 27,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/81ffe266-ed64-46f4-8389-df9b12849090.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/81ffe266-ed64-46f4-8389-df9b12849090.jpg",
+     "img": "037",
+     "lt": 170
+    },
+    {
+     "n": "موكا",
+     "d": "",
+     "p": 30,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "شوكولاتة ساخنة",
+     "d": "",
+     "p": 25,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "هوت سيدر",
+     "d": "",
+     "p": 25,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "عصائر طازجة",
+   "items": [
+    {
+     "n": "مانجو",
+     "d": "",
+     "p": 35,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1220fc24-f0a1-4b2c-b6bd-ebe8e7e4ca44.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1220fc24-f0a1-4b2c-b6bd-ebe8e7e4ca44.jpg",
+     "img": "038",
+     "lt": 199
+    },
+    {
+     "n": "فراولة",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ba2ae70d-469b-49fa-914e-914b6432e1f4.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ba2ae70d-469b-49fa-914e-914b6432e1f4.jpg",
+     "img": "039",
+     "lt": 202
+    },
+    {
+     "n": "جوافة",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0b9ef453-c909-4093-9e34-1428b3754576.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0b9ef453-c909-4093-9e34-1428b3754576.jpg",
+     "img": "040",
+     "lt": 209
+    },
+    {
+     "n": "موز",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a6808389-ccdc-46de-b550-33a824288d2d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a6808389-ccdc-46de-b550-33a824288d2d.jpg",
+     "img": "041",
+     "lt": 171
+    },
+    {
+     "n": "ليمون",
+     "d": "",
+     "p": 25,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b8329352-aa5c-45d1-bcc7-e2797c7a3087.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b8329352-aa5c-45d1-bcc7-e2797c7a3087.jpg",
+     "img": "042",
+     "lt": 131
+    },
+    {
+     "n": "ليمون نعناع",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/24fa9538-2e79-430a-bdef-36fde899fe57.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/24fa9538-2e79-430a-bdef-36fde899fe57.jpg",
+     "img": "043",
+     "lt": 169
+    },
+    {
+     "n": "برتقال",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8d71e354-2b1a-42ff-aea7-f64a2e47aaa9.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8d71e354-2b1a-42ff-aea7-f64a2e47aaa9.jpg",
+     "img": "044",
+     "lt": 229
+    },
+    {
+     "n": "كيوى",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4d7584f4-4a35-4754-9e79-e97c1ef5e23c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4d7584f4-4a35-4754-9e79-e97c1ef5e23c.jpg",
+     "img": "045",
+     "lt": 206
+    },
+    {
+     "n": "بطيخ",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/63542fed-4c99-40ff-a927-130d5533ff9a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/63542fed-4c99-40ff-a927-130d5533ff9a.jpg",
+     "img": "046",
+     "lt": 117
+    }
+   ]
+  },
+  {
+   "section": "المشروبات الغازية",
+   "items": [
+    {
+     "n": "كوكا كولا",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/19099a64-35c0-44cc-a71d-551db2524315.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/19099a64-35c0-44cc-a71d-551db2524315.jpg",
+     "img": "047",
+     "lt": 231
+    },
+    {
+     "n": "سبرايت",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a66180c9-2693-42c8-b4cc-5cf5b882ec4e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a66180c9-2693-42c8-b4cc-5cf5b882ec4e.jpg",
+     "img": "048",
+     "lt": 237
+    },
+    {
+     "n": "فانتا برتقال",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a8e9130d-be8f-462b-b747-aa5a45bf01ab.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a8e9130d-be8f-462b-b747-aa5a45bf01ab.jpg",
+     "img": "049",
+     "lt": 236
+    },
+    {
+     "n": "فانتا تفاح",
+     "d": "",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 237
+    },
+    {
+     "n": "بيريل",
+     "d": "",
+     "p": 17,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0746c9a7-6731-45d9-8f65-24043b54c09c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0746c9a7-6731-45d9-8f65-24043b54c09c.jpg",
+     "img": "051",
+     "lt": 220
+    },
+    {
+     "n": "فيروز",
+     "d": "",
+     "p": 17,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 233
+    },
+    {
+     "n": "شويبس جولد",
+     "d": "",
+     "p": 17,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 236
+    },
+    {
+     "n": "مياه معدنية صغيرة",
+     "d": "",
+     "p": 7,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/85e076db-3f95-4228-b5cc-c3252f740dd9.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/85e076db-3f95-4228-b5cc-c3252f740dd9.jpg",
+     "img": "004",
+     "lt": 248
+    },
+    {
+     "n": "مياه معدنية كبيرة",
+     "d": "",
+     "p": 15,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ca042a1e-a592-4db1-ac33-d2aa40e21c6c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ca042a1e-a592-4db1-ac33-d2aa40e21c6c.jpg",
+     "img": "054",
+     "lt": 248
+    }
+   ]
+  }
+ ],
+ "og": true,
+ "phone": "01011191005"
+}

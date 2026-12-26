@@ -1,1 +1,1157 @@
-{"slug": "3am-fatatry", "name": "3am Fatatry", "name_en": "3AM FATATRY", "cuisine": "فطير مشلتت", "cuisine_en": "FETEER", "city": "cairo", "ig": "", "sections": [{"section": "فطائر اللحوم", "items": [{"n": "فطيرة سجق اسكندراني", "d": "Sausage, roomy, mozzarella,tomatoes, colored peppers, olives.", "p": 70, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b48ebf06-0d0b-4c5a-af41-e6bb59e3a35c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b48ebf06-0d0b-4c5a-af41-e6bb59e3a35c.jpg", "img": "001", "lt": 95}, {"n": "فطيرة سجق بلدى", "d": "Sojouk, roomy, mozzarella,tomatoes, colored peppers, olives.", "p": 70, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a65f07aa-1e57-4b0b-957d-357cf17b4e5a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a65f07aa-1e57-4b0b-957d-357cf17b4e5a.jpg", "img": "002", "lt": 130}, {"n": "فطيرة لحمة", "d": "Meat, roomy, mozzarella,tomatoes, colored peppers, olives.", "p": 80, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/40ed50be-f7c3-47ae-8be7-db69ebacf1d3.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/40ed50be-f7c3-47ae-8be7-db69ebacf1d3.jpg", "img": "003", "lt": 152}, {"n": "فطيرة مشكل لحوم", "d": "Sojouk, meat, pastrami, sausage, roomy, mozzarella, tomatoes, colored peppers, olives.", "p": 80, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fbd87428-b29d-46a6-9ad2-a1cd0a63347e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fbd87428-b29d-46a6-9ad2-a1cd0a63347e.jpg", "img": "004", "lt": 103}, {"n": "فطيرة سلامى", "d": "Salami, roomy, mozzarella,tomatoes, colored peppers, olives.", "p": 75, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة بسطرمة", "d": "Pastrami, roomy, mozzarella,tomatoes, colored peppers, olives.", "p": 80, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/19f797dd-ff77-4e76-804b-93cbf4d8f383.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/19f797dd-ff77-4e76-804b-93cbf4d8f383.jpg", "img": "005", "lt": 127}, {"n": "فطيرة سوسيس", "d": "Sausage, roomy, mozzarella,tomatoes, colored peppers, olives.", "p": 72, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f1ab536d-d7ec-4235-81b8-c28dd70c8f74.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f1ab536d-d7ec-4235-81b8-c28dd70c8f74.jpg", "img": "006", "lt": 129}, {"n": "فطيرة دجاج", "d": "Chicken, roomy, mozzarella,tomatoes, colored peppers, olives.", "p": 80, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f15b529d-6154-485c-838b-7a95bdb64458.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f15b529d-6154-485c-838b-7a95bdb64458.jpg", "img": "007", "lt": 114}, {"n": "فطيرة مشروم", "d": "Mushroom, roomy, mozzarella,tomatoes, colored peppers, olives.", "p": 60, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة سجق كيرى", "d": "", "p": 85, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة بسطرمة كيرى", "d": "", "p": 95, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "رغيف حواوشي", "d": "Marinated balady meat, balady bread", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4d55c550-f5bb-437c-aebe-34eaa48328a1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4d55c550-f5bb-437c-aebe-34eaa48328a1.jpg", "img": "008", "lt": 135}]}, {"section": "فطائر الاسماك", "items": [{"n": "فطيرة فواكة البحر", "d": "Shrimps, squid, crabs, roomy, mozzarella, tomatoes, colored peppers, olives", "p": 100, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة جمبري", "d": "Shrimps, roomy, mozzarella, tomatoes, colored peppers, olives", "p": 97, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة انشوجة", "d": "Anchovy, roomy, mozzarella, tomatoes, colored peppers, olives", "p": 75, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة تونة", "d": "Tuna, roomy, mozzarella, tomatoes, colored peppers, olives", "p": 72, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "فطائر الجبن", "items": [{"n": "مشكل جبن", "d": "Cheddar, kiri, roomy, mozzarella, tomatoes, colored peppers, olives", "p": 75, "full": "", "thumb": "", "img": "", "lt": 134}, {"n": "رومي", "d": "Roomy , tomatoes, colored peppers, olives", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ec014582-8cab-40f4-ae43-f824605ac7c7.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ec014582-8cab-40f4-ae43-f824605ac7c7.jpg", "img": "010", "lt": 132}, {"n": "موتزاريلا", "d": "Mozzarella, tomatoes, colored peppers, olives", "p": 67, "full": "", "thumb": "", "img": "", "lt": 134}, {"n": "حلوم", "d": "Halloum, tomatoes, colored peppers, olives", "p": 72, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كيرى", "d": "Kiri, tomatoes, colored peppers, olives", "p": 70, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4e266e4b-e2ec-4d44-bbd9-98e83b64ead7.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4e266e4b-e2ec-4d44-bbd9-98e83b64ead7.jpg", "img": "012", "lt": 179}, {"n": "جبنة بالنعناع", "d": "White cheese,Peppermint, tomatoes, colored peppers, olives", "p": 50, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "موتزريلا ريحان", "d": "Basil, mozzarella, tomatoes, colored peppers, olives", "p": 67, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "رول", "items": [{"n": "رول سجق", "d": "Sojouk, roomy, mozzarella, tomatoes, colored peppers, olives", "p": 70, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "رول لحمة مفرومة", "d": "Minced meat, roomy, mozzarella, tomatoes, colored peppers, olives", "p": 80, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "رول مشكل لحوم", "d": "Meat, Sojouk, pastrami, eggs, roomy, mozzarella, tomatoes, colored peppers, olives", "p": 80, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "رول فاهيتا فراخ", "d": "Chicken, roomy, mozzarella, tomatoes, colored peppers, olives", "p": 80, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b5db128d-36c0-4618-8ea7-55686f2aaa71.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b5db128d-36c0-4618-8ea7-55686f2aaa71.jpg", "img": "013", "lt": 143}, {"n": "رول هوت دوج", "d": "Hot dog, roomy, mozzarella, tomatoes, colored peppers, olives", "p": 72, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "رول مشكل جبن", "d": "Cheddar, kiri, roomy, mozzarella, tomatoes, colored peppers, olives", "p": 75, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1d52669e-716a-4828-bd35-f26a55b4e730.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1d52669e-716a-4828-bd35-f26a55b4e730.jpg", "img": "014", "lt": 138}]}, {"section": "فطير مشلتت", "items": [{"n": "فطير مشلتت", "d": "", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/543f265f-a150-4cb7-8e62-2ec63e2a9ac2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/543f265f-a150-4cb7-8e62-2ec63e2a9ac2.jpg", "img": "015", "lt": 108}]}, {"section": "مناقيش", "items": [{"n": "منقوشة سجق وموتزاريلا", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/31075e30-c97b-40c7-9c9f-f1d9cd829bfd.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/31075e30-c97b-40c7-9c9f-f1d9cd829bfd.jpg", "img": "016", "lt": 144}, {"n": "منقوشة زعتر", "d": "", "p": 40, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c217cd07-6882-4623-9e61-68f8926c5489.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c217cd07-6882-4623-9e61-68f8926c5489.jpg", "img": "017", "lt": 140}, {"n": "منقوشة لبنة و زعتر", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ead68f38-21d2-4041-86db-fe13628049d6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ead68f38-21d2-4041-86db-fe13628049d6.jpg", "img": "018", "lt": 220}, {"n": "منقوشة سوسيس و موتزاريلا", "d": "", "p": 47, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "منقوشة موتزاريلا", "d": "", "p": 45, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "بيتزا", "items": [{"n": "بيتزا ثري كورتيز", "d": "Meat, chicken, mozzarella, roomy, kiri, cheddar", "p": 110, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "بيتزا سوبريم", "d": "Meat, sausage, pastrami, mushroom, mozzarella, colored peppers", "p": 75, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/acd4eae6-c7b8-4578-af77-c0ccdf9f7280.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/acd4eae6-c7b8-4578-af77-c0ccdf9f7280.jpg", "img": "019", "lt": 116}, {"n": "بيتزا بيبروني", "d": "Pepperoni, tomatoes, olives, mozzarella, colored peppers", "p": 77, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/32b96cf0-f31f-4847-a034-6f2e40c3db7e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/32b96cf0-f31f-4847-a034-6f2e40c3db7e.jpg", "img": "020", "lt": 146}, {"n": "بيتزا بولونيز", "d": "Meat, mozzarella, tomato, colored peppers, olives", "p": 75, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "بيتزا سجق", "d": "Sausage, tomatoes, olives, mozzarella, colored peppers", "p": 72, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4bc938e0-08fb-4a42-9465-ed13252f5d1a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4bc938e0-08fb-4a42-9465-ed13252f5d1a.jpg", "img": "021", "lt": 135}, {"n": "بيتزا هاواي", "d": "Sausage, mushroom, BBQ sause, hot peppers tomatoes, olives, mozzarella, colored peppers", "p": 77, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "بيتزا بولو", "d": "Chicken, olives, mozzarella", "p": 75, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "بيتزا تشيكن باربيكيو", "d": "Marinated chicken, mushroom, mozzarella, BBQ sauce, colored peppers", "p": 80, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/79874b35-5a15-41c0-9bc9-bf6209b4d446.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/79874b35-5a15-41c0-9bc9-bf6209b4d446.jpg", "img": "022", "lt": 197}, {"n": "بيتزا فونجي", "d": "Mushroom, mozzarella, olives", "p": 70, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ba331fc7-95dd-4289-a518-a07b1ca4ef87.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ba331fc7-95dd-4289-a518-a07b1ca4ef87.jpg", "img": "023", "lt": 177}, {"n": "بيتزا ميكس لحوم", "d": "Pastrami, meat, sausage, mozzarella, tomatoes, colored peppers, olives", "p": 95, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "بيتزا فنيسيا", "d": "Pastrami, mozzarella, tomatoes, colored peppers, olives", "p": 85, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "بيتزا فورماجيو", "d": "Cheddar, roomy, mozzarella, kiri", "p": 75, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "بيتزا مارجريتا", "d": "Italian pizza sauce, mozzarella", "p": 67, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/84c0bf36-0c7d-453b-b707-6641aa79ed77.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/84c0bf36-0c7d-453b-b707-6641aa79ed77.jpg", "img": "024", "lt": 178}, {"n": "بيتزا سكامبي", "d": "Shrimps, mozzarella, pizza sauce, colored peppers", "p": 95, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "بيتزا سي فود", "d": "Crabs, shrimps, mozzarella, squid, pizza sause, colored peppers, olives", "p": 95, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/36e01cf8-69f3-45a4-bb8c-3fb5c18540fa.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/36e01cf8-69f3-45a4-bb8c-3fb5c18540fa.jpg", "img": "025", "lt": 131}, {"n": "بيتزا التون", "d": "Tuna, mozzarella, onions, colored peppers, tomatoes", "p": 85, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "بيتزا نابولى", "d": "Anchovy, mozzarella, onions, bell pepper, tomatoes", "p": 80, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0b915e4a-6d7d-492c-9801-92a90123ee02.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0b915e4a-6d7d-492c-9801-92a90123ee02.jpg", "img": "026", "lt": 127}, {"n": "بيتزا خضروات", "d": "Mozzarella, tomatoes, onions, colored peppers, olives", "p": 67, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "استرمبولي", "items": [{"n": "استرمبولى سجق", "d": "Sojouk, mozzarella, colored peppers, olives", "p": 75, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "استرمبولى لحمة مفرومة", "d": "Meat, mozzarella, colored peppers, olives", "p": 75, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "استرمبولى مشكل لحوم", "d": "Pastrami, sausage, meat, mozzarella, colored peppers, olives", "p": 95, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "استرمبولى فاهيتا فراخ", "d": "Chicken, BBQ sauce, mozzarella, colored peppers, olives", "p": 80, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "استرمبولى هوت دوج", "d": "Hot dog, BBQ sauce, mozzarella, colored peppers, olives", "p": 77, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "استرمبولى مشكل جبن", "d": "Cheddar, roomy, kiri, mozzarella,colored peppers, olives", "p": 75, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "اضافات حادق", "items": [{"n": "بيض", "d": "", "p": 7, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "زيتون", "d": "", "p": 7, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "سجق", "d": "", "p": 17, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "لحم", "d": "", "p": 17, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "حواوشى", "d": "", "p": 17, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "مشروم", "d": "", "p": 15, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "رومى", "d": "", "p": 15, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "موتزاريلا", "d": "", "p": 15, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كيرى", "d": "", "p": 15, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "بسطرمة", "d": "", "p": 20, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "سلامى", "d": "", "p": 20, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "دجاج", "d": "", "p": 20, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "تونة", "d": "", "p": 20, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "سبيط", "d": "", "p": 25, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "انشوجة", "d": "", "p": 25, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "جمبري", "d": "", "p": 35, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/12e59da6-0c79-4d96-b17c-ef8afc810b4a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/12e59da6-0c79-4d96-b17c-ef8afc810b4a.jpg", "img": "027", "lt": 180}, {"n": "إضافة شرقى", "d": "", "p": 12, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "فطائر الحلو", "items": [{"n": "فطيرة سكر", "d": "Sugar, baladi samna", "p": 25, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/97afcae9-046d-4d6f-b94a-6eee8c46df1c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/97afcae9-046d-4d6f-b94a-6eee8c46df1c.jpg", "img": "028", "lt": 126}, {"n": "فطيرة بغاشة", "d": "Sugar, baladi samna, milk", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4cb15acd-6e1e-4e56-acba-35497996e985.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4cb15acd-6e1e-4e56-acba-35497996e985.jpg", "img": "029", "lt": 200}, {"n": "فطيرة كاستر", "d": "Custard, sugar, baladi samna, milk", "p": 40, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة ملوكي", "d": "Raisins, coconut, custard, sugar, baladi samna, milk", "p": 50, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة قشطة و عسل", "d": "Qeshta, honey, baladi samna", "p": 60, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة اسكندرية", "d": "Pistachio, hazlenut, coconut, custard, cream, honey, baladi samna", "p": 80, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة نوتيلا", "d": "Nutella, baladi samna", "p": 85, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة شكولاته بالموز", "d": "Banana, chocolate, baladi samna", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/830119a2-7c21-403d-a4f9-8d5c22101bfa.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/830119a2-7c21-403d-a4f9-8d5c22101bfa.jpg", "img": "030", "lt": 68}, {"n": "فطيرة موز", "d": "Custard, banana, sugar, milk, baladi samna", "p": 50, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة سلطة فواكه", "d": "Custard, fruit salad, banana, sugar, milk, baladi samna", "p": 75, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/966010cb-40d3-4f90-9362-6cf5270095ee.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/966010cb-40d3-4f90-9362-6cf5270095ee.jpg", "img": "031", "lt": 169}, {"n": "فطيرة فواكه الجنة", "d": "Custard, cream, honey, fruit salad, banana, pistachio, hazelnut, baladi samna", "p": 78, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة البستانية", "d": "Custard, kiwi, dates, sugar, baladi samna", "p": 70, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة دمشقي", "d": "Halawa spread, cream, baladi samna", "p": 70, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة بسبوسة مع القشطة", "d": "Basbousa, qeshta, baladi samna", "p": 65, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة كنافة", "d": "Kunafa, baladi samna", "p": 65, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فطيرة مربى بالقشطة", "d": "Jam, qeshta, baladi samna", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/41a8049a-8e7e-4611-82c9-ef6da8f10c32.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/41a8049a-8e7e-4611-82c9-ef6da8f10c32.jpg", "img": "032", "lt": 193}, {"n": "فطيرة تفاح بالقرفة", "d": "Apple, cinnamon, baladi samna", "p": 70, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "رقاق", "d": "", "p": 40, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "اصناف جانبية", "items": [{"n": "مخلل", "d": "", "p": 8, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/aaaf6e00-5789-431f-8de6-c49d1f703a85.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/aaaf6e00-5789-431f-8de6-c49d1f703a85.jpg", "img": "033", "lt": 211}, {"n": "بطاطس متبلة", "d": "", "p": 8, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ffc79244-f389-43cd-98e5-997655969d31.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ffc79244-f389-43cd-98e5-997655969d31.jpg", "img": "034", "lt": 173}, {"n": "عسل اسود", "d": "", "p": 11, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "مش", "d": "", "p": 11, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "جبنة بيضاء", "d": "", "p": 11, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "عسل", "d": "", "p": 11, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "قشطة", "d": "", "p": 15, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "اضافات حلو", "items": [{"n": "زبيب", "d": "", "p": 9, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "جوزهند", "d": "", "p": 9, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كاسترد", "d": "", "p": 9, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "موز", "d": "", "p": 9, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/db510f55-f8b6-4f0e-b738-b415cc0e795a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/db510f55-f8b6-4f0e-b738-b415cc0e795a.jpg", "img": "035", "lt": 188}, {"n": "قشطة", "d": "", "p": 9, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "عسل", "d": "", "p": 9, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "حلاوة", "d": "", "p": 13, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/99033056-7044-42a1-9841-c8dedd80175d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/99033056-7044-42a1-9841-c8dedd80175d.jpg", "img": "036", "lt": 243}, {"n": "تفاح", "d": "", "p": 13, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "بسبوسة", "d": "", "p": 13, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/39ef3082-78c0-45d1-96a1-03b8f04aed29.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/39ef3082-78c0-45d1-96a1-03b8f04aed29.jpg", "img": "037", "lt": 178}, {"n": "كنافة", "d": "", "p": 13, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "شيكولاتة", "d": "", "p": 20, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a0fe4951-81ca-4076-99a0-7d919bc65a63.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a0fe4951-81ca-4076-99a0-7d919bc65a63.jpg", "img": "038", "lt": 92}, {"n": "بندق", "d": "", "p": 22, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "نوتيلا", "d": "", "p": 35, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فستق", "d": "", "p": 35, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "المشروبات", "items": [{"n": "بيبسي", "d": "", "p": 11, "full": "", "thumb": "", "img": "", "lt": 220}, {"n": "ميرندا تفاح", "d": "", "p": 11, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "ميريندا برتقال", "d": "", "p": 11, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "سقن اب", "d": "", "p": 11, "full": "", "thumb": "", "img": "", "lt": 229}, {"n": "مياه معدنية", "d": "", "p": 8, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1dfaf710-b729-413a-96b4-60056fec788c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1dfaf710-b729-413a-96b4-60056fec788c.jpg", "img": "041", "lt": 239}]}], "og": true}
+{
+ "slug": "3am-fatatry",
+ "name": "3am Fatatry",
+ "name_en": "3AM FATATRY",
+ "cuisine": "فطير مشلتت",
+ "cuisine_en": "FETEER",
+ "city": "القاهرة",
+ "ig": "",
+ "sections": [
+  {
+   "section": "فطائر اللحوم",
+   "items": [
+    {
+     "n": "فطيرة سجق اسكندراني",
+     "d": "Sausage, roomy, mozzarella,tomatoes, colored peppers, olives.",
+     "p": 70,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b48ebf06-0d0b-4c5a-af41-e6bb59e3a35c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b48ebf06-0d0b-4c5a-af41-e6bb59e3a35c.jpg",
+     "img": "001",
+     "lt": 95
+    },
+    {
+     "n": "فطيرة سجق بلدى",
+     "d": "Sojouk, roomy, mozzarella,tomatoes, colored peppers, olives.",
+     "p": 70,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a65f07aa-1e57-4b0b-957d-357cf17b4e5a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a65f07aa-1e57-4b0b-957d-357cf17b4e5a.jpg",
+     "img": "002",
+     "lt": 130
+    },
+    {
+     "n": "فطيرة لحمة",
+     "d": "Meat, roomy, mozzarella,tomatoes, colored peppers, olives.",
+     "p": 80,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/40ed50be-f7c3-47ae-8be7-db69ebacf1d3.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/40ed50be-f7c3-47ae-8be7-db69ebacf1d3.jpg",
+     "img": "003",
+     "lt": 152
+    },
+    {
+     "n": "فطيرة مشكل لحوم",
+     "d": "Sojouk, meat, pastrami, sausage, roomy, mozzarella, tomatoes, colored peppers, olives.",
+     "p": 80,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fbd87428-b29d-46a6-9ad2-a1cd0a63347e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fbd87428-b29d-46a6-9ad2-a1cd0a63347e.jpg",
+     "img": "004",
+     "lt": 103
+    },
+    {
+     "n": "فطيرة سلامى",
+     "d": "Salami, roomy, mozzarella,tomatoes, colored peppers, olives.",
+     "p": 75,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة بسطرمة",
+     "d": "Pastrami, roomy, mozzarella,tomatoes, colored peppers, olives.",
+     "p": 80,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/19f797dd-ff77-4e76-804b-93cbf4d8f383.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/19f797dd-ff77-4e76-804b-93cbf4d8f383.jpg",
+     "img": "005",
+     "lt": 127
+    },
+    {
+     "n": "فطيرة سوسيس",
+     "d": "Sausage, roomy, mozzarella,tomatoes, colored peppers, olives.",
+     "p": 72,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f1ab536d-d7ec-4235-81b8-c28dd70c8f74.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f1ab536d-d7ec-4235-81b8-c28dd70c8f74.jpg",
+     "img": "006",
+     "lt": 129
+    },
+    {
+     "n": "فطيرة دجاج",
+     "d": "Chicken, roomy, mozzarella,tomatoes, colored peppers, olives.",
+     "p": 80,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f15b529d-6154-485c-838b-7a95bdb64458.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f15b529d-6154-485c-838b-7a95bdb64458.jpg",
+     "img": "007",
+     "lt": 114
+    },
+    {
+     "n": "فطيرة مشروم",
+     "d": "Mushroom, roomy, mozzarella,tomatoes, colored peppers, olives.",
+     "p": 60,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة سجق كيرى",
+     "d": "",
+     "p": 85,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة بسطرمة كيرى",
+     "d": "",
+     "p": 95,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "رغيف حواوشي",
+     "d": "Marinated balady meat, balady bread",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4d55c550-f5bb-437c-aebe-34eaa48328a1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4d55c550-f5bb-437c-aebe-34eaa48328a1.jpg",
+     "img": "008",
+     "lt": 135
+    }
+   ]
+  },
+  {
+   "section": "فطائر الاسماك",
+   "items": [
+    {
+     "n": "فطيرة فواكة البحر",
+     "d": "Shrimps, squid, crabs, roomy, mozzarella, tomatoes, colored peppers, olives",
+     "p": 100,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة جمبري",
+     "d": "Shrimps, roomy, mozzarella, tomatoes, colored peppers, olives",
+     "p": 97,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة انشوجة",
+     "d": "Anchovy, roomy, mozzarella, tomatoes, colored peppers, olives",
+     "p": 75,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة تونة",
+     "d": "Tuna, roomy, mozzarella, tomatoes, colored peppers, olives",
+     "p": 72,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "فطائر الجبن",
+   "items": [
+    {
+     "n": "مشكل جبن",
+     "d": "Cheddar, kiri, roomy, mozzarella, tomatoes, colored peppers, olives",
+     "p": 75,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 134
+    },
+    {
+     "n": "رومي",
+     "d": "Roomy , tomatoes, colored peppers, olives",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ec014582-8cab-40f4-ae43-f824605ac7c7.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ec014582-8cab-40f4-ae43-f824605ac7c7.jpg",
+     "img": "010",
+     "lt": 132
+    },
+    {
+     "n": "موتزاريلا",
+     "d": "Mozzarella, tomatoes, colored peppers, olives",
+     "p": 67,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 134
+    },
+    {
+     "n": "حلوم",
+     "d": "Halloum, tomatoes, colored peppers, olives",
+     "p": 72,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كيرى",
+     "d": "Kiri, tomatoes, colored peppers, olives",
+     "p": 70,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4e266e4b-e2ec-4d44-bbd9-98e83b64ead7.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4e266e4b-e2ec-4d44-bbd9-98e83b64ead7.jpg",
+     "img": "012",
+     "lt": 179
+    },
+    {
+     "n": "جبنة بالنعناع",
+     "d": "White cheese,Peppermint, tomatoes, colored peppers, olives",
+     "p": 50,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "موتزريلا ريحان",
+     "d": "Basil, mozzarella, tomatoes, colored peppers, olives",
+     "p": 67,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "رول",
+   "items": [
+    {
+     "n": "رول سجق",
+     "d": "Sojouk, roomy, mozzarella, tomatoes, colored peppers, olives",
+     "p": 70,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "رول لحمة مفرومة",
+     "d": "Minced meat, roomy, mozzarella, tomatoes, colored peppers, olives",
+     "p": 80,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "رول مشكل لحوم",
+     "d": "Meat, Sojouk, pastrami, eggs, roomy, mozzarella, tomatoes, colored peppers, olives",
+     "p": 80,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "رول فاهيتا فراخ",
+     "d": "Chicken, roomy, mozzarella, tomatoes, colored peppers, olives",
+     "p": 80,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b5db128d-36c0-4618-8ea7-55686f2aaa71.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b5db128d-36c0-4618-8ea7-55686f2aaa71.jpg",
+     "img": "013",
+     "lt": 143
+    },
+    {
+     "n": "رول هوت دوج",
+     "d": "Hot dog, roomy, mozzarella, tomatoes, colored peppers, olives",
+     "p": 72,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "رول مشكل جبن",
+     "d": "Cheddar, kiri, roomy, mozzarella, tomatoes, colored peppers, olives",
+     "p": 75,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1d52669e-716a-4828-bd35-f26a55b4e730.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1d52669e-716a-4828-bd35-f26a55b4e730.jpg",
+     "img": "014",
+     "lt": 138
+    }
+   ]
+  },
+  {
+   "section": "فطير مشلتت",
+   "items": [
+    {
+     "n": "فطير مشلتت",
+     "d": "",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/543f265f-a150-4cb7-8e62-2ec63e2a9ac2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/543f265f-a150-4cb7-8e62-2ec63e2a9ac2.jpg",
+     "img": "015",
+     "lt": 108
+    }
+   ]
+  },
+  {
+   "section": "مناقيش",
+   "items": [
+    {
+     "n": "منقوشة سجق وموتزاريلا",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/31075e30-c97b-40c7-9c9f-f1d9cd829bfd.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/31075e30-c97b-40c7-9c9f-f1d9cd829bfd.jpg",
+     "img": "016",
+     "lt": 144
+    },
+    {
+     "n": "منقوشة زعتر",
+     "d": "",
+     "p": 40,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c217cd07-6882-4623-9e61-68f8926c5489.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c217cd07-6882-4623-9e61-68f8926c5489.jpg",
+     "img": "017",
+     "lt": 140
+    },
+    {
+     "n": "منقوشة لبنة و زعتر",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ead68f38-21d2-4041-86db-fe13628049d6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ead68f38-21d2-4041-86db-fe13628049d6.jpg",
+     "img": "018",
+     "lt": 220
+    },
+    {
+     "n": "منقوشة سوسيس و موتزاريلا",
+     "d": "",
+     "p": 47,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "منقوشة موتزاريلا",
+     "d": "",
+     "p": 45,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "بيتزا",
+   "items": [
+    {
+     "n": "بيتزا ثري كورتيز",
+     "d": "Meat, chicken, mozzarella, roomy, kiri, cheddar",
+     "p": 110,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "بيتزا سوبريم",
+     "d": "Meat, sausage, pastrami, mushroom, mozzarella, colored peppers",
+     "p": 75,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/acd4eae6-c7b8-4578-af77-c0ccdf9f7280.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/acd4eae6-c7b8-4578-af77-c0ccdf9f7280.jpg",
+     "img": "019",
+     "lt": 116
+    },
+    {
+     "n": "بيتزا بيبروني",
+     "d": "Pepperoni, tomatoes, olives, mozzarella, colored peppers",
+     "p": 77,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/32b96cf0-f31f-4847-a034-6f2e40c3db7e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/32b96cf0-f31f-4847-a034-6f2e40c3db7e.jpg",
+     "img": "020",
+     "lt": 146
+    },
+    {
+     "n": "بيتزا بولونيز",
+     "d": "Meat, mozzarella, tomato, colored peppers, olives",
+     "p": 75,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "بيتزا سجق",
+     "d": "Sausage, tomatoes, olives, mozzarella, colored peppers",
+     "p": 72,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4bc938e0-08fb-4a42-9465-ed13252f5d1a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4bc938e0-08fb-4a42-9465-ed13252f5d1a.jpg",
+     "img": "021",
+     "lt": 135
+    },
+    {
+     "n": "بيتزا هاواي",
+     "d": "Sausage, mushroom, BBQ sause, hot peppers tomatoes, olives, mozzarella, colored peppers",
+     "p": 77,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "بيتزا بولو",
+     "d": "Chicken, olives, mozzarella",
+     "p": 75,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "بيتزا تشيكن باربيكيو",
+     "d": "Marinated chicken, mushroom, mozzarella, BBQ sauce, colored peppers",
+     "p": 80,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/79874b35-5a15-41c0-9bc9-bf6209b4d446.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/79874b35-5a15-41c0-9bc9-bf6209b4d446.jpg",
+     "img": "022",
+     "lt": 197
+    },
+    {
+     "n": "بيتزا فونجي",
+     "d": "Mushroom, mozzarella, olives",
+     "p": 70,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ba331fc7-95dd-4289-a518-a07b1ca4ef87.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ba331fc7-95dd-4289-a518-a07b1ca4ef87.jpg",
+     "img": "023",
+     "lt": 177
+    },
+    {
+     "n": "بيتزا ميكس لحوم",
+     "d": "Pastrami, meat, sausage, mozzarella, tomatoes, colored peppers, olives",
+     "p": 95,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "بيتزا فنيسيا",
+     "d": "Pastrami, mozzarella, tomatoes, colored peppers, olives",
+     "p": 85,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "بيتزا فورماجيو",
+     "d": "Cheddar, roomy, mozzarella, kiri",
+     "p": 75,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "بيتزا مارجريتا",
+     "d": "Italian pizza sauce, mozzarella",
+     "p": 67,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/84c0bf36-0c7d-453b-b707-6641aa79ed77.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/84c0bf36-0c7d-453b-b707-6641aa79ed77.jpg",
+     "img": "024",
+     "lt": 178
+    },
+    {
+     "n": "بيتزا سكامبي",
+     "d": "Shrimps, mozzarella, pizza sauce, colored peppers",
+     "p": 95,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "بيتزا سي فود",
+     "d": "Crabs, shrimps, mozzarella, squid, pizza sause, colored peppers, olives",
+     "p": 95,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/36e01cf8-69f3-45a4-bb8c-3fb5c18540fa.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/36e01cf8-69f3-45a4-bb8c-3fb5c18540fa.jpg",
+     "img": "025",
+     "lt": 131
+    },
+    {
+     "n": "بيتزا التون",
+     "d": "Tuna, mozzarella, onions, colored peppers, tomatoes",
+     "p": 85,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "بيتزا نابولى",
+     "d": "Anchovy, mozzarella, onions, bell pepper, tomatoes",
+     "p": 80,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0b915e4a-6d7d-492c-9801-92a90123ee02.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0b915e4a-6d7d-492c-9801-92a90123ee02.jpg",
+     "img": "026",
+     "lt": 127
+    },
+    {
+     "n": "بيتزا خضروات",
+     "d": "Mozzarella, tomatoes, onions, colored peppers, olives",
+     "p": 67,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "استرمبولي",
+   "items": [
+    {
+     "n": "استرمبولى سجق",
+     "d": "Sojouk, mozzarella, colored peppers, olives",
+     "p": 75,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "استرمبولى لحمة مفرومة",
+     "d": "Meat, mozzarella, colored peppers, olives",
+     "p": 75,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "استرمبولى مشكل لحوم",
+     "d": "Pastrami, sausage, meat, mozzarella, colored peppers, olives",
+     "p": 95,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "استرمبولى فاهيتا فراخ",
+     "d": "Chicken, BBQ sauce, mozzarella, colored peppers, olives",
+     "p": 80,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "استرمبولى هوت دوج",
+     "d": "Hot dog, BBQ sauce, mozzarella, colored peppers, olives",
+     "p": 77,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "استرمبولى مشكل جبن",
+     "d": "Cheddar, roomy, kiri, mozzarella,colored peppers, olives",
+     "p": 75,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "اضافات حادق",
+   "items": [
+    {
+     "n": "بيض",
+     "d": "",
+     "p": 7,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "زيتون",
+     "d": "",
+     "p": 7,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "سجق",
+     "d": "",
+     "p": 17,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "لحم",
+     "d": "",
+     "p": 17,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "حواوشى",
+     "d": "",
+     "p": 17,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "مشروم",
+     "d": "",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "رومى",
+     "d": "",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "موتزاريلا",
+     "d": "",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كيرى",
+     "d": "",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "بسطرمة",
+     "d": "",
+     "p": 20,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "سلامى",
+     "d": "",
+     "p": 20,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "دجاج",
+     "d": "",
+     "p": 20,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "تونة",
+     "d": "",
+     "p": 20,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "سبيط",
+     "d": "",
+     "p": 25,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "انشوجة",
+     "d": "",
+     "p": 25,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "جمبري",
+     "d": "",
+     "p": 35,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/12e59da6-0c79-4d96-b17c-ef8afc810b4a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/12e59da6-0c79-4d96-b17c-ef8afc810b4a.jpg",
+     "img": "027",
+     "lt": 180
+    },
+    {
+     "n": "إضافة شرقى",
+     "d": "",
+     "p": 12,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "فطائر الحلو",
+   "items": [
+    {
+     "n": "فطيرة سكر",
+     "d": "Sugar, baladi samna",
+     "p": 25,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/97afcae9-046d-4d6f-b94a-6eee8c46df1c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/97afcae9-046d-4d6f-b94a-6eee8c46df1c.jpg",
+     "img": "028",
+     "lt": 126
+    },
+    {
+     "n": "فطيرة بغاشة",
+     "d": "Sugar, baladi samna, milk",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4cb15acd-6e1e-4e56-acba-35497996e985.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4cb15acd-6e1e-4e56-acba-35497996e985.jpg",
+     "img": "029",
+     "lt": 200
+    },
+    {
+     "n": "فطيرة كاستر",
+     "d": "Custard, sugar, baladi samna, milk",
+     "p": 40,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة ملوكي",
+     "d": "Raisins, coconut, custard, sugar, baladi samna, milk",
+     "p": 50,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة قشطة و عسل",
+     "d": "Qeshta, honey, baladi samna",
+     "p": 60,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة اسكندرية",
+     "d": "Pistachio, hazlenut, coconut, custard, cream, honey, baladi samna",
+     "p": 80,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة نوتيلا",
+     "d": "Nutella, baladi samna",
+     "p": 85,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة شكولاته بالموز",
+     "d": "Banana, chocolate, baladi samna",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/830119a2-7c21-403d-a4f9-8d5c22101bfa.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/830119a2-7c21-403d-a4f9-8d5c22101bfa.jpg",
+     "img": "030",
+     "lt": 68
+    },
+    {
+     "n": "فطيرة موز",
+     "d": "Custard, banana, sugar, milk, baladi samna",
+     "p": 50,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة سلطة فواكه",
+     "d": "Custard, fruit salad, banana, sugar, milk, baladi samna",
+     "p": 75,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/966010cb-40d3-4f90-9362-6cf5270095ee.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/966010cb-40d3-4f90-9362-6cf5270095ee.jpg",
+     "img": "031",
+     "lt": 169
+    },
+    {
+     "n": "فطيرة فواكه الجنة",
+     "d": "Custard, cream, honey, fruit salad, banana, pistachio, hazelnut, baladi samna",
+     "p": 78,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة البستانية",
+     "d": "Custard, kiwi, dates, sugar, baladi samna",
+     "p": 70,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة دمشقي",
+     "d": "Halawa spread, cream, baladi samna",
+     "p": 70,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة بسبوسة مع القشطة",
+     "d": "Basbousa, qeshta, baladi samna",
+     "p": 65,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة كنافة",
+     "d": "Kunafa, baladi samna",
+     "p": 65,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فطيرة مربى بالقشطة",
+     "d": "Jam, qeshta, baladi samna",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/41a8049a-8e7e-4611-82c9-ef6da8f10c32.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/41a8049a-8e7e-4611-82c9-ef6da8f10c32.jpg",
+     "img": "032",
+     "lt": 193
+    },
+    {
+     "n": "فطيرة تفاح بالقرفة",
+     "d": "Apple, cinnamon, baladi samna",
+     "p": 70,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "رقاق",
+     "d": "",
+     "p": 40,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "اصناف جانبية",
+   "items": [
+    {
+     "n": "مخلل",
+     "d": "",
+     "p": 8,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/aaaf6e00-5789-431f-8de6-c49d1f703a85.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/aaaf6e00-5789-431f-8de6-c49d1f703a85.jpg",
+     "img": "033",
+     "lt": 211
+    },
+    {
+     "n": "بطاطس متبلة",
+     "d": "",
+     "p": 8,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ffc79244-f389-43cd-98e5-997655969d31.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ffc79244-f389-43cd-98e5-997655969d31.jpg",
+     "img": "034",
+     "lt": 173
+    },
+    {
+     "n": "عسل اسود",
+     "d": "",
+     "p": 11,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "مش",
+     "d": "",
+     "p": 11,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "جبنة بيضاء",
+     "d": "",
+     "p": 11,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "عسل",
+     "d": "",
+     "p": 11,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "قشطة",
+     "d": "",
+     "p": 15,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "اضافات حلو",
+   "items": [
+    {
+     "n": "زبيب",
+     "d": "",
+     "p": 9,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "جوزهند",
+     "d": "",
+     "p": 9,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كاسترد",
+     "d": "",
+     "p": 9,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "موز",
+     "d": "",
+     "p": 9,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/db510f55-f8b6-4f0e-b738-b415cc0e795a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/db510f55-f8b6-4f0e-b738-b415cc0e795a.jpg",
+     "img": "035",
+     "lt": 188
+    },
+    {
+     "n": "قشطة",
+     "d": "",
+     "p": 9,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "عسل",
+     "d": "",
+     "p": 9,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "حلاوة",
+     "d": "",
+     "p": 13,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/99033056-7044-42a1-9841-c8dedd80175d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/99033056-7044-42a1-9841-c8dedd80175d.jpg",
+     "img": "036",
+     "lt": 243
+    },
+    {
+     "n": "تفاح",
+     "d": "",
+     "p": 13,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "بسبوسة",
+     "d": "",
+     "p": 13,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/39ef3082-78c0-45d1-96a1-03b8f04aed29.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/39ef3082-78c0-45d1-96a1-03b8f04aed29.jpg",
+     "img": "037",
+     "lt": 178
+    },
+    {
+     "n": "كنافة",
+     "d": "",
+     "p": 13,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "شيكولاتة",
+     "d": "",
+     "p": 20,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a0fe4951-81ca-4076-99a0-7d919bc65a63.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a0fe4951-81ca-4076-99a0-7d919bc65a63.jpg",
+     "img": "038",
+     "lt": 92
+    },
+    {
+     "n": "بندق",
+     "d": "",
+     "p": 22,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "نوتيلا",
+     "d": "",
+     "p": 35,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فستق",
+     "d": "",
+     "p": 35,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "المشروبات",
+   "items": [
+    {
+     "n": "بيبسي",
+     "d": "",
+     "p": 11,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 220
+    },
+    {
+     "n": "ميرندا تفاح",
+     "d": "",
+     "p": 11,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "ميريندا برتقال",
+     "d": "",
+     "p": 11,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "سقن اب",
+     "d": "",
+     "p": 11,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 229
+    },
+    {
+     "n": "مياه معدنية",
+     "d": "",
+     "p": 8,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1dfaf710-b729-413a-96b4-60056fec788c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1dfaf710-b729-413a-96b4-60056fec788c.jpg",
+     "img": "041",
+     "lt": 239
+    }
+   ]
+  }
+ ],
+ "og": true
+}

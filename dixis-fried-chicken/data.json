@@ -1,1 +1,539 @@
-{"slug": "dixis-fried-chicken", "name": "Dixi's Fried Chicken", "name_en": "DIXI'S FRIED CHICKEN", "cuisine": "فرايد تشيكن", "cuisine_en": "FRIED CHICKEN", "city": "alexandria", "ig": "", "sections": [{"section": "العروض", "items": [{"n": "عرض الكابل", "d": "2 classic single sandwiches, family fries, 2 medium coleslaw", "p": 280, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/892ac381-71b3-44c4-8e52-0aa9c530553a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/892ac381-71b3-44c4-8e52-0aa9c530553a.jpg", "img": "001", "lt": 109}, {"n": "عرض تشيزي بومب", "d": "2 classic single sandwiches, 2 pieces of crispy chicken", "p": 410, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3fff0745-c54f-43ce-b5bd-bd9d94488b1b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3fff0745-c54f-43ce-b5bd-bd9d94488b1b.jpg", "img": "002", "lt": 157}, {"n": "عرض التوفير", "d": "10 pieces of crispy chicken, 5 buns", "p": 700, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5828b144-5060-4482-9f24-c33ffae4c1a6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5828b144-5060-4482-9f24-c33ffae4c1a6.jpg", "img": "003", "lt": 90}]}, {"section": "أحسن الأطباق", "items": [{"n": "بوكس ترو", "d": "8 pieces crispy chicken, large fries, large coleslaw, 4 bread, cola liter, 3 sauces of your choice", "p": 630, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ce6cda73-0e71-44ba-a5c7-2f78e29b7ef5.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ce6cda73-0e71-44ba-a5c7-2f78e29b7ef5.jpg", "img": "004", "lt": 212}, {"n": "ريزو صوص رانش", "d": "", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/15c377e2-0c17-4551-902f-c771b820d99e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/15c377e2-0c17-4551-902f-c771b820d99e.jpg", "img": "005", "lt": 50}, {"n": "بطاطس تكساس", "d": "Crinkle fries, ranch sauce, crispy chicken breasts, cheddar sauce", "p": 140, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7b6165c3-0c22-4403-bc44-983dc61f372d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7b6165c3-0c22-4403-bc44-983dc61f372d.jpg", "img": "006", "lt": 201}, {"n": "ريزو باربيكيو", "d": "", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f73734e8-6f20-438a-9e69-c0c33441ea0c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f73734e8-6f20-438a-9e69-c0c33441ea0c.jpg", "img": "007", "lt": 194}, {"n": "دابل بوكس", "d": "6 pieces crispy chicken, large fries, large coleslaw, 2 bread, 2 rice", "p": 430, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d5eb396a-6499-4ab2-bf85-e8ec49bb6c16.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d5eb396a-6499-4ab2-bf85-e8ec49bb6c16.jpg", "img": "008", "lt": 213}, {"n": "وجبة ديكسيسز", "d": "4 pieces of crispy chicken, fries, 2 bread and coleslaw salad", "p": 250, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/892d1f83-9e3d-42cd-824d-f25a7aaf8fad.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/892d1f83-9e3d-42cd-824d-f25a7aaf8fad.jpg", "img": "009", "lt": 209}, {"n": "ساندوتش بوم تيستي", "d": "Big tasty sauce, lettuce, smoked turkey, crispy breasts pieces, cheddar cheese slices", "p": 150, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0b939888-102e-483c-96b5-adca9a3494a6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0b939888-102e-483c-96b5-adca9a3494a6.jpg", "img": "010", "lt": 212}, {"n": "ساندوتش كلاسيك ديكسيس", "d": "Mayonnaise, lettuce, cheddar sauce, 2 pieces of strips", "p": 125, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4d4f6dca-a742-4b6b-be22-024f2d3deb47.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4d4f6dca-a742-4b6b-be22-024f2d3deb47.jpg", "img": "011", "lt": 213}, {"n": "بطاطس", "d": "", "p": 35, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/78ba9059-99d3-493a-908a-b8b9c9e82025.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/78ba9059-99d3-493a-908a-b8b9c9e82025.jpg", "img": "012", "lt": 211}, {"n": "وجبة ستربس سولو", "d": "3 strips, fries, bread", "p": 145, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/444e5d72-8f86-40a9-852c-5b42741994e2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/444e5d72-8f86-40a9-852c-5b42741994e2.jpg", "img": "013", "lt": 221}]}, {"section": "وجبات التوفير", "items": [{"n": "عرض الكابل", "d": "2 classic single sandwiches, family fries, 2 medium coleslaw", "p": 280, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/892ac381-71b3-44c4-8e52-0aa9c530553a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/892ac381-71b3-44c4-8e52-0aa9c530553a.jpg", "img": "001", "lt": 109}, {"n": "عرض تشيزي بومب", "d": "2 classic single sandwiches, 2 pieces of crispy chicken", "p": 410, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3fff0745-c54f-43ce-b5bd-bd9d94488b1b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3fff0745-c54f-43ce-b5bd-bd9d94488b1b.jpg", "img": "002", "lt": 157}, {"n": "عرض التوفير", "d": "10 pieces of crispy chicken, 5 buns", "p": 700, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5828b144-5060-4482-9f24-c33ffae4c1a6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5828b144-5060-4482-9f24-c33ffae4c1a6.jpg", "img": "003", "lt": 90}]}, {"section": "المقبلات و اطباق جانبية", "items": [{"n": "ريزو باربيكيو", "d": "", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f73734e8-6f20-438a-9e69-c0c33441ea0c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f73734e8-6f20-438a-9e69-c0c33441ea0c.jpg", "img": "007", "lt": 194}, {"n": "ريزو سويت شيلي", "d": "", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2b4f7c5a-8094-43cc-a944-57dd663a9b35.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2b4f7c5a-8094-43cc-a944-57dd663a9b35.jpg", "img": "014", "lt": 214}, {"n": "ريزو صوص شيدر", "d": "", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6cf46183-34b1-4994-9ce5-707f9f50eed6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6cf46183-34b1-4994-9ce5-707f9f50eed6.jpg", "img": "015", "lt": 200}, {"n": "ريزو صوص تايجر", "d": "", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fbceea83-e779-4403-af26-792b2efe0538.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fbceea83-e779-4403-af26-792b2efe0538.jpg", "img": "016", "lt": 223}, {"n": "ريزو صوص رانش", "d": "", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/15c377e2-0c17-4551-902f-c771b820d99e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/15c377e2-0c17-4551-902f-c771b820d99e.jpg", "img": "005", "lt": 50}, {"n": "ارز", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ea8280b4-652f-4b66-a7db-92e6ef4aa739.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ea8280b4-652f-4b66-a7db-92e6ef4aa739.jpg", "img": "017", "lt": 210}, {"n": "بطاطس تكساس", "d": "Crinkle fries, ranch sauce, crispy chicken breasts, cheddar sauce", "p": 140, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7b6165c3-0c22-4403-bc44-983dc61f372d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7b6165c3-0c22-4403-bc44-983dc61f372d.jpg", "img": "006", "lt": 201}, {"n": "بطاطس شيلي", "d": "Fries with cheddar sauce, sweet chili sauce", "p": 85, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/afbc5298-6280-46c4-ba12-dd949c48cce6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/afbc5298-6280-46c4-ba12-dd949c48cce6.jpg", "img": "018", "lt": 217}, {"n": "بطاطس بالجبنة", "d": "", "p": 85, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f15c5e69-9efc-4e0f-a902-01368a0a70cc.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f15c5e69-9efc-4e0f-a902-01368a0a70cc.jpg", "img": "019", "lt": 238}, {"n": "بطاطس", "d": "", "p": 35, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/78ba9059-99d3-493a-908a-b8b9c9e82025.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/78ba9059-99d3-493a-908a-b8b9c9e82025.jpg", "img": "012", "lt": 211}, {"n": "حلقات البصل", "d": "", "p": 50, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/14528525-a1eb-40fb-8328-ad945debf306.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/14528525-a1eb-40fb-8328-ad945debf306.jpg", "img": "020", "lt": 240}, {"n": "اصابع موتزاريلا", "d": "", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2b3d7570-48a0-40be-915e-a04810ad8cfd.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2b3d7570-48a0-40be-915e-a04810ad8cfd.jpg", "img": "021", "lt": 202}, {"n": "كول سلو", "d": "", "p": 30, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c68b5e69-0596-4508-a99a-8e084cbafd3b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c68b5e69-0596-4508-a99a-8e084cbafd3b.jpg", "img": "022", "lt": 233}]}, {"section": "الساندوتشات", "items": [{"n": "ساندوتش كلاسيك ديكسيس", "d": "Mayonnaise, lettuce, cheddar sauce, 2 pieces of strips", "p": 125, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4d4f6dca-a742-4b6b-be22-024f2d3deb47.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4d4f6dca-a742-4b6b-be22-024f2d3deb47.jpg", "img": "011", "lt": 213}, {"n": "ساندوتش بوم تيستي", "d": "Big tasty sauce, lettuce, smoked turkey, crispy breasts pieces, cheddar cheese slices", "p": 150, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0b939888-102e-483c-96b5-adca9a3494a6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0b939888-102e-483c-96b5-adca9a3494a6.jpg", "img": "010", "lt": 212}, {"n": "ساندوتش دجاج مدخن", "d": "Thousand Island dressing, lettuce, two chicken strips, smoked turkey, and a slice of cheddar cheese", "p": 150, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0b2fd6da-df99-4a08-b4b1-9cc791feb9d8.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0b2fd6da-df99-4a08-b4b1-9cc791feb9d8.jpg", "img": "023", "lt": 207}, {"n": "ساندوتش دجاج رانش", "d": "Ranch dressing, lettuce, two chicken strips, a slice of cheese, and two crispy onion rings.", "p": 150, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f3785a93-425f-4e13-af7b-74635769d0c7.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f3785a93-425f-4e13-af7b-74635769d0c7.jpg", "img": "024", "lt": 212}, {"n": "راب دجاج", "d": "", "p": 140, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0c9d3c14-9024-4a61-8725-d7bbe57e7e76.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0c9d3c14-9024-4a61-8725-d7bbe57e7e76.jpg", "img": "025", "lt": 193}, {"n": "ساندوتش تويستر", "d": "Mayonnaise sauce, lettuce, tomatoes, two chicken strips", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5a8cf6f5-6b5e-4f62-9e62-b7a7d3738219.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5a8cf6f5-6b5e-4f62-9e62-b7a7d3738219.jpg", "img": "026", "lt": 230}, {"n": "ساندوتش تويستر حار", "d": "Chili mayonnaise sauce, jalapenos, lettuce, tomatoes, two chicken strips", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a980157b-bda5-4ec0-97de-78aef2248bde.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a980157b-bda5-4ec0-97de-78aef2248bde.jpg", "img": "027", "lt": 228}, {"n": "ساندوتش دجاج فاير", "d": "Sweet chili sauce, lettuce, chicken strips, chili mayonnaise, a slice of cheese, 2 mozzarella sticks, jalapenos", "p": 150, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fc56e43b-7469-4ed8-9843-0b334fbf2a85.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fc56e43b-7469-4ed8-9843-0b334fbf2a85.jpg", "img": "028", "lt": 211}, {"n": "ساندوتش بيج كرانشي", "d": "Mayonnaise sauce, lettuce, 3 chicken strips, a slice of cheese, smoked turkey", "p": 185, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0d4783d0-d6a1-4756-a58d-208b4f07a393.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0d4783d0-d6a1-4756-a58d-208b4f07a393.jpg", "img": "029", "lt": 213}, {"n": "ساندوتش بيج كرانشي حار", "d": "Chili mayonnaise sauce, jalapenos, lettuce, 3 chicken strips, a slice of cheese, smoked turkey", "p": 185, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ed2be87f-5f60-428d-a8c0-fa934cda1ef0.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ed2be87f-5f60-428d-a8c0-fa934cda1ef0.jpg", "img": "030", "lt": 208}]}, {"section": "الوجبات", "items": [{"n": "وجبة سولو", "d": "2 pieces crispy chicken, fries, bread", "p": 140, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f2d3be7e-e062-49ea-a5f7-9864cf45dde1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f2d3be7e-e062-49ea-a5f7-9864cf45dde1.jpg", "img": "031", "lt": 222}, {"n": "وجبة ديكسيسز", "d": "4 pieces of crispy chicken, fries, 2 bread and coleslaw salad", "p": 250, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/892d1f83-9e3d-42cd-824d-f25a7aaf8fad.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/892d1f83-9e3d-42cd-824d-f25a7aaf8fad.jpg", "img": "009", "lt": 209}, {"n": "دابل بوكس", "d": "6 pieces crispy chicken, large fries, large coleslaw, 2 bread, 2 rice", "p": 430, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d5eb396a-6499-4ab2-bf85-e8ec49bb6c16.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d5eb396a-6499-4ab2-bf85-e8ec49bb6c16.jpg", "img": "008", "lt": 213}, {"n": "بوكس ترو", "d": "8 pieces crispy chicken, large fries, large coleslaw, 4 bread, cola liter, 3 sauces of your choice", "p": 630, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ce6cda73-0e71-44ba-a5c7-2f78e29b7ef5.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ce6cda73-0e71-44ba-a5c7-2f78e29b7ef5.jpg", "img": "004", "lt": 212}, {"n": "بوكس تيم", "d": "12 pieces chicken, large fries, large coleslaw, 6 bread, liter pepsi", "p": 750, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/12e7ffc1-9c0b-4d29-a64c-37806dd131d0.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/12e7ffc1-9c0b-4d29-a64c-37806dd131d0.jpg", "img": "032", "lt": 208}, {"n": "بوكس ميجا", "d": "16 pieces chicken, large fries, large coleslaw, 8 bread, liter pepsi", "p": 920, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a58660fd-072f-4f31-b7b4-2f56637ea09b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a58660fd-072f-4f31-b7b4-2f56637ea09b.jpg", "img": "033", "lt": 209}, {"n": "وجبة مكس", "d": "2 crispy chicken, 2 strips pieces, fries, 2 bread, cola can", "p": 280, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/68a598bd-e5e1-470a-9b92-21843721c6a2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/68a598bd-e5e1-470a-9b92-21843721c6a2.jpg", "img": "034", "lt": 230}, {"n": "وجبة ستربس سولو", "d": "3 strips, fries, bread", "p": 145, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/444e5d72-8f86-40a9-852c-5b42741994e2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/444e5d72-8f86-40a9-852c-5b42741994e2.jpg", "img": "013", "lt": 221}, {"n": "وجبة ستربس سولو سوبر", "d": "5 strips, fries, bread", "p": 220, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ceaa1760-678e-4236-a148-c3ccd9dbe1ae.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ceaa1760-678e-4236-a148-c3ccd9dbe1ae.jpg", "img": "035", "lt": 219}]}, {"section": "وجبات الاطفال", "items": [{"n": "وجبة الاطفال", "d": "2 strips pieces, fries, juice, toy", "p": 150, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/cc58cd86-acfc-4114-9097-d273d9ae8b7d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/cc58cd86-acfc-4114-9097-d273d9ae8b7d.jpg", "img": "036", "lt": 209}]}, {"section": "المشروبات", "items": [{"n": "كوكاكولا", "d": "", "p": 35, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fa27d861-6f7e-40f4-b603-7a6caf38a37b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fa27d861-6f7e-40f4-b603-7a6caf38a37b.jpg", "img": "037", "lt": 213}, {"n": "سبرايت", "d": "", "p": 35, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9dcfb4ff-4ea1-426a-9841-b7ebc29274f5.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9dcfb4ff-4ea1-426a-9841-b7ebc29274f5.jpg", "img": "038", "lt": 237}, {"n": "فانتا تفاح", "d": "", "p": 35, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6ef30198-69e7-4a26-990c-5d4d44096300.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6ef30198-69e7-4a26-990c-5d4d44096300.jpg", "img": "039", "lt": 237}, {"n": "فانتا برتقال", "d": "", "p": 35, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0c965771-a6bf-4a5a-acdd-01f631ecee90.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0c965771-a6bf-4a5a-acdd-01f631ecee90.jpg", "img": "040", "lt": 236}, {"n": "مياه صغيرة", "d": "", "p": 20, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/824ca3ef-18ea-4612-8fed-133ff9a41cf2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/824ca3ef-18ea-4612-8fed-133ff9a41cf2.jpg", "img": "041", "lt": 248}]}], "og": true, "phone": "01205555099"}
+{
+ "slug": "dixis-fried-chicken",
+ "name": "Dixi's Fried Chicken",
+ "name_en": "DIXI'S FRIED CHICKEN",
+ "cuisine": "فرايد تشيكن",
+ "cuisine_en": "FRIED CHICKEN",
+ "city": "الإسكندرية",
+ "ig": "",
+ "sections": [
+  {
+   "section": "العروض",
+   "items": [
+    {
+     "n": "عرض الكابل",
+     "d": "2 classic single sandwiches, family fries, 2 medium coleslaw",
+     "p": 280,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/892ac381-71b3-44c4-8e52-0aa9c530553a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/892ac381-71b3-44c4-8e52-0aa9c530553a.jpg",
+     "img": "001",
+     "lt": 109
+    },
+    {
+     "n": "عرض تشيزي بومب",
+     "d": "2 classic single sandwiches, 2 pieces of crispy chicken",
+     "p": 410,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3fff0745-c54f-43ce-b5bd-bd9d94488b1b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3fff0745-c54f-43ce-b5bd-bd9d94488b1b.jpg",
+     "img": "002",
+     "lt": 157
+    },
+    {
+     "n": "عرض التوفير",
+     "d": "10 pieces of crispy chicken, 5 buns",
+     "p": 700,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5828b144-5060-4482-9f24-c33ffae4c1a6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5828b144-5060-4482-9f24-c33ffae4c1a6.jpg",
+     "img": "003",
+     "lt": 90
+    }
+   ]
+  },
+  {
+   "section": "أحسن الأطباق",
+   "items": [
+    {
+     "n": "بوكس ترو",
+     "d": "8 pieces crispy chicken, large fries, large coleslaw, 4 bread, cola liter, 3 sauces of your choice",
+     "p": 630,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ce6cda73-0e71-44ba-a5c7-2f78e29b7ef5.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ce6cda73-0e71-44ba-a5c7-2f78e29b7ef5.jpg",
+     "img": "004",
+     "lt": 212
+    },
+    {
+     "n": "ريزو صوص رانش",
+     "d": "",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/15c377e2-0c17-4551-902f-c771b820d99e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/15c377e2-0c17-4551-902f-c771b820d99e.jpg",
+     "img": "005",
+     "lt": 50
+    },
+    {
+     "n": "بطاطس تكساس",
+     "d": "Crinkle fries, ranch sauce, crispy chicken breasts, cheddar sauce",
+     "p": 140,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7b6165c3-0c22-4403-bc44-983dc61f372d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7b6165c3-0c22-4403-bc44-983dc61f372d.jpg",
+     "img": "006",
+     "lt": 201
+    },
+    {
+     "n": "ريزو باربيكيو",
+     "d": "",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f73734e8-6f20-438a-9e69-c0c33441ea0c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f73734e8-6f20-438a-9e69-c0c33441ea0c.jpg",
+     "img": "007",
+     "lt": 194
+    },
+    {
+     "n": "دابل بوكس",
+     "d": "6 pieces crispy chicken, large fries, large coleslaw, 2 bread, 2 rice",
+     "p": 430,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d5eb396a-6499-4ab2-bf85-e8ec49bb6c16.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d5eb396a-6499-4ab2-bf85-e8ec49bb6c16.jpg",
+     "img": "008",
+     "lt": 213
+    },
+    {
+     "n": "وجبة ديكسيسز",
+     "d": "4 pieces of crispy chicken, fries, 2 bread and coleslaw salad",
+     "p": 250,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/892d1f83-9e3d-42cd-824d-f25a7aaf8fad.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/892d1f83-9e3d-42cd-824d-f25a7aaf8fad.jpg",
+     "img": "009",
+     "lt": 209
+    },
+    {
+     "n": "ساندوتش بوم تيستي",
+     "d": "Big tasty sauce, lettuce, smoked turkey, crispy breasts pieces, cheddar cheese slices",
+     "p": 150,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0b939888-102e-483c-96b5-adca9a3494a6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0b939888-102e-483c-96b5-adca9a3494a6.jpg",
+     "img": "010",
+     "lt": 212
+    },
+    {
+     "n": "ساندوتش كلاسيك ديكسيس",
+     "d": "Mayonnaise, lettuce, cheddar sauce, 2 pieces of strips",
+     "p": 125,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4d4f6dca-a742-4b6b-be22-024f2d3deb47.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4d4f6dca-a742-4b6b-be22-024f2d3deb47.jpg",
+     "img": "011",
+     "lt": 213
+    },
+    {
+     "n": "بطاطس",
+     "d": "",
+     "p": 35,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/78ba9059-99d3-493a-908a-b8b9c9e82025.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/78ba9059-99d3-493a-908a-b8b9c9e82025.jpg",
+     "img": "012",
+     "lt": 211
+    },
+    {
+     "n": "وجبة ستربس سولو",
+     "d": "3 strips, fries, bread",
+     "p": 145,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/444e5d72-8f86-40a9-852c-5b42741994e2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/444e5d72-8f86-40a9-852c-5b42741994e2.jpg",
+     "img": "013",
+     "lt": 221
+    }
+   ]
+  },
+  {
+   "section": "وجبات التوفير",
+   "items": [
+    {
+     "n": "عرض الكابل",
+     "d": "2 classic single sandwiches, family fries, 2 medium coleslaw",
+     "p": 280,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/892ac381-71b3-44c4-8e52-0aa9c530553a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/892ac381-71b3-44c4-8e52-0aa9c530553a.jpg",
+     "img": "001",
+     "lt": 109
+    },
+    {
+     "n": "عرض تشيزي بومب",
+     "d": "2 classic single sandwiches, 2 pieces of crispy chicken",
+     "p": 410,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3fff0745-c54f-43ce-b5bd-bd9d94488b1b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3fff0745-c54f-43ce-b5bd-bd9d94488b1b.jpg",
+     "img": "002",
+     "lt": 157
+    },
+    {
+     "n": "عرض التوفير",
+     "d": "10 pieces of crispy chicken, 5 buns",
+     "p": 700,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5828b144-5060-4482-9f24-c33ffae4c1a6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5828b144-5060-4482-9f24-c33ffae4c1a6.jpg",
+     "img": "003",
+     "lt": 90
+    }
+   ]
+  },
+  {
+   "section": "المقبلات و اطباق جانبية",
+   "items": [
+    {
+     "n": "ريزو باربيكيو",
+     "d": "",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f73734e8-6f20-438a-9e69-c0c33441ea0c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f73734e8-6f20-438a-9e69-c0c33441ea0c.jpg",
+     "img": "007",
+     "lt": 194
+    },
+    {
+     "n": "ريزو سويت شيلي",
+     "d": "",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2b4f7c5a-8094-43cc-a944-57dd663a9b35.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2b4f7c5a-8094-43cc-a944-57dd663a9b35.jpg",
+     "img": "014",
+     "lt": 214
+    },
+    {
+     "n": "ريزو صوص شيدر",
+     "d": "",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6cf46183-34b1-4994-9ce5-707f9f50eed6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6cf46183-34b1-4994-9ce5-707f9f50eed6.jpg",
+     "img": "015",
+     "lt": 200
+    },
+    {
+     "n": "ريزو صوص تايجر",
+     "d": "",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fbceea83-e779-4403-af26-792b2efe0538.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fbceea83-e779-4403-af26-792b2efe0538.jpg",
+     "img": "016",
+     "lt": 223
+    },
+    {
+     "n": "ريزو صوص رانش",
+     "d": "",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/15c377e2-0c17-4551-902f-c771b820d99e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/15c377e2-0c17-4551-902f-c771b820d99e.jpg",
+     "img": "005",
+     "lt": 50
+    },
+    {
+     "n": "ارز",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ea8280b4-652f-4b66-a7db-92e6ef4aa739.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ea8280b4-652f-4b66-a7db-92e6ef4aa739.jpg",
+     "img": "017",
+     "lt": 210
+    },
+    {
+     "n": "بطاطس تكساس",
+     "d": "Crinkle fries, ranch sauce, crispy chicken breasts, cheddar sauce",
+     "p": 140,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7b6165c3-0c22-4403-bc44-983dc61f372d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7b6165c3-0c22-4403-bc44-983dc61f372d.jpg",
+     "img": "006",
+     "lt": 201
+    },
+    {
+     "n": "بطاطس شيلي",
+     "d": "Fries with cheddar sauce, sweet chili sauce",
+     "p": 85,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/afbc5298-6280-46c4-ba12-dd949c48cce6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/afbc5298-6280-46c4-ba12-dd949c48cce6.jpg",
+     "img": "018",
+     "lt": 217
+    },
+    {
+     "n": "بطاطس بالجبنة",
+     "d": "",
+     "p": 85,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f15c5e69-9efc-4e0f-a902-01368a0a70cc.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f15c5e69-9efc-4e0f-a902-01368a0a70cc.jpg",
+     "img": "019",
+     "lt": 238
+    },
+    {
+     "n": "بطاطس",
+     "d": "",
+     "p": 35,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/78ba9059-99d3-493a-908a-b8b9c9e82025.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/78ba9059-99d3-493a-908a-b8b9c9e82025.jpg",
+     "img": "012",
+     "lt": 211
+    },
+    {
+     "n": "حلقات البصل",
+     "d": "",
+     "p": 50,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/14528525-a1eb-40fb-8328-ad945debf306.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/14528525-a1eb-40fb-8328-ad945debf306.jpg",
+     "img": "020",
+     "lt": 240
+    },
+    {
+     "n": "اصابع موتزاريلا",
+     "d": "",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2b3d7570-48a0-40be-915e-a04810ad8cfd.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2b3d7570-48a0-40be-915e-a04810ad8cfd.jpg",
+     "img": "021",
+     "lt": 202
+    },
+    {
+     "n": "كول سلو",
+     "d": "",
+     "p": 30,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c68b5e69-0596-4508-a99a-8e084cbafd3b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c68b5e69-0596-4508-a99a-8e084cbafd3b.jpg",
+     "img": "022",
+     "lt": 233
+    }
+   ]
+  },
+  {
+   "section": "الساندوتشات",
+   "items": [
+    {
+     "n": "ساندوتش كلاسيك ديكسيس",
+     "d": "Mayonnaise, lettuce, cheddar sauce, 2 pieces of strips",
+     "p": 125,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4d4f6dca-a742-4b6b-be22-024f2d3deb47.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4d4f6dca-a742-4b6b-be22-024f2d3deb47.jpg",
+     "img": "011",
+     "lt": 213
+    },
+    {
+     "n": "ساندوتش بوم تيستي",
+     "d": "Big tasty sauce, lettuce, smoked turkey, crispy breasts pieces, cheddar cheese slices",
+     "p": 150,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0b939888-102e-483c-96b5-adca9a3494a6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0b939888-102e-483c-96b5-adca9a3494a6.jpg",
+     "img": "010",
+     "lt": 212
+    },
+    {
+     "n": "ساندوتش دجاج مدخن",
+     "d": "Thousand Island dressing, lettuce, two chicken strips, smoked turkey, and a slice of cheddar cheese",
+     "p": 150,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0b2fd6da-df99-4a08-b4b1-9cc791feb9d8.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0b2fd6da-df99-4a08-b4b1-9cc791feb9d8.jpg",
+     "img": "023",
+     "lt": 207
+    },
+    {
+     "n": "ساندوتش دجاج رانش",
+     "d": "Ranch dressing, lettuce, two chicken strips, a slice of cheese, and two crispy onion rings.",
+     "p": 150,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f3785a93-425f-4e13-af7b-74635769d0c7.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f3785a93-425f-4e13-af7b-74635769d0c7.jpg",
+     "img": "024",
+     "lt": 212
+    },
+    {
+     "n": "راب دجاج",
+     "d": "",
+     "p": 140,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0c9d3c14-9024-4a61-8725-d7bbe57e7e76.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0c9d3c14-9024-4a61-8725-d7bbe57e7e76.jpg",
+     "img": "025",
+     "lt": 193
+    },
+    {
+     "n": "ساندوتش تويستر",
+     "d": "Mayonnaise sauce, lettuce, tomatoes, two chicken strips",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5a8cf6f5-6b5e-4f62-9e62-b7a7d3738219.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5a8cf6f5-6b5e-4f62-9e62-b7a7d3738219.jpg",
+     "img": "026",
+     "lt": 230
+    },
+    {
+     "n": "ساندوتش تويستر حار",
+     "d": "Chili mayonnaise sauce, jalapenos, lettuce, tomatoes, two chicken strips",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a980157b-bda5-4ec0-97de-78aef2248bde.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a980157b-bda5-4ec0-97de-78aef2248bde.jpg",
+     "img": "027",
+     "lt": 228
+    },
+    {
+     "n": "ساندوتش دجاج فاير",
+     "d": "Sweet chili sauce, lettuce, chicken strips, chili mayonnaise, a slice of cheese, 2 mozzarella sticks, jalapenos",
+     "p": 150,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fc56e43b-7469-4ed8-9843-0b334fbf2a85.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fc56e43b-7469-4ed8-9843-0b334fbf2a85.jpg",
+     "img": "028",
+     "lt": 211
+    },
+    {
+     "n": "ساندوتش بيج كرانشي",
+     "d": "Mayonnaise sauce, lettuce, 3 chicken strips, a slice of cheese, smoked turkey",
+     "p": 185,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0d4783d0-d6a1-4756-a58d-208b4f07a393.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0d4783d0-d6a1-4756-a58d-208b4f07a393.jpg",
+     "img": "029",
+     "lt": 213
+    },
+    {
+     "n": "ساندوتش بيج كرانشي حار",
+     "d": "Chili mayonnaise sauce, jalapenos, lettuce, 3 chicken strips, a slice of cheese, smoked turkey",
+     "p": 185,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ed2be87f-5f60-428d-a8c0-fa934cda1ef0.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ed2be87f-5f60-428d-a8c0-fa934cda1ef0.jpg",
+     "img": "030",
+     "lt": 208
+    }
+   ]
+  },
+  {
+   "section": "الوجبات",
+   "items": [
+    {
+     "n": "وجبة سولو",
+     "d": "2 pieces crispy chicken, fries, bread",
+     "p": 140,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f2d3be7e-e062-49ea-a5f7-9864cf45dde1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f2d3be7e-e062-49ea-a5f7-9864cf45dde1.jpg",
+     "img": "031",
+     "lt": 222
+    },
+    {
+     "n": "وجبة ديكسيسز",
+     "d": "4 pieces of crispy chicken, fries, 2 bread and coleslaw salad",
+     "p": 250,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/892d1f83-9e3d-42cd-824d-f25a7aaf8fad.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/892d1f83-9e3d-42cd-824d-f25a7aaf8fad.jpg",
+     "img": "009",
+     "lt": 209
+    },
+    {
+     "n": "دابل بوكس",
+     "d": "6 pieces crispy chicken, large fries, large coleslaw, 2 bread, 2 rice",
+     "p": 430,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d5eb396a-6499-4ab2-bf85-e8ec49bb6c16.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d5eb396a-6499-4ab2-bf85-e8ec49bb6c16.jpg",
+     "img": "008",
+     "lt": 213
+    },
+    {
+     "n": "بوكس ترو",
+     "d": "8 pieces crispy chicken, large fries, large coleslaw, 4 bread, cola liter, 3 sauces of your choice",
+     "p": 630,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ce6cda73-0e71-44ba-a5c7-2f78e29b7ef5.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ce6cda73-0e71-44ba-a5c7-2f78e29b7ef5.jpg",
+     "img": "004",
+     "lt": 212
+    },
+    {
+     "n": "بوكس تيم",
+     "d": "12 pieces chicken, large fries, large coleslaw, 6 bread, liter pepsi",
+     "p": 750,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/12e7ffc1-9c0b-4d29-a64c-37806dd131d0.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/12e7ffc1-9c0b-4d29-a64c-37806dd131d0.jpg",
+     "img": "032",
+     "lt": 208
+    },
+    {
+     "n": "بوكس ميجا",
+     "d": "16 pieces chicken, large fries, large coleslaw, 8 bread, liter pepsi",
+     "p": 920,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a58660fd-072f-4f31-b7b4-2f56637ea09b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a58660fd-072f-4f31-b7b4-2f56637ea09b.jpg",
+     "img": "033",
+     "lt": 209
+    },
+    {
+     "n": "وجبة مكس",
+     "d": "2 crispy chicken, 2 strips pieces, fries, 2 bread, cola can",
+     "p": 280,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/68a598bd-e5e1-470a-9b92-21843721c6a2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/68a598bd-e5e1-470a-9b92-21843721c6a2.jpg",
+     "img": "034",
+     "lt": 230
+    },
+    {
+     "n": "وجبة ستربس سولو",
+     "d": "3 strips, fries, bread",
+     "p": 145,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/444e5d72-8f86-40a9-852c-5b42741994e2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/444e5d72-8f86-40a9-852c-5b42741994e2.jpg",
+     "img": "013",
+     "lt": 221
+    },
+    {
+     "n": "وجبة ستربس سولو سوبر",
+     "d": "5 strips, fries, bread",
+     "p": 220,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ceaa1760-678e-4236-a148-c3ccd9dbe1ae.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ceaa1760-678e-4236-a148-c3ccd9dbe1ae.jpg",
+     "img": "035",
+     "lt": 219
+    }
+   ]
+  },
+  {
+   "section": "وجبات الاطفال",
+   "items": [
+    {
+     "n": "وجبة الاطفال",
+     "d": "2 strips pieces, fries, juice, toy",
+     "p": 150,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/cc58cd86-acfc-4114-9097-d273d9ae8b7d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/cc58cd86-acfc-4114-9097-d273d9ae8b7d.jpg",
+     "img": "036",
+     "lt": 209
+    }
+   ]
+  },
+  {
+   "section": "المشروبات",
+   "items": [
+    {
+     "n": "كوكاكولا",
+     "d": "",
+     "p": 35,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fa27d861-6f7e-40f4-b603-7a6caf38a37b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fa27d861-6f7e-40f4-b603-7a6caf38a37b.jpg",
+     "img": "037",
+     "lt": 213
+    },
+    {
+     "n": "سبرايت",
+     "d": "",
+     "p": 35,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9dcfb4ff-4ea1-426a-9841-b7ebc29274f5.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9dcfb4ff-4ea1-426a-9841-b7ebc29274f5.jpg",
+     "img": "038",
+     "lt": 237
+    },
+    {
+     "n": "فانتا تفاح",
+     "d": "",
+     "p": 35,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6ef30198-69e7-4a26-990c-5d4d44096300.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6ef30198-69e7-4a26-990c-5d4d44096300.jpg",
+     "img": "039",
+     "lt": 237
+    },
+    {
+     "n": "فانتا برتقال",
+     "d": "",
+     "p": 35,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0c965771-a6bf-4a5a-acdd-01f631ecee90.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0c965771-a6bf-4a5a-acdd-01f631ecee90.jpg",
+     "img": "040",
+     "lt": 236
+    },
+    {
+     "n": "مياه صغيرة",
+     "d": "",
+     "p": 20,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/824ca3ef-18ea-4612-8fed-133ff9a41cf2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/824ca3ef-18ea-4612-8fed-133ff9a41cf2.jpg",
+     "img": "041",
+     "lt": 248
+    }
+   ]
+  }
+ ],
+ "og": true,
+ "phone": "01205555099"
+}

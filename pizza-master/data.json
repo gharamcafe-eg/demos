@@ -1,1 +1,1119 @@
-{"slug": "pizza-master", "name": "Pizza Master", "name_en": "PIZZA MASTER", "cuisine": "بيتزا", "cuisine_en": "PIZZA", "city": "cairo", "ig": "", "sections": [{"section": "العروض", "items": [{"n": "اختر اي 3 بيتزا", "d": "", "p": 800, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ad8228af-058b-453b-b9d4-7251cc7b39d6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ad8228af-058b-453b-b9d4-7251cc7b39d6.jpg", "img": "001", "lt": 145}, {"n": "عرض بيتزا صغيرة", "d": "1 pizza, juice and salad", "p": 280, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a197ac80-cb97-4fc1-b648-0483dc22c136.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a197ac80-cb97-4fc1-b648-0483dc22c136.jpg", "img": "002", "lt": 200}, {"n": "اختر اي 2 بيتزا", "d": "2 pizza, 2 juices and salad", "p": 700, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3dbb837d-0e4b-4633-8631-d378de00cbb0.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3dbb837d-0e4b-4633-8631-d378de00cbb0.jpg", "img": "003", "lt": 102}, {"n": "اجنحة الدجاج", "d": "", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f5554555-11bc-499d-83d7-0ac54d4b0c68.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f5554555-11bc-499d-83d7-0ac54d4b0c68.jpg", "img": "004", "lt": 183}, {"n": "خبز بالثوم", "d": "", "p": 70, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/eeb79bc0-eab7-49ff-abde-dbee47a6e740.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/eeb79bc0-eab7-49ff-abde-dbee47a6e740.jpg", "img": "005", "lt": 108}, {"n": "خبز بالثوم والجبنة", "d": "", "p": 85, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/390a3792-042f-4628-83a9-ad266ab1e330.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/390a3792-042f-4628-83a9-ad266ab1e330.jpg", "img": "006", "lt": 116}, {"n": "خبز بالثوم سوبريم", "d": "", "p": 95, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ff0fa42d-e7fa-4502-a8aa-46e64ae308fb.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ff0fa42d-e7fa-4502-a8aa-46e64ae308fb.jpg", "img": "007", "lt": 197}, {"n": "بطاطس ويدجز", "d": "", "p": 140, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/43b3e5e2-0c66-4cca-b06b-e121fb1b7fb0.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/43b3e5e2-0c66-4cca-b06b-e121fb1b7fb0.jpg", "img": "008", "lt": 187}, {"n": "بوكس المقبلات", "d": "8 chicken wings, potato wedges, 4 cheese garlic bread", "p": 260, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5571f7f7-70bf-4699-93de-3f94f558ee98.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5571f7f7-70bf-4699-93de-3f94f558ee98.jpg", "img": "009", "lt": 220}, {"n": "اشتري بيتزا سوبر سوبريم واحصل على الثانية مجانا", "d": "Salami, pepperoni, beef, mushroom, green pepper, olives, onions and mozzarella, pizza sauce", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b839647d-0970-4fd1-b16e-d059990238d6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b839647d-0970-4fd1-b16e-d059990238d6.jpg", "img": "010", "lt": 122}, {"n": "اشتري بيتزا بيبروني هالبينو واحصل على الثانية مجانا", "d": "Pepperoni, green pepper, onions, jalapeno, pizza sauce and mozzarella", "p": 520, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8534aa59-740c-4b41-b65e-521ef178a080.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8534aa59-740c-4b41-b65e-521ef178a080.jpg", "img": "011", "lt": 115}, {"n": "اشتري بيتزا ماستر واحصل على الثانية مجانا", "d": "Salami, pepperoni, hot dog, black olives, pizza sauce, mozzarella and mushroom", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/96cc21be-c889-4e8f-a280-325fde4c32fc.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/96cc21be-c889-4e8f-a280-325fde4c32fc.jpg", "img": "012", "lt": 129}, {"n": "اشتري بيتزا هوت دوج واحصل على الثانية مجانا", "d": "Hot dog, green pepper, pizza sauce, black olive, mozzarella", "p": 510, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d33460d8-3da5-4a1a-a341-1aa55b29db5d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d33460d8-3da5-4a1a-a341-1aa55b29db5d.jpg", "img": "013", "lt": 107}, {"n": "اشتري بيتزا عشاق اللحوم واحصل على الثانية مجانا", "d": "", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/57759e9f-afd8-4417-a2b6-1e9a6d1a33e9.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/57759e9f-afd8-4417-a2b6-1e9a6d1a33e9.jpg", "img": "014", "lt": 196}, {"n": "اشتري بيتزا دجاج باربيكيو واحصل على الثانية مجانا", "d": "Chicken shawerma, green pepper, onions, BBQ sauce, mushroom and mozzarella", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d6689f2d-c61c-4d8f-8c42-6b983359b400.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d6689f2d-c61c-4d8f-8c42-6b983359b400.jpg", "img": "015", "lt": 101}, {"n": "اشتري بيتزا فاهيتا دجاج واحصل على الثانية مجانا", "d": "Chicken shawerma, green pepper, onions, tomatoes, pizza sauce, mozzarella", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4fc954d4-6511-4eb3-a855-af5a892567b5.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4fc954d4-6511-4eb3-a855-af5a892567b5.jpg", "img": "016", "lt": 115}, {"n": "اشتري بيتزا دجاج رانش واحصل على الثانية مجانا", "d": "Chicken shawerma, green pepper, onions, jalapeno, ranch sauce and mozzarella", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/998b2388-8355-4fdc-8e67-39e16c9e02d9.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/998b2388-8355-4fdc-8e67-39e16c9e02d9.jpg", "img": "017", "lt": 134}, {"n": "بيتزا عشاق الدجاج واحصل على الثانية مجانا", "d": "Chicken pieces, chicken hot dog, chicken pepperoni, mozzarella cheese, ranch sauce, hot pepper, onions, ban", "p": 620, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f32a62b1-bde4-4c53-8ca3-83a5cea6857c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f32a62b1-bde4-4c53-8ca3-83a5cea6857c.jpg", "img": "018", "lt": 221}, {"n": "اشتري بيتزا خضروات واحصل على الثانية مجانا", "d": "Green pepper, black olives, onions, mushroom, fresh tomato, mozzarella, pizza sauce", "p": 500, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/81aba65d-29f7-4e8d-95d8-93b34e8fd672.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/81aba65d-29f7-4e8d-95d8-93b34e8fd672.jpg", "img": "019", "lt": 124}, {"n": "اشتري بيتزا تونة واحصل على الثانية مجانا", "d": "Tuna, green pepper, black olives, pizza sauce and mozzarella", "p": 620, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b57c2e71-98c4-42b9-975e-2d6a49240121.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b57c2e71-98c4-42b9-975e-2d6a49240121.jpg", "img": "020", "lt": 115}, {"n": "اشتري بيتزا تونة رانش واحصل على الثانية مجانا", "d": "Tuna, black olive, jalapeno, ranch sauce and mozzarella", "p": 640, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3e44bb3f-d8ad-480f-8674-a8798264467b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3e44bb3f-d8ad-480f-8674-a8798264467b.jpg", "img": "021", "lt": 119}, {"n": "اشتري بيتزا مارجريتا واحصل على الثانية مجانا", "d": "Mozzarella cheese and pizza sauce", "p": 410, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bac7ac37-00d8-42bd-a294-81e6abf8d871.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bac7ac37-00d8-42bd-a294-81e6abf8d871.jpg", "img": "022", "lt": 131}, {"n": "اشتري بيتزا تشيز لافرز واحصل على الثانية مجانا", "d": "3 kinds of cheese ( cheddar, gouda , mozzarella )", "p": 510, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/83b01cc1-74ec-4d16-8a1a-60011c105f75.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/83b01cc1-74ec-4d16-8a1a-60011c105f75.jpg", "img": "023", "lt": 131}, {"n": "اشتري بيتزا مارجريتا رانش واحصل على الثانية مجانا", "d": "", "p": 420, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8d72a66c-a440-4cc5-980f-e3a94a5f3b6e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8d72a66c-a440-4cc5-980f-e3a94a5f3b6e.jpg", "img": "024", "lt": 132}, {"n": "اشتري بيتزا تشيز لافرز رانش واحصل على الثانية مجانا", "d": "", "p": 520, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ceb73636-ca08-442d-82d2-f5f56a183132.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ceb73636-ca08-442d-82d2-f5f56a183132.jpg", "img": "025", "lt": 132}, {"n": "بيتزا سوبر سوبريم", "d": "", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c07f9072-293d-4e86-8409-def2272a7391.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c07f9072-293d-4e86-8409-def2272a7391.jpg", "img": "026", "lt": 122}, {"n": "بيتزا بيبروني هالبينو", "d": "", "p": 285, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5e04d29c-3536-40ba-b2d1-44007fc052d2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5e04d29c-3536-40ba-b2d1-44007fc052d2.jpg", "img": "027", "lt": 115}, {"n": "بيتزا ماستر", "d": "", "p": 310, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/08dafe39-eb99-4a7d-9db3-13419831b35e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/08dafe39-eb99-4a7d-9db3-13419831b35e.jpg", "img": "028", "lt": 129}, {"n": "بيتزا هوت دوج", "d": "", "p": 280, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bacab47b-c0b6-49ab-bb1e-64b44bde2609.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bacab47b-c0b6-49ab-bb1e-64b44bde2609.jpg", "img": "029", "lt": 107}, {"n": "بيتزا عشاق اللحوم", "d": "", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/06731397-66e6-4780-a7e6-e20e6092a755.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/06731397-66e6-4780-a7e6-e20e6092a755.jpg", "img": "030", "lt": 190}, {"n": "بيتزا دجاج باربيكيو", "d": "", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/714932f0-f407-4460-a3ce-fb13fbc90344.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/714932f0-f407-4460-a3ce-fb13fbc90344.jpg", "img": "031", "lt": 101}, {"n": "بيتزا فاهيتا دجاج", "d": "", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1f83ded1-4b5f-43e1-a503-d478d63c4632.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1f83ded1-4b5f-43e1-a503-d478d63c4632.jpg", "img": "032", "lt": 115}, {"n": "بيتزا دجاج رانش", "d": "", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9c0a1a0f-9cf6-40be-938b-0ad002ad803a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9c0a1a0f-9cf6-40be-938b-0ad002ad803a.jpg", "img": "033", "lt": 134}, {"n": "بيتزا عشاق الدجاج", "d": "Chicken pieces, chicken hot dog, chicken pepperoni, mozzarella cheese, ranch sauce, hot pepper, onions", "p": 310, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/000dbe69-fb45-4782-a2fc-6202c910e7ac.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/000dbe69-fb45-4782-a2fc-6202c910e7ac.jpg", "img": "034", "lt": 202}, {"n": "بيتزا خضروات", "d": "", "p": 280, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d8a88f51-8eab-4d53-8f3a-7ce40622b568.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d8a88f51-8eab-4d53-8f3a-7ce40622b568.jpg", "img": "035", "lt": 124}, {"n": "بيتزا تونة", "d": "", "p": 310, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bfa83733-e9d3-4daa-9d71-f3348f739565.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bfa83733-e9d3-4daa-9d71-f3348f739565.jpg", "img": "036", "lt": 115}, {"n": "بيتزا تونة رانش", "d": "", "p": 320, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/78597e98-f051-4faa-8dd4-5c436b2648e9.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/78597e98-f051-4faa-8dd4-5c436b2648e9.jpg", "img": "037", "lt": 119}, {"n": "بيتزا مارجريتا", "d": "", "p": 280, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/082ee4aa-f1d8-4e3c-9acf-ae563ac80a2f.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/082ee4aa-f1d8-4e3c-9acf-ae563ac80a2f.jpg", "img": "038", "lt": 131}, {"n": "بيتزا تشيز لافرز", "d": "", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0afbb544-7ccb-4a55-8e7e-42e58c27245d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0afbb544-7ccb-4a55-8e7e-42e58c27245d.jpg", "img": "039", "lt": 131}, {"n": "بيتزا مارجريتا رانش", "d": "", "p": 290, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/65302130-6f52-486e-ab80-894ceec86124.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/65302130-6f52-486e-ab80-894ceec86124.jpg", "img": "040", "lt": 131}, {"n": "بيتزا تشيز لافرز رانش", "d": "", "p": 310, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6fe58fad-ab37-4d66-b368-4bd0122ecd46.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6fe58fad-ab37-4d66-b368-4bd0122ecd46.jpg", "img": "041", "lt": 131}]}, {"section": "أحسن الأطباق", "items": [{"n": "اختر اي 3 بيتزا", "d": "", "p": 800, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ad8228af-058b-453b-b9d4-7251cc7b39d6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ad8228af-058b-453b-b9d4-7251cc7b39d6.jpg", "img": "001", "lt": 145}, {"n": "اختر اي 2 بيتزا", "d": "2 pizza, 2 juices and salad", "p": 700, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3dbb837d-0e4b-4633-8631-d378de00cbb0.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3dbb837d-0e4b-4633-8631-d378de00cbb0.jpg", "img": "003", "lt": 102}, {"n": "اشتري بيتزا دجاج رانش واحصل على الثانية مجانا", "d": "Chicken shawerma, green pepper, onions, jalapeno, ranch sauce and mozzarella", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/998b2388-8355-4fdc-8e67-39e16c9e02d9.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/998b2388-8355-4fdc-8e67-39e16c9e02d9.jpg", "img": "017", "lt": 134}, {"n": "اشتري بيتزا سوبر سوبريم واحصل على الثانية مجانا", "d": "Salami, pepperoni, beef, mushroom, green pepper, olives, onions and mozzarella, pizza sauce", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b839647d-0970-4fd1-b16e-d059990238d6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b839647d-0970-4fd1-b16e-d059990238d6.jpg", "img": "010", "lt": 122}, {"n": "اشتري بيتزا دجاج باربيكيو واحصل على الثانية مجانا", "d": "Chicken shawerma, green pepper, onions, BBQ sauce, mushroom and mozzarella", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d6689f2d-c61c-4d8f-8c42-6b983359b400.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d6689f2d-c61c-4d8f-8c42-6b983359b400.jpg", "img": "015", "lt": 101}, {"n": "اشتري بيتزا تشيز لافرز واحصل على الثانية مجانا", "d": "3 kinds of cheese ( cheddar, gouda , mozzarella )", "p": 510, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/83b01cc1-74ec-4d16-8a1a-60011c105f75.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/83b01cc1-74ec-4d16-8a1a-60011c105f75.jpg", "img": "023", "lt": 131}, {"n": "اشتري بيتزا ماستر واحصل على الثانية مجانا", "d": "Salami, pepperoni, hot dog, black olives, pizza sauce, mozzarella and mushroom", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/96cc21be-c889-4e8f-a280-325fde4c32fc.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/96cc21be-c889-4e8f-a280-325fde4c32fc.jpg", "img": "012", "lt": 129}, {"n": "عرض بيتزا صغيرة", "d": "1 pizza, juice and salad", "p": 280, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a197ac80-cb97-4fc1-b648-0483dc22c136.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a197ac80-cb97-4fc1-b648-0483dc22c136.jpg", "img": "002", "lt": 200}, {"n": "اجنحة الدجاج", "d": "", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f5554555-11bc-499d-83d7-0ac54d4b0c68.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f5554555-11bc-499d-83d7-0ac54d4b0c68.jpg", "img": "004", "lt": 183}, {"n": "بيتزا دجاج رانش", "d": "", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9c0a1a0f-9cf6-40be-938b-0ad002ad803a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9c0a1a0f-9cf6-40be-938b-0ad002ad803a.jpg", "img": "033", "lt": 134}]}, {"section": "العرض الثلاثى", "items": [{"n": "اختر اي 3 بيتزا", "d": "", "p": 800, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ad8228af-058b-453b-b9d4-7251cc7b39d6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ad8228af-058b-453b-b9d4-7251cc7b39d6.jpg", "img": "001", "lt": 145}]}, {"section": "عرض الكومبو", "items": [{"n": "عرض بيتزا صغيرة", "d": "1 pizza, juice and salad", "p": 280, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a197ac80-cb97-4fc1-b648-0483dc22c136.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a197ac80-cb97-4fc1-b648-0483dc22c136.jpg", "img": "002", "lt": 200}, {"n": "اختر اي 2 بيتزا", "d": "2 pizza, 2 juices and salad", "p": 700, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3dbb837d-0e4b-4633-8631-d378de00cbb0.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3dbb837d-0e4b-4633-8631-d378de00cbb0.jpg", "img": "003", "lt": 102}, {"n": "عرض حصري المنيوز", "d": "Small pizza, small salad, small domty juice", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/38608e37-058c-4c11-a763-dc3632deb17d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/38608e37-058c-4c11-a763-dc3632deb17d.jpg", "img": "042", "lt": 212}]}, {"section": "السلطات", "items": [{"n": "2 كول سلو", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f6618946-ddc1-4def-9bde-2e70aa5e6345.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f6618946-ddc1-4def-9bde-2e70aa5e6345.jpg", "img": "043", "lt": 219}, {"n": "2 سلطة ثومية", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/08318f26-fa99-4834-87f4-468f87c6a541.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/08318f26-fa99-4834-87f4-468f87c6a541.jpg", "img": "044", "lt": 231}, {"n": "2 سلطة بنجر", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/dad3d359-fc4b-4d0b-a307-0b0b57405abe.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/dad3d359-fc4b-4d0b-a307-0b0b57405abe.jpg", "img": "045", "lt": 202}, {"n": "2 سلطة بنز", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/90ff2731-f130-44ca-b387-278f4b4f8571.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/90ff2731-f130-44ca-b387-278f4b4f8571.jpg", "img": "046", "lt": 180}, {"n": "2 ثاوزند ايلاند", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6847abf9-92e3-4848-b3f4-903978da4651.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6847abf9-92e3-4848-b3f4-903978da4651.jpg", "img": "047", "lt": 248}, {"n": "2 مخلل مشكل", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f3d17794-e00d-4a95-b4fd-32ca599e9436.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f3d17794-e00d-4a95-b4fd-32ca599e9436.jpg", "img": "048", "lt": 199}, {"n": "2 بطاطس بالمايونيز", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/e8fd0c59-7b52-46c1-b4b9-e7e3cb3c209f.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/e8fd0c59-7b52-46c1-b4b9-e7e3cb3c209f.jpg", "img": "049", "lt": 208}, {"n": "2 سلطة مكرونة فوسيلي", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f693bde6-9d09-4265-aeb1-e55038702a2f.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f693bde6-9d09-4265-aeb1-e55038702a2f.jpg", "img": "050", "lt": 192}, {"n": "2 سلطة لاروس", "d": "", "p": 55, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6b837be0-2989-426c-822d-461a5b6682ab.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6b837be0-2989-426c-822d-461a5b6682ab.jpg", "img": "051", "lt": 210}]}, {"section": "المقبلات", "items": [{"n": "اجنحة الدجاج", "d": "", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f5554555-11bc-499d-83d7-0ac54d4b0c68.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f5554555-11bc-499d-83d7-0ac54d4b0c68.jpg", "img": "004", "lt": 183}, {"n": "خبز بالثوم", "d": "", "p": 70, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/eeb79bc0-eab7-49ff-abde-dbee47a6e740.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/eeb79bc0-eab7-49ff-abde-dbee47a6e740.jpg", "img": "005", "lt": 108}, {"n": "خبز بالثوم والجبنة", "d": "", "p": 85, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/390a3792-042f-4628-83a9-ad266ab1e330.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/390a3792-042f-4628-83a9-ad266ab1e330.jpg", "img": "006", "lt": 116}, {"n": "خبز بالثوم سوبريم", "d": "", "p": 95, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ff0fa42d-e7fa-4502-a8aa-46e64ae308fb.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ff0fa42d-e7fa-4502-a8aa-46e64ae308fb.jpg", "img": "007", "lt": 197}, {"n": "بطاطس ويدجز", "d": "", "p": 140, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/43b3e5e2-0c66-4cca-b06b-e121fb1b7fb0.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/43b3e5e2-0c66-4cca-b06b-e121fb1b7fb0.jpg", "img": "008", "lt": 187}, {"n": "بوكس المقبلات", "d": "8 chicken wings, potato wedges, 4 cheese garlic bread", "p": 260, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5571f7f7-70bf-4699-93de-3f94f558ee98.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5571f7f7-70bf-4699-93de-3f94f558ee98.jpg", "img": "009", "lt": 220}]}, {"section": "بيتزا لحم", "items": [{"n": "اشتري بيتزا سوبر سوبريم واحصل على الثانية مجانا", "d": "Salami, pepperoni, beef, mushroom, green pepper, olives, onions and mozzarella, pizza sauce", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b839647d-0970-4fd1-b16e-d059990238d6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b839647d-0970-4fd1-b16e-d059990238d6.jpg", "img": "010", "lt": 122}, {"n": "اشتري بيتزا بيبروني هالبينو واحصل على الثانية مجانا", "d": "Pepperoni, green pepper, onions, jalapeno, pizza sauce and mozzarella", "p": 520, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8534aa59-740c-4b41-b65e-521ef178a080.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8534aa59-740c-4b41-b65e-521ef178a080.jpg", "img": "011", "lt": 115}, {"n": "اشتري بيتزا ماستر واحصل على الثانية مجانا", "d": "Salami, pepperoni, hot dog, black olives, pizza sauce, mozzarella and mushroom", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/96cc21be-c889-4e8f-a280-325fde4c32fc.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/96cc21be-c889-4e8f-a280-325fde4c32fc.jpg", "img": "012", "lt": 129}, {"n": "اشتري بيتزا هوت دوج واحصل على الثانية مجانا", "d": "Hot dog, green pepper, pizza sauce, black olive, mozzarella", "p": 510, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d33460d8-3da5-4a1a-a341-1aa55b29db5d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d33460d8-3da5-4a1a-a341-1aa55b29db5d.jpg", "img": "013", "lt": 107}, {"n": "اشتري بيتزا عشاق اللحوم واحصل على الثانية مجانا", "d": "", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/57759e9f-afd8-4417-a2b6-1e9a6d1a33e9.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/57759e9f-afd8-4417-a2b6-1e9a6d1a33e9.jpg", "img": "014", "lt": 196}]}, {"section": "بيتزا دجاج", "items": [{"n": "اشتري بيتزا دجاج باربيكيو واحصل على الثانية مجانا", "d": "Chicken shawerma, green pepper, onions, BBQ sauce, mushroom and mozzarella", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d6689f2d-c61c-4d8f-8c42-6b983359b400.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d6689f2d-c61c-4d8f-8c42-6b983359b400.jpg", "img": "015", "lt": 101}, {"n": "اشتري بيتزا فاهيتا دجاج واحصل على الثانية مجانا", "d": "Chicken shawerma, green pepper, onions, tomatoes, pizza sauce, mozzarella", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4fc954d4-6511-4eb3-a855-af5a892567b5.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4fc954d4-6511-4eb3-a855-af5a892567b5.jpg", "img": "016", "lt": 115}, {"n": "اشتري بيتزا دجاج رانش واحصل على الثانية مجانا", "d": "Chicken shawerma, green pepper, onions, jalapeno, ranch sauce and mozzarella", "p": 580, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/998b2388-8355-4fdc-8e67-39e16c9e02d9.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/998b2388-8355-4fdc-8e67-39e16c9e02d9.jpg", "img": "017", "lt": 134}, {"n": "بيتزا عشاق الدجاج واحصل على الثانية مجانا", "d": "Chicken pieces, chicken hot dog, chicken pepperoni, mozzarella cheese, ranch sauce, hot pepper, onions, ban", "p": 620, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f32a62b1-bde4-4c53-8ca3-83a5cea6857c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f32a62b1-bde4-4c53-8ca3-83a5cea6857c.jpg", "img": "018", "lt": 221}]}, {"section": "بيتزا الخضروات", "items": [{"n": "اشتري بيتزا خضروات واحصل على الثانية مجانا", "d": "Green pepper, black olives, onions, mushroom, fresh tomato, mozzarella, pizza sauce", "p": 500, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/81aba65d-29f7-4e8d-95d8-93b34e8fd672.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/81aba65d-29f7-4e8d-95d8-93b34e8fd672.jpg", "img": "019", "lt": 124}]}, {"section": "بيتزا سى فود", "items": [{"n": "اشتري بيتزا تونة واحصل على الثانية مجانا", "d": "Tuna, green pepper, black olives, pizza sauce and mozzarella", "p": 620, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b57c2e71-98c4-42b9-975e-2d6a49240121.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b57c2e71-98c4-42b9-975e-2d6a49240121.jpg", "img": "020", "lt": 115}, {"n": "اشتري بيتزا تونة رانش واحصل على الثانية مجانا", "d": "Tuna, black olive, jalapeno, ranch sauce and mozzarella", "p": 640, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3e44bb3f-d8ad-480f-8674-a8798264467b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3e44bb3f-d8ad-480f-8674-a8798264467b.jpg", "img": "021", "lt": 119}]}, {"section": "بيتزا الجبن", "items": [{"n": "اشتري بيتزا مارجريتا واحصل على الثانية مجانا", "d": "Mozzarella cheese and pizza sauce", "p": 410, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bac7ac37-00d8-42bd-a294-81e6abf8d871.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bac7ac37-00d8-42bd-a294-81e6abf8d871.jpg", "img": "022", "lt": 131}, {"n": "اشتري بيتزا تشيز لافرز واحصل على الثانية مجانا", "d": "3 kinds of cheese ( cheddar, gouda , mozzarella )", "p": 510, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/83b01cc1-74ec-4d16-8a1a-60011c105f75.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/83b01cc1-74ec-4d16-8a1a-60011c105f75.jpg", "img": "023", "lt": 131}, {"n": "اشتري بيتزا مارجريتا رانش واحصل على الثانية مجانا", "d": "", "p": 420, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8d72a66c-a440-4cc5-980f-e3a94a5f3b6e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8d72a66c-a440-4cc5-980f-e3a94a5f3b6e.jpg", "img": "024", "lt": 132}, {"n": "اشتري بيتزا تشيز لافرز رانش واحصل على الثانية مجانا", "d": "", "p": 520, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ceb73636-ca08-442d-82d2-f5f56a183132.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ceb73636-ca08-442d-82d2-f5f56a183132.jpg", "img": "025", "lt": 132}]}, {"section": "بيتزا لحوم سنجل", "items": [{"n": "بيتزا سوبر سوبريم", "d": "", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c07f9072-293d-4e86-8409-def2272a7391.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c07f9072-293d-4e86-8409-def2272a7391.jpg", "img": "026", "lt": 122}, {"n": "بيتزا بيبروني هالبينو", "d": "", "p": 285, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5e04d29c-3536-40ba-b2d1-44007fc052d2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5e04d29c-3536-40ba-b2d1-44007fc052d2.jpg", "img": "027", "lt": 115}, {"n": "بيتزا ماستر", "d": "", "p": 310, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/08dafe39-eb99-4a7d-9db3-13419831b35e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/08dafe39-eb99-4a7d-9db3-13419831b35e.jpg", "img": "028", "lt": 129}, {"n": "بيتزا هوت دوج", "d": "", "p": 280, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bacab47b-c0b6-49ab-bb1e-64b44bde2609.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bacab47b-c0b6-49ab-bb1e-64b44bde2609.jpg", "img": "029", "lt": 107}, {"n": "بيتزا عشاق اللحوم", "d": "", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/06731397-66e6-4780-a7e6-e20e6092a755.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/06731397-66e6-4780-a7e6-e20e6092a755.jpg", "img": "030", "lt": 190}]}, {"section": "بيتزا دجاج سنجل", "items": [{"n": "بيتزا دجاج باربيكيو", "d": "", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/714932f0-f407-4460-a3ce-fb13fbc90344.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/714932f0-f407-4460-a3ce-fb13fbc90344.jpg", "img": "031", "lt": 101}, {"n": "بيتزا فاهيتا دجاج", "d": "", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1f83ded1-4b5f-43e1-a503-d478d63c4632.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1f83ded1-4b5f-43e1-a503-d478d63c4632.jpg", "img": "032", "lt": 115}, {"n": "بيتزا دجاج رانش", "d": "", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9c0a1a0f-9cf6-40be-938b-0ad002ad803a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9c0a1a0f-9cf6-40be-938b-0ad002ad803a.jpg", "img": "033", "lt": 134}, {"n": "بيتزا عشاق الدجاج", "d": "Chicken pieces, chicken hot dog, chicken pepperoni, mozzarella cheese, ranch sauce, hot pepper, onions", "p": 310, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/000dbe69-fb45-4782-a2fc-6202c910e7ac.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/000dbe69-fb45-4782-a2fc-6202c910e7ac.jpg", "img": "034", "lt": 202}]}, {"section": "بيتزا خضروات سنجل", "items": [{"n": "بيتزا خضروات", "d": "", "p": 280, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d8a88f51-8eab-4d53-8f3a-7ce40622b568.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d8a88f51-8eab-4d53-8f3a-7ce40622b568.jpg", "img": "035", "lt": 124}]}, {"section": "بيتزا سي فود سنجل", "items": [{"n": "بيتزا تونة", "d": "", "p": 310, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bfa83733-e9d3-4daa-9d71-f3348f739565.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bfa83733-e9d3-4daa-9d71-f3348f739565.jpg", "img": "036", "lt": 115}, {"n": "بيتزا تونة رانش", "d": "", "p": 320, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/78597e98-f051-4faa-8dd4-5c436b2648e9.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/78597e98-f051-4faa-8dd4-5c436b2648e9.jpg", "img": "037", "lt": 119}]}, {"section": "بيتزا جبن سنجل", "items": [{"n": "بيتزا مارجريتا", "d": "", "p": 280, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/082ee4aa-f1d8-4e3c-9acf-ae563ac80a2f.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/082ee4aa-f1d8-4e3c-9acf-ae563ac80a2f.jpg", "img": "038", "lt": 131}, {"n": "بيتزا تشيز لافرز", "d": "", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0afbb544-7ccb-4a55-8e7e-42e58c27245d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0afbb544-7ccb-4a55-8e7e-42e58c27245d.jpg", "img": "039", "lt": 131}, {"n": "بيتزا مارجريتا رانش", "d": "", "p": 290, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/65302130-6f52-486e-ab80-894ceec86124.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/65302130-6f52-486e-ab80-894ceec86124.jpg", "img": "040", "lt": 131}, {"n": "بيتزا تشيز لافرز رانش", "d": "", "p": 310, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6fe58fad-ab37-4d66-b368-4bd0122ecd46.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6fe58fad-ab37-4d66-b368-4bd0122ecd46.jpg", "img": "041", "lt": 131}]}, {"section": "الحلو", "items": [{"n": "سينا بيكا بايتس بالشوكولاتة", "d": "", "p": 75, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5648a3ab-cbbd-4525-8adc-839d843369fe.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5648a3ab-cbbd-4525-8adc-839d843369fe.jpg", "img": "052", "lt": 140}, {"n": "سينا بيكا بايتس ايسكينج", "d": "", "p": 75, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/06c80dff-deeb-4889-b472-a7a1a54763eb.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/06c80dff-deeb-4889-b472-a7a1a54763eb.jpg", "img": "053", "lt": 205}]}, {"section": "المشروبات", "items": [{"n": "مياه معدنية صغيرة داساني", "d": "", "p": 35, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7e6b3e9a-1140-468d-aff0-4c0ac31807bd.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7e6b3e9a-1140-468d-aff0-4c0ac31807bd.jpg", "img": "054", "lt": 246}, {"n": "مياه معدنية كبيرة داساني", "d": "", "p": 40, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ecbf4bea-60b2-4f32-9a7b-0eacaf6e3e0f.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ecbf4bea-60b2-4f32-9a7b-0eacaf6e3e0f.jpg", "img": "055", "lt": 249}, {"n": "كوكاكولا", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9a4342a0-d110-48cb-ac5d-ff5268986a22.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9a4342a0-d110-48cb-ac5d-ff5268986a22.jpg", "img": "056", "lt": 231}, {"n": "سبرايت", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f4f9e3f1-c795-487a-9245-06ad8ef7389f.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f4f9e3f1-c795-487a-9245-06ad8ef7389f.jpg", "img": "057", "lt": 237}, {"n": "فانتا برتقال", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/73fb9e4c-a53a-4387-9ba7-6b786487d5af.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/73fb9e4c-a53a-4387-9ba7-6b786487d5af.jpg", "img": "058", "lt": 236}, {"n": "فانتا تفاح", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b477520d-6418-4d0e-bdc4-630b5c0d13bf.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b477520d-6418-4d0e-bdc4-630b5c0d13bf.jpg", "img": "059", "lt": 237}, {"n": "كوكاكولا لتر", "d": "", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f55012d4-8196-4d96-8161-c44f6fa34621.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f55012d4-8196-4d96-8161-c44f6fa34621.jpg", "img": "060", "lt": 235}, {"n": "سبرايت لتر", "d": "", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/923e4354-da07-4302-ae22-d1730b1008b7.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/923e4354-da07-4302-ae22-d1730b1008b7.jpg", "img": "061", "lt": 239}, {"n": "فانتا برتقال لتر", "d": "", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2c71a328-dc28-4da8-8814-af2e18e5aa3c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2c71a328-dc28-4da8-8814-af2e18e5aa3c.jpg", "img": "062", "lt": 244}]}], "og": true}
+{
+ "slug": "pizza-master",
+ "name": "Pizza Master",
+ "name_en": "PIZZA MASTER",
+ "cuisine": "بيتزا",
+ "cuisine_en": "PIZZA",
+ "city": "القاهرة",
+ "ig": "",
+ "sections": [
+  {
+   "section": "العروض",
+   "items": [
+    {
+     "n": "اختر اي 3 بيتزا",
+     "d": "",
+     "p": 800,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ad8228af-058b-453b-b9d4-7251cc7b39d6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ad8228af-058b-453b-b9d4-7251cc7b39d6.jpg",
+     "img": "001",
+     "lt": 145
+    },
+    {
+     "n": "عرض بيتزا صغيرة",
+     "d": "1 pizza, juice and salad",
+     "p": 280,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a197ac80-cb97-4fc1-b648-0483dc22c136.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a197ac80-cb97-4fc1-b648-0483dc22c136.jpg",
+     "img": "002",
+     "lt": 200
+    },
+    {
+     "n": "اختر اي 2 بيتزا",
+     "d": "2 pizza, 2 juices and salad",
+     "p": 700,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3dbb837d-0e4b-4633-8631-d378de00cbb0.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3dbb837d-0e4b-4633-8631-d378de00cbb0.jpg",
+     "img": "003",
+     "lt": 102
+    },
+    {
+     "n": "اجنحة الدجاج",
+     "d": "",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f5554555-11bc-499d-83d7-0ac54d4b0c68.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f5554555-11bc-499d-83d7-0ac54d4b0c68.jpg",
+     "img": "004",
+     "lt": 183
+    },
+    {
+     "n": "خبز بالثوم",
+     "d": "",
+     "p": 70,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/eeb79bc0-eab7-49ff-abde-dbee47a6e740.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/eeb79bc0-eab7-49ff-abde-dbee47a6e740.jpg",
+     "img": "005",
+     "lt": 108
+    },
+    {
+     "n": "خبز بالثوم والجبنة",
+     "d": "",
+     "p": 85,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/390a3792-042f-4628-83a9-ad266ab1e330.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/390a3792-042f-4628-83a9-ad266ab1e330.jpg",
+     "img": "006",
+     "lt": 116
+    },
+    {
+     "n": "خبز بالثوم سوبريم",
+     "d": "",
+     "p": 95,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ff0fa42d-e7fa-4502-a8aa-46e64ae308fb.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ff0fa42d-e7fa-4502-a8aa-46e64ae308fb.jpg",
+     "img": "007",
+     "lt": 197
+    },
+    {
+     "n": "بطاطس ويدجز",
+     "d": "",
+     "p": 140,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/43b3e5e2-0c66-4cca-b06b-e121fb1b7fb0.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/43b3e5e2-0c66-4cca-b06b-e121fb1b7fb0.jpg",
+     "img": "008",
+     "lt": 187
+    },
+    {
+     "n": "بوكس المقبلات",
+     "d": "8 chicken wings, potato wedges, 4 cheese garlic bread",
+     "p": 260,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5571f7f7-70bf-4699-93de-3f94f558ee98.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5571f7f7-70bf-4699-93de-3f94f558ee98.jpg",
+     "img": "009",
+     "lt": 220
+    },
+    {
+     "n": "اشتري بيتزا سوبر سوبريم واحصل على الثانية مجانا",
+     "d": "Salami, pepperoni, beef, mushroom, green pepper, olives, onions and mozzarella, pizza sauce",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b839647d-0970-4fd1-b16e-d059990238d6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b839647d-0970-4fd1-b16e-d059990238d6.jpg",
+     "img": "010",
+     "lt": 122
+    },
+    {
+     "n": "اشتري بيتزا بيبروني هالبينو واحصل على الثانية مجانا",
+     "d": "Pepperoni, green pepper, onions, jalapeno, pizza sauce and mozzarella",
+     "p": 520,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8534aa59-740c-4b41-b65e-521ef178a080.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8534aa59-740c-4b41-b65e-521ef178a080.jpg",
+     "img": "011",
+     "lt": 115
+    },
+    {
+     "n": "اشتري بيتزا ماستر واحصل على الثانية مجانا",
+     "d": "Salami, pepperoni, hot dog, black olives, pizza sauce, mozzarella and mushroom",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/96cc21be-c889-4e8f-a280-325fde4c32fc.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/96cc21be-c889-4e8f-a280-325fde4c32fc.jpg",
+     "img": "012",
+     "lt": 129
+    },
+    {
+     "n": "اشتري بيتزا هوت دوج واحصل على الثانية مجانا",
+     "d": "Hot dog, green pepper, pizza sauce, black olive, mozzarella",
+     "p": 510,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d33460d8-3da5-4a1a-a341-1aa55b29db5d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d33460d8-3da5-4a1a-a341-1aa55b29db5d.jpg",
+     "img": "013",
+     "lt": 107
+    },
+    {
+     "n": "اشتري بيتزا عشاق اللحوم واحصل على الثانية مجانا",
+     "d": "",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/57759e9f-afd8-4417-a2b6-1e9a6d1a33e9.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/57759e9f-afd8-4417-a2b6-1e9a6d1a33e9.jpg",
+     "img": "014",
+     "lt": 196
+    },
+    {
+     "n": "اشتري بيتزا دجاج باربيكيو واحصل على الثانية مجانا",
+     "d": "Chicken shawerma, green pepper, onions, BBQ sauce, mushroom and mozzarella",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d6689f2d-c61c-4d8f-8c42-6b983359b400.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d6689f2d-c61c-4d8f-8c42-6b983359b400.jpg",
+     "img": "015",
+     "lt": 101
+    },
+    {
+     "n": "اشتري بيتزا فاهيتا دجاج واحصل على الثانية مجانا",
+     "d": "Chicken shawerma, green pepper, onions, tomatoes, pizza sauce, mozzarella",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4fc954d4-6511-4eb3-a855-af5a892567b5.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4fc954d4-6511-4eb3-a855-af5a892567b5.jpg",
+     "img": "016",
+     "lt": 115
+    },
+    {
+     "n": "اشتري بيتزا دجاج رانش واحصل على الثانية مجانا",
+     "d": "Chicken shawerma, green pepper, onions, jalapeno, ranch sauce and mozzarella",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/998b2388-8355-4fdc-8e67-39e16c9e02d9.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/998b2388-8355-4fdc-8e67-39e16c9e02d9.jpg",
+     "img": "017",
+     "lt": 134
+    },
+    {
+     "n": "بيتزا عشاق الدجاج واحصل على الثانية مجانا",
+     "d": "Chicken pieces, chicken hot dog, chicken pepperoni, mozzarella cheese, ranch sauce, hot pepper, onions, ban",
+     "p": 620,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f32a62b1-bde4-4c53-8ca3-83a5cea6857c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f32a62b1-bde4-4c53-8ca3-83a5cea6857c.jpg",
+     "img": "018",
+     "lt": 221
+    },
+    {
+     "n": "اشتري بيتزا خضروات واحصل على الثانية مجانا",
+     "d": "Green pepper, black olives, onions, mushroom, fresh tomato, mozzarella, pizza sauce",
+     "p": 500,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/81aba65d-29f7-4e8d-95d8-93b34e8fd672.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/81aba65d-29f7-4e8d-95d8-93b34e8fd672.jpg",
+     "img": "019",
+     "lt": 124
+    },
+    {
+     "n": "اشتري بيتزا تونة واحصل على الثانية مجانا",
+     "d": "Tuna, green pepper, black olives, pizza sauce and mozzarella",
+     "p": 620,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b57c2e71-98c4-42b9-975e-2d6a49240121.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b57c2e71-98c4-42b9-975e-2d6a49240121.jpg",
+     "img": "020",
+     "lt": 115
+    },
+    {
+     "n": "اشتري بيتزا تونة رانش واحصل على الثانية مجانا",
+     "d": "Tuna, black olive, jalapeno, ranch sauce and mozzarella",
+     "p": 640,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3e44bb3f-d8ad-480f-8674-a8798264467b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3e44bb3f-d8ad-480f-8674-a8798264467b.jpg",
+     "img": "021",
+     "lt": 119
+    },
+    {
+     "n": "اشتري بيتزا مارجريتا واحصل على الثانية مجانا",
+     "d": "Mozzarella cheese and pizza sauce",
+     "p": 410,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bac7ac37-00d8-42bd-a294-81e6abf8d871.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bac7ac37-00d8-42bd-a294-81e6abf8d871.jpg",
+     "img": "022",
+     "lt": 131
+    },
+    {
+     "n": "اشتري بيتزا تشيز لافرز واحصل على الثانية مجانا",
+     "d": "3 kinds of cheese ( cheddar, gouda , mozzarella )",
+     "p": 510,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/83b01cc1-74ec-4d16-8a1a-60011c105f75.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/83b01cc1-74ec-4d16-8a1a-60011c105f75.jpg",
+     "img": "023",
+     "lt": 131
+    },
+    {
+     "n": "اشتري بيتزا مارجريتا رانش واحصل على الثانية مجانا",
+     "d": "",
+     "p": 420,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8d72a66c-a440-4cc5-980f-e3a94a5f3b6e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8d72a66c-a440-4cc5-980f-e3a94a5f3b6e.jpg",
+     "img": "024",
+     "lt": 132
+    },
+    {
+     "n": "اشتري بيتزا تشيز لافرز رانش واحصل على الثانية مجانا",
+     "d": "",
+     "p": 520,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ceb73636-ca08-442d-82d2-f5f56a183132.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ceb73636-ca08-442d-82d2-f5f56a183132.jpg",
+     "img": "025",
+     "lt": 132
+    },
+    {
+     "n": "بيتزا سوبر سوبريم",
+     "d": "",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c07f9072-293d-4e86-8409-def2272a7391.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c07f9072-293d-4e86-8409-def2272a7391.jpg",
+     "img": "026",
+     "lt": 122
+    },
+    {
+     "n": "بيتزا بيبروني هالبينو",
+     "d": "",
+     "p": 285,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5e04d29c-3536-40ba-b2d1-44007fc052d2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5e04d29c-3536-40ba-b2d1-44007fc052d2.jpg",
+     "img": "027",
+     "lt": 115
+    },
+    {
+     "n": "بيتزا ماستر",
+     "d": "",
+     "p": 310,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/08dafe39-eb99-4a7d-9db3-13419831b35e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/08dafe39-eb99-4a7d-9db3-13419831b35e.jpg",
+     "img": "028",
+     "lt": 129
+    },
+    {
+     "n": "بيتزا هوت دوج",
+     "d": "",
+     "p": 280,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bacab47b-c0b6-49ab-bb1e-64b44bde2609.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bacab47b-c0b6-49ab-bb1e-64b44bde2609.jpg",
+     "img": "029",
+     "lt": 107
+    },
+    {
+     "n": "بيتزا عشاق اللحوم",
+     "d": "",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/06731397-66e6-4780-a7e6-e20e6092a755.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/06731397-66e6-4780-a7e6-e20e6092a755.jpg",
+     "img": "030",
+     "lt": 190
+    },
+    {
+     "n": "بيتزا دجاج باربيكيو",
+     "d": "",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/714932f0-f407-4460-a3ce-fb13fbc90344.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/714932f0-f407-4460-a3ce-fb13fbc90344.jpg",
+     "img": "031",
+     "lt": 101
+    },
+    {
+     "n": "بيتزا فاهيتا دجاج",
+     "d": "",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1f83ded1-4b5f-43e1-a503-d478d63c4632.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1f83ded1-4b5f-43e1-a503-d478d63c4632.jpg",
+     "img": "032",
+     "lt": 115
+    },
+    {
+     "n": "بيتزا دجاج رانش",
+     "d": "",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9c0a1a0f-9cf6-40be-938b-0ad002ad803a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9c0a1a0f-9cf6-40be-938b-0ad002ad803a.jpg",
+     "img": "033",
+     "lt": 134
+    },
+    {
+     "n": "بيتزا عشاق الدجاج",
+     "d": "Chicken pieces, chicken hot dog, chicken pepperoni, mozzarella cheese, ranch sauce, hot pepper, onions",
+     "p": 310,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/000dbe69-fb45-4782-a2fc-6202c910e7ac.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/000dbe69-fb45-4782-a2fc-6202c910e7ac.jpg",
+     "img": "034",
+     "lt": 202
+    },
+    {
+     "n": "بيتزا خضروات",
+     "d": "",
+     "p": 280,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d8a88f51-8eab-4d53-8f3a-7ce40622b568.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d8a88f51-8eab-4d53-8f3a-7ce40622b568.jpg",
+     "img": "035",
+     "lt": 124
+    },
+    {
+     "n": "بيتزا تونة",
+     "d": "",
+     "p": 310,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bfa83733-e9d3-4daa-9d71-f3348f739565.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bfa83733-e9d3-4daa-9d71-f3348f739565.jpg",
+     "img": "036",
+     "lt": 115
+    },
+    {
+     "n": "بيتزا تونة رانش",
+     "d": "",
+     "p": 320,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/78597e98-f051-4faa-8dd4-5c436b2648e9.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/78597e98-f051-4faa-8dd4-5c436b2648e9.jpg",
+     "img": "037",
+     "lt": 119
+    },
+    {
+     "n": "بيتزا مارجريتا",
+     "d": "",
+     "p": 280,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/082ee4aa-f1d8-4e3c-9acf-ae563ac80a2f.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/082ee4aa-f1d8-4e3c-9acf-ae563ac80a2f.jpg",
+     "img": "038",
+     "lt": 131
+    },
+    {
+     "n": "بيتزا تشيز لافرز",
+     "d": "",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0afbb544-7ccb-4a55-8e7e-42e58c27245d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0afbb544-7ccb-4a55-8e7e-42e58c27245d.jpg",
+     "img": "039",
+     "lt": 131
+    },
+    {
+     "n": "بيتزا مارجريتا رانش",
+     "d": "",
+     "p": 290,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/65302130-6f52-486e-ab80-894ceec86124.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/65302130-6f52-486e-ab80-894ceec86124.jpg",
+     "img": "040",
+     "lt": 131
+    },
+    {
+     "n": "بيتزا تشيز لافرز رانش",
+     "d": "",
+     "p": 310,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6fe58fad-ab37-4d66-b368-4bd0122ecd46.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6fe58fad-ab37-4d66-b368-4bd0122ecd46.jpg",
+     "img": "041",
+     "lt": 131
+    }
+   ]
+  },
+  {
+   "section": "أحسن الأطباق",
+   "items": [
+    {
+     "n": "اختر اي 3 بيتزا",
+     "d": "",
+     "p": 800,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ad8228af-058b-453b-b9d4-7251cc7b39d6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ad8228af-058b-453b-b9d4-7251cc7b39d6.jpg",
+     "img": "001",
+     "lt": 145
+    },
+    {
+     "n": "اختر اي 2 بيتزا",
+     "d": "2 pizza, 2 juices and salad",
+     "p": 700,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3dbb837d-0e4b-4633-8631-d378de00cbb0.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3dbb837d-0e4b-4633-8631-d378de00cbb0.jpg",
+     "img": "003",
+     "lt": 102
+    },
+    {
+     "n": "اشتري بيتزا دجاج رانش واحصل على الثانية مجانا",
+     "d": "Chicken shawerma, green pepper, onions, jalapeno, ranch sauce and mozzarella",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/998b2388-8355-4fdc-8e67-39e16c9e02d9.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/998b2388-8355-4fdc-8e67-39e16c9e02d9.jpg",
+     "img": "017",
+     "lt": 134
+    },
+    {
+     "n": "اشتري بيتزا سوبر سوبريم واحصل على الثانية مجانا",
+     "d": "Salami, pepperoni, beef, mushroom, green pepper, olives, onions and mozzarella, pizza sauce",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b839647d-0970-4fd1-b16e-d059990238d6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b839647d-0970-4fd1-b16e-d059990238d6.jpg",
+     "img": "010",
+     "lt": 122
+    },
+    {
+     "n": "اشتري بيتزا دجاج باربيكيو واحصل على الثانية مجانا",
+     "d": "Chicken shawerma, green pepper, onions, BBQ sauce, mushroom and mozzarella",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d6689f2d-c61c-4d8f-8c42-6b983359b400.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d6689f2d-c61c-4d8f-8c42-6b983359b400.jpg",
+     "img": "015",
+     "lt": 101
+    },
+    {
+     "n": "اشتري بيتزا تشيز لافرز واحصل على الثانية مجانا",
+     "d": "3 kinds of cheese ( cheddar, gouda , mozzarella )",
+     "p": 510,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/83b01cc1-74ec-4d16-8a1a-60011c105f75.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/83b01cc1-74ec-4d16-8a1a-60011c105f75.jpg",
+     "img": "023",
+     "lt": 131
+    },
+    {
+     "n": "اشتري بيتزا ماستر واحصل على الثانية مجانا",
+     "d": "Salami, pepperoni, hot dog, black olives, pizza sauce, mozzarella and mushroom",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/96cc21be-c889-4e8f-a280-325fde4c32fc.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/96cc21be-c889-4e8f-a280-325fde4c32fc.jpg",
+     "img": "012",
+     "lt": 129
+    },
+    {
+     "n": "عرض بيتزا صغيرة",
+     "d": "1 pizza, juice and salad",
+     "p": 280,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a197ac80-cb97-4fc1-b648-0483dc22c136.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a197ac80-cb97-4fc1-b648-0483dc22c136.jpg",
+     "img": "002",
+     "lt": 200
+    },
+    {
+     "n": "اجنحة الدجاج",
+     "d": "",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f5554555-11bc-499d-83d7-0ac54d4b0c68.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f5554555-11bc-499d-83d7-0ac54d4b0c68.jpg",
+     "img": "004",
+     "lt": 183
+    },
+    {
+     "n": "بيتزا دجاج رانش",
+     "d": "",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9c0a1a0f-9cf6-40be-938b-0ad002ad803a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9c0a1a0f-9cf6-40be-938b-0ad002ad803a.jpg",
+     "img": "033",
+     "lt": 134
+    }
+   ]
+  },
+  {
+   "section": "العرض الثلاثى",
+   "items": [
+    {
+     "n": "اختر اي 3 بيتزا",
+     "d": "",
+     "p": 800,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ad8228af-058b-453b-b9d4-7251cc7b39d6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ad8228af-058b-453b-b9d4-7251cc7b39d6.jpg",
+     "img": "001",
+     "lt": 145
+    }
+   ]
+  },
+  {
+   "section": "عرض الكومبو",
+   "items": [
+    {
+     "n": "عرض بيتزا صغيرة",
+     "d": "1 pizza, juice and salad",
+     "p": 280,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a197ac80-cb97-4fc1-b648-0483dc22c136.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a197ac80-cb97-4fc1-b648-0483dc22c136.jpg",
+     "img": "002",
+     "lt": 200
+    },
+    {
+     "n": "اختر اي 2 بيتزا",
+     "d": "2 pizza, 2 juices and salad",
+     "p": 700,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3dbb837d-0e4b-4633-8631-d378de00cbb0.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3dbb837d-0e4b-4633-8631-d378de00cbb0.jpg",
+     "img": "003",
+     "lt": 102
+    },
+    {
+     "n": "عرض حصري المنيوز",
+     "d": "Small pizza, small salad, small domty juice",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/38608e37-058c-4c11-a763-dc3632deb17d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/38608e37-058c-4c11-a763-dc3632deb17d.jpg",
+     "img": "042",
+     "lt": 212
+    }
+   ]
+  },
+  {
+   "section": "السلطات",
+   "items": [
+    {
+     "n": "2 كول سلو",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f6618946-ddc1-4def-9bde-2e70aa5e6345.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f6618946-ddc1-4def-9bde-2e70aa5e6345.jpg",
+     "img": "043",
+     "lt": 219
+    },
+    {
+     "n": "2 سلطة ثومية",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/08318f26-fa99-4834-87f4-468f87c6a541.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/08318f26-fa99-4834-87f4-468f87c6a541.jpg",
+     "img": "044",
+     "lt": 231
+    },
+    {
+     "n": "2 سلطة بنجر",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/dad3d359-fc4b-4d0b-a307-0b0b57405abe.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/dad3d359-fc4b-4d0b-a307-0b0b57405abe.jpg",
+     "img": "045",
+     "lt": 202
+    },
+    {
+     "n": "2 سلطة بنز",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/90ff2731-f130-44ca-b387-278f4b4f8571.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/90ff2731-f130-44ca-b387-278f4b4f8571.jpg",
+     "img": "046",
+     "lt": 180
+    },
+    {
+     "n": "2 ثاوزند ايلاند",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6847abf9-92e3-4848-b3f4-903978da4651.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6847abf9-92e3-4848-b3f4-903978da4651.jpg",
+     "img": "047",
+     "lt": 248
+    },
+    {
+     "n": "2 مخلل مشكل",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f3d17794-e00d-4a95-b4fd-32ca599e9436.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f3d17794-e00d-4a95-b4fd-32ca599e9436.jpg",
+     "img": "048",
+     "lt": 199
+    },
+    {
+     "n": "2 بطاطس بالمايونيز",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/e8fd0c59-7b52-46c1-b4b9-e7e3cb3c209f.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/e8fd0c59-7b52-46c1-b4b9-e7e3cb3c209f.jpg",
+     "img": "049",
+     "lt": 208
+    },
+    {
+     "n": "2 سلطة مكرونة فوسيلي",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f693bde6-9d09-4265-aeb1-e55038702a2f.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f693bde6-9d09-4265-aeb1-e55038702a2f.jpg",
+     "img": "050",
+     "lt": 192
+    },
+    {
+     "n": "2 سلطة لاروس",
+     "d": "",
+     "p": 55,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6b837be0-2989-426c-822d-461a5b6682ab.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6b837be0-2989-426c-822d-461a5b6682ab.jpg",
+     "img": "051",
+     "lt": 210
+    }
+   ]
+  },
+  {
+   "section": "المقبلات",
+   "items": [
+    {
+     "n": "اجنحة الدجاج",
+     "d": "",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f5554555-11bc-499d-83d7-0ac54d4b0c68.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f5554555-11bc-499d-83d7-0ac54d4b0c68.jpg",
+     "img": "004",
+     "lt": 183
+    },
+    {
+     "n": "خبز بالثوم",
+     "d": "",
+     "p": 70,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/eeb79bc0-eab7-49ff-abde-dbee47a6e740.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/eeb79bc0-eab7-49ff-abde-dbee47a6e740.jpg",
+     "img": "005",
+     "lt": 108
+    },
+    {
+     "n": "خبز بالثوم والجبنة",
+     "d": "",
+     "p": 85,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/390a3792-042f-4628-83a9-ad266ab1e330.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/390a3792-042f-4628-83a9-ad266ab1e330.jpg",
+     "img": "006",
+     "lt": 116
+    },
+    {
+     "n": "خبز بالثوم سوبريم",
+     "d": "",
+     "p": 95,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ff0fa42d-e7fa-4502-a8aa-46e64ae308fb.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ff0fa42d-e7fa-4502-a8aa-46e64ae308fb.jpg",
+     "img": "007",
+     "lt": 197
+    },
+    {
+     "n": "بطاطس ويدجز",
+     "d": "",
+     "p": 140,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/43b3e5e2-0c66-4cca-b06b-e121fb1b7fb0.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/43b3e5e2-0c66-4cca-b06b-e121fb1b7fb0.jpg",
+     "img": "008",
+     "lt": 187
+    },
+    {
+     "n": "بوكس المقبلات",
+     "d": "8 chicken wings, potato wedges, 4 cheese garlic bread",
+     "p": 260,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5571f7f7-70bf-4699-93de-3f94f558ee98.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5571f7f7-70bf-4699-93de-3f94f558ee98.jpg",
+     "img": "009",
+     "lt": 220
+    }
+   ]
+  },
+  {
+   "section": "بيتزا لحم",
+   "items": [
+    {
+     "n": "اشتري بيتزا سوبر سوبريم واحصل على الثانية مجانا",
+     "d": "Salami, pepperoni, beef, mushroom, green pepper, olives, onions and mozzarella, pizza sauce",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b839647d-0970-4fd1-b16e-d059990238d6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b839647d-0970-4fd1-b16e-d059990238d6.jpg",
+     "img": "010",
+     "lt": 122
+    },
+    {
+     "n": "اشتري بيتزا بيبروني هالبينو واحصل على الثانية مجانا",
+     "d": "Pepperoni, green pepper, onions, jalapeno, pizza sauce and mozzarella",
+     "p": 520,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8534aa59-740c-4b41-b65e-521ef178a080.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8534aa59-740c-4b41-b65e-521ef178a080.jpg",
+     "img": "011",
+     "lt": 115
+    },
+    {
+     "n": "اشتري بيتزا ماستر واحصل على الثانية مجانا",
+     "d": "Salami, pepperoni, hot dog, black olives, pizza sauce, mozzarella and mushroom",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/96cc21be-c889-4e8f-a280-325fde4c32fc.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/96cc21be-c889-4e8f-a280-325fde4c32fc.jpg",
+     "img": "012",
+     "lt": 129
+    },
+    {
+     "n": "اشتري بيتزا هوت دوج واحصل على الثانية مجانا",
+     "d": "Hot dog, green pepper, pizza sauce, black olive, mozzarella",
+     "p": 510,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d33460d8-3da5-4a1a-a341-1aa55b29db5d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d33460d8-3da5-4a1a-a341-1aa55b29db5d.jpg",
+     "img": "013",
+     "lt": 107
+    },
+    {
+     "n": "اشتري بيتزا عشاق اللحوم واحصل على الثانية مجانا",
+     "d": "",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/57759e9f-afd8-4417-a2b6-1e9a6d1a33e9.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/57759e9f-afd8-4417-a2b6-1e9a6d1a33e9.jpg",
+     "img": "014",
+     "lt": 196
+    }
+   ]
+  },
+  {
+   "section": "بيتزا دجاج",
+   "items": [
+    {
+     "n": "اشتري بيتزا دجاج باربيكيو واحصل على الثانية مجانا",
+     "d": "Chicken shawerma, green pepper, onions, BBQ sauce, mushroom and mozzarella",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d6689f2d-c61c-4d8f-8c42-6b983359b400.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d6689f2d-c61c-4d8f-8c42-6b983359b400.jpg",
+     "img": "015",
+     "lt": 101
+    },
+    {
+     "n": "اشتري بيتزا فاهيتا دجاج واحصل على الثانية مجانا",
+     "d": "Chicken shawerma, green pepper, onions, tomatoes, pizza sauce, mozzarella",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4fc954d4-6511-4eb3-a855-af5a892567b5.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4fc954d4-6511-4eb3-a855-af5a892567b5.jpg",
+     "img": "016",
+     "lt": 115
+    },
+    {
+     "n": "اشتري بيتزا دجاج رانش واحصل على الثانية مجانا",
+     "d": "Chicken shawerma, green pepper, onions, jalapeno, ranch sauce and mozzarella",
+     "p": 580,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/998b2388-8355-4fdc-8e67-39e16c9e02d9.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/998b2388-8355-4fdc-8e67-39e16c9e02d9.jpg",
+     "img": "017",
+     "lt": 134
+    },
+    {
+     "n": "بيتزا عشاق الدجاج واحصل على الثانية مجانا",
+     "d": "Chicken pieces, chicken hot dog, chicken pepperoni, mozzarella cheese, ranch sauce, hot pepper, onions, ban",
+     "p": 620,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f32a62b1-bde4-4c53-8ca3-83a5cea6857c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f32a62b1-bde4-4c53-8ca3-83a5cea6857c.jpg",
+     "img": "018",
+     "lt": 221
+    }
+   ]
+  },
+  {
+   "section": "بيتزا الخضروات",
+   "items": [
+    {
+     "n": "اشتري بيتزا خضروات واحصل على الثانية مجانا",
+     "d": "Green pepper, black olives, onions, mushroom, fresh tomato, mozzarella, pizza sauce",
+     "p": 500,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/81aba65d-29f7-4e8d-95d8-93b34e8fd672.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/81aba65d-29f7-4e8d-95d8-93b34e8fd672.jpg",
+     "img": "019",
+     "lt": 124
+    }
+   ]
+  },
+  {
+   "section": "بيتزا سى فود",
+   "items": [
+    {
+     "n": "اشتري بيتزا تونة واحصل على الثانية مجانا",
+     "d": "Tuna, green pepper, black olives, pizza sauce and mozzarella",
+     "p": 620,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b57c2e71-98c4-42b9-975e-2d6a49240121.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b57c2e71-98c4-42b9-975e-2d6a49240121.jpg",
+     "img": "020",
+     "lt": 115
+    },
+    {
+     "n": "اشتري بيتزا تونة رانش واحصل على الثانية مجانا",
+     "d": "Tuna, black olive, jalapeno, ranch sauce and mozzarella",
+     "p": 640,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3e44bb3f-d8ad-480f-8674-a8798264467b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3e44bb3f-d8ad-480f-8674-a8798264467b.jpg",
+     "img": "021",
+     "lt": 119
+    }
+   ]
+  },
+  {
+   "section": "بيتزا الجبن",
+   "items": [
+    {
+     "n": "اشتري بيتزا مارجريتا واحصل على الثانية مجانا",
+     "d": "Mozzarella cheese and pizza sauce",
+     "p": 410,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bac7ac37-00d8-42bd-a294-81e6abf8d871.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bac7ac37-00d8-42bd-a294-81e6abf8d871.jpg",
+     "img": "022",
+     "lt": 131
+    },
+    {
+     "n": "اشتري بيتزا تشيز لافرز واحصل على الثانية مجانا",
+     "d": "3 kinds of cheese ( cheddar, gouda , mozzarella )",
+     "p": 510,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/83b01cc1-74ec-4d16-8a1a-60011c105f75.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/83b01cc1-74ec-4d16-8a1a-60011c105f75.jpg",
+     "img": "023",
+     "lt": 131
+    },
+    {
+     "n": "اشتري بيتزا مارجريتا رانش واحصل على الثانية مجانا",
+     "d": "",
+     "p": 420,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8d72a66c-a440-4cc5-980f-e3a94a5f3b6e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8d72a66c-a440-4cc5-980f-e3a94a5f3b6e.jpg",
+     "img": "024",
+     "lt": 132
+    },
+    {
+     "n": "اشتري بيتزا تشيز لافرز رانش واحصل على الثانية مجانا",
+     "d": "",
+     "p": 520,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ceb73636-ca08-442d-82d2-f5f56a183132.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ceb73636-ca08-442d-82d2-f5f56a183132.jpg",
+     "img": "025",
+     "lt": 132
+    }
+   ]
+  },
+  {
+   "section": "بيتزا لحوم سنجل",
+   "items": [
+    {
+     "n": "بيتزا سوبر سوبريم",
+     "d": "",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c07f9072-293d-4e86-8409-def2272a7391.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c07f9072-293d-4e86-8409-def2272a7391.jpg",
+     "img": "026",
+     "lt": 122
+    },
+    {
+     "n": "بيتزا بيبروني هالبينو",
+     "d": "",
+     "p": 285,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5e04d29c-3536-40ba-b2d1-44007fc052d2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5e04d29c-3536-40ba-b2d1-44007fc052d2.jpg",
+     "img": "027",
+     "lt": 115
+    },
+    {
+     "n": "بيتزا ماستر",
+     "d": "",
+     "p": 310,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/08dafe39-eb99-4a7d-9db3-13419831b35e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/08dafe39-eb99-4a7d-9db3-13419831b35e.jpg",
+     "img": "028",
+     "lt": 129
+    },
+    {
+     "n": "بيتزا هوت دوج",
+     "d": "",
+     "p": 280,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bacab47b-c0b6-49ab-bb1e-64b44bde2609.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bacab47b-c0b6-49ab-bb1e-64b44bde2609.jpg",
+     "img": "029",
+     "lt": 107
+    },
+    {
+     "n": "بيتزا عشاق اللحوم",
+     "d": "",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/06731397-66e6-4780-a7e6-e20e6092a755.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/06731397-66e6-4780-a7e6-e20e6092a755.jpg",
+     "img": "030",
+     "lt": 190
+    }
+   ]
+  },
+  {
+   "section": "بيتزا دجاج سنجل",
+   "items": [
+    {
+     "n": "بيتزا دجاج باربيكيو",
+     "d": "",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/714932f0-f407-4460-a3ce-fb13fbc90344.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/714932f0-f407-4460-a3ce-fb13fbc90344.jpg",
+     "img": "031",
+     "lt": 101
+    },
+    {
+     "n": "بيتزا فاهيتا دجاج",
+     "d": "",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1f83ded1-4b5f-43e1-a503-d478d63c4632.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1f83ded1-4b5f-43e1-a503-d478d63c4632.jpg",
+     "img": "032",
+     "lt": 115
+    },
+    {
+     "n": "بيتزا دجاج رانش",
+     "d": "",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9c0a1a0f-9cf6-40be-938b-0ad002ad803a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9c0a1a0f-9cf6-40be-938b-0ad002ad803a.jpg",
+     "img": "033",
+     "lt": 134
+    },
+    {
+     "n": "بيتزا عشاق الدجاج",
+     "d": "Chicken pieces, chicken hot dog, chicken pepperoni, mozzarella cheese, ranch sauce, hot pepper, onions",
+     "p": 310,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/000dbe69-fb45-4782-a2fc-6202c910e7ac.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/000dbe69-fb45-4782-a2fc-6202c910e7ac.jpg",
+     "img": "034",
+     "lt": 202
+    }
+   ]
+  },
+  {
+   "section": "بيتزا خضروات سنجل",
+   "items": [
+    {
+     "n": "بيتزا خضروات",
+     "d": "",
+     "p": 280,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d8a88f51-8eab-4d53-8f3a-7ce40622b568.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d8a88f51-8eab-4d53-8f3a-7ce40622b568.jpg",
+     "img": "035",
+     "lt": 124
+    }
+   ]
+  },
+  {
+   "section": "بيتزا سي فود سنجل",
+   "items": [
+    {
+     "n": "بيتزا تونة",
+     "d": "",
+     "p": 310,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bfa83733-e9d3-4daa-9d71-f3348f739565.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bfa83733-e9d3-4daa-9d71-f3348f739565.jpg",
+     "img": "036",
+     "lt": 115
+    },
+    {
+     "n": "بيتزا تونة رانش",
+     "d": "",
+     "p": 320,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/78597e98-f051-4faa-8dd4-5c436b2648e9.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/78597e98-f051-4faa-8dd4-5c436b2648e9.jpg",
+     "img": "037",
+     "lt": 119
+    }
+   ]
+  },
+  {
+   "section": "بيتزا جبن سنجل",
+   "items": [
+    {
+     "n": "بيتزا مارجريتا",
+     "d": "",
+     "p": 280,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/082ee4aa-f1d8-4e3c-9acf-ae563ac80a2f.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/082ee4aa-f1d8-4e3c-9acf-ae563ac80a2f.jpg",
+     "img": "038",
+     "lt": 131
+    },
+    {
+     "n": "بيتزا تشيز لافرز",
+     "d": "",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0afbb544-7ccb-4a55-8e7e-42e58c27245d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0afbb544-7ccb-4a55-8e7e-42e58c27245d.jpg",
+     "img": "039",
+     "lt": 131
+    },
+    {
+     "n": "بيتزا مارجريتا رانش",
+     "d": "",
+     "p": 290,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/65302130-6f52-486e-ab80-894ceec86124.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/65302130-6f52-486e-ab80-894ceec86124.jpg",
+     "img": "040",
+     "lt": 131
+    },
+    {
+     "n": "بيتزا تشيز لافرز رانش",
+     "d": "",
+     "p": 310,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6fe58fad-ab37-4d66-b368-4bd0122ecd46.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6fe58fad-ab37-4d66-b368-4bd0122ecd46.jpg",
+     "img": "041",
+     "lt": 131
+    }
+   ]
+  },
+  {
+   "section": "الحلو",
+   "items": [
+    {
+     "n": "سينا بيكا بايتس بالشوكولاتة",
+     "d": "",
+     "p": 75,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5648a3ab-cbbd-4525-8adc-839d843369fe.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5648a3ab-cbbd-4525-8adc-839d843369fe.jpg",
+     "img": "052",
+     "lt": 140
+    },
+    {
+     "n": "سينا بيكا بايتس ايسكينج",
+     "d": "",
+     "p": 75,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/06c80dff-deeb-4889-b472-a7a1a54763eb.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/06c80dff-deeb-4889-b472-a7a1a54763eb.jpg",
+     "img": "053",
+     "lt": 205
+    }
+   ]
+  },
+  {
+   "section": "المشروبات",
+   "items": [
+    {
+     "n": "مياه معدنية صغيرة داساني",
+     "d": "",
+     "p": 35,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7e6b3e9a-1140-468d-aff0-4c0ac31807bd.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7e6b3e9a-1140-468d-aff0-4c0ac31807bd.jpg",
+     "img": "054",
+     "lt": 246
+    },
+    {
+     "n": "مياه معدنية كبيرة داساني",
+     "d": "",
+     "p": 40,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ecbf4bea-60b2-4f32-9a7b-0eacaf6e3e0f.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ecbf4bea-60b2-4f32-9a7b-0eacaf6e3e0f.jpg",
+     "img": "055",
+     "lt": 249
+    },
+    {
+     "n": "كوكاكولا",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9a4342a0-d110-48cb-ac5d-ff5268986a22.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9a4342a0-d110-48cb-ac5d-ff5268986a22.jpg",
+     "img": "056",
+     "lt": 231
+    },
+    {
+     "n": "سبرايت",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f4f9e3f1-c795-487a-9245-06ad8ef7389f.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f4f9e3f1-c795-487a-9245-06ad8ef7389f.jpg",
+     "img": "057",
+     "lt": 237
+    },
+    {
+     "n": "فانتا برتقال",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/73fb9e4c-a53a-4387-9ba7-6b786487d5af.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/73fb9e4c-a53a-4387-9ba7-6b786487d5af.jpg",
+     "img": "058",
+     "lt": 236
+    },
+    {
+     "n": "فانتا تفاح",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b477520d-6418-4d0e-bdc4-630b5c0d13bf.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b477520d-6418-4d0e-bdc4-630b5c0d13bf.jpg",
+     "img": "059",
+     "lt": 237
+    },
+    {
+     "n": "كوكاكولا لتر",
+     "d": "",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f55012d4-8196-4d96-8161-c44f6fa34621.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f55012d4-8196-4d96-8161-c44f6fa34621.jpg",
+     "img": "060",
+     "lt": 235
+    },
+    {
+     "n": "سبرايت لتر",
+     "d": "",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/923e4354-da07-4302-ae22-d1730b1008b7.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/923e4354-da07-4302-ae22-d1730b1008b7.jpg",
+     "img": "061",
+     "lt": 239
+    },
+    {
+     "n": "فانتا برتقال لتر",
+     "d": "",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2c71a328-dc28-4da8-8814-af2e18e5aa3c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2c71a328-dc28-4da8-8814-af2e18e5aa3c.jpg",
+     "img": "062",
+     "lt": 244
+    }
+   ]
+  }
+ ],
+ "og": true
+}

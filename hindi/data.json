@@ -1,1 +1,590 @@
-{"slug": "hindi", "name": "Hindi", "name_en": "HINDI", "cuisine": "مأكولات هندية", "cuisine_en": "INDIAN", "city": "cairo", "ig": "", "sections": [{"section": "مقبلات", "items": [{"n": "جمبري باكورا", "d": "Tender, juicy shrimp coated in a vibrant batter of finely ground chickpea flour, perfectly deep-fried to achieve a delightful crunch on the outside", "p": 585, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/49bcea41-b21d-472b-9b5f-630ee467abad.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/49bcea41-b21d-472b-9b5f-630ee467abad.jpg", "img": "001", "lt": 220}, {"n": "سمبوسة", "d": "A hug in a crispy, golden pastry, filled with spiced potatoes and peas", "p": 125, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f556375e-b9f7-4396-a585-15c057a30090.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f556375e-b9f7-4396-a585-15c057a30090.jpg", "img": "002", "lt": 200}, {"n": "باكورا البانير", "d": "Our homemade paneer cheese, delicately seasoned and fried to golden, vegetarian bliss", "p": 275, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ca3feb7c-e910-4c3e-88ca-6b37e7278e9c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ca3feb7c-e910-4c3e-88ca-6b37e7278e9c.jpg", "img": "003", "lt": 198}, {"n": "باكورا الدجاج", "d": "Tender chicken slices, playfully deep-fried in our special spiced batter. A burst of happiness", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c72cd50e-4150-433a-a3e6-dd584800866e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c72cd50e-4150-433a-a3e6-dd584800866e.jpg", "img": "004", "lt": 197}]}, {"section": "كاثي رول", "items": [{"n": "رول جمبري تيكا كاثي", "d": "Succulent shrimp pieces, perfectly seared with aromatic spices, rolled tightly in a crispy, layered paratha with chutney", "p": 420, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "جمبري باكورا كاتي رول", "d": "Fried shrimp marinated in a zesty blend of spices, wrapped in a flaky paratha with a flavorful drizzle of chutney", "p": 450, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7612843a-ae85-4ca0-8d20-744a57fc44ef.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7612843a-ae85-4ca0-8d20-744a57fc44ef.jpg", "img": "005", "lt": 215}, {"n": "كاثي رول بالبانير", "d": "Grilled paneer wrapped in an Indian bread with a chutney", "p": 265, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bfff30f0-ad3e-406a-8fac-97f78705b603.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bfff30f0-ad3e-406a-8fac-97f78705b603.jpg", "img": "006", "lt": 208}, {"n": "كاثي رول دجاج", "d": "Succulent grilled chicken, rolled up in an Indian bread with yogurt green chutney and tamarind sauces", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/963c3c1c-53b0-4e54-abd7-731b0e0c11cb.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/963c3c1c-53b0-4e54-abd7-731b0e0c11cb.jpg", "img": "007", "lt": 206}, {"n": "كاثي رول باللحم", "d": "A mouthwatering lamb skeewer kebab wrapped in a freshly made Indian bread with a chutney", "p": 340, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/94d0e50f-f012-41cd-bf47-9b539830fc2c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/94d0e50f-f012-41cd-bf47-9b539830fc2c.jpg", "img": "008", "lt": 206}, {"n": "كاثي رول بالدجاج و ازبدة", "d": "", "p": 330, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كاثي رول باللحم مكعبات", "d": "", "p": 480, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "تندورى", "items": [{"n": "ما هي مورغ تيكا", "d": "Tender, boneless chicken cubes marinated in a creamy and dreamy blend of cashews, cream cheese, and fresh cream. Roasted to perfection in our traditional tandoor oven", "p": 385, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c3478625-7998-4e6c-8c88-4d7626865715.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c3478625-7998-4e6c-8c88-4d7626865715.jpg", "img": "009", "lt": 191}, {"n": "مورغ تيكا", "d": "Succulent boneless chicken, marinated in creamy yogurt and our secret blend of spices, roasted to perfection in the tandoor oven", "p": 385, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/cdd4e274-ce07-43d2-90d2-ee30654ecec1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/cdd4e274-ce07-43d2-90d2-ee30654ecec1.jpg", "img": "010", "lt": 189}, {"n": "تانجري كباب", "d": "Juicy chicken drumsticks , lovingly marinated and roasted in the tandoor oven until incredibly tender and bursting with taste", "p": 359, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/51b33d3d-39ce-4b2c-a02c-ecad23d69fbb.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/51b33d3d-39ce-4b2c-a02c-ecad23d69fbb.jpg", "img": "011", "lt": 192}, {"n": "ندوري مورغ", "d": "1/2 chicken marinated with exotic Indian spices and cooked in a tandoor oven", "p": 393, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/86497b2f-4a1c-4c1f-9e69-99287f271744.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/86497b2f-4a1c-4c1f-9e69-99287f271744.jpg", "img": "012", "lt": 192}, {"n": "سيخ كباب لحم", "d": "Finely minced lamb, skillfully molded onto skewers and cooked in the tandoor for a smoky, aromatic delight", "p": 540, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/cd5766a9-6e3b-4da8-97a1-3d9dac866ac4.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/cd5766a9-6e3b-4da8-97a1-3d9dac866ac4.jpg", "img": "013", "lt": 188}, {"n": "تيكا بانير", "d": "Cubes of homemade paneer cheese marinated in yogurt and spices, char-grilled in the tandoor with bell peppers and onions", "p": 385, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7662f382-b179-4bbe-8517-7c14fe1387ab.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7662f382-b179-4bbe-8517-7c14fe1387ab.jpg", "img": "014", "lt": 194}]}, {"section": "اطباق رئيسية", "items": [{"n": "طبق جمبري كاري", "d": "Succulent shrimp simmered in a creamy, flavorful curry sauce, featuring coconut milk for a smooth texture and a balance of warm spices and mild heat. A classic, comforting dish.", "p": 725, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/e2b2e8e5-ea13-4703-a55f-d4fe324253f1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/e2b2e8e5-ea13-4703-a55f-d4fe324253f1.jpg", "img": "015", "lt": 192}, {"n": "جمبري مسالا", "d": "Succulent shrimp bathed in a symphony of fragrant spices like coriander, cumin, turmeric, ginger-garlic paste, a deeply flavorful sauce of pure comfort", "p": 690, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8ba416f0-7605-4827-8b2d-07a3db1a10b1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8ba416f0-7605-4827-8b2d-07a3db1a10b1.jpg", "img": "016", "lt": 184}, {"n": "طبق دجاج بالزبدة", "d": "Our signature superstar! Tender tandoor-roasted chicken in a rich, creamy tomato curry. A truly indulgent hug in a bowl", "p": 470, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d0293e0b-8878-408e-b7af-76cc18f3133a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d0293e0b-8878-408e-b7af-76cc18f3133a.jpg", "img": "017", "lt": 199}, {"n": "طبق دجاج بالكزبرة", "d": "A fragrant chicken dish cooked in a unique gravy with earthy coriander and a smooth cashew base", "p": 470, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق مورغ ماسالا", "d": "Succulent chicken bathed in a symphony of fragrant spices like coriander, cumin, turmeric, and ginger-garlic paste", "p": 450, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c81ff4ed-510b-41de-8663-4f9a4b1ea2f1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c81ff4ed-510b-41de-8663-4f9a4b1ea2f1.jpg", "img": "018", "lt": 202}, {"n": "طبق روجان جوش", "d": "A classic, aromatic lamb curry with tender lamb in a rich, savory gravy of tomatoes and caramelized brown onions", "p": 660, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1c8b1d32-0185-4add-80af-b5422a7ca4ae.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1c8b1d32-0185-4add-80af-b5422a7ca4ae.jpg", "img": "019", "lt": 199}, {"n": "طبق فيندالو لحم", "d": "For those who love a fiery thrill! A bold lamb curry bursting with exciting flavors from coconut and vinega", "p": 625, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/be87aaee-de11-4d83-b621-9d099e6f441f.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/be87aaee-de11-4d83-b621-9d099e6f441f.jpg", "img": "020", "lt": 199}]}, {"section": "أطباق نباتية", "items": [{"n": "سبانخ مع بانير", "d": "Creamy fresh spinach, perfectly flavored with garlic, cooked with our homemade paneer cheese", "p": 350, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/e080ea92-c99d-415b-9be4-87be9006b3ed.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/e080ea92-c99d-415b-9be4-87be9006b3ed.jpg", "img": "021", "lt": 197}, {"n": "دال تدكا", "d": "A house delicacy that feels like a warm embrace! Delicately seasoned yellow lentils", "p": 205, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/926feba8-d6c2-4ec8-9697-645213754e4b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/926feba8-d6c2-4ec8-9697-645213754e4b.jpg", "img": "022", "lt": 203}, {"n": "دال ماخني", "d": "Our chef special masterpiece! black lentils, patiently simmered overnight with tomato puree and garlic, then finished with rich cream and butter", "p": 350, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5cae14e7-f9e2-4427-a5f4-abdfc10f75a2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5cae14e7-f9e2-4427-a5f4-abdfc10f75a2.jpg", "img": "023", "lt": 203}, {"n": "بطاطس كاري", "d": "A light, tangy potato curry simmered in a spiced tomato sauce", "p": 240, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/aa9ae645-14b3-432d-ac11-ed8d3b45aae0.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/aa9ae645-14b3-432d-ac11-ed8d3b45aae0.jpg", "img": "024", "lt": 203}, {"n": "بطاطس كمون", "d": "A timeless and delicious combination of potatoes and jeera (cumin). Golden-brown potatoes are pan-fried with whole roasted cumin seeds", "p": 220, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1d7c6934-eef6-46de-b139-de2aa86e9bb6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1d7c6934-eef6-46de-b139-de2aa86e9bb6.jpg", "img": "025", "lt": 203}, {"n": "باينجان بهارتا", "d": "Mashed eggplant cooked with green peas, garlic, and fresh coriander", "p": 290, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/e7a1e098-0fd1-4a29-b3e9-593faf88f1c8.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/e7a1e098-0fd1-4a29-b3e9-593faf88f1c8.jpg", "img": "026", "lt": 197}]}, {"section": "ارز", "items": [{"n": "جمبري برياني", "d": "A festive, fragrant dish of layered basmati rice, perfectly spiced shrimp, the shrimp is marinated in yogurt and a blend of herbs, then slow-cooked with the rice for maximum aroma, flavor", "p": 725, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "برياني دجاج", "d": "Aromatic basmati rice layered and slow-cooked with tender chicken and exotic Indian spices. A flavorful journey", "p": 485, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/213cf97a-b447-47e3-92ef-93419f7e14de.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/213cf97a-b447-47e3-92ef-93419f7e14de.jpg", "img": "027", "lt": 210}, {"n": "برياني لحم", "d": "Rich basmati rice, lovingly slow-cooked with succulent lamb and a fragrant medley of spices", "p": 800, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/002fb0d0-9aad-44a5-8746-5923bbfbdb21.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/002fb0d0-9aad-44a5-8746-5923bbfbdb21.jpg", "img": "028", "lt": 210}, {"n": "برياني خضروات", "d": "A vibrant, aromatic basmati rice dish featuring a colorful combination of fresh vegetables", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5b0a4be6-2757-46b3-b66a-286af6340c41.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5b0a4be6-2757-46b3-b66a-286af6340c41.jpg", "img": "029", "lt": 207}, {"n": "برياني سادة", "d": "A simple and aromatic basmati rice dish, slow-cooked with whole spices for a light", "p": 165, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4386ad70-baf7-4cce-bd97-1b571dd38964.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4386ad70-baf7-4cce-bd97-1b571dd38964.jpg", "img": "030", "lt": 210}, {"n": "رز أبيض", "d": "Perfectly boiled basmati rice, served plain to humbly complement any of our delicious curries", "p": 85, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5410fd7c-596d-4218-9bca-07421083f2e3.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5410fd7c-596d-4218-9bca-07421083f2e3.jpg", "img": "031", "lt": 213}]}, {"section": "خبز", "items": [{"n": "روتي تنوري", "d": "", "p": 40, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/040b2606-ef6f-4e44-ad6d-5f9866960cee.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/040b2606-ef6f-4e44-ad6d-5f9866960cee.jpg", "img": "032", "lt": 211}, {"n": "نان عادي بالثوم والزبدة", "d": "", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/da0bc731-bd76-4d68-be11-2c58fc8b0772.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/da0bc731-bd76-4d68-be11-2c58fc8b0772.jpg", "img": "033", "lt": 212}, {"n": "براثا محشوة بالبطاطس", "d": "A flavorful bread generously stuffed with spiced potatoes", "p": 75, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4185a6a2-a9ab-4f6f-abdb-344d0d7ff5d5.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4185a6a2-a9ab-4f6f-abdb-344d0d7ff5d5.jpg", "img": "034", "lt": 209}, {"n": "براثا لاشا", "d": "", "p": 65, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c4b9b53f-9a12-486c-9f87-65ad2689aa31.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c4b9b53f-9a12-486c-9f87-65ad2689aa31.jpg", "img": "035", "lt": 203}, {"n": "كولشا محشوة", "d": "Soft white flour bread generously stuffed with spiced potatoes, paneer, and onion masala", "p": 90, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a3e61305-eba6-4d18-868e-7cedb04155e5.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a3e61305-eba6-4d18-868e-7cedb04155e5.jpg", "img": "036", "lt": 209}, {"n": "نان باللحم المفروم", "d": "Freshly baked naan, deliciously stuffed with flavorful minced meat filling", "p": 150, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/115550a5-3199-4c91-90bc-0b655fa75bdb.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/115550a5-3199-4c91-90bc-0b655fa75bdb.jpg", "img": "037", "lt": 201}, {"n": "بوري", "d": "", "p": 35, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/df9bdce9-f51f-4fd2-8040-cc75648c8fed.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/df9bdce9-f51f-4fd2-8040-cc75648c8fed.jpg", "img": "038", "lt": 210}, {"n": "خبز نان سادة", "d": "", "p": 40, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "حلويات", "items": [{"n": "جولاب جامون", "d": "A beloved Indian sweet that will melt your heart! Soft, fried dumplings soaked in warm, fragrant sugar syrup", "p": 145, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/289591ce-8080-4abf-a2a1-c4260a10ed54.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/289591ce-8080-4abf-a2a1-c4260a10ed54.jpg", "img": "039", "lt": 199}]}, {"section": "كومبو", "items": [{"n": "وجبة نباتية", "d": "A comforting trio of Dal Makhani, Plain Biryani, Palak Paneer, your choice of bread, and a sweet Gulab Jamun", "p": 1200, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/94f72233-ba63-4e89-bb05-510276b213f4.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/94f72233-ba63-4e89-bb05-510276b213f4.jpg", "img": "040", "lt": 193}, {"n": "طبق الدجاج", "d": "Pick your protein: Butter Chicken or Dhaniya Murgh! Served with Chawal, Plain Naan, and Gulab Jamun", "p": 800, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0c29b307-7419-4b0b-ab99-cd26b48cab2b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0c29b307-7419-4b0b-ab99-cd26b48cab2b.jpg", "img": "041", "lt": 194}, {"n": "وجبة المَهَراجا", "d": "Savor lamb rogan josh, vegetable biryani, a samosa, dal makhani, a buttery naan, and a sweet gulab jamun", "p": 1400, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c5ebd18c-c5fa-4343-af6b-fa509b2d3fa2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c5ebd18c-c5fa-4343-af6b-fa509b2d3fa2.jpg", "img": "042", "lt": 193}, {"n": "وجبة التنور الخاصة", "d": "Experience chicken tikka, lamb seekh kebab, paneer tikka, biryani, garlic naan, and a sweet gulab jamun", "p": 1050, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "جمبرى كومبو", "d": "Shrimp masalaserved with chawal, plain naan and gulab jamun", "p": 1100, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "صوصات", "items": [{"n": "الرايتا", "d": "", "p": 17, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "صوص التمر الهندي", "d": "", "p": 17, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "صوص النعناع", "d": "", "p": 17, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "لمخللات الهندية", "d": "", "p": 17, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "صوص فلفل احمر", "d": "", "p": 17, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "صوصات الفاكهة الموسمية", "d": "", "p": 17, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "مشروبات", "items": [{"n": "بيبسى", "d": "", "p": 57, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/40c65644-70fd-4193-97f4-dd1a6681901c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/40c65644-70fd-4193-97f4-dd1a6681901c.jpg", "img": "043", "lt": 224}, {"n": "سفن اب", "d": "", "p": 57, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1ab52d6b-dad7-44e1-b53d-5d565b7a77f3.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1ab52d6b-dad7-44e1-b53d-5d565b7a77f3.jpg", "img": "044", "lt": 229}]}], "og": true, "phone": "01515315426"}
+{
+ "slug": "hindi",
+ "name": "Hindi",
+ "name_en": "HINDI",
+ "cuisine": "مأكولات هندية",
+ "cuisine_en": "INDIAN",
+ "city": "القاهرة",
+ "ig": "",
+ "sections": [
+  {
+   "section": "مقبلات",
+   "items": [
+    {
+     "n": "جمبري باكورا",
+     "d": "Tender, juicy shrimp coated in a vibrant batter of finely ground chickpea flour, perfectly deep-fried to achieve a delightful crunch on the outside",
+     "p": 585,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/49bcea41-b21d-472b-9b5f-630ee467abad.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/49bcea41-b21d-472b-9b5f-630ee467abad.jpg",
+     "img": "001",
+     "lt": 220
+    },
+    {
+     "n": "سمبوسة",
+     "d": "A hug in a crispy, golden pastry, filled with spiced potatoes and peas",
+     "p": 125,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f556375e-b9f7-4396-a585-15c057a30090.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f556375e-b9f7-4396-a585-15c057a30090.jpg",
+     "img": "002",
+     "lt": 200
+    },
+    {
+     "n": "باكورا البانير",
+     "d": "Our homemade paneer cheese, delicately seasoned and fried to golden, vegetarian bliss",
+     "p": 275,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ca3feb7c-e910-4c3e-88ca-6b37e7278e9c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ca3feb7c-e910-4c3e-88ca-6b37e7278e9c.jpg",
+     "img": "003",
+     "lt": 198
+    },
+    {
+     "n": "باكورا الدجاج",
+     "d": "Tender chicken slices, playfully deep-fried in our special spiced batter. A burst of happiness",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c72cd50e-4150-433a-a3e6-dd584800866e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c72cd50e-4150-433a-a3e6-dd584800866e.jpg",
+     "img": "004",
+     "lt": 197
+    }
+   ]
+  },
+  {
+   "section": "كاثي رول",
+   "items": [
+    {
+     "n": "رول جمبري تيكا كاثي",
+     "d": "Succulent shrimp pieces, perfectly seared with aromatic spices, rolled tightly in a crispy, layered paratha with chutney",
+     "p": 420,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "جمبري باكورا كاتي رول",
+     "d": "Fried shrimp marinated in a zesty blend of spices, wrapped in a flaky paratha with a flavorful drizzle of chutney",
+     "p": 450,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7612843a-ae85-4ca0-8d20-744a57fc44ef.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7612843a-ae85-4ca0-8d20-744a57fc44ef.jpg",
+     "img": "005",
+     "lt": 215
+    },
+    {
+     "n": "كاثي رول بالبانير",
+     "d": "Grilled paneer wrapped in an Indian bread with a chutney",
+     "p": 265,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bfff30f0-ad3e-406a-8fac-97f78705b603.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bfff30f0-ad3e-406a-8fac-97f78705b603.jpg",
+     "img": "006",
+     "lt": 208
+    },
+    {
+     "n": "كاثي رول دجاج",
+     "d": "Succulent grilled chicken, rolled up in an Indian bread with yogurt green chutney and tamarind sauces",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/963c3c1c-53b0-4e54-abd7-731b0e0c11cb.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/963c3c1c-53b0-4e54-abd7-731b0e0c11cb.jpg",
+     "img": "007",
+     "lt": 206
+    },
+    {
+     "n": "كاثي رول باللحم",
+     "d": "A mouthwatering lamb skeewer kebab wrapped in a freshly made Indian bread with a chutney",
+     "p": 340,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/94d0e50f-f012-41cd-bf47-9b539830fc2c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/94d0e50f-f012-41cd-bf47-9b539830fc2c.jpg",
+     "img": "008",
+     "lt": 206
+    },
+    {
+     "n": "كاثي رول بالدجاج و ازبدة",
+     "d": "",
+     "p": 330,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كاثي رول باللحم مكعبات",
+     "d": "",
+     "p": 480,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "تندورى",
+   "items": [
+    {
+     "n": "ما هي مورغ تيكا",
+     "d": "Tender, boneless chicken cubes marinated in a creamy and dreamy blend of cashews, cream cheese, and fresh cream. Roasted to perfection in our traditional tandoor oven",
+     "p": 385,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c3478625-7998-4e6c-8c88-4d7626865715.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c3478625-7998-4e6c-8c88-4d7626865715.jpg",
+     "img": "009",
+     "lt": 191
+    },
+    {
+     "n": "مورغ تيكا",
+     "d": "Succulent boneless chicken, marinated in creamy yogurt and our secret blend of spices, roasted to perfection in the tandoor oven",
+     "p": 385,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/cdd4e274-ce07-43d2-90d2-ee30654ecec1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/cdd4e274-ce07-43d2-90d2-ee30654ecec1.jpg",
+     "img": "010",
+     "lt": 189
+    },
+    {
+     "n": "تانجري كباب",
+     "d": "Juicy chicken drumsticks , lovingly marinated and roasted in the tandoor oven until incredibly tender and bursting with taste",
+     "p": 359,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/51b33d3d-39ce-4b2c-a02c-ecad23d69fbb.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/51b33d3d-39ce-4b2c-a02c-ecad23d69fbb.jpg",
+     "img": "011",
+     "lt": 192
+    },
+    {
+     "n": "ندوري مورغ",
+     "d": "1/2 chicken marinated with exotic Indian spices and cooked in a tandoor oven",
+     "p": 393,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/86497b2f-4a1c-4c1f-9e69-99287f271744.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/86497b2f-4a1c-4c1f-9e69-99287f271744.jpg",
+     "img": "012",
+     "lt": 192
+    },
+    {
+     "n": "سيخ كباب لحم",
+     "d": "Finely minced lamb, skillfully molded onto skewers and cooked in the tandoor for a smoky, aromatic delight",
+     "p": 540,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/cd5766a9-6e3b-4da8-97a1-3d9dac866ac4.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/cd5766a9-6e3b-4da8-97a1-3d9dac866ac4.jpg",
+     "img": "013",
+     "lt": 188
+    },
+    {
+     "n": "تيكا بانير",
+     "d": "Cubes of homemade paneer cheese marinated in yogurt and spices, char-grilled in the tandoor with bell peppers and onions",
+     "p": 385,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7662f382-b179-4bbe-8517-7c14fe1387ab.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7662f382-b179-4bbe-8517-7c14fe1387ab.jpg",
+     "img": "014",
+     "lt": 194
+    }
+   ]
+  },
+  {
+   "section": "اطباق رئيسية",
+   "items": [
+    {
+     "n": "طبق جمبري كاري",
+     "d": "Succulent shrimp simmered in a creamy, flavorful curry sauce, featuring coconut milk for a smooth texture and a balance of warm spices and mild heat. A classic, comforting dish.",
+     "p": 725,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/e2b2e8e5-ea13-4703-a55f-d4fe324253f1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/e2b2e8e5-ea13-4703-a55f-d4fe324253f1.jpg",
+     "img": "015",
+     "lt": 192
+    },
+    {
+     "n": "جمبري مسالا",
+     "d": "Succulent shrimp bathed in a symphony of fragrant spices like coriander, cumin, turmeric, ginger-garlic paste, a deeply flavorful sauce of pure comfort",
+     "p": 690,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8ba416f0-7605-4827-8b2d-07a3db1a10b1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8ba416f0-7605-4827-8b2d-07a3db1a10b1.jpg",
+     "img": "016",
+     "lt": 184
+    },
+    {
+     "n": "طبق دجاج بالزبدة",
+     "d": "Our signature superstar! Tender tandoor-roasted chicken in a rich, creamy tomato curry. A truly indulgent hug in a bowl",
+     "p": 470,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d0293e0b-8878-408e-b7af-76cc18f3133a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d0293e0b-8878-408e-b7af-76cc18f3133a.jpg",
+     "img": "017",
+     "lt": 199
+    },
+    {
+     "n": "طبق دجاج بالكزبرة",
+     "d": "A fragrant chicken dish cooked in a unique gravy with earthy coriander and a smooth cashew base",
+     "p": 470,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق مورغ ماسالا",
+     "d": "Succulent chicken bathed in a symphony of fragrant spices like coriander, cumin, turmeric, and ginger-garlic paste",
+     "p": 450,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c81ff4ed-510b-41de-8663-4f9a4b1ea2f1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c81ff4ed-510b-41de-8663-4f9a4b1ea2f1.jpg",
+     "img": "018",
+     "lt": 202
+    },
+    {
+     "n": "طبق روجان جوش",
+     "d": "A classic, aromatic lamb curry with tender lamb in a rich, savory gravy of tomatoes and caramelized brown onions",
+     "p": 660,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1c8b1d32-0185-4add-80af-b5422a7ca4ae.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1c8b1d32-0185-4add-80af-b5422a7ca4ae.jpg",
+     "img": "019",
+     "lt": 199
+    },
+    {
+     "n": "طبق فيندالو لحم",
+     "d": "For those who love a fiery thrill! A bold lamb curry bursting with exciting flavors from coconut and vinega",
+     "p": 625,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/be87aaee-de11-4d83-b621-9d099e6f441f.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/be87aaee-de11-4d83-b621-9d099e6f441f.jpg",
+     "img": "020",
+     "lt": 199
+    }
+   ]
+  },
+  {
+   "section": "أطباق نباتية",
+   "items": [
+    {
+     "n": "سبانخ مع بانير",
+     "d": "Creamy fresh spinach, perfectly flavored with garlic, cooked with our homemade paneer cheese",
+     "p": 350,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/e080ea92-c99d-415b-9be4-87be9006b3ed.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/e080ea92-c99d-415b-9be4-87be9006b3ed.jpg",
+     "img": "021",
+     "lt": 197
+    },
+    {
+     "n": "دال تدكا",
+     "d": "A house delicacy that feels like a warm embrace! Delicately seasoned yellow lentils",
+     "p": 205,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/926feba8-d6c2-4ec8-9697-645213754e4b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/926feba8-d6c2-4ec8-9697-645213754e4b.jpg",
+     "img": "022",
+     "lt": 203
+    },
+    {
+     "n": "دال ماخني",
+     "d": "Our chef special masterpiece! black lentils, patiently simmered overnight with tomato puree and garlic, then finished with rich cream and butter",
+     "p": 350,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5cae14e7-f9e2-4427-a5f4-abdfc10f75a2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5cae14e7-f9e2-4427-a5f4-abdfc10f75a2.jpg",
+     "img": "023",
+     "lt": 203
+    },
+    {
+     "n": "بطاطس كاري",
+     "d": "A light, tangy potato curry simmered in a spiced tomato sauce",
+     "p": 240,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/aa9ae645-14b3-432d-ac11-ed8d3b45aae0.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/aa9ae645-14b3-432d-ac11-ed8d3b45aae0.jpg",
+     "img": "024",
+     "lt": 203
+    },
+    {
+     "n": "بطاطس كمون",
+     "d": "A timeless and delicious combination of potatoes and jeera (cumin). Golden-brown potatoes are pan-fried with whole roasted cumin seeds",
+     "p": 220,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1d7c6934-eef6-46de-b139-de2aa86e9bb6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1d7c6934-eef6-46de-b139-de2aa86e9bb6.jpg",
+     "img": "025",
+     "lt": 203
+    },
+    {
+     "n": "باينجان بهارتا",
+     "d": "Mashed eggplant cooked with green peas, garlic, and fresh coriander",
+     "p": 290,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/e7a1e098-0fd1-4a29-b3e9-593faf88f1c8.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/e7a1e098-0fd1-4a29-b3e9-593faf88f1c8.jpg",
+     "img": "026",
+     "lt": 197
+    }
+   ]
+  },
+  {
+   "section": "ارز",
+   "items": [
+    {
+     "n": "جمبري برياني",
+     "d": "A festive, fragrant dish of layered basmati rice, perfectly spiced shrimp, the shrimp is marinated in yogurt and a blend of herbs, then slow-cooked with the rice for maximum aroma, flavor",
+     "p": 725,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "برياني دجاج",
+     "d": "Aromatic basmati rice layered and slow-cooked with tender chicken and exotic Indian spices. A flavorful journey",
+     "p": 485,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/213cf97a-b447-47e3-92ef-93419f7e14de.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/213cf97a-b447-47e3-92ef-93419f7e14de.jpg",
+     "img": "027",
+     "lt": 210
+    },
+    {
+     "n": "برياني لحم",
+     "d": "Rich basmati rice, lovingly slow-cooked with succulent lamb and a fragrant medley of spices",
+     "p": 800,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/002fb0d0-9aad-44a5-8746-5923bbfbdb21.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/002fb0d0-9aad-44a5-8746-5923bbfbdb21.jpg",
+     "img": "028",
+     "lt": 210
+    },
+    {
+     "n": "برياني خضروات",
+     "d": "A vibrant, aromatic basmati rice dish featuring a colorful combination of fresh vegetables",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5b0a4be6-2757-46b3-b66a-286af6340c41.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5b0a4be6-2757-46b3-b66a-286af6340c41.jpg",
+     "img": "029",
+     "lt": 207
+    },
+    {
+     "n": "برياني سادة",
+     "d": "A simple and aromatic basmati rice dish, slow-cooked with whole spices for a light",
+     "p": 165,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4386ad70-baf7-4cce-bd97-1b571dd38964.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4386ad70-baf7-4cce-bd97-1b571dd38964.jpg",
+     "img": "030",
+     "lt": 210
+    },
+    {
+     "n": "رز أبيض",
+     "d": "Perfectly boiled basmati rice, served plain to humbly complement any of our delicious curries",
+     "p": 85,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5410fd7c-596d-4218-9bca-07421083f2e3.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5410fd7c-596d-4218-9bca-07421083f2e3.jpg",
+     "img": "031",
+     "lt": 213
+    }
+   ]
+  },
+  {
+   "section": "خبز",
+   "items": [
+    {
+     "n": "روتي تنوري",
+     "d": "",
+     "p": 40,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/040b2606-ef6f-4e44-ad6d-5f9866960cee.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/040b2606-ef6f-4e44-ad6d-5f9866960cee.jpg",
+     "img": "032",
+     "lt": 211
+    },
+    {
+     "n": "نان عادي بالثوم والزبدة",
+     "d": "",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/da0bc731-bd76-4d68-be11-2c58fc8b0772.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/da0bc731-bd76-4d68-be11-2c58fc8b0772.jpg",
+     "img": "033",
+     "lt": 212
+    },
+    {
+     "n": "براثا محشوة بالبطاطس",
+     "d": "A flavorful bread generously stuffed with spiced potatoes",
+     "p": 75,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4185a6a2-a9ab-4f6f-abdb-344d0d7ff5d5.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4185a6a2-a9ab-4f6f-abdb-344d0d7ff5d5.jpg",
+     "img": "034",
+     "lt": 209
+    },
+    {
+     "n": "براثا لاشا",
+     "d": "",
+     "p": 65,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c4b9b53f-9a12-486c-9f87-65ad2689aa31.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c4b9b53f-9a12-486c-9f87-65ad2689aa31.jpg",
+     "img": "035",
+     "lt": 203
+    },
+    {
+     "n": "كولشا محشوة",
+     "d": "Soft white flour bread generously stuffed with spiced potatoes, paneer, and onion masala",
+     "p": 90,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a3e61305-eba6-4d18-868e-7cedb04155e5.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a3e61305-eba6-4d18-868e-7cedb04155e5.jpg",
+     "img": "036",
+     "lt": 209
+    },
+    {
+     "n": "نان باللحم المفروم",
+     "d": "Freshly baked naan, deliciously stuffed with flavorful minced meat filling",
+     "p": 150,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/115550a5-3199-4c91-90bc-0b655fa75bdb.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/115550a5-3199-4c91-90bc-0b655fa75bdb.jpg",
+     "img": "037",
+     "lt": 201
+    },
+    {
+     "n": "بوري",
+     "d": "",
+     "p": 35,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/df9bdce9-f51f-4fd2-8040-cc75648c8fed.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/df9bdce9-f51f-4fd2-8040-cc75648c8fed.jpg",
+     "img": "038",
+     "lt": 210
+    },
+    {
+     "n": "خبز نان سادة",
+     "d": "",
+     "p": 40,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "حلويات",
+   "items": [
+    {
+     "n": "جولاب جامون",
+     "d": "A beloved Indian sweet that will melt your heart! Soft, fried dumplings soaked in warm, fragrant sugar syrup",
+     "p": 145,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/289591ce-8080-4abf-a2a1-c4260a10ed54.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/289591ce-8080-4abf-a2a1-c4260a10ed54.jpg",
+     "img": "039",
+     "lt": 199
+    }
+   ]
+  },
+  {
+   "section": "كومبو",
+   "items": [
+    {
+     "n": "وجبة نباتية",
+     "d": "A comforting trio of Dal Makhani, Plain Biryani, Palak Paneer, your choice of bread, and a sweet Gulab Jamun",
+     "p": 1200,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/94f72233-ba63-4e89-bb05-510276b213f4.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/94f72233-ba63-4e89-bb05-510276b213f4.jpg",
+     "img": "040",
+     "lt": 193
+    },
+    {
+     "n": "طبق الدجاج",
+     "d": "Pick your protein: Butter Chicken or Dhaniya Murgh! Served with Chawal, Plain Naan, and Gulab Jamun",
+     "p": 800,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0c29b307-7419-4b0b-ab99-cd26b48cab2b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0c29b307-7419-4b0b-ab99-cd26b48cab2b.jpg",
+     "img": "041",
+     "lt": 194
+    },
+    {
+     "n": "وجبة المَهَراجا",
+     "d": "Savor lamb rogan josh, vegetable biryani, a samosa, dal makhani, a buttery naan, and a sweet gulab jamun",
+     "p": 1400,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c5ebd18c-c5fa-4343-af6b-fa509b2d3fa2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c5ebd18c-c5fa-4343-af6b-fa509b2d3fa2.jpg",
+     "img": "042",
+     "lt": 193
+    },
+    {
+     "n": "وجبة التنور الخاصة",
+     "d": "Experience chicken tikka, lamb seekh kebab, paneer tikka, biryani, garlic naan, and a sweet gulab jamun",
+     "p": 1050,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "جمبرى كومبو",
+     "d": "Shrimp masalaserved with chawal, plain naan and gulab jamun",
+     "p": 1100,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "صوصات",
+   "items": [
+    {
+     "n": "الرايتا",
+     "d": "",
+     "p": 17,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "صوص التمر الهندي",
+     "d": "",
+     "p": 17,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "صوص النعناع",
+     "d": "",
+     "p": 17,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "لمخللات الهندية",
+     "d": "",
+     "p": 17,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "صوص فلفل احمر",
+     "d": "",
+     "p": 17,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "صوصات الفاكهة الموسمية",
+     "d": "",
+     "p": 17,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "مشروبات",
+   "items": [
+    {
+     "n": "بيبسى",
+     "d": "",
+     "p": 57,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/40c65644-70fd-4193-97f4-dd1a6681901c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/40c65644-70fd-4193-97f4-dd1a6681901c.jpg",
+     "img": "043",
+     "lt": 224
+    },
+    {
+     "n": "سفن اب",
+     "d": "",
+     "p": 57,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1ab52d6b-dad7-44e1-b53d-5d565b7a77f3.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1ab52d6b-dad7-44e1-b53d-5d565b7a77f3.jpg",
+     "img": "044",
+     "lt": 229
+    }
+   ]
+  }
+ ],
+ "og": true,
+ "phone": "01515315426"
+}

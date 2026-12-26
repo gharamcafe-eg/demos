@@ -1,1 +1,1565 @@
-{"slug": "gawa-sushi", "name": "Gawa Sushi", "name_en": "GAWA SUSHI", "cuisine": "سوشي", "cuisine_en": "SUSHI", "city": "cairo", "ig": "", "sections": [{"section": "أحسن الأطباق", "items": [{"n": "كومبو 16 قطعة", "d": "4 pink lady, 4 crispy, 4 California and 4 hot gold", "p": 360, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/975b53d8-2b0f-4600-95b5-bfe21ff33532.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/975b53d8-2b0f-4600-95b5-bfe21ff33532.jpg", "img": "001", "lt": 44}, {"n": "كومبو 40 قطعة", "d": "4 super shrimp, 4 crispy, 4 pink lady, 6 hoso salmon, 4 hot gold, 6 hot lemon, 5 hot spider, 4 California, 1 nigiri salmon, 1 nigiri crab and shrimp Bangkok", "p": 870, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/999de4a5-7cf6-43c7-b243-8b5939cb5c09.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/999de4a5-7cf6-43c7-b243-8b5939cb5c09.jpg", "img": "002", "lt": 59}, {"n": "كومبو 25 قطعة", "d": "4 pink lady, 4 crispy, 4 California, 4 Philadelphia, 6 hoso shrimp tamoura, 1 nigiri salmon, 1 nigiri shrimp and 1 nigiri crab", "p": 555, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fe91a334-c697-41fb-ac6d-61f47ceb4267.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fe91a334-c697-41fb-ac6d-61f47ceb4267.jpg", "img": "003", "lt": 47}, {"n": "رول فيلاديلفيا", "d": "Cream cheese, avocado, smoked salmon, salmon with teriyaki sauce and white sesame seeds", "p": 160, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/db9197e4-2351-4dbf-ae00-16c006ea53bc.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/db9197e4-2351-4dbf-ae00-16c006ea53bc.jpg", "img": "004", "lt": 234}, {"n": "رول هوت فولكانو", "d": "Fried shrimp, crab meat and cream cheese, topped with smoked salmon, cheddar cheese and crunchy layer of Bankok", "p": 160, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3f6d5e27-def4-4b78-971d-205e5fc48500.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3f6d5e27-def4-4b78-971d-205e5fc48500.jpg", "img": "005", "lt": 233}, {"n": "رول هوت ديناميت", "d": "Salmon, cheese topped with salmon", "p": 165, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1283a5e8-12e8-43c8-8ae3-a83952789438.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1283a5e8-12e8-43c8-8ae3-a83952789438.jpg", "img": "006", "lt": 228}, {"n": "نودلز مشكل خضروات", "d": "Noodles with mixed vegetables", "p": 144, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/05653689-75e5-466a-aac4-ff16ac17c20d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/05653689-75e5-466a-aac4-ff16ac17c20d.jpg", "img": "007", "lt": 217}, {"n": "رول هوت بانكوك", "d": "Shrimp tempura, cream cheese served with lemon mayo and teriyaki", "p": 145, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/984df0fd-4c8c-4b8a-8558-cf7215e4e631.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/984df0fd-4c8c-4b8a-8558-cf7215e4e631.jpg", "img": "008", "lt": 231}, {"n": "رول هوت ليمون", "d": "Salmon, crab and cream cheese covered with crunchy layer Bankok or tempura, served with spicy mayo", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2b25cd4e-f823-4ffe-88ba-36a59e149420.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2b25cd4e-f823-4ffe-88ba-36a59e149420.jpg", "img": "009", "lt": 226}, {"n": "نودلز تمبورا", "d": "Noodles with mixed vegetables and shrimp tempura", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/16346903-0a3a-4c51-b85f-3da2b41cbf2b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/16346903-0a3a-4c51-b85f-3da2b41cbf2b.jpg", "img": "010", "lt": 212}]}, {"section": "الشوربة", "items": [{"n": "شوربة ميسو", "d": "Soy beans soup, spring onion, tofu and wakame", "p": 145, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3d5e061d-1cbe-489b-9b53-172c81212a2d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3d5e061d-1cbe-489b-9b53-172c81212a2d.jpg", "img": "011", "lt": 217}, {"n": "شوربة توم يام", "d": "Sushi shrimp, crab, octopus, squid, onion, mushroom, lemongrass, fresh ginger", "p": 175, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/28580a6a-3434-4d28-8f31-b1eebc768ac2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/28580a6a-3434-4d28-8f31-b1eebc768ac2.jpg", "img": "012", "lt": 219}, {"n": "شوربة جاوا", "d": "salmon, mushroom, onion with butter cooking cream", "p": 215, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ddf435e5-59fd-46a6-b495-9ff14ad68fe3.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ddf435e5-59fd-46a6-b495-9ff14ad68fe3.jpg", "img": "013", "lt": 218}, {"n": "شوربة تونجا جاي", "d": "shrimp, squid, octopus, onion, mushroom, coconut milk, lemongrass, fresh ginger, perfect yam paste", "p": 240, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "شوربة نودلز بالبيض", "d": "Egg noodles mixed with vegetables", "p": 215, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "السلطات", "items": [{"n": "سلطة كابوريا و جمبري", "d": "Crab, mayonnaise, caviar, cucumber and carrots", "p": 150, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/13490580-311e-4de9-b790-23237c27a9a3.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/13490580-311e-4de9-b790-23237c27a9a3.jpg", "img": "014", "lt": 239}, {"n": "سلطة سلمون تارتار", "d": "Salmon cubes, avocado, cucumber with ginger soy dressing", "p": 175, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9a9778fb-b776-42b5-bb8f-ffec32e749ae.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9a9778fb-b776-42b5-bb8f-ffec32e749ae.jpg", "img": "015", "lt": 232}, {"n": "سلطة سلمون كرانشي", "d": "Salmon, avocado, caviar, spicy mayo and crunchy spring", "p": 175, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7bb75270-3180-4632-9a2a-8ebc951f13ea.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7bb75270-3180-4632-9a2a-8ebc951f13ea.jpg", "img": "016", "lt": 237}, {"n": "سلطة جوا", "d": "Glass noodles, 4 pieces grill salmon, 4 pieces crab, 3 pieces boiled shrimp and red sauce", "p": 195, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "سلطة جمبري تايلندي", "d": "Bankok shrimp, carrot beet and red sauce", "p": 175, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "المقبلات", "items": [{"n": "جمبري مايونيز حار", "d": "Shrimp tempura, served with spicy mayo and caviar", "p": 200, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c800b3c2-351d-48a5-bf7d-03c87399f3e8.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c800b3c2-351d-48a5-bf7d-03c87399f3e8.jpg", "img": "017", "lt": 240}, {"n": "كابوريا شيدر", "d": "Mix cheese, beef bacon and crab, served with Gawa sauce", "p": 200, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6bbe678d-de70-4a1f-a235-8e1fecfe9409.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6bbe678d-de70-4a1f-a235-8e1fecfe9409.jpg", "img": "018", "lt": 241}, {"n": "جمبري مقلي", "d": "Shrimp and smoked salmon, rolled with cheddar cheese, served with Gawa sauce", "p": 250, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/230f7f43-5d57-4380-84e2-786ffb7a271a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/230f7f43-5d57-4380-84e2-786ffb7a271a.jpg", "img": "019", "lt": 241}, {"n": "باجا", "d": "Shrimp and smoked salmon, rolled with cheddar cheese, beef bacon and rice, served with sweet and sour sauce", "p": 230, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d043137b-7ce1-4a02-b21e-1444cda3df97.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d043137b-7ce1-4a02-b21e-1444cda3df97.jpg", "img": "020", "lt": 233}, {"n": "كنافة شريمب", "d": "Shrimp, konafa, served with sweet chili sauce", "p": 230, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/62956d4d-c76e-41c9-a46b-c5b08042b9bb.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/62956d4d-c76e-41c9-a46b-c5b08042b9bb.jpg", "img": "021", "lt": 115}, {"n": "سبرينج رولز بالخضار", "d": "Cabbage, carrot, onion, served with sweet chili sauce", "p": 135, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/99b537b2-44e1-41ae-b733-0e07dbb65fa7.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/99b537b2-44e1-41ae-b733-0e07dbb65fa7.jpg", "img": "022", "lt": 173}, {"n": "شريمب بونبون", "d": "Minced shrimp, green onion, served with sweet chili sauce", "p": 215, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "سبرينج رولز جمبري", "d": "Shrimp, oyster sauce, served with sweet chili sauce", "p": 200, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/55578bb8-75d8-4a4c-9cea-93fa2182df6b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/55578bb8-75d8-4a4c-9cea-93fa2182df6b.jpg", "img": "023", "lt": 173}]}, {"section": "النودلز", "items": [{"n": "نودلز تمبورا", "d": "Noodles with mixed vegetables and shrimp tempura", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/16346903-0a3a-4c51-b85f-3da2b41cbf2b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/16346903-0a3a-4c51-b85f-3da2b41cbf2b.jpg", "img": "010", "lt": 212}, {"n": "نودلز مشكل خضروات", "d": "Noodles with mixed vegetables", "p": 144, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/05653689-75e5-466a-aac4-ff16ac17c20d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/05653689-75e5-466a-aac4-ff16ac17c20d.jpg", "img": "007", "lt": 217}]}, {"section": "نيجيري", "items": [{"n": "نيجيري جمبري", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/24246967-d6da-4388-979b-873275e075b8.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/24246967-d6da-4388-979b-873275e075b8.jpg", "img": "024", "lt": 243}, {"n": "نيجيري سلمون", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7c44a532-05b5-484b-a96e-7ac27c8afc7a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7c44a532-05b5-484b-a96e-7ac27c8afc7a.jpg", "img": "025", "lt": 240}, {"n": "نيجيري تونة", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6e370248-93e7-4d47-bb20-ae08651ba20c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6e370248-93e7-4d47-bb20-ae08651ba20c.jpg", "img": "026", "lt": 238}, {"n": "نيجيري سلمون مدخن", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2b971494-21bf-48a0-8147-b4c6e23a9d30.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2b971494-21bf-48a0-8147-b4c6e23a9d30.jpg", "img": "027", "lt": 243}, {"n": "نيجيري سلمون جبنة شيدر", "d": "", "p": 50, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/37a89499-08b9-4970-9dd2-830f995b3f8e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/37a89499-08b9-4970-9dd2-830f995b3f8e.jpg", "img": "028", "lt": 237}, {"n": "نيجيري جمبري بانكوك مقلي", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/87ab4291-0413-48c1-8ea9-3ae3efe223f4.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/87ab4291-0413-48c1-8ea9-3ae3efe223f4.jpg", "img": "029", "lt": 225}, {"n": "نيجيري سلمون كاتسو مقلي", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3ddfb259-ca2d-4e81-8c94-f92247357c58.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3ddfb259-ca2d-4e81-8c94-f92247357c58.jpg", "img": "030", "lt": 227}, {"n": "نيجيري أصابع كابوريا", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/61a996ba-c8ee-4cab-a0a3-e194e2a81f38.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/61a996ba-c8ee-4cab-a0a3-e194e2a81f38.jpg", "img": "031", "lt": 235}, {"n": "نيجيري أخطبوط", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4bcf1451-ed28-4b1e-bf3e-4a2876a25ba5.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4bcf1451-ed28-4b1e-bf3e-4a2876a25ba5.jpg", "img": "032", "lt": 232}, {"n": "نيجيري سبيط", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/22e11c3e-dfce-4405-9cce-1eb072c4b58c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/22e11c3e-dfce-4405-9cce-1eb072c4b58c.jpg", "img": "033", "lt": 240}, {"n": "نيجيري سمك أبيض", "d": "", "p": 45, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8f0bacba-c5b9-445d-92cb-b6b555562652.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8f0bacba-c5b9-445d-92cb-b6b555562652.jpg", "img": "034", "lt": 242}, {"n": "نيجيري ثعابين", "d": "", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/596cdc11-3633-4584-9450-354764105063.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/596cdc11-3633-4584-9450-354764105063.jpg", "img": "035", "lt": 231}, {"n": "نيجيري سلمون تاتاكي", "d": "", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/aa66c626-bb0b-41f3-92cb-1dffca50307a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/aa66c626-bb0b-41f3-92cb-1dffca50307a.jpg", "img": "036", "lt": 242}, {"n": "نيجيري تونة تاتاكي", "d": "", "p": 60, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d647e119-9d35-4423-9e47-0a736accb4f5.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d647e119-9d35-4423-9e47-0a736accb4f5.jpg", "img": "037", "lt": 238}]}, {"section": "الساشيمي", "items": [{"n": "سلمون ساشيمي", "d": "", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ec482aba-661e-4367-91be-cf80c74a54db.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ec482aba-661e-4367-91be-cf80c74a54db.jpg", "img": "038", "lt": 219}, {"n": "تونة ساشيمي", "d": "", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4605845c-5c5d-468a-a5b2-1e26c08bd138.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4605845c-5c5d-468a-a5b2-1e26c08bd138.jpg", "img": "039", "lt": 232}, {"n": "سبيط ساشيمي", "d": "", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d969d7a6-a9ed-4968-a483-e99da7e3681d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d969d7a6-a9ed-4968-a483-e99da7e3681d.jpg", "img": "040", "lt": 231}, {"n": "سمك أبيض ساشيمي", "d": "", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b36a8148-00fb-4a8a-9714-eb55124c0ebd.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b36a8148-00fb-4a8a-9714-eb55124c0ebd.jpg", "img": "041", "lt": 229}, {"n": "أخطبوط ساشيمي", "d": "", "p": 180, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "سلمون تاتاكي ساشيمي", "d": "", "p": 180, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "تونة تاتاكي ساشيمي", "d": "", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2163c46d-977f-4741-9429-003a8aed9cb5.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2163c46d-977f-4741-9429-003a8aed9cb5.jpg", "img": "042", "lt": 181}, {"n": "رول ساشيمي", "d": "Crab, tuna, shrimp, salmon, caviar, lemon and green onions", "p": 310, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f696a79c-ccfd-4ac6-aef1-16d973ad4845.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f696a79c-ccfd-4ac6-aef1-16d973ad4845.jpg", "img": "043", "lt": 225}]}, {"section": "الأوشي سوشي", "items": [{"n": "سلمون أوشي", "d": "", "p": 108, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/78a2de2c-19e8-41d1-86c4-9b1e91b7e063.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/78a2de2c-19e8-41d1-86c4-9b1e91b7e063.jpg", "img": "044", "lt": 224}, {"n": "تونة أوشي", "d": "", "p": 108, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7ddce2c8-c6c5-4adc-8e31-42d52419f0d1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7ddce2c8-c6c5-4adc-8e31-42d52419f0d1.jpg", "img": "045", "lt": 219}, {"n": "جمبري أوشي", "d": "", "p": 122, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1db134d5-bb27-4725-8a47-2336323ded22.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1db134d5-bb27-4725-8a47-2336323ded22.jpg", "img": "046", "lt": 223}, {"n": "جمبري تمبورا أوشي", "d": "", "p": 108, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fd715366-3bd7-4b44-93c6-4e58e57c1373.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fd715366-3bd7-4b44-93c6-4e58e57c1373.jpg", "img": "047", "lt": 223}, {"n": "تونة حارة فاير أوشي", "d": "", "p": 122, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9c49cba7-5d22-4efa-9696-d6f62368a276.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9c49cba7-5d22-4efa-9696-d6f62368a276.jpg", "img": "048", "lt": 222}, {"n": "سلمون مدخن أوشي", "d": "", "p": 122, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5333c9f5-a528-4cb2-93bb-bc60fd483ee2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5333c9f5-a528-4cb2-93bb-bc60fd483ee2.jpg", "img": "049", "lt": 226}, {"n": "سلمون كاتسو أوشي", "d": "", "p": 151, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bf86a281-29d3-4c8b-acd5-be96fc9dd452.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bf86a281-29d3-4c8b-acd5-be96fc9dd452.jpg", "img": "050", "lt": 221}]}, {"section": "السبيشيال أورا", "items": [{"n": "رول بازوكا", "d": "Salmon, shrimp. avocado, cream cheese topped seared salmon", "p": 210, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6e3e3a06-7ec0-4ab2-bc7d-9d8cb62c0598.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6e3e3a06-7ec0-4ab2-bc7d-9d8cb62c0598.jpg", "img": "051", "lt": 238}, {"n": "رول كرسبي فيلي", "d": "Shrimp tempura, cream cheese and avocado wrapped with crispy rice and smoked salmon", "p": 155, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/08c466ad-147f-446b-9cf7-9c049aae3be7.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/08c466ad-147f-446b-9cf7-9c049aae3be7.jpg", "img": "052", "lt": 236}, {"n": "رول بورتو", "d": "Smoked salmon, avocado, colored pepper and cream cheese, served with spicy mayonnaise", "p": 160, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5e298b50-b0b3-4755-a80a-0cf21bacba7c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5e298b50-b0b3-4755-a80a-0cf21bacba7c.jpg", "img": "053", "lt": 236}, {"n": "رول نيو ستايل كاليفورنيا", "d": "Crab sticks, cucumber, avocado, caviar", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3cd26221-6fc6-4c29-ba1c-2445c0f53cbd.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3cd26221-6fc6-4c29-ba1c-2445c0f53cbd.jpg", "img": "054", "lt": 220}, {"n": "رول قاروص فاير", "d": "Shrimp, avocado, cheese and spicy white fish", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6b3c468d-f37c-4a6b-b39e-4675ca4a25bf.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6b3c468d-f37c-4a6b-b39e-4675ca4a25bf.jpg", "img": "055", "lt": 227}, {"n": "رول باست جمبري و كابوريا", "d": "Crab sticks, cucumber, shrimp paste with spicy mayonnaise", "p": 165, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f306448e-0a9e-434e-b0e8-51415ffe5bd1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f306448e-0a9e-434e-b0e8-51415ffe5bd1.jpg", "img": "056", "lt": 232}, {"n": "رول سمر", "d": "Shrimp, cream cheese, avocado, salmon and cucumber", "p": 210, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/36ca8b82-daff-4c62-be81-55496c80be78.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/36ca8b82-daff-4c62-be81-55496c80be78.jpg", "img": "057", "lt": 234}, {"n": "رول جاوا كاكياجي", "d": "Kakaji vegetables, cheese, seared tuna and lemon mayonnaise", "p": 165, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1835acb8-721e-4d9a-bf4c-6c0b7b089686.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1835acb8-721e-4d9a-bf4c-6c0b7b089686.jpg", "img": "058", "lt": 227}, {"n": "رول نيو جيرسي", "d": "Shrimp, cheese, cucumber, avocado and beef bacon", "p": 195, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ec06d778-8771-4c68-8fd4-bd96f8149d2e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ec06d778-8771-4c68-8fd4-bd96f8149d2e.jpg", "img": "059", "lt": 222}, {"n": "رول ألاسكا", "d": "Crab, avocado, cheese, smoked salmon, beef bacon, sesame mayonnaise sauce", "p": 195, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/92d4b2e5-715c-420f-8c95-dd25765446d1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/92d4b2e5-715c-420f-8c95-dd25765446d1.jpg", "img": "060", "lt": 225}, {"n": "رول دريم", "d": "Crab, cheese, beef bacon, cheddar and lemon mayonnaise", "p": 125, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/22102ed1-363a-4c6a-b0bb-1c181f8b016b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/22102ed1-363a-4c6a-b0bb-1c181f8b016b.jpg", "img": "061", "lt": 225}, {"n": "رول سوبر جمبري", "d": "Crab, shrimp, avocado, black sesame and teriyaki sauce", "p": 125, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8e9258a0-9b0a-4a38-93e6-9397a631facd.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8e9258a0-9b0a-4a38-93e6-9397a631facd.jpg", "img": "062", "lt": 218}, {"n": "رول مايا", "d": "Shrimp tempura, smoked salmon, avocado, shrimp, cheese and teriyaki sauce", "p": 200, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/dc0a01dc-a134-4b42-b01c-d7abfa4d54ea.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/dc0a01dc-a134-4b42-b01c-d7abfa4d54ea.jpg", "img": "063", "lt": 226}, {"n": "رول جي آند جي", "d": "Salmon, cheese, avocado, cheddar, beef bacon, lemon mayonnaise", "p": 200, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8447f255-f605-4bfe-b329-70bd182d4aaf.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8447f255-f605-4bfe-b329-70bd182d4aaf.jpg", "img": "064", "lt": 224}, {"n": "رول جيشا", "d": "Salmon, shrimp tempura and avocado, topped with geisha and spicy mayonnaise", "p": 150, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c16a2aad-392a-45c2-8b25-d14f25008de2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c16a2aad-392a-45c2-8b25-d14f25008de2.jpg", "img": "065", "lt": 234}, {"n": "رول ديناميت", "d": "Your choice of salmon, tuna, crab and shrimp tempura, wrapped with sushi rice and seaweed, topped with salmon", "p": 160, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/41eb0925-dd4d-4de5-a763-c789cc36f5ed.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/41eb0925-dd4d-4de5-a763-c789cc36f5ed.jpg", "img": "066", "lt": 234}, {"n": "رول نيو ديناميت", "d": "Shrimp tempura and cream cheese, wrapped with sushi rice and seaweed, topped with salmon and cheddar cheese", "p": 165, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6b6b9e4c-bef2-484a-a7e3-21d9c93a71cb.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6b6b9e4c-bef2-484a-a7e3-21d9c93a71cb.jpg", "img": "067", "lt": 237}, {"n": "رول جرين دراجون", "d": "Grilled eel and cucumber, topped with fresh avocado, served with teriyaki sauce and sesame", "p": 160, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a05dbf76-278d-42ce-95f5-81457a3b82e2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a05dbf76-278d-42ce-95f5-81457a3b82e2.jpg", "img": "068", "lt": 242}, {"n": "رول إيطاليان", "d": "Salmon and avocado, topped with cream and cheddar cheese", "p": 150, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6c3748e7-9807-49d9-b49e-d93271ae9e86.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6c3748e7-9807-49d9-b49e-d93271ae9e86.jpg", "img": "069", "lt": 238}, {"n": "رول رينبو مانجو", "d": "Eel and crab, rolled with sliced mango, topped with teriyaki and sesame seeds", "p": 160, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/05bc7dfe-8bc9-4f26-91c7-72c2a70a2ed2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/05bc7dfe-8bc9-4f26-91c7-72c2a70a2ed2.jpg", "img": "070", "lt": 234}, {"n": "رول رينبو كيوي", "d": "Eel and crab, rolled with sliced kiwi, topped with teriyaki and sesame seeds", "p": 160, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/05bc7dfe-8bc9-4f26-91c7-72c2a70a2ed2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/05bc7dfe-8bc9-4f26-91c7-72c2a70a2ed2.jpg", "img": "070", "lt": 234}, {"n": "رول ريد فاير دراجون", "d": "Shrimp tempura and avocado, topped with spicy tuna, served with sriracha sauce", "p": 160, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/76100fa5-84c3-4369-8dea-ce362ef9b640.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/76100fa5-84c3-4369-8dea-ce362ef9b640.jpg", "img": "071", "lt": 231}, {"n": "رول رينبو بلس", "d": "Shrimp tempura and avocado, topped with seared salmon and seared tuna, served with sriracha sauce", "p": 160, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/aa9e3c7f-dfb2-4e23-9a86-0b494ac1eb6c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/aa9e3c7f-dfb2-4e23-9a86-0b494ac1eb6c.jpg", "img": "072", "lt": 233}, {"n": "رول فيلاديلفيا", "d": "Cream cheese, avocado, smoked salmon, salmon with teriyaki sauce and white sesame seeds", "p": 160, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/db9197e4-2351-4dbf-ae00-16c006ea53bc.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/db9197e4-2351-4dbf-ae00-16c006ea53bc.jpg", "img": "004", "lt": 234}, {"n": "رول جاوا بلس", "d": "Cream cheese, shrimp tempura, avocado, smoked salmon and cheddar cheese", "p": 165, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3bb0aae0-9d59-4ae0-b311-6604e2c3f462.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3bb0aae0-9d59-4ae0-b311-6604e2c3f462.jpg", "img": "073", "lt": 238}, {"n": "رول بينك ليدي", "d": "Shrimp tempura, avocado topped with pink crab paste and sesame sauce", "p": 160, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1b9af756-5a91-4d95-b99c-a153d52ca43a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1b9af756-5a91-4d95-b99c-a153d52ca43a.jpg", "img": "074", "lt": 238}, {"n": "رول كرسبي", "d": "Shrimp tempura, avocado and crispy rice, served with teriyaki sauce", "p": 160, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/039d46aa-787e-4882-aa95-b6785c0176b7.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/039d46aa-787e-4882-aa95-b6785c0176b7.jpg", "img": "075", "lt": 231}, {"n": "رول كرسبي لافا", "d": "Shrimp tempura, avocado, crispy rice topped with cream cheese", "p": 165, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b7b75937-5410-4a3a-a68c-08bf07228594.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b7b75937-5410-4a3a-a68c-08bf07228594.jpg", "img": "076", "lt": 232}, {"n": "رول جوا حار", "d": "Shrimp, avocado, cucumber, served with salmon, and spicy mayo", "p": 160, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "رول كيوي ديناميت", "d": "Crab mayo, avocado, salmon, cream cheese, kiwi, served with teriyaki sauce", "p": 165, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/228d2b50-43c7-4f8f-8aa2-5158d2e3e343.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/228d2b50-43c7-4f8f-8aa2-5158d2e3e343.jpg", "img": "077", "lt": 158}, {"n": "رول سلمون حار", "d": "Kakiage vegetables served with spicy salmon", "p": 155, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/65277b65-eb5c-4a1c-ac4f-742b45352322.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/65277b65-eb5c-4a1c-ac4f-742b45352322.jpg", "img": "078", "lt": 205}, {"n": "رول توكسيد", "d": "Crab tempura, avocado, served with seared sauce", "p": 160, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "رول يوناجي", "d": "Crab tempura, avocado, salmon, eel, served with teriyaki sauce", "p": 165, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "رول صن شاين", "d": "Fried salmon, cheese, avocado, crispy rice, served with lemon mayo, teriyaki", "p": 160, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "رول تونة حار", "d": "Tuna, crab, avocado, topping with spicy crab, served with crab spicy mayo", "p": 180, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "رول فلامنجو", "d": "Shrimp, avocado, crab, mix carrot, served with spicy mayo and teriyaki sauce", "p": 180, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "رول فيلادلفيا كافيار", "d": "Salmon, avocado, cheese, served with caviar, green onion", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/27a9da78-c8de-4006-a44b-494fcf8ee130.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/27a9da78-c8de-4006-a44b-494fcf8ee130.jpg", "img": "079", "lt": 165}, {"n": "رول جيشا حارة", "d": "Spicy tuna, shrimp tempura, avocado, geisha, spicy mayonnaise and sriracha sauce", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0fb344b8-14e1-437f-8040-15ed41ca5f6e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0fb344b8-14e1-437f-8040-15ed41ca5f6e.jpg", "img": "080", "lt": 226}, {"n": "رول جمبري بانكو", "d": "Kakiage vegetables, carrot, Bangkok shrimp and Gawa sauce", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/87acc7e2-6f63-4a8d-87fd-7203963ff1a3.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/87acc7e2-6f63-4a8d-87fd-7203963ff1a3.jpg", "img": "081", "lt": 215}, {"n": "رول نيو ستايل فيلادلفيا", "d": "Smoked salmon, shrimp tempura, avocado, cream cheese, served with teriyaki sauce", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fda5b714-0735-4b6a-b0ed-5b919e087d97.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fda5b714-0735-4b6a-b0ed-5b919e087d97.jpg", "img": "082", "lt": 229}]}, {"section": "الأورا ماكي", "items": [{"n": "سلمون أوراماكي", "d": "", "p": 145, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/348b47d0-a4c5-4fc9-9e0b-b0087c9f43e8.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/348b47d0-a4c5-4fc9-9e0b-b0087c9f43e8.jpg", "img": "083", "lt": 224}, {"n": "تونة أوراماكي", "d": "", "p": 145, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/03092ba7-7069-4a24-ab75-82ddbb6f1900.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/03092ba7-7069-4a24-ab75-82ddbb6f1900.jpg", "img": "084", "lt": 217}, {"n": "جمبري أوراماكي", "d": "", "p": 145, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5ff143b7-e0d5-4dd3-9069-5421fcabb973.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5ff143b7-e0d5-4dd3-9069-5421fcabb973.jpg", "img": "085", "lt": 227}, {"n": "جمبري تمبورا أوراماكي", "d": "", "p": 145, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/10660f12-0911-4ebb-a1fa-be0feaa27704.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/10660f12-0911-4ebb-a1fa-be0feaa27704.jpg", "img": "086", "lt": 222}, {"n": "سمك أبيض أوراماكي", "d": "", "p": 140, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/253656d7-851f-4c28-a2a5-d4cf7d672387.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/253656d7-851f-4c28-a2a5-d4cf7d672387.jpg", "img": "087", "lt": 226}, {"n": "كاليفورنيا أوراماكي", "d": "", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/94e1f7d9-500d-4de1-a9ba-50a0e447d82a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/94e1f7d9-500d-4de1-a9ba-50a0e447d82a.jpg", "img": "088", "lt": 221}]}, {"section": "هوسو ماكي", "items": [{"n": "هوسو سمك ثعابين", "d": "", "p": 115, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/58e1b9da-e3e0-4596-9dc5-62d2757a6f9a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/58e1b9da-e3e0-4596-9dc5-62d2757a6f9a.jpg", "img": "089", "lt": 224}, {"n": "هوسو أفوكادو", "d": "", "p": 100, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6e97748a-7217-4a53-a0a8-362369c2bf03.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6e97748a-7217-4a53-a0a8-362369c2bf03.jpg", "img": "090", "lt": 222}, {"n": "هوسو كافيار", "d": "", "p": 165, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/479dfcfe-460e-4c9c-8686-556e164974e2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/479dfcfe-460e-4c9c-8686-556e164974e2.jpg", "img": "091", "lt": 222}, {"n": "هوسو سلمون", "d": "", "p": 129, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/31fd673b-98ac-4968-8f36-f30829a05656.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/31fd673b-98ac-4968-8f36-f30829a05656.jpg", "img": "092", "lt": 217}, {"n": "هوسو تونة", "d": "", "p": 115, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9b0e68ea-23c2-4604-ba0c-db1a034a3327.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9b0e68ea-23c2-4604-ba0c-db1a034a3327.jpg", "img": "093", "lt": 216}, {"n": "هوسو كابوريا", "d": "", "p": 115, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/30fc083c-4db8-419d-845c-ef4770163f82.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/30fc083c-4db8-419d-845c-ef4770163f82.jpg", "img": "094", "lt": 215}, {"n": "هوسو جمبري", "d": "", "p": 115, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5c19a991-6310-41d8-be73-5c1069687317.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5c19a991-6310-41d8-be73-5c1069687317.jpg", "img": "095", "lt": 217}, {"n": "هوسو جمبري تمبورا", "d": "", "p": 115, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/41305ab0-f5d7-4c81-bdf3-40d8fb64e85d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/41305ab0-f5d7-4c81-bdf3-40d8fb64e85d.jpg", "img": "096", "lt": 219}]}, {"section": "الرول المقلي", "items": [{"n": "رول هوت ديناميت", "d": "Salmon, cheese topped with salmon", "p": 165, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1283a5e8-12e8-43c8-8ae3-a83952789438.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1283a5e8-12e8-43c8-8ae3-a83952789438.jpg", "img": "006", "lt": 228}, {"n": "رول هوت بانكوك", "d": "Shrimp tempura, cream cheese served with lemon mayo and teriyaki", "p": 145, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/984df0fd-4c8c-4b8a-8558-cf7215e4e631.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/984df0fd-4c8c-4b8a-8558-cf7215e4e631.jpg", "img": "008", "lt": 231}, {"n": "رول هوت أورا تونة حارة", "d": "Tuna, cream cheese served with spicy mayo", "p": 150, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ed521511-0d2c-4cf1-9179-dfbb732a45af.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ed521511-0d2c-4cf1-9179-dfbb732a45af.jpg", "img": "097", "lt": 232}, {"n": "هوت جولدن رول", "d": "Mix cheese and shrimp tempura served with spicy mayo and teriyaki sauce", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1ff9e62d-8ab7-4d66-9832-50a8e16960e2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1ff9e62d-8ab7-4d66-9832-50a8e16960e2.jpg", "img": "098", "lt": 230}, {"n": "رول هوت أورا سلمون حار", "d": "Salmon, cheese, served with spicy mayo", "p": 165, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9eac76d0-dedf-4344-9c69-86a4600ff5a3.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9eac76d0-dedf-4344-9c69-86a4600ff5a3.jpg", "img": "099", "lt": 232}, {"n": "رول هوت فولكانو", "d": "Fried shrimp, crab meat and cream cheese, topped with smoked salmon, cheddar cheese and crunchy layer of Bankok", "p": 160, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3f6d5e27-def4-4b78-971d-205e5fc48500.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3f6d5e27-def4-4b78-971d-205e5fc48500.jpg", "img": "005", "lt": 233}, {"n": "هوت كرانشي رول", "d": "Fried shrimp or salmon with cream cheese covered with crunchy spring rolls served with teriyaki sauce", "p": 160, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7802809f-a265-427b-8d1b-e4c6de144f2a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7802809f-a265-427b-8d1b-e4c6de144f2a.jpg", "img": "100", "lt": 227}, {"n": "رول هوت جاوا", "d": "Smoked salmon, shrimp, cheese served with spicy mayo tempura and mix teriyaki sauce", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0a26ced0-5d81-4e7d-addf-f898da162feb.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0a26ced0-5d81-4e7d-addf-f898da162feb.jpg", "img": "101", "lt": 233}, {"n": "رول فيجي مقلي", "d": "Mix cheese, colored pepper, avocado and sweet chili sauce", "p": 125, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b0ebffb8-0383-4dfe-9eb8-312f4c4d3614.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b0ebffb8-0383-4dfe-9eb8-312f4c4d3614.jpg", "img": "102", "lt": 226}, {"n": "رول هوت ليمون", "d": "Salmon, crab and cream cheese covered with crunchy layer Bankok or tempura, served with spicy mayo", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2b25cd4e-f823-4ffe-88ba-36a59e149420.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2b25cd4e-f823-4ffe-88ba-36a59e149420.jpg", "img": "009", "lt": 226}, {"n": "رول هوت مونو", "d": "Salmon, shrimp tempura and cream cheese", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a6a4bceb-7b9b-43c9-979c-3f7a1fc350dd.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a6a4bceb-7b9b-43c9-979c-3f7a1fc350dd.jpg", "img": "103", "lt": 225}, {"n": "رول هوت هالووين", "d": "Salmon, crab and cream cheese, served with spicy mayo, lemon mayo, teriyaki and masago caviar", "p": 230, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8a565629-b104-4224-8104-4cceb49d8037.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8a565629-b104-4224-8104-4cceb49d8037.jpg", "img": "104", "lt": 226}, {"n": "رول هوت باور", "d": "Salmon, shrimp, crab topped with cream cheese with spicy mayo, caviar and sriracha", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/481d92b6-4947-42c0-b25c-d79c87803e11.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/481d92b6-4947-42c0-b25c-d79c87803e11.jpg", "img": "105", "lt": 224}, {"n": "رول هوت سبايدر", "d": "Salmon, shrimp tempura served with teriyaki sauce", "p": 210, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d00473fe-49c7-49d0-88a6-5c32b8875d2c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d00473fe-49c7-49d0-88a6-5c32b8875d2c.jpg", "img": "106", "lt": 223}, {"n": "رول هوت مكسيكو", "d": "Smoked salmon, cheese, served with spicy mayo tempura, mix teriyaki sauce", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b1827ab7-180a-4447-8863-3eda47f56185.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b1827ab7-180a-4447-8863-3eda47f56185.jpg", "img": "107", "lt": 227}, {"n": "رول فرايد شريمب بالشيدر", "d": "Shrimp tempura, crab tempura, served with cheddar cheese sauce and teriyaki sauce", "p": 180, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5982ecbc-689c-4918-8ee6-b0b9fe4342d1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5982ecbc-689c-4918-8ee6-b0b9fe4342d1.jpg", "img": "108", "lt": 173}, {"n": "رول جونكان مقلي", "d": "Cheese, salmon or shrimp tempura and sweet chili sauce", "p": 230, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/27fdeb38-a87c-4117-9849-17484d062f20.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/27fdeb38-a87c-4117-9849-17484d062f20.jpg", "img": "109", "lt": 224}, {"n": "نيو هوت رول", "d": "Salmon, green onion, served with glass noodles teriyaki sauce", "p": 200, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8ed18ff8-aab1-4d7b-8f45-163ce16cbd5c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8ed18ff8-aab1-4d7b-8f45-163ce16cbd5c.jpg", "img": "110", "lt": 184}]}, {"section": "التيماكي", "items": [{"n": "سلمون تيماكي", "d": "", "p": 125, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9ee0cbaa-e605-46ff-82cf-b5e3a1315548.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9ee0cbaa-e605-46ff-82cf-b5e3a1315548.jpg", "img": "111", "lt": 13}, {"n": "تونة تيماكي", "d": "", "p": 145, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4e4b62a0-12d3-4ed2-b9af-c8bff788431e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4e4b62a0-12d3-4ed2-b9af-c8bff788431e.jpg", "img": "112", "lt": 14}, {"n": "جمبري تيماكي", "d": "", "p": 125, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/73fc3bc8-4e1c-4359-b5fd-7f10f563961a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/73fc3bc8-4e1c-4359-b5fd-7f10f563961a.jpg", "img": "113", "lt": 17}, {"n": "جمبري تمبورا تيماكي", "d": "", "p": 115, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9e128596-a190-4dfa-984e-512eb1c6131a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9e128596-a190-4dfa-984e-512eb1c6131a.jpg", "img": "114", "lt": 19}, {"n": "كابوريا تيماكي", "d": "", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d2f41aa4-1856-4fbb-83c2-8d0c2d856fc9.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d2f41aa4-1856-4fbb-83c2-8d0c2d856fc9.jpg", "img": "115", "lt": 14}, {"n": "سمك ثعابين تيماكي", "d": "", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b27def7c-2ac4-473c-a0e4-3ee79b8de324.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b27def7c-2ac4-473c-a0e4-3ee79b8de324.jpg", "img": "116", "lt": 11}, {"n": "تيماكي باست", "d": "Shrimp tempura mixed with cheese and spicy mayo", "p": 145, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fda0b30c-b197-41de-9d54-68a89c4aad84.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fda0b30c-b197-41de-9d54-68a89c4aad84.jpg", "img": "117", "lt": 17}]}, {"section": "البرمودا", "items": [{"n": "برمودا مدخنة", "d": "Shrimp tempura, avocado topped with smoked salmon, cream cheese served with teriyaki sauce", "p": 230, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f7f91476-f22e-4520-81fc-4d325d650e12.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f7f91476-f22e-4520-81fc-4d325d650e12.jpg", "img": "118", "lt": 236}, {"n": "برمودا كرسبي", "d": "Shrimp tempura, salmon, cream cheese topped with crispy rice served with teriyaki sauce", "p": 215, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1de1fa63-ff1c-4af9-86fe-ee9232bb26c8.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1de1fa63-ff1c-4af9-86fe-ee9232bb26c8.jpg", "img": "119", "lt": 231}, {"n": "برمودا تونة مشوية", "d": "Shrimp tempura and avocado, topped with seared tuna served with sriracha sauce", "p": 215, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5d2b2ea8-e4f1-4b4f-bc67-a4a9c35c3b9c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5d2b2ea8-e4f1-4b4f-bc67-a4a9c35c3b9c.jpg", "img": "120", "lt": 232}, {"n": "برمودا سلمون سيرد", "d": "Shrimp tempura and avocado topped with seared salmon", "p": 215, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/05d1b18d-376b-4604-a03c-ca6083ba3bcc.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/05d1b18d-376b-4604-a03c-ca6083ba3bcc.jpg", "img": "121", "lt": 228}, {"n": "برمودا ماسجو", "d": "Shrimp tempura, avocado, cream cheese topped with massgo caviar", "p": 240, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ed65586b-645e-4607-b1bf-e1922fcd7bf1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ed65586b-645e-4607-b1bf-e1922fcd7bf1.jpg", "img": "122", "lt": 230}, {"n": "برمودا جيشا", "d": "Crab mayonnaise, smoked salmon, avocado, geisha, served with sriracha sauce", "p": 215, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b4f545db-c7df-437f-a231-e208d5e5a2be.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b4f545db-c7df-437f-a231-e208d5e5a2be.jpg", "img": "123", "lt": 230}]}, {"section": "الكومبو", "items": [{"n": "كومبو 16 قطعة", "d": "4 pink lady, 4 crispy, 4 California and 4 hot gold", "p": 360, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/975b53d8-2b0f-4600-95b5-bfe21ff33532.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/975b53d8-2b0f-4600-95b5-bfe21ff33532.jpg", "img": "001", "lt": 44}, {"n": "كومبو 25 قطعة", "d": "4 pink lady, 4 crispy, 4 California, 4 Philadelphia, 6 hoso shrimp tamoura, 1 nigiri salmon, 1 nigiri shrimp and 1 nigiri crab", "p": 555, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fe91a334-c697-41fb-ac6d-61f47ceb4267.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fe91a334-c697-41fb-ac6d-61f47ceb4267.jpg", "img": "003", "lt": 47}, {"n": "كومبو 40 قطعة", "d": "4 super shrimp, 4 crispy, 4 pink lady, 6 hoso salmon, 4 hot gold, 6 hot lemon, 5 hot spider, 4 California, 1 nigiri salmon, 1 nigiri crab and shrimp Bangkok", "p": 870, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/999de4a5-7cf6-43c7-b243-8b5939cb5c09.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/999de4a5-7cf6-43c7-b243-8b5939cb5c09.jpg", "img": "002", "lt": 59}, {"n": "كومبو 50 قطعة", "d": "4 Philadelphia, 4 California, 4 new California, 6 hoso crab, 6 hoso tempura, 6 hot lemon, 5 hot spider, 4 hot dynamite, 4 crispy, 4 philly crispy, 1 nigiri salmon, 1 nigiri shrimp and 1 nigiri eel", "p": 1115, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7eaf4734-6291-4542-99c4-2f2fb3774884.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7eaf4734-6291-4542-99c4-2f2fb3774884.jpg", "img": "124", "lt": 46}]}, {"section": "اضافات", "items": [{"n": "زنجبيل", "d": "", "p": 20, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bcbc5fd4-2207-4c69-9158-b2bc9d9bcdc5.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bcbc5fd4-2207-4c69-9158-b2bc9d9bcdc5.jpg", "img": "125", "lt": 114}, {"n": "سريراتشا", "d": "", "p": 25, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f9a8b0cf-10e5-4c6a-9e4a-f54cd7cf15c5.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f9a8b0cf-10e5-4c6a-9e4a-f54cd7cf15c5.jpg", "img": "126", "lt": 167}, {"n": "جبنة", "d": "", "p": 25, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/52d09c41-5237-4430-9706-80f402af2646.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/52d09c41-5237-4430-9706-80f402af2646.jpg", "img": "127", "lt": 216}, {"n": "ترياكي", "d": "", "p": 20, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c83f17a5-73ef-450e-bc1b-813d1634d4c9.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c83f17a5-73ef-450e-bc1b-813d1634d4c9.jpg", "img": "128", "lt": 181}, {"n": "مايونيز حار", "d": "", "p": 20, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/124f1cc1-e546-4b17-bca0-0fec19c98a43.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/124f1cc1-e546-4b17-bca0-0fec19c98a43.jpg", "img": "129", "lt": 234}, {"n": "مايونيز بالسمسم", "d": "", "p": 20, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ec695c36-da07-4bba-a1eb-ea99bafd4510.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ec695c36-da07-4bba-a1eb-ea99bafd4510.jpg", "img": "130", "lt": 188}, {"n": "وسابي", "d": "", "p": 20, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6cb27408-5320-4aed-b656-da375208a8b2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6cb27408-5320-4aed-b656-da375208a8b2.jpg", "img": "131", "lt": 221}]}, {"section": "المشروبات الغازية", "items": [{"n": "بيبسي", "d": "", "p": 25, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7a35f51f-f773-4269-b962-0ebeed836366.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7a35f51f-f773-4269-b962-0ebeed836366.jpg", "img": "132", "lt": 218}, {"n": "بيبسي دايت", "d": "", "p": 25, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ecefc444-6cc8-4c0f-a6df-a9f9ca1a4d62.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ecefc444-6cc8-4c0f-a6df-a9f9ca1a4d62.jpg", "img": "133", "lt": 238}, {"n": "سفن أب", "d": "", "p": 25, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7833f405-5aa9-495a-a187-c43615773064.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7833f405-5aa9-495a-a187-c43615773064.jpg", "img": "134", "lt": 229}, {"n": "سفن أب دايت", "d": "", "p": 25, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7c54a8a6-9d2d-4128-ae40-a848f5cc55aa.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7c54a8a6-9d2d-4128-ae40-a848f5cc55aa.jpg", "img": "135", "lt": 240}, {"n": "ميرندا برتقال", "d": "", "p": 25, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/496a229e-0c20-4616-8d4f-fc297dfe4d95.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/496a229e-0c20-4616-8d4f-fc297dfe4d95.jpg", "img": "136", "lt": 232}, {"n": "ميرندا تفاح", "d": "", "p": 25, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/86e9f4f4-c882-4996-a761-c82dc3a74f8c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/86e9f4f4-c882-4996-a761-c82dc3a74f8c.jpg", "img": "137", "lt": 235}, {"n": "ريد بول", "d": "", "p": 50, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9238dd0f-3a0a-4dcb-80ae-917de656dbc9.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9238dd0f-3a0a-4dcb-80ae-917de656dbc9.jpg", "img": "138", "lt": 231}, {"n": "مياه معدنية صغيرة", "d": "", "p": 20, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0249620d-d830-4870-a344-725925a03119.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0249620d-d830-4870-a344-725925a03119.jpg", "img": "139", "lt": 246}]}], "og": true, "phone": "01050908530"}
+{
+ "slug": "gawa-sushi",
+ "name": "Gawa Sushi",
+ "name_en": "GAWA SUSHI",
+ "cuisine": "سوشي",
+ "cuisine_en": "SUSHI",
+ "city": "القاهرة",
+ "ig": "",
+ "sections": [
+  {
+   "section": "أحسن الأطباق",
+   "items": [
+    {
+     "n": "كومبو 16 قطعة",
+     "d": "4 pink lady, 4 crispy, 4 California and 4 hot gold",
+     "p": 360,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/975b53d8-2b0f-4600-95b5-bfe21ff33532.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/975b53d8-2b0f-4600-95b5-bfe21ff33532.jpg",
+     "img": "001",
+     "lt": 44
+    },
+    {
+     "n": "كومبو 40 قطعة",
+     "d": "4 super shrimp, 4 crispy, 4 pink lady, 6 hoso salmon, 4 hot gold, 6 hot lemon, 5 hot spider, 4 California, 1 nigiri salmon, 1 nigiri crab and shrimp Bangkok",
+     "p": 870,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/999de4a5-7cf6-43c7-b243-8b5939cb5c09.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/999de4a5-7cf6-43c7-b243-8b5939cb5c09.jpg",
+     "img": "002",
+     "lt": 59
+    },
+    {
+     "n": "كومبو 25 قطعة",
+     "d": "4 pink lady, 4 crispy, 4 California, 4 Philadelphia, 6 hoso shrimp tamoura, 1 nigiri salmon, 1 nigiri shrimp and 1 nigiri crab",
+     "p": 555,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fe91a334-c697-41fb-ac6d-61f47ceb4267.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fe91a334-c697-41fb-ac6d-61f47ceb4267.jpg",
+     "img": "003",
+     "lt": 47
+    },
+    {
+     "n": "رول فيلاديلفيا",
+     "d": "Cream cheese, avocado, smoked salmon, salmon with teriyaki sauce and white sesame seeds",
+     "p": 160,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/db9197e4-2351-4dbf-ae00-16c006ea53bc.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/db9197e4-2351-4dbf-ae00-16c006ea53bc.jpg",
+     "img": "004",
+     "lt": 234
+    },
+    {
+     "n": "رول هوت فولكانو",
+     "d": "Fried shrimp, crab meat and cream cheese, topped with smoked salmon, cheddar cheese and crunchy layer of Bankok",
+     "p": 160,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3f6d5e27-def4-4b78-971d-205e5fc48500.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3f6d5e27-def4-4b78-971d-205e5fc48500.jpg",
+     "img": "005",
+     "lt": 233
+    },
+    {
+     "n": "رول هوت ديناميت",
+     "d": "Salmon, cheese topped with salmon",
+     "p": 165,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1283a5e8-12e8-43c8-8ae3-a83952789438.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1283a5e8-12e8-43c8-8ae3-a83952789438.jpg",
+     "img": "006",
+     "lt": 228
+    },
+    {
+     "n": "نودلز مشكل خضروات",
+     "d": "Noodles with mixed vegetables",
+     "p": 144,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/05653689-75e5-466a-aac4-ff16ac17c20d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/05653689-75e5-466a-aac4-ff16ac17c20d.jpg",
+     "img": "007",
+     "lt": 217
+    },
+    {
+     "n": "رول هوت بانكوك",
+     "d": "Shrimp tempura, cream cheese served with lemon mayo and teriyaki",
+     "p": 145,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/984df0fd-4c8c-4b8a-8558-cf7215e4e631.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/984df0fd-4c8c-4b8a-8558-cf7215e4e631.jpg",
+     "img": "008",
+     "lt": 231
+    },
+    {
+     "n": "رول هوت ليمون",
+     "d": "Salmon, crab and cream cheese covered with crunchy layer Bankok or tempura, served with spicy mayo",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2b25cd4e-f823-4ffe-88ba-36a59e149420.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2b25cd4e-f823-4ffe-88ba-36a59e149420.jpg",
+     "img": "009",
+     "lt": 226
+    },
+    {
+     "n": "نودلز تمبورا",
+     "d": "Noodles with mixed vegetables and shrimp tempura",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/16346903-0a3a-4c51-b85f-3da2b41cbf2b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/16346903-0a3a-4c51-b85f-3da2b41cbf2b.jpg",
+     "img": "010",
+     "lt": 212
+    }
+   ]
+  },
+  {
+   "section": "الشوربة",
+   "items": [
+    {
+     "n": "شوربة ميسو",
+     "d": "Soy beans soup, spring onion, tofu and wakame",
+     "p": 145,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3d5e061d-1cbe-489b-9b53-172c81212a2d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3d5e061d-1cbe-489b-9b53-172c81212a2d.jpg",
+     "img": "011",
+     "lt": 217
+    },
+    {
+     "n": "شوربة توم يام",
+     "d": "Sushi shrimp, crab, octopus, squid, onion, mushroom, lemongrass, fresh ginger",
+     "p": 175,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/28580a6a-3434-4d28-8f31-b1eebc768ac2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/28580a6a-3434-4d28-8f31-b1eebc768ac2.jpg",
+     "img": "012",
+     "lt": 219
+    },
+    {
+     "n": "شوربة جاوا",
+     "d": "salmon, mushroom, onion with butter cooking cream",
+     "p": 215,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ddf435e5-59fd-46a6-b495-9ff14ad68fe3.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ddf435e5-59fd-46a6-b495-9ff14ad68fe3.jpg",
+     "img": "013",
+     "lt": 218
+    },
+    {
+     "n": "شوربة تونجا جاي",
+     "d": "shrimp, squid, octopus, onion, mushroom, coconut milk, lemongrass, fresh ginger, perfect yam paste",
+     "p": 240,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "شوربة نودلز بالبيض",
+     "d": "Egg noodles mixed with vegetables",
+     "p": 215,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "السلطات",
+   "items": [
+    {
+     "n": "سلطة كابوريا و جمبري",
+     "d": "Crab, mayonnaise, caviar, cucumber and carrots",
+     "p": 150,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/13490580-311e-4de9-b790-23237c27a9a3.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/13490580-311e-4de9-b790-23237c27a9a3.jpg",
+     "img": "014",
+     "lt": 239
+    },
+    {
+     "n": "سلطة سلمون تارتار",
+     "d": "Salmon cubes, avocado, cucumber with ginger soy dressing",
+     "p": 175,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9a9778fb-b776-42b5-bb8f-ffec32e749ae.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9a9778fb-b776-42b5-bb8f-ffec32e749ae.jpg",
+     "img": "015",
+     "lt": 232
+    },
+    {
+     "n": "سلطة سلمون كرانشي",
+     "d": "Salmon, avocado, caviar, spicy mayo and crunchy spring",
+     "p": 175,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7bb75270-3180-4632-9a2a-8ebc951f13ea.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7bb75270-3180-4632-9a2a-8ebc951f13ea.jpg",
+     "img": "016",
+     "lt": 237
+    },
+    {
+     "n": "سلطة جوا",
+     "d": "Glass noodles, 4 pieces grill salmon, 4 pieces crab, 3 pieces boiled shrimp and red sauce",
+     "p": 195,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "سلطة جمبري تايلندي",
+     "d": "Bankok shrimp, carrot beet and red sauce",
+     "p": 175,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "المقبلات",
+   "items": [
+    {
+     "n": "جمبري مايونيز حار",
+     "d": "Shrimp tempura, served with spicy mayo and caviar",
+     "p": 200,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c800b3c2-351d-48a5-bf7d-03c87399f3e8.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c800b3c2-351d-48a5-bf7d-03c87399f3e8.jpg",
+     "img": "017",
+     "lt": 240
+    },
+    {
+     "n": "كابوريا شيدر",
+     "d": "Mix cheese, beef bacon and crab, served with Gawa sauce",
+     "p": 200,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6bbe678d-de70-4a1f-a235-8e1fecfe9409.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6bbe678d-de70-4a1f-a235-8e1fecfe9409.jpg",
+     "img": "018",
+     "lt": 241
+    },
+    {
+     "n": "جمبري مقلي",
+     "d": "Shrimp and smoked salmon, rolled with cheddar cheese, served with Gawa sauce",
+     "p": 250,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/230f7f43-5d57-4380-84e2-786ffb7a271a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/230f7f43-5d57-4380-84e2-786ffb7a271a.jpg",
+     "img": "019",
+     "lt": 241
+    },
+    {
+     "n": "باجا",
+     "d": "Shrimp and smoked salmon, rolled with cheddar cheese, beef bacon and rice, served with sweet and sour sauce",
+     "p": 230,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d043137b-7ce1-4a02-b21e-1444cda3df97.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d043137b-7ce1-4a02-b21e-1444cda3df97.jpg",
+     "img": "020",
+     "lt": 233
+    },
+    {
+     "n": "كنافة شريمب",
+     "d": "Shrimp, konafa, served with sweet chili sauce",
+     "p": 230,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/62956d4d-c76e-41c9-a46b-c5b08042b9bb.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/62956d4d-c76e-41c9-a46b-c5b08042b9bb.jpg",
+     "img": "021",
+     "lt": 115
+    },
+    {
+     "n": "سبرينج رولز بالخضار",
+     "d": "Cabbage, carrot, onion, served with sweet chili sauce",
+     "p": 135,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/99b537b2-44e1-41ae-b733-0e07dbb65fa7.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/99b537b2-44e1-41ae-b733-0e07dbb65fa7.jpg",
+     "img": "022",
+     "lt": 173
+    },
+    {
+     "n": "شريمب بونبون",
+     "d": "Minced shrimp, green onion, served with sweet chili sauce",
+     "p": 215,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "سبرينج رولز جمبري",
+     "d": "Shrimp, oyster sauce, served with sweet chili sauce",
+     "p": 200,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/55578bb8-75d8-4a4c-9cea-93fa2182df6b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/55578bb8-75d8-4a4c-9cea-93fa2182df6b.jpg",
+     "img": "023",
+     "lt": 173
+    }
+   ]
+  },
+  {
+   "section": "النودلز",
+   "items": [
+    {
+     "n": "نودلز تمبورا",
+     "d": "Noodles with mixed vegetables and shrimp tempura",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/16346903-0a3a-4c51-b85f-3da2b41cbf2b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/16346903-0a3a-4c51-b85f-3da2b41cbf2b.jpg",
+     "img": "010",
+     "lt": 212
+    },
+    {
+     "n": "نودلز مشكل خضروات",
+     "d": "Noodles with mixed vegetables",
+     "p": 144,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/05653689-75e5-466a-aac4-ff16ac17c20d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/05653689-75e5-466a-aac4-ff16ac17c20d.jpg",
+     "img": "007",
+     "lt": 217
+    }
+   ]
+  },
+  {
+   "section": "نيجيري",
+   "items": [
+    {
+     "n": "نيجيري جمبري",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/24246967-d6da-4388-979b-873275e075b8.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/24246967-d6da-4388-979b-873275e075b8.jpg",
+     "img": "024",
+     "lt": 243
+    },
+    {
+     "n": "نيجيري سلمون",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7c44a532-05b5-484b-a96e-7ac27c8afc7a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7c44a532-05b5-484b-a96e-7ac27c8afc7a.jpg",
+     "img": "025",
+     "lt": 240
+    },
+    {
+     "n": "نيجيري تونة",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6e370248-93e7-4d47-bb20-ae08651ba20c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6e370248-93e7-4d47-bb20-ae08651ba20c.jpg",
+     "img": "026",
+     "lt": 238
+    },
+    {
+     "n": "نيجيري سلمون مدخن",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2b971494-21bf-48a0-8147-b4c6e23a9d30.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2b971494-21bf-48a0-8147-b4c6e23a9d30.jpg",
+     "img": "027",
+     "lt": 243
+    },
+    {
+     "n": "نيجيري سلمون جبنة شيدر",
+     "d": "",
+     "p": 50,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/37a89499-08b9-4970-9dd2-830f995b3f8e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/37a89499-08b9-4970-9dd2-830f995b3f8e.jpg",
+     "img": "028",
+     "lt": 237
+    },
+    {
+     "n": "نيجيري جمبري بانكوك مقلي",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/87ab4291-0413-48c1-8ea9-3ae3efe223f4.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/87ab4291-0413-48c1-8ea9-3ae3efe223f4.jpg",
+     "img": "029",
+     "lt": 225
+    },
+    {
+     "n": "نيجيري سلمون كاتسو مقلي",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3ddfb259-ca2d-4e81-8c94-f92247357c58.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3ddfb259-ca2d-4e81-8c94-f92247357c58.jpg",
+     "img": "030",
+     "lt": 227
+    },
+    {
+     "n": "نيجيري أصابع كابوريا",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/61a996ba-c8ee-4cab-a0a3-e194e2a81f38.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/61a996ba-c8ee-4cab-a0a3-e194e2a81f38.jpg",
+     "img": "031",
+     "lt": 235
+    },
+    {
+     "n": "نيجيري أخطبوط",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4bcf1451-ed28-4b1e-bf3e-4a2876a25ba5.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4bcf1451-ed28-4b1e-bf3e-4a2876a25ba5.jpg",
+     "img": "032",
+     "lt": 232
+    },
+    {
+     "n": "نيجيري سبيط",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/22e11c3e-dfce-4405-9cce-1eb072c4b58c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/22e11c3e-dfce-4405-9cce-1eb072c4b58c.jpg",
+     "img": "033",
+     "lt": 240
+    },
+    {
+     "n": "نيجيري سمك أبيض",
+     "d": "",
+     "p": 45,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8f0bacba-c5b9-445d-92cb-b6b555562652.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8f0bacba-c5b9-445d-92cb-b6b555562652.jpg",
+     "img": "034",
+     "lt": 242
+    },
+    {
+     "n": "نيجيري ثعابين",
+     "d": "",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/596cdc11-3633-4584-9450-354764105063.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/596cdc11-3633-4584-9450-354764105063.jpg",
+     "img": "035",
+     "lt": 231
+    },
+    {
+     "n": "نيجيري سلمون تاتاكي",
+     "d": "",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/aa66c626-bb0b-41f3-92cb-1dffca50307a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/aa66c626-bb0b-41f3-92cb-1dffca50307a.jpg",
+     "img": "036",
+     "lt": 242
+    },
+    {
+     "n": "نيجيري تونة تاتاكي",
+     "d": "",
+     "p": 60,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d647e119-9d35-4423-9e47-0a736accb4f5.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d647e119-9d35-4423-9e47-0a736accb4f5.jpg",
+     "img": "037",
+     "lt": 238
+    }
+   ]
+  },
+  {
+   "section": "الساشيمي",
+   "items": [
+    {
+     "n": "سلمون ساشيمي",
+     "d": "",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ec482aba-661e-4367-91be-cf80c74a54db.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ec482aba-661e-4367-91be-cf80c74a54db.jpg",
+     "img": "038",
+     "lt": 219
+    },
+    {
+     "n": "تونة ساشيمي",
+     "d": "",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4605845c-5c5d-468a-a5b2-1e26c08bd138.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4605845c-5c5d-468a-a5b2-1e26c08bd138.jpg",
+     "img": "039",
+     "lt": 232
+    },
+    {
+     "n": "سبيط ساشيمي",
+     "d": "",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d969d7a6-a9ed-4968-a483-e99da7e3681d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d969d7a6-a9ed-4968-a483-e99da7e3681d.jpg",
+     "img": "040",
+     "lt": 231
+    },
+    {
+     "n": "سمك أبيض ساشيمي",
+     "d": "",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b36a8148-00fb-4a8a-9714-eb55124c0ebd.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b36a8148-00fb-4a8a-9714-eb55124c0ebd.jpg",
+     "img": "041",
+     "lt": 229
+    },
+    {
+     "n": "أخطبوط ساشيمي",
+     "d": "",
+     "p": 180,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "سلمون تاتاكي ساشيمي",
+     "d": "",
+     "p": 180,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "تونة تاتاكي ساشيمي",
+     "d": "",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2163c46d-977f-4741-9429-003a8aed9cb5.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2163c46d-977f-4741-9429-003a8aed9cb5.jpg",
+     "img": "042",
+     "lt": 181
+    },
+    {
+     "n": "رول ساشيمي",
+     "d": "Crab, tuna, shrimp, salmon, caviar, lemon and green onions",
+     "p": 310,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f696a79c-ccfd-4ac6-aef1-16d973ad4845.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f696a79c-ccfd-4ac6-aef1-16d973ad4845.jpg",
+     "img": "043",
+     "lt": 225
+    }
+   ]
+  },
+  {
+   "section": "الأوشي سوشي",
+   "items": [
+    {
+     "n": "سلمون أوشي",
+     "d": "",
+     "p": 108,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/78a2de2c-19e8-41d1-86c4-9b1e91b7e063.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/78a2de2c-19e8-41d1-86c4-9b1e91b7e063.jpg",
+     "img": "044",
+     "lt": 224
+    },
+    {
+     "n": "تونة أوشي",
+     "d": "",
+     "p": 108,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7ddce2c8-c6c5-4adc-8e31-42d52419f0d1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7ddce2c8-c6c5-4adc-8e31-42d52419f0d1.jpg",
+     "img": "045",
+     "lt": 219
+    },
+    {
+     "n": "جمبري أوشي",
+     "d": "",
+     "p": 122,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1db134d5-bb27-4725-8a47-2336323ded22.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1db134d5-bb27-4725-8a47-2336323ded22.jpg",
+     "img": "046",
+     "lt": 223
+    },
+    {
+     "n": "جمبري تمبورا أوشي",
+     "d": "",
+     "p": 108,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fd715366-3bd7-4b44-93c6-4e58e57c1373.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fd715366-3bd7-4b44-93c6-4e58e57c1373.jpg",
+     "img": "047",
+     "lt": 223
+    },
+    {
+     "n": "تونة حارة فاير أوشي",
+     "d": "",
+     "p": 122,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9c49cba7-5d22-4efa-9696-d6f62368a276.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9c49cba7-5d22-4efa-9696-d6f62368a276.jpg",
+     "img": "048",
+     "lt": 222
+    },
+    {
+     "n": "سلمون مدخن أوشي",
+     "d": "",
+     "p": 122,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5333c9f5-a528-4cb2-93bb-bc60fd483ee2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5333c9f5-a528-4cb2-93bb-bc60fd483ee2.jpg",
+     "img": "049",
+     "lt": 226
+    },
+    {
+     "n": "سلمون كاتسو أوشي",
+     "d": "",
+     "p": 151,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bf86a281-29d3-4c8b-acd5-be96fc9dd452.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bf86a281-29d3-4c8b-acd5-be96fc9dd452.jpg",
+     "img": "050",
+     "lt": 221
+    }
+   ]
+  },
+  {
+   "section": "السبيشيال أورا",
+   "items": [
+    {
+     "n": "رول بازوكا",
+     "d": "Salmon, shrimp. avocado, cream cheese topped seared salmon",
+     "p": 210,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6e3e3a06-7ec0-4ab2-bc7d-9d8cb62c0598.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6e3e3a06-7ec0-4ab2-bc7d-9d8cb62c0598.jpg",
+     "img": "051",
+     "lt": 238
+    },
+    {
+     "n": "رول كرسبي فيلي",
+     "d": "Shrimp tempura, cream cheese and avocado wrapped with crispy rice and smoked salmon",
+     "p": 155,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/08c466ad-147f-446b-9cf7-9c049aae3be7.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/08c466ad-147f-446b-9cf7-9c049aae3be7.jpg",
+     "img": "052",
+     "lt": 236
+    },
+    {
+     "n": "رول بورتو",
+     "d": "Smoked salmon, avocado, colored pepper and cream cheese, served with spicy mayonnaise",
+     "p": 160,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5e298b50-b0b3-4755-a80a-0cf21bacba7c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5e298b50-b0b3-4755-a80a-0cf21bacba7c.jpg",
+     "img": "053",
+     "lt": 236
+    },
+    {
+     "n": "رول نيو ستايل كاليفورنيا",
+     "d": "Crab sticks, cucumber, avocado, caviar",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3cd26221-6fc6-4c29-ba1c-2445c0f53cbd.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3cd26221-6fc6-4c29-ba1c-2445c0f53cbd.jpg",
+     "img": "054",
+     "lt": 220
+    },
+    {
+     "n": "رول قاروص فاير",
+     "d": "Shrimp, avocado, cheese and spicy white fish",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6b3c468d-f37c-4a6b-b39e-4675ca4a25bf.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6b3c468d-f37c-4a6b-b39e-4675ca4a25bf.jpg",
+     "img": "055",
+     "lt": 227
+    },
+    {
+     "n": "رول باست جمبري و كابوريا",
+     "d": "Crab sticks, cucumber, shrimp paste with spicy mayonnaise",
+     "p": 165,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f306448e-0a9e-434e-b0e8-51415ffe5bd1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f306448e-0a9e-434e-b0e8-51415ffe5bd1.jpg",
+     "img": "056",
+     "lt": 232
+    },
+    {
+     "n": "رول سمر",
+     "d": "Shrimp, cream cheese, avocado, salmon and cucumber",
+     "p": 210,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/36ca8b82-daff-4c62-be81-55496c80be78.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/36ca8b82-daff-4c62-be81-55496c80be78.jpg",
+     "img": "057",
+     "lt": 234
+    },
+    {
+     "n": "رول جاوا كاكياجي",
+     "d": "Kakaji vegetables, cheese, seared tuna and lemon mayonnaise",
+     "p": 165,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1835acb8-721e-4d9a-bf4c-6c0b7b089686.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1835acb8-721e-4d9a-bf4c-6c0b7b089686.jpg",
+     "img": "058",
+     "lt": 227
+    },
+    {
+     "n": "رول نيو جيرسي",
+     "d": "Shrimp, cheese, cucumber, avocado and beef bacon",
+     "p": 195,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ec06d778-8771-4c68-8fd4-bd96f8149d2e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ec06d778-8771-4c68-8fd4-bd96f8149d2e.jpg",
+     "img": "059",
+     "lt": 222
+    },
+    {
+     "n": "رول ألاسكا",
+     "d": "Crab, avocado, cheese, smoked salmon, beef bacon, sesame mayonnaise sauce",
+     "p": 195,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/92d4b2e5-715c-420f-8c95-dd25765446d1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/92d4b2e5-715c-420f-8c95-dd25765446d1.jpg",
+     "img": "060",
+     "lt": 225
+    },
+    {
+     "n": "رول دريم",
+     "d": "Crab, cheese, beef bacon, cheddar and lemon mayonnaise",
+     "p": 125,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/22102ed1-363a-4c6a-b0bb-1c181f8b016b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/22102ed1-363a-4c6a-b0bb-1c181f8b016b.jpg",
+     "img": "061",
+     "lt": 225
+    },
+    {
+     "n": "رول سوبر جمبري",
+     "d": "Crab, shrimp, avocado, black sesame and teriyaki sauce",
+     "p": 125,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8e9258a0-9b0a-4a38-93e6-9397a631facd.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8e9258a0-9b0a-4a38-93e6-9397a631facd.jpg",
+     "img": "062",
+     "lt": 218
+    },
+    {
+     "n": "رول مايا",
+     "d": "Shrimp tempura, smoked salmon, avocado, shrimp, cheese and teriyaki sauce",
+     "p": 200,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/dc0a01dc-a134-4b42-b01c-d7abfa4d54ea.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/dc0a01dc-a134-4b42-b01c-d7abfa4d54ea.jpg",
+     "img": "063",
+     "lt": 226
+    },
+    {
+     "n": "رول جي آند جي",
+     "d": "Salmon, cheese, avocado, cheddar, beef bacon, lemon mayonnaise",
+     "p": 200,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8447f255-f605-4bfe-b329-70bd182d4aaf.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8447f255-f605-4bfe-b329-70bd182d4aaf.jpg",
+     "img": "064",
+     "lt": 224
+    },
+    {
+     "n": "رول جيشا",
+     "d": "Salmon, shrimp tempura and avocado, topped with geisha and spicy mayonnaise",
+     "p": 150,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c16a2aad-392a-45c2-8b25-d14f25008de2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c16a2aad-392a-45c2-8b25-d14f25008de2.jpg",
+     "img": "065",
+     "lt": 234
+    },
+    {
+     "n": "رول ديناميت",
+     "d": "Your choice of salmon, tuna, crab and shrimp tempura, wrapped with sushi rice and seaweed, topped with salmon",
+     "p": 160,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/41eb0925-dd4d-4de5-a763-c789cc36f5ed.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/41eb0925-dd4d-4de5-a763-c789cc36f5ed.jpg",
+     "img": "066",
+     "lt": 234
+    },
+    {
+     "n": "رول نيو ديناميت",
+     "d": "Shrimp tempura and cream cheese, wrapped with sushi rice and seaweed, topped with salmon and cheddar cheese",
+     "p": 165,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6b6b9e4c-bef2-484a-a7e3-21d9c93a71cb.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6b6b9e4c-bef2-484a-a7e3-21d9c93a71cb.jpg",
+     "img": "067",
+     "lt": 237
+    },
+    {
+     "n": "رول جرين دراجون",
+     "d": "Grilled eel and cucumber, topped with fresh avocado, served with teriyaki sauce and sesame",
+     "p": 160,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a05dbf76-278d-42ce-95f5-81457a3b82e2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a05dbf76-278d-42ce-95f5-81457a3b82e2.jpg",
+     "img": "068",
+     "lt": 242
+    },
+    {
+     "n": "رول إيطاليان",
+     "d": "Salmon and avocado, topped with cream and cheddar cheese",
+     "p": 150,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6c3748e7-9807-49d9-b49e-d93271ae9e86.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6c3748e7-9807-49d9-b49e-d93271ae9e86.jpg",
+     "img": "069",
+     "lt": 238
+    },
+    {
+     "n": "رول رينبو مانجو",
+     "d": "Eel and crab, rolled with sliced mango, topped with teriyaki and sesame seeds",
+     "p": 160,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/05bc7dfe-8bc9-4f26-91c7-72c2a70a2ed2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/05bc7dfe-8bc9-4f26-91c7-72c2a70a2ed2.jpg",
+     "img": "070",
+     "lt": 234
+    },
+    {
+     "n": "رول رينبو كيوي",
+     "d": "Eel and crab, rolled with sliced kiwi, topped with teriyaki and sesame seeds",
+     "p": 160,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/05bc7dfe-8bc9-4f26-91c7-72c2a70a2ed2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/05bc7dfe-8bc9-4f26-91c7-72c2a70a2ed2.jpg",
+     "img": "070",
+     "lt": 234
+    },
+    {
+     "n": "رول ريد فاير دراجون",
+     "d": "Shrimp tempura and avocado, topped with spicy tuna, served with sriracha sauce",
+     "p": 160,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/76100fa5-84c3-4369-8dea-ce362ef9b640.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/76100fa5-84c3-4369-8dea-ce362ef9b640.jpg",
+     "img": "071",
+     "lt": 231
+    },
+    {
+     "n": "رول رينبو بلس",
+     "d": "Shrimp tempura and avocado, topped with seared salmon and seared tuna, served with sriracha sauce",
+     "p": 160,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/aa9e3c7f-dfb2-4e23-9a86-0b494ac1eb6c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/aa9e3c7f-dfb2-4e23-9a86-0b494ac1eb6c.jpg",
+     "img": "072",
+     "lt": 233
+    },
+    {
+     "n": "رول فيلاديلفيا",
+     "d": "Cream cheese, avocado, smoked salmon, salmon with teriyaki sauce and white sesame seeds",
+     "p": 160,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/db9197e4-2351-4dbf-ae00-16c006ea53bc.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/db9197e4-2351-4dbf-ae00-16c006ea53bc.jpg",
+     "img": "004",
+     "lt": 234
+    },
+    {
+     "n": "رول جاوا بلس",
+     "d": "Cream cheese, shrimp tempura, avocado, smoked salmon and cheddar cheese",
+     "p": 165,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3bb0aae0-9d59-4ae0-b311-6604e2c3f462.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3bb0aae0-9d59-4ae0-b311-6604e2c3f462.jpg",
+     "img": "073",
+     "lt": 238
+    },
+    {
+     "n": "رول بينك ليدي",
+     "d": "Shrimp tempura, avocado topped with pink crab paste and sesame sauce",
+     "p": 160,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1b9af756-5a91-4d95-b99c-a153d52ca43a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1b9af756-5a91-4d95-b99c-a153d52ca43a.jpg",
+     "img": "074",
+     "lt": 238
+    },
+    {
+     "n": "رول كرسبي",
+     "d": "Shrimp tempura, avocado and crispy rice, served with teriyaki sauce",
+     "p": 160,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/039d46aa-787e-4882-aa95-b6785c0176b7.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/039d46aa-787e-4882-aa95-b6785c0176b7.jpg",
+     "img": "075",
+     "lt": 231
+    },
+    {
+     "n": "رول كرسبي لافا",
+     "d": "Shrimp tempura, avocado, crispy rice topped with cream cheese",
+     "p": 165,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b7b75937-5410-4a3a-a68c-08bf07228594.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b7b75937-5410-4a3a-a68c-08bf07228594.jpg",
+     "img": "076",
+     "lt": 232
+    },
+    {
+     "n": "رول جوا حار",
+     "d": "Shrimp, avocado, cucumber, served with salmon, and spicy mayo",
+     "p": 160,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "رول كيوي ديناميت",
+     "d": "Crab mayo, avocado, salmon, cream cheese, kiwi, served with teriyaki sauce",
+     "p": 165,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/228d2b50-43c7-4f8f-8aa2-5158d2e3e343.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/228d2b50-43c7-4f8f-8aa2-5158d2e3e343.jpg",
+     "img": "077",
+     "lt": 158
+    },
+    {
+     "n": "رول سلمون حار",
+     "d": "Kakiage vegetables served with spicy salmon",
+     "p": 155,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/65277b65-eb5c-4a1c-ac4f-742b45352322.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/65277b65-eb5c-4a1c-ac4f-742b45352322.jpg",
+     "img": "078",
+     "lt": 205
+    },
+    {
+     "n": "رول توكسيد",
+     "d": "Crab tempura, avocado, served with seared sauce",
+     "p": 160,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "رول يوناجي",
+     "d": "Crab tempura, avocado, salmon, eel, served with teriyaki sauce",
+     "p": 165,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "رول صن شاين",
+     "d": "Fried salmon, cheese, avocado, crispy rice, served with lemon mayo, teriyaki",
+     "p": 160,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "رول تونة حار",
+     "d": "Tuna, crab, avocado, topping with spicy crab, served with crab spicy mayo",
+     "p": 180,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "رول فلامنجو",
+     "d": "Shrimp, avocado, crab, mix carrot, served with spicy mayo and teriyaki sauce",
+     "p": 180,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "رول فيلادلفيا كافيار",
+     "d": "Salmon, avocado, cheese, served with caviar, green onion",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/27a9da78-c8de-4006-a44b-494fcf8ee130.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/27a9da78-c8de-4006-a44b-494fcf8ee130.jpg",
+     "img": "079",
+     "lt": 165
+    },
+    {
+     "n": "رول جيشا حارة",
+     "d": "Spicy tuna, shrimp tempura, avocado, geisha, spicy mayonnaise and sriracha sauce",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0fb344b8-14e1-437f-8040-15ed41ca5f6e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0fb344b8-14e1-437f-8040-15ed41ca5f6e.jpg",
+     "img": "080",
+     "lt": 226
+    },
+    {
+     "n": "رول جمبري بانكو",
+     "d": "Kakiage vegetables, carrot, Bangkok shrimp and Gawa sauce",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/87acc7e2-6f63-4a8d-87fd-7203963ff1a3.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/87acc7e2-6f63-4a8d-87fd-7203963ff1a3.jpg",
+     "img": "081",
+     "lt": 215
+    },
+    {
+     "n": "رول نيو ستايل فيلادلفيا",
+     "d": "Smoked salmon, shrimp tempura, avocado, cream cheese, served with teriyaki sauce",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fda5b714-0735-4b6a-b0ed-5b919e087d97.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fda5b714-0735-4b6a-b0ed-5b919e087d97.jpg",
+     "img": "082",
+     "lt": 229
+    }
+   ]
+  },
+  {
+   "section": "الأورا ماكي",
+   "items": [
+    {
+     "n": "سلمون أوراماكي",
+     "d": "",
+     "p": 145,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/348b47d0-a4c5-4fc9-9e0b-b0087c9f43e8.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/348b47d0-a4c5-4fc9-9e0b-b0087c9f43e8.jpg",
+     "img": "083",
+     "lt": 224
+    },
+    {
+     "n": "تونة أوراماكي",
+     "d": "",
+     "p": 145,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/03092ba7-7069-4a24-ab75-82ddbb6f1900.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/03092ba7-7069-4a24-ab75-82ddbb6f1900.jpg",
+     "img": "084",
+     "lt": 217
+    },
+    {
+     "n": "جمبري أوراماكي",
+     "d": "",
+     "p": 145,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5ff143b7-e0d5-4dd3-9069-5421fcabb973.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5ff143b7-e0d5-4dd3-9069-5421fcabb973.jpg",
+     "img": "085",
+     "lt": 227
+    },
+    {
+     "n": "جمبري تمبورا أوراماكي",
+     "d": "",
+     "p": 145,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/10660f12-0911-4ebb-a1fa-be0feaa27704.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/10660f12-0911-4ebb-a1fa-be0feaa27704.jpg",
+     "img": "086",
+     "lt": 222
+    },
+    {
+     "n": "سمك أبيض أوراماكي",
+     "d": "",
+     "p": 140,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/253656d7-851f-4c28-a2a5-d4cf7d672387.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/253656d7-851f-4c28-a2a5-d4cf7d672387.jpg",
+     "img": "087",
+     "lt": 226
+    },
+    {
+     "n": "كاليفورنيا أوراماكي",
+     "d": "",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/94e1f7d9-500d-4de1-a9ba-50a0e447d82a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/94e1f7d9-500d-4de1-a9ba-50a0e447d82a.jpg",
+     "img": "088",
+     "lt": 221
+    }
+   ]
+  },
+  {
+   "section": "هوسو ماكي",
+   "items": [
+    {
+     "n": "هوسو سمك ثعابين",
+     "d": "",
+     "p": 115,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/58e1b9da-e3e0-4596-9dc5-62d2757a6f9a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/58e1b9da-e3e0-4596-9dc5-62d2757a6f9a.jpg",
+     "img": "089",
+     "lt": 224
+    },
+    {
+     "n": "هوسو أفوكادو",
+     "d": "",
+     "p": 100,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6e97748a-7217-4a53-a0a8-362369c2bf03.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6e97748a-7217-4a53-a0a8-362369c2bf03.jpg",
+     "img": "090",
+     "lt": 222
+    },
+    {
+     "n": "هوسو كافيار",
+     "d": "",
+     "p": 165,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/479dfcfe-460e-4c9c-8686-556e164974e2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/479dfcfe-460e-4c9c-8686-556e164974e2.jpg",
+     "img": "091",
+     "lt": 222
+    },
+    {
+     "n": "هوسو سلمون",
+     "d": "",
+     "p": 129,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/31fd673b-98ac-4968-8f36-f30829a05656.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/31fd673b-98ac-4968-8f36-f30829a05656.jpg",
+     "img": "092",
+     "lt": 217
+    },
+    {
+     "n": "هوسو تونة",
+     "d": "",
+     "p": 115,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9b0e68ea-23c2-4604-ba0c-db1a034a3327.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9b0e68ea-23c2-4604-ba0c-db1a034a3327.jpg",
+     "img": "093",
+     "lt": 216
+    },
+    {
+     "n": "هوسو كابوريا",
+     "d": "",
+     "p": 115,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/30fc083c-4db8-419d-845c-ef4770163f82.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/30fc083c-4db8-419d-845c-ef4770163f82.jpg",
+     "img": "094",
+     "lt": 215
+    },
+    {
+     "n": "هوسو جمبري",
+     "d": "",
+     "p": 115,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5c19a991-6310-41d8-be73-5c1069687317.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5c19a991-6310-41d8-be73-5c1069687317.jpg",
+     "img": "095",
+     "lt": 217
+    },
+    {
+     "n": "هوسو جمبري تمبورا",
+     "d": "",
+     "p": 115,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/41305ab0-f5d7-4c81-bdf3-40d8fb64e85d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/41305ab0-f5d7-4c81-bdf3-40d8fb64e85d.jpg",
+     "img": "096",
+     "lt": 219
+    }
+   ]
+  },
+  {
+   "section": "الرول المقلي",
+   "items": [
+    {
+     "n": "رول هوت ديناميت",
+     "d": "Salmon, cheese topped with salmon",
+     "p": 165,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1283a5e8-12e8-43c8-8ae3-a83952789438.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1283a5e8-12e8-43c8-8ae3-a83952789438.jpg",
+     "img": "006",
+     "lt": 228
+    },
+    {
+     "n": "رول هوت بانكوك",
+     "d": "Shrimp tempura, cream cheese served with lemon mayo and teriyaki",
+     "p": 145,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/984df0fd-4c8c-4b8a-8558-cf7215e4e631.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/984df0fd-4c8c-4b8a-8558-cf7215e4e631.jpg",
+     "img": "008",
+     "lt": 231
+    },
+    {
+     "n": "رول هوت أورا تونة حارة",
+     "d": "Tuna, cream cheese served with spicy mayo",
+     "p": 150,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ed521511-0d2c-4cf1-9179-dfbb732a45af.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ed521511-0d2c-4cf1-9179-dfbb732a45af.jpg",
+     "img": "097",
+     "lt": 232
+    },
+    {
+     "n": "هوت جولدن رول",
+     "d": "Mix cheese and shrimp tempura served with spicy mayo and teriyaki sauce",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1ff9e62d-8ab7-4d66-9832-50a8e16960e2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1ff9e62d-8ab7-4d66-9832-50a8e16960e2.jpg",
+     "img": "098",
+     "lt": 230
+    },
+    {
+     "n": "رول هوت أورا سلمون حار",
+     "d": "Salmon, cheese, served with spicy mayo",
+     "p": 165,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9eac76d0-dedf-4344-9c69-86a4600ff5a3.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9eac76d0-dedf-4344-9c69-86a4600ff5a3.jpg",
+     "img": "099",
+     "lt": 232
+    },
+    {
+     "n": "رول هوت فولكانو",
+     "d": "Fried shrimp, crab meat and cream cheese, topped with smoked salmon, cheddar cheese and crunchy layer of Bankok",
+     "p": 160,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/3f6d5e27-def4-4b78-971d-205e5fc48500.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/3f6d5e27-def4-4b78-971d-205e5fc48500.jpg",
+     "img": "005",
+     "lt": 233
+    },
+    {
+     "n": "هوت كرانشي رول",
+     "d": "Fried shrimp or salmon with cream cheese covered with crunchy spring rolls served with teriyaki sauce",
+     "p": 160,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7802809f-a265-427b-8d1b-e4c6de144f2a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7802809f-a265-427b-8d1b-e4c6de144f2a.jpg",
+     "img": "100",
+     "lt": 227
+    },
+    {
+     "n": "رول هوت جاوا",
+     "d": "Smoked salmon, shrimp, cheese served with spicy mayo tempura and mix teriyaki sauce",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0a26ced0-5d81-4e7d-addf-f898da162feb.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0a26ced0-5d81-4e7d-addf-f898da162feb.jpg",
+     "img": "101",
+     "lt": 233
+    },
+    {
+     "n": "رول فيجي مقلي",
+     "d": "Mix cheese, colored pepper, avocado and sweet chili sauce",
+     "p": 125,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b0ebffb8-0383-4dfe-9eb8-312f4c4d3614.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b0ebffb8-0383-4dfe-9eb8-312f4c4d3614.jpg",
+     "img": "102",
+     "lt": 226
+    },
+    {
+     "n": "رول هوت ليمون",
+     "d": "Salmon, crab and cream cheese covered with crunchy layer Bankok or tempura, served with spicy mayo",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2b25cd4e-f823-4ffe-88ba-36a59e149420.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2b25cd4e-f823-4ffe-88ba-36a59e149420.jpg",
+     "img": "009",
+     "lt": 226
+    },
+    {
+     "n": "رول هوت مونو",
+     "d": "Salmon, shrimp tempura and cream cheese",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a6a4bceb-7b9b-43c9-979c-3f7a1fc350dd.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a6a4bceb-7b9b-43c9-979c-3f7a1fc350dd.jpg",
+     "img": "103",
+     "lt": 225
+    },
+    {
+     "n": "رول هوت هالووين",
+     "d": "Salmon, crab and cream cheese, served with spicy mayo, lemon mayo, teriyaki and masago caviar",
+     "p": 230,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8a565629-b104-4224-8104-4cceb49d8037.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8a565629-b104-4224-8104-4cceb49d8037.jpg",
+     "img": "104",
+     "lt": 226
+    },
+    {
+     "n": "رول هوت باور",
+     "d": "Salmon, shrimp, crab topped with cream cheese with spicy mayo, caviar and sriracha",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/481d92b6-4947-42c0-b25c-d79c87803e11.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/481d92b6-4947-42c0-b25c-d79c87803e11.jpg",
+     "img": "105",
+     "lt": 224
+    },
+    {
+     "n": "رول هوت سبايدر",
+     "d": "Salmon, shrimp tempura served with teriyaki sauce",
+     "p": 210,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d00473fe-49c7-49d0-88a6-5c32b8875d2c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d00473fe-49c7-49d0-88a6-5c32b8875d2c.jpg",
+     "img": "106",
+     "lt": 223
+    },
+    {
+     "n": "رول هوت مكسيكو",
+     "d": "Smoked salmon, cheese, served with spicy mayo tempura, mix teriyaki sauce",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b1827ab7-180a-4447-8863-3eda47f56185.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b1827ab7-180a-4447-8863-3eda47f56185.jpg",
+     "img": "107",
+     "lt": 227
+    },
+    {
+     "n": "رول فرايد شريمب بالشيدر",
+     "d": "Shrimp tempura, crab tempura, served with cheddar cheese sauce and teriyaki sauce",
+     "p": 180,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5982ecbc-689c-4918-8ee6-b0b9fe4342d1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5982ecbc-689c-4918-8ee6-b0b9fe4342d1.jpg",
+     "img": "108",
+     "lt": 173
+    },
+    {
+     "n": "رول جونكان مقلي",
+     "d": "Cheese, salmon or shrimp tempura and sweet chili sauce",
+     "p": 230,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/27fdeb38-a87c-4117-9849-17484d062f20.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/27fdeb38-a87c-4117-9849-17484d062f20.jpg",
+     "img": "109",
+     "lt": 224
+    },
+    {
+     "n": "نيو هوت رول",
+     "d": "Salmon, green onion, served with glass noodles teriyaki sauce",
+     "p": 200,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8ed18ff8-aab1-4d7b-8f45-163ce16cbd5c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8ed18ff8-aab1-4d7b-8f45-163ce16cbd5c.jpg",
+     "img": "110",
+     "lt": 184
+    }
+   ]
+  },
+  {
+   "section": "التيماكي",
+   "items": [
+    {
+     "n": "سلمون تيماكي",
+     "d": "",
+     "p": 125,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9ee0cbaa-e605-46ff-82cf-b5e3a1315548.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9ee0cbaa-e605-46ff-82cf-b5e3a1315548.jpg",
+     "img": "111",
+     "lt": 13
+    },
+    {
+     "n": "تونة تيماكي",
+     "d": "",
+     "p": 145,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4e4b62a0-12d3-4ed2-b9af-c8bff788431e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4e4b62a0-12d3-4ed2-b9af-c8bff788431e.jpg",
+     "img": "112",
+     "lt": 14
+    },
+    {
+     "n": "جمبري تيماكي",
+     "d": "",
+     "p": 125,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/73fc3bc8-4e1c-4359-b5fd-7f10f563961a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/73fc3bc8-4e1c-4359-b5fd-7f10f563961a.jpg",
+     "img": "113",
+     "lt": 17
+    },
+    {
+     "n": "جمبري تمبورا تيماكي",
+     "d": "",
+     "p": 115,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9e128596-a190-4dfa-984e-512eb1c6131a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9e128596-a190-4dfa-984e-512eb1c6131a.jpg",
+     "img": "114",
+     "lt": 19
+    },
+    {
+     "n": "كابوريا تيماكي",
+     "d": "",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d2f41aa4-1856-4fbb-83c2-8d0c2d856fc9.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d2f41aa4-1856-4fbb-83c2-8d0c2d856fc9.jpg",
+     "img": "115",
+     "lt": 14
+    },
+    {
+     "n": "سمك ثعابين تيماكي",
+     "d": "",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b27def7c-2ac4-473c-a0e4-3ee79b8de324.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b27def7c-2ac4-473c-a0e4-3ee79b8de324.jpg",
+     "img": "116",
+     "lt": 11
+    },
+    {
+     "n": "تيماكي باست",
+     "d": "Shrimp tempura mixed with cheese and spicy mayo",
+     "p": 145,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fda0b30c-b197-41de-9d54-68a89c4aad84.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fda0b30c-b197-41de-9d54-68a89c4aad84.jpg",
+     "img": "117",
+     "lt": 17
+    }
+   ]
+  },
+  {
+   "section": "البرمودا",
+   "items": [
+    {
+     "n": "برمودا مدخنة",
+     "d": "Shrimp tempura, avocado topped with smoked salmon, cream cheese served with teriyaki sauce",
+     "p": 230,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f7f91476-f22e-4520-81fc-4d325d650e12.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f7f91476-f22e-4520-81fc-4d325d650e12.jpg",
+     "img": "118",
+     "lt": 236
+    },
+    {
+     "n": "برمودا كرسبي",
+     "d": "Shrimp tempura, salmon, cream cheese topped with crispy rice served with teriyaki sauce",
+     "p": 215,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/1de1fa63-ff1c-4af9-86fe-ee9232bb26c8.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/1de1fa63-ff1c-4af9-86fe-ee9232bb26c8.jpg",
+     "img": "119",
+     "lt": 231
+    },
+    {
+     "n": "برمودا تونة مشوية",
+     "d": "Shrimp tempura and avocado, topped with seared tuna served with sriracha sauce",
+     "p": 215,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/5d2b2ea8-e4f1-4b4f-bc67-a4a9c35c3b9c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/5d2b2ea8-e4f1-4b4f-bc67-a4a9c35c3b9c.jpg",
+     "img": "120",
+     "lt": 232
+    },
+    {
+     "n": "برمودا سلمون سيرد",
+     "d": "Shrimp tempura and avocado topped with seared salmon",
+     "p": 215,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/05d1b18d-376b-4604-a03c-ca6083ba3bcc.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/05d1b18d-376b-4604-a03c-ca6083ba3bcc.jpg",
+     "img": "121",
+     "lt": 228
+    },
+    {
+     "n": "برمودا ماسجو",
+     "d": "Shrimp tempura, avocado, cream cheese topped with massgo caviar",
+     "p": 240,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ed65586b-645e-4607-b1bf-e1922fcd7bf1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ed65586b-645e-4607-b1bf-e1922fcd7bf1.jpg",
+     "img": "122",
+     "lt": 230
+    },
+    {
+     "n": "برمودا جيشا",
+     "d": "Crab mayonnaise, smoked salmon, avocado, geisha, served with sriracha sauce",
+     "p": 215,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b4f545db-c7df-437f-a231-e208d5e5a2be.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b4f545db-c7df-437f-a231-e208d5e5a2be.jpg",
+     "img": "123",
+     "lt": 230
+    }
+   ]
+  },
+  {
+   "section": "الكومبو",
+   "items": [
+    {
+     "n": "كومبو 16 قطعة",
+     "d": "4 pink lady, 4 crispy, 4 California and 4 hot gold",
+     "p": 360,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/975b53d8-2b0f-4600-95b5-bfe21ff33532.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/975b53d8-2b0f-4600-95b5-bfe21ff33532.jpg",
+     "img": "001",
+     "lt": 44
+    },
+    {
+     "n": "كومبو 25 قطعة",
+     "d": "4 pink lady, 4 crispy, 4 California, 4 Philadelphia, 6 hoso shrimp tamoura, 1 nigiri salmon, 1 nigiri shrimp and 1 nigiri crab",
+     "p": 555,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fe91a334-c697-41fb-ac6d-61f47ceb4267.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fe91a334-c697-41fb-ac6d-61f47ceb4267.jpg",
+     "img": "003",
+     "lt": 47
+    },
+    {
+     "n": "كومبو 40 قطعة",
+     "d": "4 super shrimp, 4 crispy, 4 pink lady, 6 hoso salmon, 4 hot gold, 6 hot lemon, 5 hot spider, 4 California, 1 nigiri salmon, 1 nigiri crab and shrimp Bangkok",
+     "p": 870,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/999de4a5-7cf6-43c7-b243-8b5939cb5c09.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/999de4a5-7cf6-43c7-b243-8b5939cb5c09.jpg",
+     "img": "002",
+     "lt": 59
+    },
+    {
+     "n": "كومبو 50 قطعة",
+     "d": "4 Philadelphia, 4 California, 4 new California, 6 hoso crab, 6 hoso tempura, 6 hot lemon, 5 hot spider, 4 hot dynamite, 4 crispy, 4 philly crispy, 1 nigiri salmon, 1 nigiri shrimp and 1 nigiri eel",
+     "p": 1115,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7eaf4734-6291-4542-99c4-2f2fb3774884.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7eaf4734-6291-4542-99c4-2f2fb3774884.jpg",
+     "img": "124",
+     "lt": 46
+    }
+   ]
+  },
+  {
+   "section": "اضافات",
+   "items": [
+    {
+     "n": "زنجبيل",
+     "d": "",
+     "p": 20,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/bcbc5fd4-2207-4c69-9158-b2bc9d9bcdc5.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/bcbc5fd4-2207-4c69-9158-b2bc9d9bcdc5.jpg",
+     "img": "125",
+     "lt": 114
+    },
+    {
+     "n": "سريراتشا",
+     "d": "",
+     "p": 25,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f9a8b0cf-10e5-4c6a-9e4a-f54cd7cf15c5.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f9a8b0cf-10e5-4c6a-9e4a-f54cd7cf15c5.jpg",
+     "img": "126",
+     "lt": 167
+    },
+    {
+     "n": "جبنة",
+     "d": "",
+     "p": 25,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/52d09c41-5237-4430-9706-80f402af2646.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/52d09c41-5237-4430-9706-80f402af2646.jpg",
+     "img": "127",
+     "lt": 216
+    },
+    {
+     "n": "ترياكي",
+     "d": "",
+     "p": 20,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c83f17a5-73ef-450e-bc1b-813d1634d4c9.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c83f17a5-73ef-450e-bc1b-813d1634d4c9.jpg",
+     "img": "128",
+     "lt": 181
+    },
+    {
+     "n": "مايونيز حار",
+     "d": "",
+     "p": 20,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/124f1cc1-e546-4b17-bca0-0fec19c98a43.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/124f1cc1-e546-4b17-bca0-0fec19c98a43.jpg",
+     "img": "129",
+     "lt": 234
+    },
+    {
+     "n": "مايونيز بالسمسم",
+     "d": "",
+     "p": 20,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ec695c36-da07-4bba-a1eb-ea99bafd4510.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ec695c36-da07-4bba-a1eb-ea99bafd4510.jpg",
+     "img": "130",
+     "lt": 188
+    },
+    {
+     "n": "وسابي",
+     "d": "",
+     "p": 20,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6cb27408-5320-4aed-b656-da375208a8b2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6cb27408-5320-4aed-b656-da375208a8b2.jpg",
+     "img": "131",
+     "lt": 221
+    }
+   ]
+  },
+  {
+   "section": "المشروبات الغازية",
+   "items": [
+    {
+     "n": "بيبسي",
+     "d": "",
+     "p": 25,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7a35f51f-f773-4269-b962-0ebeed836366.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7a35f51f-f773-4269-b962-0ebeed836366.jpg",
+     "img": "132",
+     "lt": 218
+    },
+    {
+     "n": "بيبسي دايت",
+     "d": "",
+     "p": 25,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ecefc444-6cc8-4c0f-a6df-a9f9ca1a4d62.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ecefc444-6cc8-4c0f-a6df-a9f9ca1a4d62.jpg",
+     "img": "133",
+     "lt": 238
+    },
+    {
+     "n": "سفن أب",
+     "d": "",
+     "p": 25,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7833f405-5aa9-495a-a187-c43615773064.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7833f405-5aa9-495a-a187-c43615773064.jpg",
+     "img": "134",
+     "lt": 229
+    },
+    {
+     "n": "سفن أب دايت",
+     "d": "",
+     "p": 25,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7c54a8a6-9d2d-4128-ae40-a848f5cc55aa.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7c54a8a6-9d2d-4128-ae40-a848f5cc55aa.jpg",
+     "img": "135",
+     "lt": 240
+    },
+    {
+     "n": "ميرندا برتقال",
+     "d": "",
+     "p": 25,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/496a229e-0c20-4616-8d4f-fc297dfe4d95.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/496a229e-0c20-4616-8d4f-fc297dfe4d95.jpg",
+     "img": "136",
+     "lt": 232
+    },
+    {
+     "n": "ميرندا تفاح",
+     "d": "",
+     "p": 25,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/86e9f4f4-c882-4996-a761-c82dc3a74f8c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/86e9f4f4-c882-4996-a761-c82dc3a74f8c.jpg",
+     "img": "137",
+     "lt": 235
+    },
+    {
+     "n": "ريد بول",
+     "d": "",
+     "p": 50,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9238dd0f-3a0a-4dcb-80ae-917de656dbc9.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9238dd0f-3a0a-4dcb-80ae-917de656dbc9.jpg",
+     "img": "138",
+     "lt": 231
+    },
+    {
+     "n": "مياه معدنية صغيرة",
+     "d": "",
+     "p": 20,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/0249620d-d830-4870-a344-725925a03119.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/0249620d-d830-4870-a344-725925a03119.jpg",
+     "img": "139",
+     "lt": 246
+    }
+   ]
+  }
+ ],
+ "og": true,
+ "phone": "01050908530"
+}

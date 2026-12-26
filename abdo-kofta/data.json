@@ -1,1 +1,1020 @@
-{"slug": "abdo-kofta", "name": "Abdo Kofta", "name_en": "ABDO KOFTA", "cuisine": "مشويات", "cuisine_en": "GRILLS", "city": "cairo", "ig": "", "sections": [{"section": "السلطات", "items": [{"n": "سلطة خضراء", "d": "", "p": 50, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/54401860-c17a-4b42-b315-39cf64e6ae4c.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/54401860-c17a-4b42-b315-39cf64e6ae4c.jpg", "img": "001", "lt": 117}, {"n": "سلطة طحينة", "d": "", "p": 40, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/55b8e401-3a46-4257-a91b-768349900f25.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/55b8e401-3a46-4257-a91b-768349900f25.jpg", "img": "002", "lt": 196}, {"n": "سلطة بابا غنوج", "d": "", "p": 40, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2b053ba9-7117-475f-9fe9-fed17cea5ed2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2b053ba9-7117-475f-9fe9-fed17cea5ed2.jpg", "img": "003", "lt": 178}, {"n": "سلطة زبادي", "d": "", "p": 40, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d3bf4a2a-94a5-4bed-a0e2-fd0ff5c7b349.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d3bf4a2a-94a5-4bed-a0e2-fd0ff5c7b349.jpg", "img": "004", "lt": 198}, {"n": "سلطة حمص", "d": "", "p": 40, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/738a614d-c909-4693-88b2-b1a072ae0b61.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/738a614d-c909-4693-88b2-b1a072ae0b61.jpg", "img": "005", "lt": 167}, {"n": "سلطة ثومية", "d": "", "p": 40, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9471cd34-b7d9-41c6-8cd1-7b15ce0378e4.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9471cd34-b7d9-41c6-8cd1-7b15ce0378e4.jpg", "img": "006", "lt": 234}, {"n": "سلطة كول سلو", "d": "", "p": 40, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "مخللات شرقية", "d": "", "p": 40, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8729e2e9-b4c2-4720-a15e-2a37e088bc2e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8729e2e9-b4c2-4720-a15e-2a37e088bc2e.jpg", "img": "007", "lt": 202}, {"n": "طماطم متبلة", "d": "", "p": 40, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "سلطة بنجر", "d": "", "p": 40, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "سلطة فتوش", "d": "", "p": 65, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "سلطة سيزر", "d": "", "p": 170, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f655ef51-b4c8-455d-b4c3-0c725c1a31a2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f655ef51-b4c8-455d-b4c3-0c725c1a31a2.jpg", "img": "008", "lt": 193}, {"n": "سلطة يونانية", "d": "", "p": 110, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "المقبلات", "items": [{"n": "بطاطس محمرة", "d": "", "p": 60, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "ورق عنب", "d": "", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6052b6c3-7ed6-4d83-8f88-5a6de54dc544.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6052b6c3-7ed6-4d83-8f88-5a6de54dc544.jpg", "img": "009", "lt": 112}, {"n": "مكس محاشي", "d": "Zucchini, pepper, eggplant", "p": 140, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ac6fe697-7401-4750-8763-14ed2917b0b2.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ac6fe697-7401-4750-8763-14ed2917b0b2.jpg", "img": "010", "lt": 145}, {"n": "سمبوسك جبنة", "d": "4 pieces, French fries", "p": 110, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/716ed073-e96a-4044-9dc7-7165ba0c8a7e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/716ed073-e96a-4044-9dc7-7165ba0c8a7e.jpg", "img": "011", "lt": 143}, {"n": "سمبوسك لحمة", "d": "4 pieces, French fries", "p": 130, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/96dcfaf9-bfba-41ef-a6f4-1ece60d4877e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/96dcfaf9-bfba-41ef-a6f4-1ece60d4877e.jpg", "img": "012", "lt": 142}, {"n": "مكس سمبوسك", "d": "4 pieces, French fries", "p": 120, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "مقبلات مشكلة", "d": "Mahashi, sambousek, French fries", "p": 120, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كبدة بتلو", "d": "Alexandrian, pomegranate molasses", "p": 330, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "سجق بدبس الرمان", "d": "Alexandrian, pomegranate molasses by Abdo kofta way, grilled", "p": 300, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fa0d7506-42f5-4280-8dcf-9bc2698cc57a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fa0d7506-42f5-4280-8dcf-9bc2698cc57a.jpg", "img": "013", "lt": 137}, {"n": "سبرنج رولز", "d": "4 pieces, French fries", "p": 130, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "خضار سوتيه", "d": "", "p": 130, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "ممبار", "d": "", "p": 140, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "السندوتشات", "items": [{"n": "ساندوتش ملفوف فراخ", "d": "", "p": 120, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "ساندوتش ملفوف كبدة اسكندرانى", "d": "", "p": 160, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "ساندوتش ملفوف كبدة مشوية", "d": "", "p": 160, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "ساندوتش ملفوف كباب", "d": "", "p": 180, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "ساندوتش ملفوف كفتة", "d": "", "p": 140, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "ساندوتش ملفوف طرب", "d": "", "p": 180, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "حواوشى", "d": "3 regheef, tahini", "p": 250, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8a8ffde6-14fa-4a4c-bb58-69c30524a108.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8a8ffde6-14fa-4a4c-bb58-69c30524a108.jpg", "img": "014", "lt": 116}]}, {"section": "الطواجن والأطباق الرئيسية", "items": [{"n": "طبق اسكالوب بانيه", "d": "Served with French fries", "p": 350, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق فراخ بانيه", "d": "2 pane piece, French fries or white rice", "p": 320, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق بيكاتا مشروم", "d": "Served with white rice", "p": 390, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق بيكاتا فراخ بالمشروم", "d": "Served with white rice", "p": 350, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق فراخ بالكارى", "d": "Served with white rice", "p": 110, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق فيليه بقرى", "d": "Served with white rice, with mushroom sauce, pepper, grilled with French fries", "p": 480, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق كباب حلة", "d": "Served with white rice", "p": 390, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق اورما", "d": "With white rice, meat with onion, colored pepper on abdo kofta way", "p": 390, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق كفتة داوود باشا", "d": "", "p": 350, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق ريش عبده كفتة بالبصل", "d": "Served with white rice", "p": 480, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق اوسو بوكو", "d": "Kunduz meat pieces, served grilles or oriental fattah or vegetable tagen", "p": 520, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق ورق عنب بالكوارع", "d": "", "p": 420, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق فتة كوارع", "d": "", "p": 420, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق فته سادة", "d": "With vinegar and garlic", "p": 130, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/28a99f8d-b6cb-4c27-ab0c-9fee357e973e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/28a99f8d-b6cb-4c27-ab0c-9fee357e973e.jpg", "img": "015", "lt": 136}, {"n": "طبق فتة مولانا باللحمة البتلو", "d": "", "p": 390, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق فتة بالموزة الضانى بالخل و الثوم", "d": "", "p": 520, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق فتة الموزة البتلو بالخل و التوم", "d": "", "p": 520, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق فتة الموزة الضاني بالزبادي", "d": "2 lamb mouza pieces with mint sauce, yogurt", "p": 520, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق فتة الموزة البتلو بالزبادي", "d": "Meat slices with mint sauce, yogurt", "p": 520, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق فتة فراخ بالزبادي", "d": "Chicken slices with mint sauce, yogurt", "p": 320, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق برسيون حمام", "d": "2 stuffed pigeon with khalta rice, French fries", "p": 420, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق فراخ روستو", "d": "Half chicken served with rice, tahini, salad, bread", "p": 260, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طاجن موزة ضانى", "d": "With oven potatoes and khalta rice", "p": 520, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طاجن موزة بتلو", "d": "Served oven potatoes, khalta rice", "p": 520, "full": "", "thumb": "", "img": "", "lt": 140}, {"n": "طاجن موزة ضاني مشوي", "d": "Served with French fries, khalta rice", "p": 520, "full": "", "thumb": "", "img": "", "lt": 140}, {"n": "طاجن موزة بتلو مشوية", "d": "With oven potatoes and khalta rice", "p": 520, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/abac865c-7dc7-4935-b7b0-72bb30196f7d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/abac865c-7dc7-4935-b7b0-72bb30196f7d.jpg", "img": "018", "lt": 117}, {"n": "طاجن برام حمام", "d": "2 boneless pigeon, oven rice on abdo kofta way", "p": 420, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طاجن عكاوى بالبصل", "d": "Served with white rice, cooked oxtail pieces with onion on abdo kofta way", "p": 350, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/604222cc-2aee-4af1-875d-8b30a05d169d.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/604222cc-2aee-4af1-875d-8b30a05d169d.jpg", "img": "019", "lt": 127}, {"n": "طاجن عكاوى بلسان العصفور", "d": "", "p": 350, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طاجن لحم تركي", "d": "Meat slices with eggplant, mix vegetables", "p": 350, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طاجن عكاوي بالبطاطس", "d": "Served with white rice", "p": 350, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طاجن عكاوى بالكاري و الاناناس", "d": "Served with white rice", "p": 380, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طاجن بطاطس فرن سادة", "d": "", "p": 95, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طاجن بامية سادة", "d": "", "p": 95, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طاجن ملوخية سادة", "d": "", "p": 95, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طاجن مسقعة", "d": "With minced meat, nuts", "p": 250, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طاجن بطاطس باللحمة", "d": "Served with white rice", "p": 250, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طاجن ملوخية باللحمة", "d": "Served with white rice", "p": 250, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طاجن بامية باللحمة", "d": "Served with white rice", "p": 250, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "مشويات", "items": [{"n": "فراخ بالعضم", "d": "Half chicken with rice", "p": 220, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a051ed3f-63c8-4f13-a17a-bb057a06a61a.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a051ed3f-63c8-4f13-a17a-bb057a06a61a.jpg", "img": "020", "lt": 154}, {"n": "صدور فراخ بالعضم", "d": "Half chicken with rice", "p": 240, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "فراخ مخلية او شيش", "d": "Half chicken with rice", "p": 240, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/cf0c3654-e7e3-4530-a26c-6904ea94c5c9.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/cf0c3654-e7e3-4530-a26c-6904ea94c5c9.jpg", "img": "021", "lt": 125}, {"n": "صدور فراخ مخلية او شيش", "d": "Half chicken with rice", "p": 250, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b20afc30-c05b-4490-8b30-9e94c5b0db7b.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b20afc30-c05b-4490-8b30-9e94c5b0db7b.jpg", "img": "022", "lt": 199}, {"n": "كفتة", "d": "300 gm", "p": 280, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c00bbd58-4edb-484d-80d2-03f808345adf.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c00bbd58-4edb-484d-80d2-03f808345adf.jpg", "img": "023", "lt": 112}, {"n": "كباب", "d": "300 gm", "p": 330, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/13e06ea9-7cef-4bd5-bd7f-adc2bb22f9fa.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/13e06ea9-7cef-4bd5-bd7f-adc2bb22f9fa.jpg", "img": "024", "lt": 125}, {"n": "كبدة", "d": "300 gm", "p": 330, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كباب و كفتة", "d": "300 gm", "p": 350, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/49b148a5-a822-4a2b-b44d-cd0be045dfb6.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/49b148a5-a822-4a2b-b44d-cd0be045dfb6.jpg", "img": "025", "lt": 161}, {"n": "طرب", "d": "300 gm", "p": 330, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كفتة", "d": "400 gm", "p": 375, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كباب و كفتة", "d": "400 gm", "p": 440, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "ميكس جريل", "d": "Kofta, kebab and shish, 400 gm", "p": 440, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/cb4d0aae-ca60-4c64-a727-51ab67f8b14e.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/cb4d0aae-ca60-4c64-a727-51ab67f8b14e.jpg", "img": "026", "lt": 127}, {"n": "كباب", "d": "400 gm", "p": 440, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طرب", "d": "400 gm", "p": 410, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كبدة", "d": "400 gm", "p": 440, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كباب، كفتة و ريش", "d": "400 gm, kofta, kebab, chops", "p": 440, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/722d2605-dcef-4943-ba50-c1df07f929cb.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/722d2605-dcef-4943-ba50-c1df07f929cb.jpg", "img": "027", "lt": 92}, {"n": "عبده كفتة", "d": "450 gm, kebab, kofta, chops, tarb and liver", "p": 840, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4f13d7ba-df02-4457-86c9-dae87a006556.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4f13d7ba-df02-4457-86c9-dae87a006556.jpg", "img": "028", "lt": 101}, {"n": "ريش ضاني", "d": "400 gm", "p": 460, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "ريش بتلو", "d": "400 gm", "p": 460, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كفتة و ريش ضاني", "d": "450 gm", "p": 535, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كفتة و ريش بتلو", "d": "450 gm", "p": 515, "full": "", "thumb": "", "img": "", "lt": 999}]}, {"section": "الأطباق الجانبية", "items": [{"n": "طبق ارز ابيض", "d": "", "p": 70, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/237d70f6-64b9-4751-9fa8-9e4321048482.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/237d70f6-64b9-4751-9fa8-9e4321048482.jpg", "img": "029", "lt": 211}, {"n": "طبق ارز كاري", "d": "", "p": 100, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "طبق ارز خلطة", "d": "With liver and nuts", "p": 130, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/536803e4-7ee3-428b-b045-c82dd0eba67f.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/536803e4-7ee3-428b-b045-c82dd0eba67f.jpg", "img": "030", "lt": 124}, {"n": "ارز معمر سادة", "d": "", "p": 130, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "مكرونة نابوليتان", "d": "Spaghetti, penne", "p": 130, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "مكرونة بولونيز", "d": "Spaghetti, penne", "p": 220, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "مكرونة بالفراخ بالصوص الابيض", "d": "", "p": 250, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "مكرونة نجرسكو", "d": "", "p": 280, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "مكرونة بنا صوص ابيض سادة", "d": "", "p": 130, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "مكرونة فرن", "d": "Bechamel pasta", "p": 250, "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7e28b067-4699-4d7f-8ecc-da4d34e43fa1.jpg", "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7e28b067-4699-4d7f-8ecc-da4d34e43fa1.jpg", "img": "031", "lt": 120}]}, {"section": "الحلويات", "items": [{"n": "مهلبية", "d": "", "p": 55, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "شوكولاتة فوندو", "d": "", "p": 80, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "بسبوسة بودنج", "d": "", "p": 80, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "جيلي", "d": "", "p": 50, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "كريم بورليه", "d": "", "p": 80, "full": "", "thumb": "", "img": "", "lt": 999}, {"n": "تشيز كيك", "d": "", "p": 80, "full": "", "thumb": "", "img": "", "lt": 999}]}], "og": true, "phone": "01000472014"}
+{
+ "slug": "abdo-kofta",
+ "name": "Abdo Kofta",
+ "name_en": "ABDO KOFTA",
+ "cuisine": "مشويات",
+ "cuisine_en": "GRILLS",
+ "city": "القاهرة",
+ "ig": "",
+ "sections": [
+  {
+   "section": "السلطات",
+   "items": [
+    {
+     "n": "سلطة خضراء",
+     "d": "",
+     "p": 50,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/54401860-c17a-4b42-b315-39cf64e6ae4c.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/54401860-c17a-4b42-b315-39cf64e6ae4c.jpg",
+     "img": "001",
+     "lt": 117
+    },
+    {
+     "n": "سلطة طحينة",
+     "d": "",
+     "p": 40,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/55b8e401-3a46-4257-a91b-768349900f25.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/55b8e401-3a46-4257-a91b-768349900f25.jpg",
+     "img": "002",
+     "lt": 196
+    },
+    {
+     "n": "سلطة بابا غنوج",
+     "d": "",
+     "p": 40,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/2b053ba9-7117-475f-9fe9-fed17cea5ed2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/2b053ba9-7117-475f-9fe9-fed17cea5ed2.jpg",
+     "img": "003",
+     "lt": 178
+    },
+    {
+     "n": "سلطة زبادي",
+     "d": "",
+     "p": 40,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/d3bf4a2a-94a5-4bed-a0e2-fd0ff5c7b349.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/d3bf4a2a-94a5-4bed-a0e2-fd0ff5c7b349.jpg",
+     "img": "004",
+     "lt": 198
+    },
+    {
+     "n": "سلطة حمص",
+     "d": "",
+     "p": 40,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/738a614d-c909-4693-88b2-b1a072ae0b61.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/738a614d-c909-4693-88b2-b1a072ae0b61.jpg",
+     "img": "005",
+     "lt": 167
+    },
+    {
+     "n": "سلطة ثومية",
+     "d": "",
+     "p": 40,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/9471cd34-b7d9-41c6-8cd1-7b15ce0378e4.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/9471cd34-b7d9-41c6-8cd1-7b15ce0378e4.jpg",
+     "img": "006",
+     "lt": 234
+    },
+    {
+     "n": "سلطة كول سلو",
+     "d": "",
+     "p": 40,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "مخللات شرقية",
+     "d": "",
+     "p": 40,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8729e2e9-b4c2-4720-a15e-2a37e088bc2e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8729e2e9-b4c2-4720-a15e-2a37e088bc2e.jpg",
+     "img": "007",
+     "lt": 202
+    },
+    {
+     "n": "طماطم متبلة",
+     "d": "",
+     "p": 40,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "سلطة بنجر",
+     "d": "",
+     "p": 40,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "سلطة فتوش",
+     "d": "",
+     "p": 65,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "سلطة سيزر",
+     "d": "",
+     "p": 170,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/f655ef51-b4c8-455d-b4c3-0c725c1a31a2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/f655ef51-b4c8-455d-b4c3-0c725c1a31a2.jpg",
+     "img": "008",
+     "lt": 193
+    },
+    {
+     "n": "سلطة يونانية",
+     "d": "",
+     "p": 110,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "المقبلات",
+   "items": [
+    {
+     "n": "بطاطس محمرة",
+     "d": "",
+     "p": 60,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "ورق عنب",
+     "d": "",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/6052b6c3-7ed6-4d83-8f88-5a6de54dc544.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/6052b6c3-7ed6-4d83-8f88-5a6de54dc544.jpg",
+     "img": "009",
+     "lt": 112
+    },
+    {
+     "n": "مكس محاشي",
+     "d": "Zucchini, pepper, eggplant",
+     "p": 140,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/ac6fe697-7401-4750-8763-14ed2917b0b2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/ac6fe697-7401-4750-8763-14ed2917b0b2.jpg",
+     "img": "010",
+     "lt": 145
+    },
+    {
+     "n": "سمبوسك جبنة",
+     "d": "4 pieces, French fries",
+     "p": 110,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/716ed073-e96a-4044-9dc7-7165ba0c8a7e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/716ed073-e96a-4044-9dc7-7165ba0c8a7e.jpg",
+     "img": "011",
+     "lt": 143
+    },
+    {
+     "n": "سمبوسك لحمة",
+     "d": "4 pieces, French fries",
+     "p": 130,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/96dcfaf9-bfba-41ef-a6f4-1ece60d4877e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/96dcfaf9-bfba-41ef-a6f4-1ece60d4877e.jpg",
+     "img": "012",
+     "lt": 142
+    },
+    {
+     "n": "مكس سمبوسك",
+     "d": "4 pieces, French fries",
+     "p": 120,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "مقبلات مشكلة",
+     "d": "Mahashi, sambousek, French fries",
+     "p": 120,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كبدة بتلو",
+     "d": "Alexandrian, pomegranate molasses",
+     "p": 330,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "سجق بدبس الرمان",
+     "d": "Alexandrian, pomegranate molasses by Abdo kofta way, grilled",
+     "p": 300,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/fa0d7506-42f5-4280-8dcf-9bc2698cc57a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/fa0d7506-42f5-4280-8dcf-9bc2698cc57a.jpg",
+     "img": "013",
+     "lt": 137
+    },
+    {
+     "n": "سبرنج رولز",
+     "d": "4 pieces, French fries",
+     "p": 130,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "خضار سوتيه",
+     "d": "",
+     "p": 130,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "ممبار",
+     "d": "",
+     "p": 140,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "السندوتشات",
+   "items": [
+    {
+     "n": "ساندوتش ملفوف فراخ",
+     "d": "",
+     "p": 120,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "ساندوتش ملفوف كبدة اسكندرانى",
+     "d": "",
+     "p": 160,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "ساندوتش ملفوف كبدة مشوية",
+     "d": "",
+     "p": 160,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "ساندوتش ملفوف كباب",
+     "d": "",
+     "p": 180,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "ساندوتش ملفوف كفتة",
+     "d": "",
+     "p": 140,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "ساندوتش ملفوف طرب",
+     "d": "",
+     "p": 180,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "حواوشى",
+     "d": "3 regheef, tahini",
+     "p": 250,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/8a8ffde6-14fa-4a4c-bb58-69c30524a108.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/8a8ffde6-14fa-4a4c-bb58-69c30524a108.jpg",
+     "img": "014",
+     "lt": 116
+    }
+   ]
+  },
+  {
+   "section": "الطواجن والأطباق الرئيسية",
+   "items": [
+    {
+     "n": "طبق اسكالوب بانيه",
+     "d": "Served with French fries",
+     "p": 350,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق فراخ بانيه",
+     "d": "2 pane piece, French fries or white rice",
+     "p": 320,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق بيكاتا مشروم",
+     "d": "Served with white rice",
+     "p": 390,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق بيكاتا فراخ بالمشروم",
+     "d": "Served with white rice",
+     "p": 350,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق فراخ بالكارى",
+     "d": "Served with white rice",
+     "p": 110,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق فيليه بقرى",
+     "d": "Served with white rice, with mushroom sauce, pepper, grilled with French fries",
+     "p": 480,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق كباب حلة",
+     "d": "Served with white rice",
+     "p": 390,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق اورما",
+     "d": "With white rice, meat with onion, colored pepper on abdo kofta way",
+     "p": 390,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق كفتة داوود باشا",
+     "d": "",
+     "p": 350,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق ريش عبده كفتة بالبصل",
+     "d": "Served with white rice",
+     "p": 480,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق اوسو بوكو",
+     "d": "Kunduz meat pieces, served grilles or oriental fattah or vegetable tagen",
+     "p": 520,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق ورق عنب بالكوارع",
+     "d": "",
+     "p": 420,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق فتة كوارع",
+     "d": "",
+     "p": 420,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق فته سادة",
+     "d": "With vinegar and garlic",
+     "p": 130,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/28a99f8d-b6cb-4c27-ab0c-9fee357e973e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/28a99f8d-b6cb-4c27-ab0c-9fee357e973e.jpg",
+     "img": "015",
+     "lt": 136
+    },
+    {
+     "n": "طبق فتة مولانا باللحمة البتلو",
+     "d": "",
+     "p": 390,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق فتة بالموزة الضانى بالخل و الثوم",
+     "d": "",
+     "p": 520,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق فتة الموزة البتلو بالخل و التوم",
+     "d": "",
+     "p": 520,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق فتة الموزة الضاني بالزبادي",
+     "d": "2 lamb mouza pieces with mint sauce, yogurt",
+     "p": 520,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق فتة الموزة البتلو بالزبادي",
+     "d": "Meat slices with mint sauce, yogurt",
+     "p": 520,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق فتة فراخ بالزبادي",
+     "d": "Chicken slices with mint sauce, yogurt",
+     "p": 320,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق برسيون حمام",
+     "d": "2 stuffed pigeon with khalta rice, French fries",
+     "p": 420,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق فراخ روستو",
+     "d": "Half chicken served with rice, tahini, salad, bread",
+     "p": 260,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طاجن موزة ضانى",
+     "d": "With oven potatoes and khalta rice",
+     "p": 520,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طاجن موزة بتلو",
+     "d": "Served oven potatoes, khalta rice",
+     "p": 520,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 140
+    },
+    {
+     "n": "طاجن موزة ضاني مشوي",
+     "d": "Served with French fries, khalta rice",
+     "p": 520,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 140
+    },
+    {
+     "n": "طاجن موزة بتلو مشوية",
+     "d": "With oven potatoes and khalta rice",
+     "p": 520,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/abac865c-7dc7-4935-b7b0-72bb30196f7d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/abac865c-7dc7-4935-b7b0-72bb30196f7d.jpg",
+     "img": "018",
+     "lt": 117
+    },
+    {
+     "n": "طاجن برام حمام",
+     "d": "2 boneless pigeon, oven rice on abdo kofta way",
+     "p": 420,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طاجن عكاوى بالبصل",
+     "d": "Served with white rice, cooked oxtail pieces with onion on abdo kofta way",
+     "p": 350,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/604222cc-2aee-4af1-875d-8b30a05d169d.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/604222cc-2aee-4af1-875d-8b30a05d169d.jpg",
+     "img": "019",
+     "lt": 127
+    },
+    {
+     "n": "طاجن عكاوى بلسان العصفور",
+     "d": "",
+     "p": 350,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طاجن لحم تركي",
+     "d": "Meat slices with eggplant, mix vegetables",
+     "p": 350,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طاجن عكاوي بالبطاطس",
+     "d": "Served with white rice",
+     "p": 350,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طاجن عكاوى بالكاري و الاناناس",
+     "d": "Served with white rice",
+     "p": 380,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طاجن بطاطس فرن سادة",
+     "d": "",
+     "p": 95,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طاجن بامية سادة",
+     "d": "",
+     "p": 95,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طاجن ملوخية سادة",
+     "d": "",
+     "p": 95,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طاجن مسقعة",
+     "d": "With minced meat, nuts",
+     "p": 250,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طاجن بطاطس باللحمة",
+     "d": "Served with white rice",
+     "p": 250,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طاجن ملوخية باللحمة",
+     "d": "Served with white rice",
+     "p": 250,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طاجن بامية باللحمة",
+     "d": "Served with white rice",
+     "p": 250,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "مشويات",
+   "items": [
+    {
+     "n": "فراخ بالعضم",
+     "d": "Half chicken with rice",
+     "p": 220,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/a051ed3f-63c8-4f13-a17a-bb057a06a61a.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/a051ed3f-63c8-4f13-a17a-bb057a06a61a.jpg",
+     "img": "020",
+     "lt": 154
+    },
+    {
+     "n": "صدور فراخ بالعضم",
+     "d": "Half chicken with rice",
+     "p": 240,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "فراخ مخلية او شيش",
+     "d": "Half chicken with rice",
+     "p": 240,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/cf0c3654-e7e3-4530-a26c-6904ea94c5c9.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/cf0c3654-e7e3-4530-a26c-6904ea94c5c9.jpg",
+     "img": "021",
+     "lt": 125
+    },
+    {
+     "n": "صدور فراخ مخلية او شيش",
+     "d": "Half chicken with rice",
+     "p": 250,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/b20afc30-c05b-4490-8b30-9e94c5b0db7b.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/b20afc30-c05b-4490-8b30-9e94c5b0db7b.jpg",
+     "img": "022",
+     "lt": 199
+    },
+    {
+     "n": "كفتة",
+     "d": "300 gm",
+     "p": 280,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/c00bbd58-4edb-484d-80d2-03f808345adf.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/c00bbd58-4edb-484d-80d2-03f808345adf.jpg",
+     "img": "023",
+     "lt": 112
+    },
+    {
+     "n": "كباب",
+     "d": "300 gm",
+     "p": 330,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/13e06ea9-7cef-4bd5-bd7f-adc2bb22f9fa.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/13e06ea9-7cef-4bd5-bd7f-adc2bb22f9fa.jpg",
+     "img": "024",
+     "lt": 125
+    },
+    {
+     "n": "كبدة",
+     "d": "300 gm",
+     "p": 330,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كباب و كفتة",
+     "d": "300 gm",
+     "p": 350,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/49b148a5-a822-4a2b-b44d-cd0be045dfb6.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/49b148a5-a822-4a2b-b44d-cd0be045dfb6.jpg",
+     "img": "025",
+     "lt": 161
+    },
+    {
+     "n": "طرب",
+     "d": "300 gm",
+     "p": 330,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كفتة",
+     "d": "400 gm",
+     "p": 375,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كباب و كفتة",
+     "d": "400 gm",
+     "p": 440,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "ميكس جريل",
+     "d": "Kofta, kebab and shish, 400 gm",
+     "p": 440,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/cb4d0aae-ca60-4c64-a727-51ab67f8b14e.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/cb4d0aae-ca60-4c64-a727-51ab67f8b14e.jpg",
+     "img": "026",
+     "lt": 127
+    },
+    {
+     "n": "كباب",
+     "d": "400 gm",
+     "p": 440,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طرب",
+     "d": "400 gm",
+     "p": 410,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كبدة",
+     "d": "400 gm",
+     "p": 440,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كباب، كفتة و ريش",
+     "d": "400 gm, kofta, kebab, chops",
+     "p": 440,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/722d2605-dcef-4943-ba50-c1df07f929cb.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/722d2605-dcef-4943-ba50-c1df07f929cb.jpg",
+     "img": "027",
+     "lt": 92
+    },
+    {
+     "n": "عبده كفتة",
+     "d": "450 gm, kebab, kofta, chops, tarb and liver",
+     "p": 840,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/4f13d7ba-df02-4457-86c9-dae87a006556.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/4f13d7ba-df02-4457-86c9-dae87a006556.jpg",
+     "img": "028",
+     "lt": 101
+    },
+    {
+     "n": "ريش ضاني",
+     "d": "400 gm",
+     "p": 460,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "ريش بتلو",
+     "d": "400 gm",
+     "p": 460,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كفتة و ريش ضاني",
+     "d": "450 gm",
+     "p": 535,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كفتة و ريش بتلو",
+     "d": "450 gm",
+     "p": 515,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  },
+  {
+   "section": "الأطباق الجانبية",
+   "items": [
+    {
+     "n": "طبق ارز ابيض",
+     "d": "",
+     "p": 70,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/237d70f6-64b9-4751-9fa8-9e4321048482.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/237d70f6-64b9-4751-9fa8-9e4321048482.jpg",
+     "img": "029",
+     "lt": 211
+    },
+    {
+     "n": "طبق ارز كاري",
+     "d": "",
+     "p": 100,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "طبق ارز خلطة",
+     "d": "With liver and nuts",
+     "p": 130,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/536803e4-7ee3-428b-b045-c82dd0eba67f.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/536803e4-7ee3-428b-b045-c82dd0eba67f.jpg",
+     "img": "030",
+     "lt": 124
+    },
+    {
+     "n": "ارز معمر سادة",
+     "d": "",
+     "p": 130,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "مكرونة نابوليتان",
+     "d": "Spaghetti, penne",
+     "p": 130,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "مكرونة بولونيز",
+     "d": "Spaghetti, penne",
+     "p": 220,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "مكرونة بالفراخ بالصوص الابيض",
+     "d": "",
+     "p": 250,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "مكرونة نجرسكو",
+     "d": "",
+     "p": 280,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "مكرونة بنا صوص ابيض سادة",
+     "d": "",
+     "p": 130,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "مكرونة فرن",
+     "d": "Bechamel pasta",
+     "p": 250,
+     "full": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Normal/7e28b067-4699-4d7f-8ecc-da4d34e43fa1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/elmenusv5-stg/Thumbnail/7e28b067-4699-4d7f-8ecc-da4d34e43fa1.jpg",
+     "img": "031",
+     "lt": 120
+    }
+   ]
+  },
+  {
+   "section": "الحلويات",
+   "items": [
+    {
+     "n": "مهلبية",
+     "d": "",
+     "p": 55,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "شوكولاتة فوندو",
+     "d": "",
+     "p": 80,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "بسبوسة بودنج",
+     "d": "",
+     "p": 80,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "جيلي",
+     "d": "",
+     "p": 50,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "كريم بورليه",
+     "d": "",
+     "p": 80,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    },
+    {
+     "n": "تشيز كيك",
+     "d": "",
+     "p": 80,
+     "full": "",
+     "thumb": "",
+     "img": "",
+     "lt": 999
+    }
+   ]
+  }
+ ],
+ "og": true,
+ "phone": "01000472014"
+}
