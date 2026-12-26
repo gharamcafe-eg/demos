@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بيتزا مؤمن — المنيو والأسعار</title>
+<meta name="description" content="منيو بيتزا مؤمن بأسعاره — بيتزا في السويس.">
+<meta name="theme-color" content="#0B0908">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0B0908;--ink:#F6EFE4;--dim:#A2957F;--gold:#C9A227;--line:rgba(246,239,228,.10)}
+html{scroll-behavior:smooth;background:var(--bg);scrollbar-width:none;-ms-overflow-style:none;overflow-x:hidden}
+html::-webkit-scrollbar{display:none;width:0}
+html::-webkit-scrollbar-thumb{background:transparent}
+html::-webkit-scrollbar-track{background:transparent}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:270px}
+h1,h2,h3,.brand{font-family:'Cairo',sans-serif}
+
+/* ---------------- DEMO NOTE (never removed) ---------------- */
+.demoNote{position:sticky;top:0;z-index:60;background:#C9A227;color:#1A1204;font-family:'Tajawal',system-ui,sans-serif;font-size:13px;font-weight:500;line-height:1.55;padding:9px 16px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.demoNote b{font-family:'Cairo',sans-serif;font-weight:900}
+
+/* ---------------- PHOTO BAND ---------------- */
+.band{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px}
+.band img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;background:#151110}
+.band.one{grid-template-columns:1fr}
+.band.one img{aspect-ratio:16/10;border-radius:10px}
+.band.two{grid-template-columns:repeat(2,1fr)}
+
+/* ---------------- HERO : type only ---------------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:stretch;padding:30px 20px 132px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 460px at 50% 34%,rgba(201,162,39,.10),transparent 70%);pointer-events:none}
+.hero-in{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;text-align:center;max-width:760px;margin-inline:auto;gap:10px}
+.hero.alt .hero-in{align-items:center;text-align:center}
+.hero.alt .rule{margin-inline:auto}
+.hero.alt .cue{align-self:center}
+.hero.long h1{font-size:clamp(30px,9.2vw,62px);line-height:1.12}
+.hero.long .trio li{padding:8px 12px}
+.hero.long .tn{font-size:13.5px}
+.hero.long .tp{font-size:16px}
+.corner{position:absolute;top:22px;inset-inline-start:22px;width:26px;height:26px;border-top:1px solid rgba(201,162,39,.55);border-inline-start:1px solid rgba(201,162,39,.55);pointer-events:none}
+.kicker{font-size:11.5px;letter-spacing:.34em;color:var(--gold)}
+h1{font-weight:800;font-size:clamp(38px,11.4vw,80px);line-height:1.1;letter-spacing:.4px;display:flex;flex-direction:column;gap:2px}
+h1 span{display:block}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);width:0;margin:6px 0;animation:grow 1.3s .3s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes grow{to{width:min(220px,60vw)}}
+.sub{color:var(--dim);font-size:15px;font-weight:400}
+.sub b{color:var(--ink);font-weight:500}
+.trio{list-style:none;margin-top:0;display:flex;flex-direction:column;gap:9px;width:100%;max-width:420px}
+.trio li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:12px;padding:11px 14px;background:rgba(246,239,228,.02)}
+.tn{font-size:14.5px;font-weight:500;text-align:start}
+.tp{flex:0 0 auto;font-family:'Cairo';font-size:18px;font-weight:800;color:var(--ink);display:flex;align-items:baseline;gap:4px}
+.tp em{font-style:normal;font-family:'Tajawal';font-size:12px;font-weight:500;color:var(--gold)}
+.tp.range{flex-direction:column;align-items:flex-start;gap:2px}
+.tp.range .fr{font-family:'Tajawal';font-size:11px;font-weight:500;color:var(--gold);letter-spacing:.02em;unicode-bidi:plaintext}
+.tp .pn{display:flex;align-items:baseline;gap:4px;font-family:'Cairo';font-weight:800;unicode-bidi:plaintext}
+#cue,.cue{margin-top:0;display:flex;flex-direction:column;align-items:center}
+.cue i{width:9px;height:9px;border-right:1.6px solid var(--gold);border-bottom:1.6px solid var(--gold);transform:rotate(45deg);animation:drop 1.9s ease-in-out infinite}
+@keyframes drop{0%,100%{transform:translateY(0) rotate(45deg);opacity:.5}50%{transform:translateY(6px) rotate(45deg);opacity:1}}
+
+/* ---------------- MENU ---------------- */
+.topbar{position:sticky;top:var(--bh,40px);z-index:20;background:rgba(11,9,8,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topbar .in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 18px;width:min(880px,100%);margin-inline:auto}
+.brand{font-size:16px;font-weight:800}
+.count{font-size:12.5px;color:var(--dim)}
+nav.rail{display:flex;gap:9px;overflow-x:auto;padding:0 18px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch;width:min(880px,100%);margin-inline:auto}
+nav.rail::-webkit-scrollbar{display:none}
+nav.rail a{flex:0 0 auto;font-size:13px;color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 13px;white-space:nowrap;transition:.25s}
+nav.rail a:hover,nav.rail a:active{color:var(--ink);border-color:rgba(201,162,39,.5)}
+main{width:min(880px,100%);margin-inline:auto;padding:26px 18px 60px}
+.sec{margin-bottom:36px;scroll-margin-top:120px}
+.sec h2{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;color:var(--gold);margin-bottom:12px}
+.sec h2 b{font-weight:800}
+.sec h2 em{font-style:normal;font-family:'Tajawal';font-size:11.5px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.sec h2::after{content:"";flex:1;min-width:20px;height:1px;background:var(--line)}
+ul{list-style:none}
+.it{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(246,239,228,.055);min-width:0}
+.txt{min-width:0}
+.txt h3{overflow-wrap:anywhere}
+.it:last-child{border-bottom:0}
+.it.pic{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:13px}
+.th{width:76px;height:76px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#151110}
+.txt h3{font-size:18px;font-weight:600;line-height:1.4}
+.txt p{margin-top:4px;font-size:12.5px;color:var(--dim);font-weight:300;line-height:1.6;max-width:34ch}
+.pr{flex:0 0 auto;font-family:'Cairo';font-size:21px;font-weight:800;color:var(--ink);letter-spacing:-.2px;white-space:nowrap;display:flex;align-items:baseline;gap:5px}
+.pr em{font-style:normal;font-family:'Tajawal';font-size:12.5px;font-weight:500;color:var(--gold)}
+
+/* ---------------- CTA + FOOTER ---------------- */
+.cta{position:fixed;inset-inline:0;bottom:0;z-index:30;padding:10px 16px calc(44px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 62%,rgba(11,9,8,0));display:flex;flex-direction:column;align-items:center;gap:7px}
+.cta .waBar{display:flex;flex-direction:column;align-items:center;gap:1px;background:none!important;padding:0!important;border-radius:0!important;box-shadow:none!important;width:auto!important;max-width:none!important;text-decoration:none}
+.cta .waBar .q{font-family:'Tajawal';font-size:12.5px;font-weight:400;color:var(--dim)}
+.cta .waBar .c{font-family:'Tajawal';font-size:14px;font-weight:700;color:var(--gold);letter-spacing:.01em}
+.cta .waBar .c b{font-family:'Cairo';font-weight:800;color:var(--ink);letter-spacing:.03em}
+.cta a{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:420px;margin-inline:auto;background:var(--gold);color:#1A1204;text-decoration:none;font-family:'Cairo';font-weight:800;font-size:16px;padding:15px 18px;border-radius:14px}
+.cta a svg{width:20px;height:20px;flex:0 0 auto}
+footer{padding:0 18px 46px;text-align:center;color:var(--dim);font-size:12px;line-height:1.9}
+footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;letter-spacing:.04em}
+
+/* ---------------- DESKTOP ---------------- */
+@media(min-width:900px){
+  .hero{min-height:100vh;padding:40px 24px 124px}
+  .hero-in{max-width:820px}
+  h1{font-size:clamp(54px,6.4vw,92px);letter-spacing:.4px}
+  .rule{margin:8px 0}
+  .sub{font-size:16.5px}
+  .trio{flex-direction:row;max-width:none;gap:12px;margin-top:0;justify-content:center}
+  .trio li{flex:1 1 0;max-width:250px;flex-direction:column;align-items:flex-start;text-align:start;gap:8px;padding:14px 16px}
+  .tn{font-size:15px}
+  .tp{font-size:17px}
+  .cue{margin-top:0}
+  main{padding:34px 24px 60px}
+  .cta{padding:12px 24px calc(18px + env(safe-area-inset-bottom));background:rgba(11,9,8,.97);border-top:1px solid var(--line);backdrop-filter:blur(10px);flex-direction:row;justify-content:center;align-items:center;gap:18px}
+  .cta a{max-width:360px;margin:0}
+  .cta .waBar{align-items:flex-start}
+  body{padding-bottom:120px}
+  .topbar .in,nav.rail{width:min(980px,100%)}
+  main{width:min(980px,100%)}
+  .sec h2{font-size:16px}
+  .it{padding:15px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<style>:root{--bg:#0E120D;--gold:#8FA05A;--acc2:#C6D18A}body{--tone:olive}.hero{padding-bottom:calc(var(--barh,150px) + 20px)}
+body{padding-bottom:calc(var(--barh,150px) + 100px)}
+</style>
+</head>
+<body>
+
+<div class="demoNote" role="note"><b>نسخة تجريبية</b> — دي صفحة عملها فريق سايتلي عشان المطعم يشوف شكل المنيو. مش الموقع الرسمي.</div>
+
+<section class="band"><img src="assets/m600s/d010.jpg" alt="بيتزا مؤمن" loading="lazy"><img src="assets/m600s/d011.jpg" alt="بيتزا مؤمن" loading="lazy"><img src="assets/m600s/d012.jpg" alt="بيتزا مؤمن" loading="lazy"></section>
+
+
+<header class="hero alt">
+  <span class="corner" aria-hidden="true"></span>
+  <div class="hero-in">
+    <div class="kicker">المنيو</div>
+    <h1><span>بيتزا مؤمن</span></h1>
+    <div class="rule"></div>
+    <p class="sub"><b>بيتزا</b> · السويس</p>
+    <ul class="trio"><li><span class="tn">بيتزا سى فوود</span><span class="tp"><span class="pn">من ٢١٠ لـ ٣١٠<em>ج.م</em></span></span></li><li><span class="tn">فطيرة ريموز</span><span class="tp"><span class="pn">من ٢١٠ لـ ٢٩٠<em>ج.م</em></span></span></li><li><span class="tn">وجبة مشكل دجاج</span><span class="tp"><span class="pn">‏١٩٥‏<em>ج.م</em></span></span></li></ul>
+    <div class="cue"><i></i></div>
+  </div>
+</header>
+
+
+<div class="topbar">
+  <div class="in"><span class="brand">بيتزا مؤمن</span><span class="count">١٦٧ صنف</span></div>
+  <nav class="rail"><a href="#s0">المقبلات</a><a href="#s1">ساندوتشات اللحم</a><a href="#s2">ساندوتشات الدجاج</a><a href="#s3">ساندوتشات السي فود</a><a href="#s4">فطير الحادق</a><a href="#s5">فطير نص ونص</a><a href="#s6">بيتزا</a><a href="#s7">فتة</a><a href="#s8">مكرونة</a><a href="#s9">برجر</a><a href="#s10">قنبلة</a><a href="#s11">كوب دجاج مقلي</a><a href="#s12">كريب</a><a href="#s13">الوجبات</a><a href="#s14">الصوصات</a><a href="#s15">فطير حلو</a></nav>
+</div>
+
+<main>
+<section class="sec" id="s0"><h2><b>المقبلات</b></h2><ul><li class="it"><div class="txt"><h3>سلطة كول سلو</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بطاطس محمرة كبير</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بطاطس محمرة</h3></div><div class="pr">‏٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بطاطس محمرة مع جبنة شيدر وهالبينو</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بطاطس بالدجاج المقلية</h3></div><div class="pr">‏١٠٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s1"><h2><b>ساندوتشات اللحم</b></h2><ul><li class="it"><div class="txt"><h3>ساندوتش سجق بلدي</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش كفتة مشوية على الفحم</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش سوسيس</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش شاورما لحم</h3></div><div class="pr">‏٨٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جمبري مقلي</h3></div><div class="pr">‏١١٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s2"><h2><b>ساندوتشات الدجاج</b></h2><ul><li class="it pic"><img class="th" src="assets/m600s/d010.jpg" alt="ساندوتش سوبر كرانشي" loading="lazy" width="76" height="76"><div class="txt"><h3>ساندوتش سوبر كرانشي</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d011.jpg" alt="ساندوتش دجاج بانيه" loading="lazy" width="76" height="76"><div class="txt"><h3>ساندوتش دجاج بانيه</h3></div><div class="pr">‏٧٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d012.jpg" alt="ساندوتش شيش طاووق مشوي" loading="lazy" width="76" height="76"><div class="txt"><h3>ساندوتش شيش طاووق مشوي</h3></div><div class="pr">‏٨٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش دجاج فاهيتا مع جبنة موتزاريلا</h3></div><div class="pr">‏٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش كوردن بلو</h3><p>دجاج ، سلامى، جبنة موتزاريلا</p></div><div class="pr">‏٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش شاورما دجاج</h3></div><div class="pr">‏٨٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s3"><h2><b>ساندوتشات السي فود</b></h2><ul><li class="it"><div class="txt"><h3>ساندوتش جمبرى مقلي</h3></div><div class="pr">‏٩٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s4"><h2><b>فطير الحادق</b></h2><ul><li class="it"><div class="txt"><h3>فطيرة دجاج</h3></div><div class="pr">من ١٤٠ لـ ٢٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة شيش طاووق</h3></div><div class="pr">من ١٤٥ لـ ٢٦٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة دجاج مشوي</h3></div><div class="pr">من ١٤٥ لـ ٢٥٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة كوكتيل دجاج</h3><p>دجاج، شيش، رومي مدخن</p></div><div class="pr">من ١٥٥ لـ ٢٥٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة مايتي زنجر</h3><p>دجاج مقلي، سلامي ، صوص فاير</p></div><div class="pr">من ١٥٥ لـ ٢٦٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة دجاج باربكيو</h3></div><div class="pr">من ١٥٥ لـ ٢٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة المؤمن</h3><p>دجاج، بسطرمة، صوص شيدر</p></div><div class="pr">من ١٧٠ لـ ٢٧٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة لهاليبو</h3></div><div class="pr">من ١٦٠ لـ ٢٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة دجاج رانش</h3></div><div class="pr">من ١٥٥ لـ ٢٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة دجاج كرانشي</h3><p>دجاج مقلي، رومي مدخن</p></div><div class="pr">من ١٦٠ لـ ٢٥٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة شاورما</h3></div><div class="pr">من ١٨٠ لـ ٢٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة ريموز</h3><p>محشوة بالسلامي، الدجاج، الجبن والخضروات</p></div><div class="pr">من ٢١٠ لـ ٢٩٠<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s5"><h2><b>فطير نص ونص</b></h2><ul><li class="it"><div class="txt"><h3>فطيرة نصف اوريو</h3></div><div class="pr">من ٧٥ لـ ١١٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة نصف قشطة و عسل</h3></div><div class="pr">من ٦٥ لـ ١٠٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطير نصف لوتس</h3></div><div class="pr">من ٥٥ لـ ٩٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة نص فستق</h3></div><div class="pr">من ٩٠ لـ ١١٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة نصف شيكولاتة</h3></div><div class="pr">من ٦٠ لـ ٩٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة نصف كيندر</h3></div><div class="pr">من ٦٠ لـ ٩٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة نصف كيت كات</h3></div><div class="pr">من ١٠٥ لـ ١٥٥<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s6"><h2><b>بيتزا</b></h2><ul><li class="it"><div class="txt"><h3>بيتزا مارجريتا</h3></div><div class="pr">من ١١٠ لـ ١٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا مشروم</h3></div><div class="pr">من ١٢٠ لـ ١٧٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا ٤ جبن</h3><p>موزاريلا، رومي، شيدر و صوص شيدر</p></div><div class="pr">من ١٢٥ لـ ١٧٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا تونة قطع</h3></div><div class="pr">من ١٩٠ لـ ٢٤٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا جمبرى</h3></div><div class="pr">من ٢٠٠ لـ ٣٠٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا سى فوود</h3><p>جمبرى، كابوريا</p></div><div class="pr">من ٢١٠ لـ ٣١٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا شاورما دجاج</h3></div><div class="pr">من ١٤٥ لـ ٢٢٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا دجاج</h3></div><div class="pr">من ١٣٠ لـ ١٩٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d044.jpg" alt="بيتزا فاهيتا دجاج" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا فاهيتا دجاج</h3></div><div class="pr">من ١٣٥ لـ ٢١٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d045.jpg" alt="بيتزا شيش طاووق" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا شيش طاووق</h3></div><div class="pr">من ١٤٠ لـ ٢٠٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d046.jpg" alt="بيتزا كوكتيل دجاج" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا كوكتيل دجاج</h3><p>دجاج ، شيش، ديك رومي مدخن</p></div><div class="pr">من ١٣٥ لـ ٢١٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا سوبريم</h3><p>دجاج ، بسطرمة، مشروم</p></div><div class="pr">من ١٣٥ لـ ٢١٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا دجاج رانش</h3><p>دجاج، صوص رانش</p></div><div class="pr">من ١٣٥ لـ ٢١٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا دجاج باربيكيو</h3><p>دجاج ، سلامي، صوص باربيكيو</p></div><div class="pr">من ١٤٠ لـ ٢١٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا المؤمن</h3><p>مشكل جبن، دجاج، بسطرمة</p></div><div class="pr">من ١٤٠ لـ ٢١٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d051.jpg" alt="بيتزا حكاية" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا حكاية</h3><p>دجاج ، سجق ، سوسيس، بسطرمة، مشروم</p></div><div class="pr">من ١٣٥ لـ ٢١٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا دجاج كرانشى</h3></div><div class="pr">من ١٢٥ لـ ١٧٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا فور سيزون دجاج</h3><p>ربع دجاجة رانش، ربع دجاجة باربيكيو، ربع مشوي، ربع فاهيتا</p></div><div class="pr">من ١٤٥ لـ ٢٣٠<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d054.jpg" alt="بيتزا ريموز" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا ريموز</h3><p>جبنة، دجاج، بسطرمة، سلامى</p></div><div class="pr">من ١٨٠ لـ ٢٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا مايتي زنجر</h3><p>قطع دجاج مقلية، روست بيف و صوص حارة</p></div><div class="pr">من ١٥٠ لـ ٢١٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا دجاج بيستو</h3><p>صدور دجاج مشوية، مشروم، صوص بيج تيستي</p></div><div class="pr">من ١٤٠ لـ ٢٢٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا دجاج لهاليبو</h3><p>دجاج لهاليبو مشوي، صوص حار، فلفل هالبينو</p></div><div class="pr">من ١٤٥ لـ ٢٢٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d058.jpg" alt="بيتزا سوبر سوبريم" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا سوبر سوبريم</h3><p>بسطرمة ، سوسيس، مشروم</p></div><div class="pr">من ١٣٥ لـ ١٩٠<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d059.jpg" alt="بيتزا كوكتيل لحم" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا كوكتيل لحم</h3><p>سوسيس، لحم مفروم، سجق</p></div><div class="pr">من ١٣٠ لـ ١٨٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا لحم مدخن</h3><p>بسطرمة، سلامي، تركي مدخن و سوسيس</p></div><div class="pr">من ١٣٠ لـ ١٩٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا الجريمة</h3><p>شرائح لحم، برجر، سلامي، فلفل ألوان، صوص بيج تيستي</p></div><div class="pr">من ١٥٥ لـ ٢٢٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا سجق اسكندراني</h3></div><div class="pr">من ١١٥ لـ ١٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا سوسيس</h3></div><div class="pr">من ١٢٥ لـ ١٧٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا لحم مفروم</h3></div><div class="pr">من ١٣٥ لـ ١٨٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا بسطرمة</h3></div><div class="pr">من ١١٥ لـ ١٩٥<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d066.jpg" alt="بيتزا سجق شرقي" loading="lazy" width="76" height="76"><div class="txt"><h3>بيتزا سجق شرقي</h3></div><div class="pr">من ١٤٠ لـ ١٩٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا شاورما لحم</h3></div><div class="pr">من ١٥٥ لـ ٢٢٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا سلامي</h3></div><div class="pr">من ١٣٠ لـ ١٨٥<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s7"><h2><b>فتة</b></h2><ul><li class="it pic"><img class="th" src="assets/m600s/d069.jpg" alt="فتة شاورما" loading="lazy" width="76" height="76"><div class="txt"><h3>فتة شاورما</h3></div><div class="pr">‏١٤٠‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d070.jpg" alt="فتة دجاج ريزو" loading="lazy" width="76" height="76"><div class="txt"><h3>فتة دجاج ريزو</h3></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتة سجق شرقي</h3></div><div class="pr">‏١٠٥‏<em>ج.م</em></div></li><li class="it pic"><img class="th" src="assets/m600s/d072.jpg" alt="فتة شيش طاووق" loading="lazy" width="76" height="76"><div class="txt"><h3>فتة شيش طاووق</h3></div><div class="pr">‏١٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتة سي فود</h3></div><div class="pr">‏١٥٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتة مشكل المؤمن</h3><p>فتة شاورما، شيش طاووق</p></div><div class="pr">‏١٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتة شاورما دجاج</h3></div><div class="pr">‏١٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتة دجاج مشوي</h3></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s8"><h2><b>مكرونة</b></h2><ul><li class="it"><div class="txt"><h3>مكرونة فرن سادة</h3><p>بنا، اسباجتي او فيتوتشيني</p></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة فرن باللحمة</h3></div><div class="pr">‏٩٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونةفرن سجق اسكندراني</h3></div><div class="pr">‏٩٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة فرن شيش طاووق</h3></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة فرن دجاج ومشروم</h3></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة فرن سي فود</h3></div><div class="pr">‏١٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة ألفريدو سادة بصوص أبيض</h3><p>فيتوتشينى او سباجتي</p></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة الفريدو لحم</h3></div><div class="pr">‏٨٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة الفريدو بالسجق الاسكندراني</h3></div><div class="pr">‏٩٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرنة الفريدو بالشيش طاووق</h3></div><div class="pr">‏١٠٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة الفريدو بالدجاج و المشروم</h3></div><div class="pr">‏١٠٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة الفريدو بالسي فود</h3></div><div class="pr">‏١٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة القريدو فيتوتشيني</h3></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s9"><h2><b>برجر</b></h2><ul><li class="it"><div class="txt"><h3>ساندوتش بيري برجر</h3><p>قطعة لحم ١٠٠ جم، صوص بيج تيستي</p></div><div class="pr">‏٨٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش برجر بيج سموك</h3><p>برجرهاند ، بيف بيكون، صوص بيج تيستي</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش برجر بافلو</h3><p>برجر هاند ، مشروم، شيدر، صوص تكساس</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش برجر سنايبر</h3><p>برجرهاند ، سلامي، صوص بيج تيستي ، شيدر</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش برجر ميجا</h3><p>برجرهاند ، قطع دجاج مشوية،شيدر و صوص تكساس</p></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش برجر تريو</h3><p>برجر هاند ، صوابع موزاريلا مع بيف بيكون، صوص بيج تيستي</p></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>برجر بايتس</h3><p>برجر هاند، أصابع موزاريلا،روست بيف و صوص تيستي</p></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s10"><h2><b>قنبلة</b></h2><ul><li class="it"><div class="txt"><h3>قنبلة دجاج</h3><p>دجاج مقلي، بسطرمة، هوت دوج</p></div><div class="pr">‏١٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قنبلة لحم</h3><p>سجق بلدي، بسطرمة، هوت دوج</p></div><div class="pr">‏١٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قنبلة برجر</h3><p>برجر، بسطرمة، هوت دوج</p></div><div class="pr">‏١٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قنبلة مشكل لحوم</h3><p>سجق إسكندراني، لحم مفروم، سوسيس</p></div><div class="pr">‏١٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قنبلة مشكل دجاج</h3><p>دجاج، تركي مدخن، مشروم</p></div><div class="pr">‏١٧٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s11"><h2><b>كوب دجاج مقلي</b></h2><ul><li class="it"><div class="txt"><h3>كوب فراخ مقلية بالشيدر</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كوب فراخ مقلية بالرانش</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كوب فراخ مقلية بالتكساس</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كوب فراخ مقلية بالباربيكيو</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s12"><h2><b>كريب</b></h2><ul><li class="it"><div class="txt"><h3>كريب دجاج ايلاند</h3><p>دجاج مشوي، بسطرمة، تركي مدخن، مشكل جبن، بطاطس مقلية، صوص شيدر</p></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب مارفيل</h3><p>دجاج كرانشي، برجر دجاج، شيش طاووق</p></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>دجاج مقلي</h3><p>برجر دجاج مقرمش وشيش</p></div><div class="pr">‏١٠٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب مشكل حريقة</h3><p>صوص زنجر، دجاج مشوي، دجاج زنجر مقلي، شيش طاووق، فلفل هالبينو</p></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب سوبر كرانشي</h3></div><div class="pr">‏١١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب شيش طاووق</h3></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب كراش</h3><p>دجاج كرانشي، ماجنم، دجاج بانيه</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب دجاج كوردون بلو</h3><p>دجاج بانيه طازج، سلامي، بسطرمة</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب دجاج بانيه طازج</h3></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب اكستريم</h3><p>دجاج مشوي، دجاج فاهيتا، ماجنم</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب مشكل دجاج</h3><p>دجاج كرانشي، دجاج فاهيتا، رومى مدخن</p></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب دجاج باربيكيو</h3><p>شيش طاووق، سلامي، صوص باربيكيو</p></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب شيتوس</h3><p>دجاج مقلي، بسطرمة، صوص شيدر، تركي مدخن</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب فاهيتا دجاج</h3></div><div class="pr">‏١١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب مايتي زنجر</h3><p>زنجر مقلي حار، سلامي، صوص زنجر</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب لهاليبو</h3><p>دجاج مشوي حارة، صوص شيدر و هالبينو</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب الجريمة</h3><p>دجاج كرانشي، دجاج فاهيتا، برجر دجاج، رومى مدخن، بطاطس مقلية، مشكل جبنة</p></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب دجاج هالبينو</h3><p>دجاج فيليه مقلي، دجاج مشوي، صوص زنجر، فلفل هالبينو</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب شاورما دجاج</h3></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب دجاج كاندي</h3><p>دجاج مشوي، شيتوس، ديك رومي مدخن و صوص تكساس</p></div><div class="pr">‏١٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب دجاج هيرو</h3><p>دجاج ماجنم، شيش طاووق مشوي، سلامي، صوص شيدر</p></div><div class="pr">‏١٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب المؤمن</h3><p>دجاج مقلي، شيش طاووق، رومي مدخن، أصابع جبنة موتزاريلا، صوص جبنة شيدر</p></div><div class="pr">‏١٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب مقلى رانش</h3><p>دجاج مقلى، صوص شيدر، صوص رانش</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب نهاية العالم</h3><p>سوبر كرانشى، برجر دجاج مقلى، دجاج ماجنم، بطاطس، سوسيس، صوص شيدر، فاهيتا دجاج</p></div><div class="pr">‏١٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب العملاق كونو</h3><p>دجاج كرانشى، دجاج ماىجنم، شاورما دجاج، رومى مدخن، صوص رانش، صوص شيدر</p></div><div class="pr">‏١٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب ميجا بايتس</h3><p>قطع دجاج مقلية، أصابع شيدر مقلية، روز بيف و صوص تاكس</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب برجر بيتي</h3><p>قطعة برجر ٢٠٠ جم، بيف بيكون، جبنة شيدر، صوص بيج تيستي</p></div><div class="pr">‏١٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب شاورما لحم</h3></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب بسطرمة مع مشكل جبن</h3></div><div class="pr">‏٩٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب سوسيس مع مشكل جبن</h3></div><div class="pr">‏٩٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب سجق شرقي</h3></div><div class="pr">‏١٠٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب مشكل لحم</h3><p>سجق بلدى، برجر، سوسس، سلامى</p></div><div class="pr">‏١٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب كفتة مشوية على الفحم</h3></div><div class="pr">‏١٠٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب لحم اكستريم</h3><p>برجر، كفتة، سلامي</p></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب بازوكا</h3><p>برجر لحم، شاورما، بطاطس، مشكل جبنة</p></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب بيج بوص</h3><p>شرائح لحم مدخن، برجر، سوسيس، صوص بيج تيستي</p></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب جمبرى مقلي</h3></div><div class="pr">‏١٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب سي فود مقلي</h3><p>جمبري، كابوريا</p></div><div class="pr">‏١٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب مشكل جبن</h3><p>جبنة موتزاريلا، كيري، رومي، وشيدر</p></div><div class="pr">‏٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب بطاطس بالجبنة الرومي</h3></div><div class="pr">‏٧٠‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s13"><h2><b>الوجبات</b></h2><ul><li class="it"><div class="txt"><h3>وجبة دجاج بانيه</h3><p>٨ قطع دجاج بانيه</p></div><div class="pr">‏١٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة شيش طاووق</h3><p>٢٥٠ جم شيش طاووق</p></div><div class="pr">‏١٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة دجاج كرانشي</h3><p>٥ قطع دجاج كرانشي</p></div><div class="pr">‏١٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة مشكل مشويات</h3><p>قطعتين شيش طاووق، قطعة كفتة، ٣ قطعة سجق</p></div><div class="pr">‏١٨٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة المؤمن</h3><p>قطعتين شيش طاووق، ٤ قطع دجاج بانيه، أرز ريزو بالدجاج</p></div><div class="pr">‏١٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة كفتة مشوية على الفحم</h3><p>٤ قطع كفتة</p></div><div class="pr">‏١٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة مشكل دجاج</h3><p>قطعتين دجاج كرانشي، قطعتين دجاج بانيه، قطعتين دجاج ماجنم</p></div><div class="pr">‏١٩٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة دجاج لهاليبو</h3><p>صدور دجاج مشوية حارة</p></div><div class="pr">‏١٨٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>وجبة دجاج زنجر</h3><p>٥ قطع دجاج زنجر حار</p></div><div class="pr">‏١٩٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s14"><h2><b>الصوصات</b></h2><ul><li class="it"><div class="txt"><h3>صوص بيج تيستي</h3></div><div class="pr">‏١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صوص رانش</h3></div><div class="pr">‏١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صوص ثومية</h3></div><div class="pr">‏١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صوص جبنة شيدر</h3></div><div class="pr">‏١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صوص باربيكيو</h3></div><div class="pr">‏١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>صوص زنجر</h3></div><div class="pr">‏١٥‏<em>ج.م</em></div></li></ul></section>
+<section class="sec" id="s15"><h2><b>فطير حلو</b></h2><ul><li class="it"><div class="txt"><h3>فطير سكر و لبن</h3></div><div class="pr">من ٧٠ لـ ١٢٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة كاستر</h3></div><div class="pr">من ٧٥ لـ ١٤٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة بغاشة</h3></div><div class="pr">‏٨٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة فور سيزون</h3><p>فستق، لوتس، شوكولاتة، كيندر</p></div><div class="pr">من ١٤٠ لـ ٢٠٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرة كنافة نوتيلا</h3></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطيرميكس شوكلاتة</h3></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li></ul></section>
+</main>
+
+<div class="cta">
+  <a class="ord" href="https://wa.me/201273235989" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6 0-1.2.6-1.8.9-2.1.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.2.1.6-.1 1.1Z"/></svg>
+    اطلب من بيتزا مؤمن
+  </a>
+  <a class="waBar" id="waBar" href="https://wa.me/201229137671?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D8%AF%D9%87%20%D9%84%D9%85%D8%B7%D8%B9%D9%85%D9%8A" target="_blank" rel="noopener"><span class="q">عايز موقع زي ده لمطعمك؟</span><span class="c">كلمني واتساب · <b>٠١٢٢٩١٣٧٦٧١</b></span></a>
+</div>
+
+<footer>
+  <div class="ph">هاتف المطعم: ٠١٢٧٣٢٣٥٩٨٩</div>
+  الأسعار والمنيو من مطعم بيتزا مؤمن<br>
+  صفحة تجريبية من إنستنكت
+</footer>
+
+<script>(function(){var b=document.querySelector('.demoNote');function s(){document.documentElement.style.setProperty('--bh',(b?b.offsetHeight:40)+'px')}s();addEventListener('resize',s)})();</script>
+<script>function _bh(){var b=document.querySelector('.cta');if(b)document.documentElement.style.setProperty('--barh',b.offsetHeight+'px')}_bh();addEventListener('load',_bh);addEventListener('resize',_bh);</script>
+</body>
+</html>
