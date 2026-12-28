@@ -1,23 +1,20 @@
 {
+ "slug": "grees",
  "name": "مطعم جريس",
- "cuisine": "مشويات",
+ "cuisine": "مطعم",
  "city": "القاهرة",
  "phone": "01000491022",
- "wa": "201000491022",
- "items": 25,
- "distinct": 25,
- "sections": [
-  "سلطات",
-  "مقبلات باردة",
-  "مقبلات ساخنة",
-  "راب",
-  "الاطباق و الوجبات"
- ],
- "style": "type-hero",
- "photos": 0,
- "trio": [
-  "راب كفتة",
-  "وجبة دجاج سوفلاكي",
-  "وجبة سوفلاكي لحم"
- ]
+ "items": 31,
+ "sections": 5,
+ "cats": {
+  "coffee": 1,
+  "chicken": 4,
+  "dessert": 1,
+  "salad": 7,
+  "kofta": 1,
+  "juice": 1,
+  "appetizer": 9,
+  "soda": 5,
+  "grill": 2
+ }
 }
