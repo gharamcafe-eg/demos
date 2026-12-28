@@ -1,1 +1,21 @@
-{"name": "بيت العز", "cuisine": "مشويات وفراخ", "city": "الإسكندرية", "phone": "01002996737", "wa": "201002996737", "items": 38, "distinct": 38, "sections": ["ساندوتشات", "فتة", "وجبات", "فراخ بروستد", "مشويات", "فراخ"], "style": "type-hero", "photos": 0, "trio": ["كباب", "٨ قطع دجاج بروستد", "ساندوتش شاورما مشوية"]}
+{
+ "slug": "beit-el-ezz",
+ "name": "بيت العز",
+ "cuisine": "فراخ وبروست",
+ "city": "الإسكندرية",
+ "phone": "01002996737",
+ "items": 47,
+ "sections": 7,
+ "cats": {
+  "sandwich": 14,
+  "bakery": 1,
+  "chicken": 7,
+  "kebab": 6,
+  "salad": 3,
+  "burger": 2,
+  "kofta": 1,
+  "rice": 1,
+  "appetizer": 9,
+  "grill": 3
+ }
+}
