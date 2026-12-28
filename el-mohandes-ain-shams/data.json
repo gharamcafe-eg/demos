@@ -1,1 +1,22 @@
-{"name": "المهندس", "cuisine": "بيتزا", "city": "القاهرة", "phone": "01141060073", "wa": "201141060073", "items": 77, "distinct": 51, "sections": ["البيتزا الايطالي", "الفطير الحادق", "بيتزا الشرقي", "فطير الحلو"], "style": "type-hero", "photos": 0, "trio": ["ميكس بيتزا", "بيتزا جمبري", "تونة"]}
+{
+ "slug": "el-mohandes-ain-shams",
+ "name": "المهندس عين شمس",
+ "cuisine": "بيتزا ومأكولات إيطالية",
+ "city": "القاهرة",
+ "phone": "01141060073",
+ "items": 51,
+ "sections": 4,
+ "cats": {
+  "fish": 1,
+  "chicken": 1,
+  "dessert": 9,
+  "breakfast": 1,
+  "juice": 1,
+  "pizza": 14,
+  "shrimp": 2,
+  "liver": 2,
+  "feteer": 17,
+  "soda": 2,
+  "grill": 1
+ }
+}
