@@ -1,22 +1,18 @@
 {
+ "slug": "mrad-alswry-2",
  "name": "مراد السوري",
- "cuisine": "",
+ "cuisine": "مأكولات سورية",
  "city": "القاهرة",
- "phone": "01149793320",
- "wa": "201149793320",
+ "phone": "201149793320",
  "items": 16,
- "distinct": 16,
- "sections": [
-  "عروض",
-  "سنوتشات",
-  "فته شاورما",
-  "باستا"
- ],
- "style": "type-hero",
- "photos": 0,
- "trio": [
-  "فتة شاورما",
-  "كفتة سوري",
-  "٤ شاورما سورى"
- ]
+ "sections": 4,
+ "cats": {
+  "sandwich": 6,
+  "chicken": 2,
+  "kofta": 1,
+  "burger": 1,
+  "liver": 1,
+  "appetizer": 4,
+  "grill": 1
+ }
 }

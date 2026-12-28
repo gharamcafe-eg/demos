@@ -1,19 +1,21 @@
 {
+ "slug": "mtam-bdr-2",
  "name": "مطعم بدر",
- "cuisine": "",
+ "cuisine": "مشويات",
  "city": "كفر الدوار",
- "phone": "01226873001",
- "wa": "201226873001",
- "items": 34,
- "distinct": 30,
- "sections": [
-  "المنيو"
- ],
- "style": "type-hero",
- "photos": 0,
- "trio": [
-  "كباب عجالي",
-  "طاجن خضار باللحمة",
-  "سجق وش بيتزا"
- ]
+ "phone": "201226873001",
+ "items": 30,
+ "sections": 1,
+ "cats": {
+  "pasta": 1,
+  "breakfast": 1,
+  "kebab": 3,
+  "kofta": 1,
+  "pizza": 2,
+  "rice": 2,
+  "liver": 3,
+  "appetizer": 3,
+  "soda": 3,
+  "grill": 11
+ }
 }

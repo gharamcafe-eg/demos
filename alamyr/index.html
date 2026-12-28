@@ -2,195 +2,287 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>الأمير — المنيو والأسعار</title>
-<meta name="description" content="منيو الأمير بأسعاره —  في القاهرة.">
-<meta name="theme-color" content="#0B0908">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>الأمير — المنيو</title>
+<meta name="description" content="منيو الأمير — بيتزا وفطير في القاهرة.">
+<meta name="theme-color" content="#0A0A0B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#0B0908;--ink:#F6EFE4;--dim:#A2957F;--gold:#C9A227;--line:rgba(246,239,228,.10)}
-html{scroll-behavior:smooth;background:var(--bg);scrollbar-width:none;-ms-overflow-style:none;overflow-x:hidden}
-html::-webkit-scrollbar{display:none;width:0}
-html::-webkit-scrollbar-thumb{background:transparent}
-html::-webkit-scrollbar-track{background:transparent}
-body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:270px}
-h1,h2,h3,.brand{font-family:'Cairo',sans-serif}
-
-/* ---------------- DEMO NOTE (never removed) ---------------- */
-.demoNote{position:sticky;top:0;z-index:60;background:#C9A227;color:#1A1204;font-family:'Tajawal',system-ui,sans-serif;font-size:13px;font-weight:500;line-height:1.55;padding:9px 16px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.35)}
-.demoNote b{font-family:'Cairo',sans-serif;font-weight:900}
-
-/* ---------------- PHOTO BAND ---------------- */
-.band{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px}
-.band img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;background:#151110}
-.band.one{grid-template-columns:1fr}
-.band.one img{aspect-ratio:16/10;border-radius:10px}
-.band.two{grid-template-columns:repeat(2,1fr)}
-
-/* ---------------- HERO : type only ---------------- */
-.hero{position:relative;min-height:100svh;display:flex;align-items:stretch;padding:30px 20px 132px;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 460px at 50% 34%,rgba(201,162,39,.10),transparent 70%);pointer-events:none}
-.hero-in{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;text-align:center;max-width:760px;margin-inline:auto;gap:10px}
-.hero.alt .hero-in{align-items:center;text-align:center}
-.hero.alt .rule{margin-inline:auto}
-.hero.alt .cue{align-self:center}
-.hero.long h1{font-size:clamp(30px,9.2vw,62px);line-height:1.12}
-.hero.long .trio li{padding:8px 12px}
-.hero.long .tn{font-size:13.5px}
-.hero.long .tp{font-size:16px}
-/* ---- nophoto mode: typography is the hero ---- */
-.hero.nophoto{background:radial-gradient(760px 520px at 50% 16%,rgba(255,255,255,.05),transparent 70%),repeating-linear-gradient(135deg,rgba(246,239,228,.028) 0 1px,transparent 1px 26px)}
-.hero.nophoto .hbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.15;filter:saturate(.7);z-index:1}
-.hero.nophoto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,.60) 55%,rgba(0,0,0,.88) 100%);z-index:1}
-.hero.nophoto .hero-in{position:relative;z-index:2}
-.hero.nophoto h1{font-size:clamp(44px,13.5vw,92px);letter-spacing:1px}
-.hero.nophoto .kicker{letter-spacing:.52em}
-.hero.nophoto .trio li{background:rgba(0,0,0,.28);border-color:rgba(246,239,228,.15)}
-main .sec:nth-of-type(3n+2) h2{color:var(--acc2)}
-main .sec:nth-of-type(3n) h2{color:#E7D9A8}
-main .sec:nth-of-type(2n) h2::after{background:linear-gradient(90deg,var(--line),rgba(246,239,228,.02))}
-.corner{position:absolute;top:22px;inset-inline-start:22px;width:26px;height:26px;border-top:1px solid rgba(201,162,39,.55);border-inline-start:1px solid rgba(201,162,39,.55);pointer-events:none}
-.kicker{font-size:11.5px;letter-spacing:.34em;color:var(--gold)}
-h1{font-weight:800;font-size:clamp(38px,11.4vw,80px);line-height:1.1;letter-spacing:.4px;display:flex;flex-direction:column;gap:2px}
-h1 span{display:block}
-.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);width:0;margin:6px 0;animation:grow 1.3s .3s cubic-bezier(.2,.7,.2,1) forwards}
-@keyframes grow{to{width:min(220px,60vw)}}
-.sub{color:var(--dim);font-size:15px;font-weight:400}
-.sub b{color:var(--ink);font-weight:500}
-.trio{list-style:none;margin-top:0;display:flex;flex-direction:column;gap:9px;width:100%;max-width:420px}
-.trio li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:12px;padding:11px 14px;background:rgba(246,239,228,.02)}
-.tn{font-size:14.5px;font-weight:500;text-align:start}
-.tp{flex:0 0 auto;font-family:'Cairo';font-size:18px;font-weight:800;color:var(--ink);display:flex;align-items:baseline;gap:4px}
-.tp em{font-style:normal;font-family:'Tajawal';font-size:12px;font-weight:500;color:var(--gold)}
-.tp.range{flex-direction:column;align-items:flex-start;gap:2px}
-.tp.range .fr{font-family:'Tajawal';font-size:11px;font-weight:500;color:var(--gold);letter-spacing:.02em;unicode-bidi:plaintext}
-.tp .pn{display:flex;align-items:baseline;gap:4px;font-family:'Cairo';font-weight:800;unicode-bidi:plaintext}
-#cue,.cue{margin-top:0;display:flex;flex-direction:column;align-items:center}
-.cue i{width:9px;height:9px;border-right:1.6px solid var(--gold);border-bottom:1.6px solid var(--gold);transform:rotate(45deg);animation:drop 1.9s ease-in-out infinite}
-@keyframes drop{0%,100%{transform:translateY(0) rotate(45deg);opacity:.5}50%{transform:translateY(6px) rotate(45deg);opacity:1}}
-
-/* ---------------- MENU ---------------- */
-.topbar{position:sticky;top:var(--bh,40px);z-index:20;background:rgba(11,9,8,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.topbar .in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 18px;width:min(880px,100%);margin-inline:auto}
-.brand{font-size:16px;font-weight:800}
-.count{font-size:12.5px;color:var(--dim)}
-nav.rail{display:flex;gap:9px;overflow-x:auto;padding:0 18px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch;width:min(880px,100%);margin-inline:auto}
-nav.rail::-webkit-scrollbar{display:none}
-nav.rail a{flex:0 0 auto;font-size:13px;color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 13px;white-space:nowrap;transition:.25s}
-nav.rail a:hover,nav.rail a:active{color:var(--ink);border-color:rgba(201,162,39,.5)}
-main{width:min(880px,100%);margin-inline:auto;padding:26px 18px 60px}
-.sec{margin-bottom:36px;scroll-margin-top:120px}
-.sec h2{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;color:var(--gold);margin-bottom:12px}
-.sec h2 b{font-weight:800}
-.sec h2 em{font-style:normal;font-family:'Tajawal';font-size:11.5px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
-.sec h2::after{content:"";flex:1;min-width:20px;height:1px;background:var(--line)}
-ul{list-style:none}
-.it{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(246,239,228,.055);min-width:0}
-.txt{min-width:0}
-.txt h3{overflow-wrap:anywhere}
-.it:last-child{border-bottom:0}
-.it.pic{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:13px}
-.th{width:76px;height:76px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#151110}
-.txt h3{font-size:18px;font-weight:600;line-height:1.4}
-.txt p{margin-top:4px;font-size:12.5px;color:var(--dim);font-weight:300;line-height:1.6;max-width:34ch}
-.pr{flex:0 0 auto;font-family:'Cairo';font-size:21px;font-weight:800;color:var(--ink);letter-spacing:-.2px;white-space:nowrap;display:flex;align-items:baseline;gap:5px}
-.pr em{font-style:normal;font-family:'Tajawal';font-size:12.5px;font-weight:500;color:var(--gold)}
-
-/* ---------------- CTA + FOOTER ---------------- */
-.cta{position:fixed;inset-inline:0;bottom:0;z-index:30;padding:10px 16px calc(44px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 62%,rgba(11,9,8,0));display:flex;flex-direction:column;align-items:center;gap:7px}
-.cta .waBar{display:flex;flex-direction:column;align-items:center;gap:1px;background:none!important;padding:0!important;border-radius:0!important;box-shadow:none!important;width:auto!important;max-width:none!important;text-decoration:none}
-.cta .waBar .q{font-family:'Tajawal';font-size:12.5px;font-weight:400;color:var(--dim)}
-.cta .waBar .c{font-family:'Tajawal';font-size:14px;font-weight:700;color:var(--gold);letter-spacing:.01em}
-.cta .waBar .c b{font-family:'Cairo';font-weight:800;color:var(--ink);letter-spacing:.03em}
-.cta a{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:420px;margin-inline:auto;background:var(--gold);color:#1A1204;text-decoration:none;font-family:'Cairo';font-weight:800;font-size:16px;padding:15px 18px;border-radius:14px}
-.cta a svg{width:20px;height:20px;flex:0 0 auto}
-footer{padding:0 18px 46px;text-align:center;color:var(--dim);font-size:12px;line-height:1.9}
-footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;letter-spacing:.04em}
-
-/* ---------------- DESKTOP ---------------- */
-@media(min-width:900px){
-  .hero{min-height:auto;padding:28px 24px 130px}
-  .band{max-width:min(980px,100%);margin:0 auto}
-  .band img{aspect-ratio:16/9;max-height:230px}
-  .hero-in{max-width:820px}
-  h1{font-size:clamp(54px,6.4vw,92px);letter-spacing:.4px}
-  .rule{margin:8px 0}
-  .sub{font-size:16.5px}
-  .trio{flex-direction:row;max-width:none;gap:12px;margin-top:0;justify-content:center}
-  .trio li{flex:1 1 0;max-width:250px;flex-direction:column;align-items:flex-start;text-align:start;gap:8px;padding:14px 16px}
-  .tn{font-size:15px}
-  .tp{font-size:17px}
-  .cue{margin-top:0}
-  main{padding:34px 24px 60px}
-  .cta{padding:12px 24px calc(18px + env(safe-area-inset-bottom));background:rgba(11,9,8,.97);border-top:1px solid var(--line);backdrop-filter:blur(10px);flex-direction:row;justify-content:center;align-items:center;gap:18px}
-  .cta a{max-width:360px;margin:0}
-  .cta .waBar{align-items:flex-start}
-  body{padding-bottom:120px}
-  .topbar .in,nav.rail{width:min(980px,100%)}
-  main{width:min(980px,100%)}
-  .sec h2{font-size:16px}
-  .it{padding:15px 0}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{
+  --bg:#0A0A0B;--surface:#141416;--line:rgba(255,255,255,.07);
+  --ink:#F7F4EE;--dim:#9C978D;--gold:#D9B46A;--r:18px;
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<style>:root{--bg:#120E10;--gold:#A8563F;--acc2:#D9A08C}body{--tone:wine}.hero{padding-bottom:calc(var(--barh,150px) + 20px)}
-body{padding-bottom:calc(var(--barh,150px) + 100px)}
+html{background:var(--bg);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html::-webkit-scrollbar{width:0;height:0}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,-apple-system,sans-serif;
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.brand{font-family:'Cairo',system-ui,sans-serif}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+/* ---------- opening: veil + staggered hero lines ---------- */
+body{
+  --vIn:.75s; --vDelay:.05s; --vY:10px; --vEase:cubic-bezier(.16,1,.3,1);
+  --lift:.5s;
+  --t1:.30s; --d1:.60s; --t2:.90s; --d2:.30s; --t3:1.15s; --d3:.25s; --y:26px;
+}
+.veil{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:#0A0907;
+  transition:opacity var(--lift) var(--vEase),visibility var(--lift)}
+.veil span{font-family:'Amiri',serif;font-size:clamp(44px,9vw,76px);line-height:1.25;color:#FFFFFF;
+  opacity:0;transform:translateY(var(--vY));
+  animation:veilIn var(--vIn) var(--vEase) var(--vDelay) both}
+@keyframes veilIn{to{opacity:1;transform:none}}
+.veil.gone{opacity:0;visibility:hidden}
+@media(prefers-reduced-motion:reduce){.veil{display:none}}
+
+/* ---------- demo banner ---------- */
+.demo{position:relative;z-index:70;background:#171716;border-bottom:1px solid var(--line);
+  color:var(--gold);font-size:12.5px;letter-spacing:.02em;text-align:center;padding:9px 14px}
+
+/* ---------- top bar ---------- */
+.top{position:fixed;inset-inline:0;top:0;z-index:60;display:flex;align-items:center;justify-content:center;
+  height:54px;background:rgba(10,10,11,.72);backdrop-filter:saturate(180%) blur(18px);
+  -webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid transparent;
+  opacity:0;transform:translateY(-8px);transition:opacity .45s ease,transform .45s ease,border-color .45s}
+.top.on{opacity:1;transform:none;border-bottom-color:var(--line)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+
+/* ---------- hero ---------- */
+.hero{position:relative;height:94svh;min-height:520px;overflow:hidden;display:flex;align-items:flex-end}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transform:scale(1.06);animation:heroIn 1.6s cubic-bezier(.16,1,.3,1) forwards}
+@keyframes heroIn{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(10,10,11,.55) 0%,rgba(10,10,11,.15) 32%,rgba(10,10,11,.72) 74%,var(--bg) 100%)}
+.heroIn{position:relative;z-index:2;width:100%;max-width:1200px;margin:0 auto;
+  padding:0 22px calc(34px + env(safe-area-inset-bottom))}
+.hero h1{font-family:'Amiri',serif;font-size:clamp(46px,15vw,108px);font-weight:400;line-height:1.06;
+  letter-spacing:0;text-wrap:balance}
+.hero p{margin-top:14px;color:rgba(247,244,238,.82);font-size:clamp(14px,4vw,17px);font-weight:500}
+.intro .hero h1{animation:up var(--d1) var(--vEase) var(--t1) both}
+.intro .hero p{animation:up var(--d2) var(--vEase) var(--t2) both}
+.intro .cue{animation:up var(--d3) var(--vEase) var(--t3) both}
+@keyframes up{from{opacity:0;transform:translateY(var(--y))}to{opacity:1;transform:none}}
+.cue{position:absolute;inset-inline-start:22px;bottom:calc(22px + env(safe-area-inset-bottom));z-index:3;
+  display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.12em;color:rgba(247,244,238,.55);opacity:0}
+.cue i{display:block;width:56px;height:1px;background:rgba(247,244,238,.6);transform:scaleX(0);
+  transform-origin:inline-start}
+.intro .cue i{animation:lineIn .7s var(--vEase) var(--t3) forwards}
+@keyframes lineIn{to{transform:scaleX(1)}}
+
+/* ---------- section chips ---------- */
+.chips{position:sticky;top:0;z-index:50;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
+  padding:12px 16px;background:linear-gradient(180deg,rgba(10,10,11,.96),rgba(10,10,11,.82));
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:0 0 auto;padding:8px 15px;border-radius:999px;border:1px solid var(--line);
+  color:var(--dim);font-size:14px;font-weight:500;text-decoration:none;white-space:nowrap;
+  transition:color .3s,border-color .3s,background .3s}
+.chips a.on{color:#171205;background:var(--gold);border-color:var(--gold);font-weight:700}
+
+/* ---------- menu ---------- */
+main{max-width:1200px;margin:0 auto;padding:0 16px 40px}
+.sec{scroll-margin-top:64px;padding-top:34px}
+.sec h2{font-size:clamp(26px,7.5vw,40px);font-weight:900;letter-spacing:-.01em;margin:0 4px 18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr);gap:16px}main{padding:0 24px 60px}}
+@media(min-width:1080px){.grid{grid-template-columns:repeat(4,1fr);gap:20px}}
+
+.card{display:block;width:100%;text-align:start;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--r);overflow:hidden;transition:transform .45s cubic-bezier(.16,1,.3,1),border-color .45s}
+.card:active{transform:scale(.975)}
+@media(hover:hover){.card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.14)}}
+.ph{display:block;aspect-ratio:1/1;overflow:hidden;background:#1B1B1E}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+@media(hover:hover){.card:hover .ph img{transform:scale(1.05)}}
+.cn{display:block;padding:12px 13px 0;font-size:15px;font-weight:600;line-height:1.35}
+.cp{display:block;padding:5px 13px 15px;font-size:15px;font-weight:700;color:var(--gold)}
+.cp em{font-style:normal;font-size:11px;font-weight:500;color:var(--dim)}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(26px);
+  transition:opacity .85s cubic-bezier(.16,1,.3,1),transform .85s cubic-bezier(.16,1,.3,1);
+  transition-delay:calc(var(--i,0) * 45ms)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}
+  .hero>img{animation:none}.intro .hero h1,.intro .hero p,.intro .cue{animation:none;opacity:1;transform:none}
+  .intro .cue i{transform:none;animation:none}}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);padding:34px 22px calc(44px + env(safe-area-inset-bottom));
+  text-align:center;color:var(--dim);font-size:13px}
+footer b{display:block;font-family:'Cairo';font-size:15px;color:var(--ink);margin-bottom:6px}
+
+/* ---------- item page ---------- */
+.detail{position:fixed;inset:0;z-index:100;background:var(--bg);overflow-y:auto;overscroll-behavior:contain;
+  transform:translateY(100%);visibility:hidden;transition:transform .5s cubic-bezier(.16,1,.3,1),visibility .5s}
+.detail.open{transform:none;visibility:visible}
+.dImg{position:relative;height:min(58svh,520px);overflow:hidden;background:#1B1B1E}
+.dImg img{width:100%;height:100%;object-fit:cover}
+.dImg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,.5),transparent 34%,transparent 62%,var(--bg))}
+.back{position:absolute;top:calc(14px + env(safe-area-inset-top));inset-inline-start:14px;z-index:3;
+  width:42px;height:42px;border-radius:50%;background:rgba(20,20,22,.66);border:1px solid var(--line);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:grid;place-items:center}
+.back svg{width:19px;height:19px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dBody{max-width:760px;margin:0 auto;padding:6px 22px calc(120px + env(safe-area-inset-bottom))}
+.dKick{color:var(--gold);font-size:12.5px;font-weight:600;letter-spacing:.16em}
+.dBody h2{font-size:clamp(30px,9vw,48px);font-weight:900;line-height:1.12;letter-spacing:-.01em;margin:10px 0 0}
+.dPrice{display:flex;align-items:baseline;gap:6px;margin-top:14px;font-family:'Cairo';font-size:26px;font-weight:800;color:var(--gold)}
+.dPrice em{font-style:normal;font-family:'Tajawal';font-size:13px;font-weight:500;color:var(--dim)}
+.dBody p{margin-top:20px;color:#CFC9BE;font-size:16.5px;line-height:1.85}
+.dBar{position:fixed;inset-inline:0;bottom:0;z-index:2;padding:14px 16px calc(14px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg,transparent,rgba(10,10,11,.9) 30%);display:flex;justify-content:center}
+.order{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:460px;
+  padding:16px 22px;border-radius:999px;background:var(--gold);color:#171205;font-weight:700;font-size:16px;
+  text-decoration:none;box-shadow:0 10px 30px rgba(217,180,106,.18)}
+.order:active{transform:scale(.985)}
 </style>
 </head>
 <body>
+<div class="veil" id="veil" aria-hidden="true"><span>الأمير</span></div>
+<div class="demo">نسخة تجريبية · صفحة عرض للمنيو</div>
 
-<div class="demoNote" role="note"><b>نسخة تجريبية</b> — دي صفحة عملها فريق سايتلي عشان المطعم يشوف شكل المنيو. مش الموقع الرسمي.</div>
+<header class="top" id="top"><span class="brand">الأمير</span></header>
 
-
-
-
-<header class="hero nophoto">
-  <span class="corner" aria-hidden="true"></span>
-  <div class="hero-in">
-    <div class="kicker">المنيو</div>
-    <h1><span>الأمير</span></h1>
-    <div class="rule"></div>
-    <p class="sub">القاهرة</p>
-    <ul class="trio"><li><span class="tn">فطير جمبرى</span><span class="tp"><span class="pn">من ٥٠ لـ ٧٠<em>ج.م</em></span></span></li><li><span class="tn">سلامى</span><span class="tp"><span class="pn">من ٤٥ لـ ٦٥<em>ج.م</em></span></span></li><li><span class="tn">بسطرمة</span><span class="tp"><span class="pn">من ٤٠ لـ ٦٠<em>ج.م</em></span></span></li></ul>
-    <div class="cue"><i></i></div>
+<section class="hero">
+  <img src="assets/hero.jpg" alt="الأمير" width="1600" height="1000" fetchpriority="high" decoding="async">
+  <div class="heroIn">
+    <h1>الأمير</h1>
+    <p>بيتزا وفطير · القاهرة</p>
   </div>
-</header>
+  <span class="cue">اسحب<i></i></span>
+</section>
 
+<nav class="chips" id="chips"><a href="#s0" data-s="0">بيتزا ايطالى</a><a href="#s1" data-s="1">بيتزا شرقي</a><a href="#s2" data-s="2">فطير حادق حشو داخلي</a><a href="#s3" data-s="3">حواوشى</a><a href="#s4" data-s="4">صاروخ</a><a href="#s5" data-s="5">اضافات</a><a href="#s6" data-s="6">فطير حلو حشو داخلي</a><a href="#s7" data-s="7">فطير حلو</a></nav>
 
-<div class="topbar">
-  <div class="in"><span class="brand">الأمير</span><span class="count">٤٠ صنف</span></div>
-  <nav class="rail"><a href="#s0">بيتزا ايطالى</a><a href="#s1">بيتزا شرقي</a><a href="#s2">فطير حادق حشو داخلي</a><a href="#s3">حواوشى</a><a href="#s4">بيتزا صيامى</a><a href="#s5">صاروخ</a><a href="#s6">فطير حلو حشو داخلي</a><a href="#s7">فطير حلو</a></nav>
+<main><section class="sec" id="s0"><h2 class="reveal">بيتزا ايطالى</h2><div class="grid"><button class="card reveal" data-id="0" style="--i:0"><span class="ph"><img src="../img/pizza/35760007.jpg" alt="مارجريتا" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مارجريتا</span><span class="cp">من 35 لـ 55 <em>ج.م</em></span></button><button class="card reveal" data-id="1" style="--i:1"><span class="ph"><img src="../img/pizza/35819049.jpg" alt="خضروات" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">خضروات</span><span class="cp">من 35 لـ 55 <em>ج.م</em></span></button><button class="card reveal" data-id="2" style="--i:2"><span class="ph"><img src="../img/liver/8878358.jpg" alt="سجق اسكندرانى" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سجق اسكندرانى</span><span class="cp">من 35 لـ 55 <em>ج.م</em></span></button><button class="card reveal" data-id="3" style="--i:3"><span class="ph"><img src="../img/liver/9500281.jpg" alt="سجق مدخن" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سجق مدخن</span><span class="cp">من 35 لـ 55 <em>ج.م</em></span></button><button class="card reveal" data-id="4" style="--i:4"><span class="ph"><img src="../img/pizza/36178045.jpg" alt="بسطرمة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بسطرمة</span><span class="cp">من 40 لـ 60 <em>ج.م</em></span></button><button class="card reveal" data-id="5" style="--i:5"><span class="ph"><img src="../img/pizza/36602166.jpg" alt="سوسيس" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سوسيس</span><span class="cp">من 35 لـ 55 <em>ج.م</em></span></button><button class="card reveal" data-id="6" style="--i:6"><span class="ph"><img src="../img/fish/6872197.jpg" alt="تونة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">تونة</span><span class="cp">من 40 لـ 60 <em>ج.م</em></span></button><button class="card reveal" data-id="7" style="--i:7"><span class="ph"><img src="../img/chicken/27668690.jpg" alt="فراخ" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">فراخ</span><span class="cp">من 40 لـ 60 <em>ج.م</em></span></button><button class="card reveal" data-id="8" style="--i:8"><span class="ph"><img src="../img/shrimp/8250728.jpg" alt="جمبرى" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">جمبرى</span><span class="cp">من 40 لـ 60 <em>ج.م</em></span></button><button class="card reveal" data-id="9" style="--i:9"><span class="ph"><img src="../img/grill/32814068.jpg" alt="لحمة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">لحمة</span><span class="cp">من 40 لـ 60 <em>ج.م</em></span></button><button class="card reveal" data-id="10" style="--i:10"><span class="ph"><img src="../img/pizza/37658757.jpg" alt="مشروم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مشروم</span><span class="cp">من 40 لـ 60 <em>ج.م</em></span></button><button class="card reveal" data-id="11" style="--i:11"><span class="ph"><img src="../img/pizza/38671997.jpg" alt="سلامى" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سلامى</span><span class="cp">من 45 لـ 65 <em>ج.م</em></span></button><button class="card reveal" data-id="12" style="--i:12"><span class="ph"><img src="../img/pizza/39068250.jpg" alt="الامير ميكس" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">الامير ميكس</span><span class="cp">من 45 لـ 65 <em>ج.م</em></span></button></div></section><section class="sec" id="s1"><h2 class="reveal">بيتزا شرقي</h2><div class="grid"><button class="card reveal" data-id="13" style="--i:0"><span class="ph"><img src="../img/pizza/40694737.jpg" alt="لحم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">لحم</span><span class="cp">من 25 لـ 45 <em>ج.م</em></span></button><button class="card reveal" data-id="14" style="--i:1"><span class="ph"><img src="../img/pizza/4109073.jpg" alt="مشكل جبن" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مشكل جبن</span><span class="cp">من 20 لـ 40 <em>ج.م</em></span></button><button class="card reveal" data-id="15" style="--i:2"><span class="ph"><img src="../img/pizza/4109083.jpg" alt="مدخن اسكندرانى" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مدخن اسكندرانى</span><span class="cp">من 30 لـ 50 <em>ج.م</em></span></button><button class="card reveal" data-id="16" style="--i:3"><span class="ph"><img src="../img/pizza/5175567.jpg" alt="ميكس الامير" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ميكس الامير</span><span class="cp">من 45 لـ 60 <em>ج.م</em></span></button><button class="card reveal" data-id="17" style="--i:4"><span class="ph"><img src="../img/pizza/5848255.jpg" alt="خضار" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">خضار</span><span class="cp">6 <em>ج.م</em></span></button></div></section><section class="sec" id="s2"><h2 class="reveal">فطير حادق حشو داخلي</h2><div class="grid"><button class="card reveal" data-id="18" style="--i:0"><span class="ph"><img src="../img/liver/9510363.jpg" alt="سجق" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سجق</span><span class="cp">من 35 لـ 55 <em>ج.م</em></span></button><button class="card reveal" data-id="19" style="--i:1"><span class="ph"><img src="../img/feteer/18330958.jpg" alt="مشكل لحوم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مشكل لحوم</span><span class="cp">من 40 لـ 60 <em>ج.م</em></span></button></div></section><section class="sec" id="s3"><h2 class="reveal">حواوشى</h2><div class="grid"><button class="card reveal" data-id="20" style="--i:0"><span class="ph"><img src="../img/hawawshi/37290075.jpg" alt="حواوشى اسكندرانى باللحم البلدى" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">حواوشى اسكندرانى باللحم البلدى</span><span class="cp">من 8 لـ 25 <em>ج.م</em></span></button><button class="card reveal" data-id="21" style="--i:1"><span class="ph"><img src="../img/hawawshi/37290076.jpg" alt="حواوشى موتزاريلا باللحم البلدى" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">حواوشى موتزاريلا باللحم البلدى</span><span class="cp">من 12 لـ 30 <em>ج.م</em></span></button><button class="card reveal" data-id="22" style="--i:2"><span class="ph"><img src="../img/hawawshi/37290077.jpg" alt="حواوشي موتزاريلا سجق" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">حواوشي موتزاريلا سجق</span><span class="cp">من 12 لـ 30 <em>ج.م</em></span></button><button class="card reveal" data-id="23" style="--i:3"><span class="ph"><img src="../img/hawawshi/38345071.jpg" alt="حواوشي موتزاريلا فراخ" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">حواوشي موتزاريلا فراخ</span><span class="cp">من 25 لـ 40 <em>ج.م</em></span></button><button class="card reveal" data-id="24" style="--i:4"><span class="ph"><img src="../img/hawawshi/39346106.jpg" alt="حواوشي جريل عيش بلدي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">حواوشي جريل عيش بلدي</span><span class="cp">10 <em>ج.م</em></span></button></div></section><section class="sec" id="s4"><h2 class="reveal">صاروخ</h2><div class="grid"><button class="card reveal" data-id="25" style="--i:0"><span class="ph"><img src="../img/appetizer/6941029.jpg" alt="مشكل" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مشكل</span><span class="cp">من 15 لـ 25 <em>ج.م</em></span></button><button class="card reveal" data-id="26" style="--i:1"><span class="ph"><img src="../img/appetizer/6941050.jpg" alt="الامير" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">الامير</span><span class="cp">من 30 لـ 40 <em>ج.م</em></span></button><button class="card reveal" data-id="27" style="--i:2"><span class="ph"><img src="../img/appetizer/6941051.jpg" alt="مدخن" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مدخن</span><span class="cp">من 25 لـ 35 <em>ج.م</em></span></button></div></section><section class="sec" id="s5"><h2 class="reveal">اضافات</h2><div class="grid"><button class="card reveal" data-id="28" style="--i:0"><span class="ph"><img src="../img/appetizer/7594970.jpg" alt="جبنة رومي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">جبنة رومي</span><span class="cp">من 7 لـ 12 <em>ج.م</em></span></button><button class="card reveal" data-id="29" style="--i:1"><span class="ph"><img src="../img/appetizer/8165241.jpg" alt="جبنة موتزاريلا" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">جبنة موتزاريلا</span><span class="cp">من 7 لـ 12 <em>ج.م</em></span></button></div></section><section class="sec" id="s6"><h2 class="reveal">فطير حلو حشو داخلي</h2><div class="grid"><button class="card reveal" data-id="30" style="--i:0"><span class="ph"><img src="../img/feteer/18884737.jpg" alt="سكر" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سكر</span><span class="cp">من 10 لـ 25 <em>ج.م</em></span></button><button class="card reveal" data-id="31" style="--i:1"><span class="ph"><img src="../img/feteer/19259180.jpg" alt="كاسترد" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كاسترد</span><span class="cp">من 20 لـ 30 <em>ج.م</em></span></button><button class="card reveal" data-id="32" style="--i:2"><span class="ph"><img src="../img/feteer/19446143.jpg" alt="قشطة وعسل" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">قشطة وعسل</span><span class="cp">من 20 لـ 40 <em>ج.م</em></span></button><button class="card reveal" data-id="33" style="--i:3"><span class="ph"><img src="../img/feteer/19499011.jpg" alt="مربى وسكر" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مربى وسكر</span><span class="cp">من 20 لـ 30 <em>ج.م</em></span></button><button class="card reveal" data-id="34" style="--i:4"><span class="ph"><img src="../img/dessert/18580160.jpg" alt="كنافة وبسبوسة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كنافة وبسبوسة</span><span class="cp">من 20 لـ 30 <em>ج.م</em></span></button><button class="card reveal" data-id="35" style="--i:5"><span class="ph"><img src="../img/juice/25935078.jpg" alt="شيكولاتة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">شيكولاتة</span><span class="cp">من 20 لـ 30 <em>ج.م</em></span></button><button class="card reveal" data-id="36" style="--i:6"><span class="ph"><img src="../img/feteer/19499053.jpg" alt="سكر ولبن" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سكر ولبن</span><span class="cp">من 20 لـ 30 <em>ج.م</em></span></button><button class="card reveal" data-id="37" style="--i:7"><span class="ph"><img src="../img/feteer/19499059.jpg" alt="الامير مشكل" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">الامير مشكل</span><span class="cp">من 30 لـ 50 <em>ج.م</em></span></button><button class="card reveal" data-id="38" style="--i:8"><span class="ph"><img src="../img/dessert/18955556.jpg" alt="مهلبية" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مهلبية</span><span class="cp">من 25 لـ 35 <em>ج.م</em></span></button></div></section><section class="sec" id="s7"><h2 class="reveal">فطير حلو</h2><div class="grid"><button class="card reveal" data-id="39" style="--i:0"><span class="ph"><img src="../img/feteer/19803511.jpg" alt="مربى" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مربى</span><span class="cp">من 4 لـ 10 <em>ج.م</em></span></button><button class="card reveal" data-id="40" style="--i:1"><span class="ph"><img src="../img/feteer/19803515.jpg" alt="جبنة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">جبنة</span><span class="cp">من 4 لـ 10 <em>ج.م</em></span></button><button class="card reveal" data-id="41" style="--i:2"><span class="ph"><img src="../img/feteer/20183041.jpg" alt="عسل" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">عسل</span><span class="cp">من 4 لـ 10 <em>ج.م</em></span></button></div></section></main>
+
+<footer><b>الأمير</b>الأسعار بالجنيه المصري</footer>
+
+<div class="detail" id="detail" aria-hidden="true">
+  <div class="dImg">
+    <img id="dImg" alt="" width="1200" height="1200">
+    <button class="back" id="dBack" aria-label="رجوع">
+      <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+  <div class="dBody">
+    <div class="dKick" id="dKick"></div>
+    <h2 id="dName"></h2>
+    <div class="dPrice"><span id="dPrice"></span><em>ج.م</em></div>
+    <p id="dDesc"></p>
+  </div>
+  <div class="dBar"><a class="order" id="dOrder" href="#" target="_blank" rel="noopener">اطلب على واتساب</a></div>
 </div>
 
-<main>
-<section class="sec" id="s0"><h2><b>بيتزا ايطالى</b></h2><ul><li class="it"><div class="txt"><h3>مارجريتا</h3><p>شيدر، رومي، كيري، موتزاريلا، طماطم</p></div><div class="pr">من ٣٥ لـ ٥٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>خضروات</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٣٥ لـ ٥٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سجق اسكندرانى</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٣٥ لـ ٥٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سجق مدخن</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٣٥ لـ ٥٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بسطرمة</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٤٠ لـ ٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سوسيس</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٣٥ لـ ٥٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>تونة</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٤٠ لـ ٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فراخ</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٤٠ لـ ٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جمبرى</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٤٠ لـ ٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>لحمة</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٤٠ لـ ٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشروم</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٤٠ لـ ٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سلامى</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٤٥ لـ ٦٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>الامير ميكس</h3><p>لحم، جبن، فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٤٥ لـ ٦٥<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s1"><h2><b>بيتزا شرقي</b></h2><ul><li class="it"><div class="txt"><h3>سجق اسكندرانى</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٢٠ لـ ٤٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>لحم</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٢٥ لـ ٤٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشكل جبن</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٢٠ لـ ٤٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مدخن اسكندرانى</h3><p>سجق، فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٣٠ لـ ٥٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سوسيس</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٣٠ لـ ٥٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بسطرمة</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٣٥ لـ ٥٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>تونة</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٣٠ لـ ٥٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشروم</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٣٠ لـ ٥٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>لحمة</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٣٠ لـ ٥٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فراخ</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٣٥ لـ ٥٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جمبرى</h3><p>فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٤٥ لـ ٦٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ميكس الامير</h3><p>لحم، جبن، فلفل، زيتون، موتزاريلا، طماطم</p></div><div class="pr">من ٤٥ لـ ٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>خضار</h3><p>شيدر، رومي، كيري، موتزاريلا، طماطم</p></div><div class="pr">‏٦‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s2"><h2><b>فطير حادق حشو داخلي</b></h2><ul><li class="it"><div class="txt"><h3>فراخ</h3></div><div class="pr">من ٤٠ لـ ٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>لحمة</h3></div><div class="pr">من ٣٥ لـ ٥٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مارجريتا</h3></div><div class="pr">من ٣٠ لـ ٥٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>خضار</h3></div><div class="pr">من ٣٠ لـ ٥٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سجق</h3></div><div class="pr">من ٣٥ لـ ٥٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سوسيس</h3></div><div class="pr">من ٣٥ لـ ٥٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشروم</h3></div><div class="pr">من ٣٥ لـ ٥٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>تونة</h3></div><div class="pr">من ٣٥ لـ ٥٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جمبرى</h3></div><div class="pr">من ٥٠ لـ ٧٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشكل لحوم</h3></div><div class="pr">من ٤٠ لـ ٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بسطرمة</h3></div><div class="pr">من ٤٠ لـ ٦٠<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s3"><h2><b>حواوشى</b></h2><ul><li class="it"><div class="txt"><h3>حواوشى اسكندرانى باللحم البلدى</h3></div><div class="pr">من ٨ لـ ٢٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>حواوشى موتزاريلا باللحم البلدى</h3></div><div class="pr">من ١٢ لـ ٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>حواوشي موتزاريلا سجق</h3></div><div class="pr">من ١٢ لـ ٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>حواوشي موتزاريلا فراخ</h3></div><div class="pr">من ٢٥ لـ ٤٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>حواوشي جريل عيش بلدي</h3></div><div class="pr">‏١٠‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s4"><h2><b>بيتزا صيامى</b></h2><ul><li class="it"><div class="txt"><h3>جمبرى</h3></div><div class="pr">من ٤٠ لـ ٦٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>خضروات</h3></div><div class="pr">من ٢٠ لـ ٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>تونة</h3></div><div class="pr">من ٣٠ لـ ٤٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشروم</h3></div><div class="pr">من ٣٠ لـ ٤٠<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s5"><h2><b>صاروخ</b></h2><ul><li class="it"><div class="txt"><h3>مشكل</h3><p>عشاق الجبن</p></div><div class="pr">من ١٥ لـ ٢٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سجق</h3></div><div class="pr">من ١٥ لـ ٢٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>لحم</h3></div><div class="pr">من ٢٠ لـ ٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بسطرمة</h3></div><div class="pr">من ٣٠ لـ ٤٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فراخ</h3></div><div class="pr">من ٣٠ لـ ٤٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>الامير</h3></div><div class="pr">من ٣٠ لـ ٤٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سوسيس</h3></div><div class="pr">من ٢٥ لـ ٣٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مدخن</h3></div><div class="pr">من ٢٥ لـ ٣٥<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s6"><h2><b>فطير حلو حشو داخلي</b></h2><ul><li class="it"><div class="txt"><h3>سكر</h3></div><div class="pr">من ١٠ لـ ٢٥<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كاسترد</h3></div><div class="pr">من ٢٠ لـ ٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قشطة وعسل</h3></div><div class="pr">من ٢٠ لـ ٤٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مربى وسكر</h3></div><div class="pr">من ٢٠ لـ ٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كنافة وبسبوسة</h3></div><div class="pr">من ٢٠ لـ ٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شيكولاتة</h3></div><div class="pr">من ٢٠ لـ ٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سكر ولبن</h3></div><div class="pr">من ٢٠ لـ ٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>الامير مشكل</h3></div><div class="pr">من ٣٠ لـ ٥٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مهلبية</h3></div><div class="pr">من ٢٥ لـ ٣٥<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s7"><h2><b>فطير حلو</b></h2><ul><li class="it"><div class="txt"><h3>سكر</h3></div><div class="pr">من ٤ لـ ١٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مربى</h3></div><div class="pr">من ٤ لـ ١٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جبنة</h3></div><div class="pr">من ٤ لـ ١٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>عسل</h3></div><div class="pr">من ٤ لـ ١٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شيكولاتة</h3></div><div class="pr">‏٦‏<em>ج.م</em></div></li></ul></section>
-</main>
+<script>
+(function(){
+  /* opening veil: lifts when the page is ready, never holds it hostage */
+  var veil = document.getElementById('veil');
+  if (veil) {
+    var seen = false;
+    try { seen = sessionStorage.getItem('veilSeen') === '1'; } catch (e) {}
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (seen || reduce) {
+      veil.parentNode.removeChild(veil);
+    } else {
+      try { sessionStorage.setItem('veilSeen', '1'); } catch (e) {}
+      var lifted = false;
+      var lift = function () {
+        if (lifted) return;
+        lifted = true;
+        document.documentElement.classList.add('intro');
+        veil.classList.add('gone');
+        setTimeout(function () { if (veil.parentNode) veil.parentNode.removeChild(veil); }, 900);
+      };
+      var cs = getComputedStyle(document.body);
+      var settle = (parseFloat(cs.getPropertyValue('--vIn')) || 0.75) +
+                    (parseFloat(cs.getPropertyValue('--vDelay')) || 0.05);
+      setTimeout(lift, Math.round(settle * 1000) + 250);
+      setTimeout(lift, 1500);
+    }
+  }
+  var DATA = {"items": [{"id": 0, "name": "مارجريتا", "desc": "شيدر، رومي، كيري، موتزاريلا، طماطم", "price": "من 35 لـ 55", "sec": "بيتزا ايطالى", "img": "../img/pizza/35760007.jpg"}, {"id": 1, "name": "خضروات", "desc": "فلفل، زيتون، موتزاريلا، طماطم", "price": "من 35 لـ 55", "sec": "بيتزا ايطالى", "img": "../img/pizza/35819049.jpg"}, {"id": 2, "name": "سجق اسكندرانى", "desc": "فلفل، زيتون، موتزاريلا، طماطم", "price": "من 35 لـ 55", "sec": "بيتزا ايطالى", "img": "../img/liver/8878358.jpg"}, {"id": 3, "name": "سجق مدخن", "desc": "فلفل، زيتون، موتزاريلا، طماطم", "price": "من 35 لـ 55", "sec": "بيتزا ايطالى", "img": "../img/liver/9500281.jpg"}, {"id": 4, "name": "بسطرمة", "desc": "فلفل، زيتون، موتزاريلا، طماطم", "price": "من 40 لـ 60", "sec": "بيتزا ايطالى", "img": "../img/pizza/36178045.jpg"}, {"id": 5, "name": "سوسيس", "desc": "فلفل، زيتون، موتزاريلا، طماطم", "price": "من 35 لـ 55", "sec": "بيتزا ايطالى", "img": "../img/pizza/36602166.jpg"}, {"id": 6, "name": "تونة", "desc": "فلفل، زيتون، موتزاريلا، طماطم", "price": "من 40 لـ 60", "sec": "بيتزا ايطالى", "img": "../img/fish/6872197.jpg"}, {"id": 7, "name": "فراخ", "desc": "فلفل، زيتون، موتزاريلا، طماطم", "price": "من 40 لـ 60", "sec": "بيتزا ايطالى", "img": "../img/chicken/27668690.jpg"}, {"id": 8, "name": "جمبرى", "desc": "فلفل، زيتون، موتزاريلا، طماطم", "price": "من 40 لـ 60", "sec": "بيتزا ايطالى", "img": "../img/shrimp/8250728.jpg"}, {"id": 9, "name": "لحمة", "desc": "فلفل، زيتون، موتزاريلا، طماطم", "price": "من 40 لـ 60", "sec": "بيتزا ايطالى", "img": "../img/grill/32814068.jpg"}, {"id": 10, "name": "مشروم", "desc": "فلفل، زيتون، موتزاريلا، طماطم", "price": "من 40 لـ 60", "sec": "بيتزا ايطالى", "img": "../img/pizza/37658757.jpg"}, {"id": 11, "name": "سلامى", "desc": "فلفل، زيتون، موتزاريلا، طماطم", "price": "من 45 لـ 65", "sec": "بيتزا ايطالى", "img": "../img/pizza/38671997.jpg"}, {"id": 12, "name": "الامير ميكس", "desc": "لحم، جبن، فلفل، زيتون، موتزاريلا، طماطم", "price": "من 45 لـ 65", "sec": "بيتزا ايطالى", "img": "../img/pizza/39068250.jpg"}, {"id": 13, "name": "لحم", "desc": "فلفل، زيتون، موتزاريلا، طماطم", "price": "من 25 لـ 45", "sec": "بيتزا شرقي", "img": "../img/pizza/40694737.jpg"}, {"id": 14, "name": "مشكل جبن", "desc": "فلفل، زيتون، موتزاريلا، طماطم", "price": "من 20 لـ 40", "sec": "بيتزا شرقي", "img": "../img/pizza/4109073.jpg"}, {"id": 15, "name": "مدخن اسكندرانى", "desc": "سجق، فلفل، زيتون، موتزاريلا، طماطم", "price": "من 30 لـ 50", "sec": "بيتزا شرقي", "img": "../img/pizza/4109083.jpg"}, {"id": 16, "name": "ميكس الامير", "desc": "لحم، جبن، فلفل، زيتون، موتزاريلا، طماطم", "price": "من 45 لـ 60", "sec": "بيتزا شرقي", "img": "../img/pizza/5175567.jpg"}, {"id": 17, "name": "خضار", "desc": "شيدر، رومي، كيري، موتزاريلا، طماطم", "price": "6", "sec": "بيتزا شرقي", "img": "../img/pizza/5848255.jpg"}, {"id": 18, "name": "سجق", "desc": "", "price": "من 35 لـ 55", "sec": "فطير حادق حشو داخلي", "img": "../img/liver/9510363.jpg"}, {"id": 19, "name": "مشكل لحوم", "desc": "", "price": "من 40 لـ 60", "sec": "فطير حادق حشو داخلي", "img": "../img/feteer/18330958.jpg"}, {"id": 20, "name": "حواوشى اسكندرانى باللحم البلدى", "desc": "", "price": "من 8 لـ 25", "sec": "حواوشى", "img": "../img/hawawshi/37290075.jpg"}, {"id": 21, "name": "حواوشى موتزاريلا باللحم البلدى", "desc": "", "price": "من 12 لـ 30", "sec": "حواوشى", "img": "../img/hawawshi/37290076.jpg"}, {"id": 22, "name": "حواوشي موتزاريلا سجق", "desc": "", "price": "من 12 لـ 30", "sec": "حواوشى", "img": "../img/hawawshi/37290077.jpg"}, {"id": 23, "name": "حواوشي موتزاريلا فراخ", "desc": "", "price": "من 25 لـ 40", "sec": "حواوشى", "img": "../img/hawawshi/38345071.jpg"}, {"id": 24, "name": "حواوشي جريل عيش بلدي", "desc": "", "price": "10", "sec": "حواوشى", "img": "../img/hawawshi/39346106.jpg"}, {"id": 25, "name": "مشكل", "desc": "عشاق الجبن", "price": "من 15 لـ 25", "sec": "صاروخ", "img": "../img/appetizer/6941029.jpg"}, {"id": 26, "name": "الامير", "desc": "", "price": "من 30 لـ 40", "sec": "صاروخ", "img": "../img/appetizer/6941050.jpg"}, {"id": 27, "name": "مدخن", "desc": "", "price": "من 25 لـ 35", "sec": "صاروخ", "img": "../img/appetizer/6941051.jpg"}, {"id": 28, "name": "جبنة رومي", "desc": "", "price": "من 7 لـ 12", "sec": "اضافات", "img": "../img/appetizer/7594970.jpg"}, {"id": 29, "name": "جبنة موتزاريلا", "desc": "", "price": "من 7 لـ 12", "sec": "اضافات", "img": "../img/appetizer/8165241.jpg"}, {"id": 30, "name": "سكر", "desc": "", "price": "من 10 لـ 25", "sec": "فطير حلو حشو داخلي", "img": "../img/feteer/18884737.jpg"}, {"id": 31, "name": "كاسترد", "desc": "", "price": "من 20 لـ 30", "sec": "فطير حلو حشو داخلي", "img": "../img/feteer/19259180.jpg"}, {"id": 32, "name": "قشطة وعسل", "desc": "", "price": "من 20 لـ 40", "sec": "فطير حلو حشو داخلي", "img": "../img/feteer/19446143.jpg"}, {"id": 33, "name": "مربى وسكر", "desc": "", "price": "من 20 لـ 30", "sec": "فطير حلو حشو داخلي", "img": "../img/feteer/19499011.jpg"}, {"id": 34, "name": "كنافة وبسبوسة", "desc": "", "price": "من 20 لـ 30", "sec": "فطير حلو حشو داخلي", "img": "../img/dessert/18580160.jpg"}, {"id": 35, "name": "شيكولاتة", "desc": "", "price": "من 20 لـ 30", "sec": "فطير حلو حشو داخلي", "img": "../img/juice/25935078.jpg"}, {"id": 36, "name": "سكر ولبن", "desc": "", "price": "من 20 لـ 30", "sec": "فطير حلو حشو داخلي", "img": "../img/feteer/19499053.jpg"}, {"id": 37, "name": "الامير مشكل", "desc": "", "price": "من 30 لـ 50", "sec": "فطير حلو حشو داخلي", "img": "../img/feteer/19499059.jpg"}, {"id": 38, "name": "مهلبية", "desc": "", "price": "من 25 لـ 35", "sec": "فطير حلو حشو داخلي", "img": "../img/dessert/18955556.jpg"}, {"id": 39, "name": "مربى", "desc": "", "price": "من 4 لـ 10", "sec": "فطير حلو", "img": "../img/feteer/19803511.jpg"}, {"id": 40, "name": "جبنة", "desc": "", "price": "من 4 لـ 10", "sec": "فطير حلو", "img": "../img/feteer/19803515.jpg"}, {"id": 41, "name": "عسل", "desc": "", "price": "من 4 لـ 10", "sec": "فطير حلو", "img": "../img/feteer/20183041.jpg"}]};
+  var PHONE = "201152700828";
+  var byId = {};
+  DATA.items.forEach(function(it){ byId[it.id] = it; });
 
-<div class="cta">
-  <a class="ord" href="https://wa.me/201152700828" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6 0-1.2.6-1.8.9-2.1.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.2.1.6-.1 1.1Z"/></svg>
-    اطلب من الأمير
-  </a>
-  <a class="waBar" id="waBar" href="https://wa.me/201229137671?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D8%AF%D9%87%20%D9%84%D9%85%D8%B7%D8%B9%D9%85%D9%8A" target="_blank" rel="noopener"><span class="q">عايز موقع زي ده لمطعمك؟</span><span class="c">كلمني واتساب · <b>٠١٢٢٩١٣٧٦٧١</b></span></a>
-</div>
+  /* scroll reveal */
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
 
-<footer>
-  <div class="ph">هاتف المطعم: ٠١١٥٢٧٠٠٨٢٨</div>
-  الأسعار والمنيو من مطعم الأمير<br>
-  صفحة تجريبية من إنستنكت
-</footer>
+  /* top bar */
+  var top = document.getElementById('top');
+  var hero = document.querySelector('.hero');
+  var onScroll = function(){
+    top.classList.toggle('on', window.scrollY > hero.offsetHeight - 120);
+  };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
 
-<script>(function(){var b=document.querySelector('.demoNote');function s(){document.documentElement.style.setProperty('--bh',(b?b.offsetHeight:40)+'px')}s();addEventListener('resize',s)})();</script>
-<script>function _bh(){var b=document.querySelector('.cta');if(b)document.documentElement.style.setProperty('--barh',b.offsetHeight+'px')}_bh();addEventListener('load',_bh);addEventListener('resize',_bh);</script>
+  /* chips active */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips a'));
+  var secs = Array.prototype.slice.call(document.querySelectorAll('.sec'));
+  var so = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        var i = secs.indexOf(e.target);
+        chips.forEach(function(c,j){ c.classList.toggle('on', j === i); });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){ so.observe(s); });
+  chips[0] && chips[0].classList.add('on');
+
+  /* item page */
+  var d = document.getElementById('detail');
+  var dImg = document.getElementById('dImg'), dName = document.getElementById('dName'),
+      dDesc = document.getElementById('dDesc'), dPrice = document.getElementById('dPrice'),
+      dKick = document.getElementById('dKick'), dOrder = document.getElementById('dOrder');
+  var openId = null;
+
+  function fill(it){
+    dImg.src = 'assets/f/' + it.img;
+    dImg.alt = it.name;
+    dKick.textContent = it.sec;
+    dName.textContent = it.name;
+    dPrice.textContent = it.price;
+    dDesc.textContent = it.desc;
+    dOrder.href = 'https://wa.me/' + PHONE + '?text=' +
+      encodeURIComponent('عايز أطلب من منيو الأمير: ' + it.name + ' — ' + it.price + ' جنيه');
+  }
+  function open(id, push){
+    var it = byId[id]; if(!it) return;
+    fill(it); openId = id;
+    d.classList.add('open'); d.setAttribute('aria-hidden','false');
+    d.scrollTop = 0; document.body.style.overflow = 'hidden';
+    if(push !== false) history.pushState({item:id}, '', '#/i/' + id);
+  }
+  function close(pop){
+    d.classList.remove('open'); d.setAttribute('aria-hidden','true');
+    document.body.style.overflow = ''; openId = null;
+    if(pop !== false) history.back();
+  }
+  document.addEventListener('click', function(e){
+    var c = e.target.closest('.card');
+    if(c){ open(+c.dataset.id); }
+  });
+  document.getElementById('dBack').addEventListener('click', function(){ close(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && openId !== null) close();
+  });
+  window.addEventListener('popstate', function(){
+    var m = location.hash.match(/^#\/i\/(\d+)$/);
+    if(m){ open(+m[1], false); }
+    else if(openId !== null){ close(false); }
+  });
+  var m0 = location.hash.match(/^#\/i\/(\d+)$/);
+  if(m0){ open(+m0[1], false); }
+})();
+</script>
 </body>
 </html>

@@ -1,26 +1,22 @@
 {
+ "slug": "alamyr",
  "name": "الأمير",
- "cuisine": "",
+ "cuisine": "بيتزا وفطير",
  "city": "القاهرة",
- "phone": "01152700828",
- "wa": "201152700828",
- "items": 68,
- "distinct": 40,
- "sections": [
-  "بيتزا ايطالى",
-  "بيتزا شرقي",
-  "فطير حادق حشو داخلي",
-  "حواوشى",
-  "بيتزا صيامى",
-  "صاروخ",
-  "فطير حلو حشو داخلي",
-  "فطير حلو"
- ],
- "style": "type-hero",
- "photos": 0,
- "trio": [
-  "فطير جمبرى",
-  "سلامى",
-  "بسطرمة"
- ]
+ "phone": "201152700828",
+ "items": 42,
+ "sections": 8,
+ "cats": {
+  "fish": 1,
+  "chicken": 1,
+  "dessert": 2,
+  "juice": 1,
+  "pizza": 12,
+  "shrimp": 1,
+  "liver": 3,
+  "feteer": 10,
+  "appetizer": 5,
+  "hawawshi": 5,
+  "grill": 1
+ }
 }
