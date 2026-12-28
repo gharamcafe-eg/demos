@@ -1,20 +1,16 @@
 {
+ "slug": "asmak-sabryn-2",
  "name": "اسماك صابرين",
- "cuisine": "مطعم",
+ "cuisine": "أسماك ومأكولات بحرية",
  "city": "الإسكندرية",
- "phone": "01208016431",
- "wa": "201208016431",
+ "phone": "201208016431",
  "items": 18,
- "distinct": 18,
- "sections": [
-  "سي فود",
-  "اطباق جانبية"
- ],
- "style": "type-hero",
- "photos": 7,
- "trio": [
-  "بلح البحر",
-  "وقار",
-  "بربون"
- ]
+ "sections": 2,
+ "cats": {
+  "fish": 4,
+  "pasta": 1,
+  "salad": 1,
+  "shrimp": 10,
+  "rice": 2
+ }
 }

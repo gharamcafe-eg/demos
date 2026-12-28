@@ -1,1 +1,26 @@
-{"name": "اسماك الخليفة", "cuisine": "أسماك", "city": "السويس", "phone": "01227589775", "wa": "201227589775", "items": 94, "distinct": 94, "sections": ["الشوربة", "السلطات", "المقبلات", "الساندوتشات", "المكرونات", "الارز", "الوجبات", "طواجن وصوانى", "بالكيلو"], "style": "type-hero", "photos": 0, "trio": ["جمبرى بترفلاى", "دراك مشوى", "وجبة فيليه"]}
+{
+ "slug": "asmak-el-khalifa",
+ "name": "اسماك الخليفة",
+ "cuisine": "أسماك ومأكولات بحرية",
+ "city": "السويس",
+ "phone": "01227589775",
+ "items": 94,
+ "sections": 8,
+ "cats": {
+  "sandwich": 6,
+  "coffee": 1,
+  "fish": 14,
+  "pasta": 1,
+  "breakfast": 3,
+  "salad": 8,
+  "tagin": 4,
+  "juice": 2,
+  "shrimp": 22,
+  "rice": 3,
+  "liver": 1,
+  "appetizer": 22,
+  "tea": 1,
+  "soda": 2,
+  "grill": 4
+ }
+}
