@@ -1,1 +1,21 @@
-{"name": "اسماك المصطفى", "cuisine": "مأكولات بحرية", "city": "الغردقة", "phone": "01286966633", "wa": "201286966633", "items": 47, "distinct": 35, "sections": ["المنيو"], "style": "type-hero", "photos": 0, "trio": ["جمبري و كاليماري و فيليه", "جمبري جامبو", "كاليماري"]}
+{
+ "slug": "almustafa-fish",
+ "name": "اسماك المصطفى",
+ "cuisine": "أسماك ومأكولات بحرية",
+ "city": "الغردقة",
+ "phone": "201286966633",
+ "items": 35,
+ "sections": 1,
+ "cats": {
+  "coffee": 2,
+  "fish": 3,
+  "pasta": 1,
+  "salad": 4,
+  "juice": 2,
+  "shrimp": 11,
+  "rice": 2,
+  "appetizer": 5,
+  "tea": 1,
+  "soda": 4
+ }
+}

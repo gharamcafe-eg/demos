@@ -1,24 +1,22 @@
 {
+ "slug": "alzghby-2",
  "name": "الزغبي",
- "cuisine": "مشويات",
+ "cuisine": "مشويات ومأكولات شرقية",
  "city": "القاهرة",
- "phone": "01007199441",
- "wa": "201007199441",
- "items": 38,
- "distinct": 33,
- "sections": [
-  "السلطة",
-  "الساندوتشات",
-  "المشويات",
-  "الوجبات",
-  "مشويات الطيور",
-  "المطبخ"
- ],
- "style": "type-hero",
- "photos": 2,
- "trio": [
-  "كباب",
-  "وجبة فراخ",
-  "ريش"
- ]
+ "phone": "201007199441",
+ "items": 35,
+ "sections": 7,
+ "cats": {
+  "sandwich": 1,
+  "chicken": 1,
+  "soup": 1,
+  "pasta": 1,
+  "kebab": 9,
+  "salad": 4,
+  "kofta": 2,
+  "rice": 3,
+  "appetizer": 7,
+  "soda": 2,
+  "grill": 4
+ }
 }
