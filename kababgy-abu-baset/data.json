@@ -1,21 +1,19 @@
 {
+ "slug": "kababgy-abu-baset",
  "name": "كبابحى ابو باسط",
- "cuisine": "مطعم",
- "city": "أسيوط",
+ "cuisine": "مشويات ومأكولات شرقية",
+ "city": "",
  "phone": "201016614141",
- "wa": "201016614141",
  "items": 37,
- "distinct": 37,
- "sections": [
-  "عروض الوجبات",
-  "واجبات",
-  "مشويات"
- ],
- "style": "type-hero",
- "photos": 0,
- "trio": [
-  "كباب ضاني",
-  "صينية باسط",
-  "وجبة نصف دجاجة"
- ]
+ "sections": 3,
+ "cats": {
+  "chicken": 2,
+  "kebab": 4,
+  "tagin": 1,
+  "kofta": 1,
+  "liver": 2,
+  "appetizer": 20,
+  "hawawshi": 1,
+  "grill": 6
+ }
 }

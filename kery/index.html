@@ -2,203 +2,672 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>مطعم كيري — المنيو والأسعار</title>
-<meta name="description" content="منيو مطعم كيري بأسعاره — مطعم في أسيوط.">
-<meta name="theme-color" content="#0B0908">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مطعم كيري — المنيو</title>
+<meta name="description" content="منيو مطعم كيري — كريب وحلويات في .">
+<meta name="theme-color" content="#0A0A0B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#0B0908;--ink:#F6EFE4;--dim:#A2957F;--gold:#C9A227;--line:rgba(246,239,228,.10)}
-html{scroll-behavior:smooth;background:var(--bg);scrollbar-width:none;-ms-overflow-style:none;overflow-x:hidden}
-html::-webkit-scrollbar{display:none;width:0}
-html::-webkit-scrollbar-thumb{background:transparent}
-html::-webkit-scrollbar-track{background:transparent}
-body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:270px}
-h1,h2,h3,.brand{font-family:'Cairo',sans-serif}
-
-/* ---------------- DEMO NOTE (never removed) ---------------- */
-.demoNote{position:sticky;top:0;z-index:60;background:#C9A227;color:#1A1204;font-family:'Tajawal',system-ui,sans-serif;font-size:13px;font-weight:500;line-height:1.55;padding:9px 16px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.35)}
-.demoNote b{font-family:'Cairo',sans-serif;font-weight:900}
-
-/* ---------------- PHOTO BAND ---------------- */
-.band{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px}
-.band img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;background:#151110}
-.band.one{grid-template-columns:1fr}
-.band.one img{aspect-ratio:16/10;border-radius:10px}
-.band.two{grid-template-columns:repeat(2,1fr)}
-
-/* ---------------- HERO : type only ---------------- */
-.hero{position:relative;min-height:100svh;display:flex;align-items:stretch;padding:30px 20px 132px;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 460px at 50% 34%,rgba(201,162,39,.10),transparent 70%);pointer-events:none}
-.hero-in{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;text-align:center;max-width:760px;margin-inline:auto;gap:10px}
-.hero.alt .hero-in{align-items:center;text-align:center}
-.hero.alt .rule{margin-inline:auto}
-.hero.alt .cue{align-self:center}
-.hero.long h1{font-size:clamp(30px,9.2vw,62px);line-height:1.12}
-.hero.long .trio li{padding:8px 12px}
-.hero.long .tn{font-size:13.5px}
-.hero.long .tp{font-size:16px}
-/* ---- nophoto mode: typography is the hero ---- */
-.hero.nophoto{background:radial-gradient(760px 520px at 50% 16%,rgba(255,255,255,.05),transparent 70%),repeating-linear-gradient(135deg,rgba(246,239,228,.028) 0 1px,transparent 1px 26px)}
-.hero.nophoto .hbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.15;filter:saturate(.7);z-index:1}
-.hero.nophoto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,.60) 55%,rgba(0,0,0,.88) 100%);z-index:1}
-.hero.nophoto .hero-in{position:relative;z-index:2}
-.hero.nophoto h1{font-size:clamp(44px,13.5vw,92px);letter-spacing:1px}
-.hero.nophoto .kicker{letter-spacing:.52em}
-.hero.nophoto .trio li{background:rgba(0,0,0,.28);border-color:rgba(246,239,228,.15)}
-main .sec:nth-of-type(3n+2) h2{color:var(--acc2)}
-main .sec:nth-of-type(3n) h2{color:#E7D9A8}
-main .sec:nth-of-type(2n) h2::after{background:linear-gradient(90deg,var(--line),rgba(246,239,228,.02))}
-.corner{position:absolute;top:22px;inset-inline-start:22px;width:26px;height:26px;border-top:1px solid rgba(201,162,39,.55);border-inline-start:1px solid rgba(201,162,39,.55);pointer-events:none}
-.kicker{font-size:11.5px;letter-spacing:.34em;color:var(--gold)}
-h1{font-weight:800;font-size:clamp(38px,11.4vw,80px);line-height:1.1;letter-spacing:.4px;display:flex;flex-direction:column;gap:2px}
-h1 span{display:block}
-.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);width:0;margin:6px 0;animation:grow 1.3s .3s cubic-bezier(.2,.7,.2,1) forwards}
-@keyframes grow{to{width:min(220px,60vw)}}
-.sub{color:var(--dim);font-size:15px;font-weight:400}
-.sub b{color:var(--ink);font-weight:500}
-.trio{list-style:none;margin-top:0;display:flex;flex-direction:column;gap:9px;width:100%;max-width:420px}
-.trio li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:12px;padding:11px 14px;background:rgba(246,239,228,.02)}
-.tn{font-size:14.5px;font-weight:500;text-align:start}
-.tp{flex:0 0 auto;font-family:'Cairo';font-size:18px;font-weight:800;color:var(--ink);display:flex;align-items:baseline;gap:4px}
-.tp em{font-style:normal;font-family:'Tajawal';font-size:12px;font-weight:500;color:var(--gold)}
-.tp.range{flex-direction:column;align-items:flex-start;gap:2px}
-.tp.range .fr{font-family:'Tajawal';font-size:11px;font-weight:500;color:var(--gold);letter-spacing:.02em;unicode-bidi:plaintext}
-.tp .pn{display:flex;align-items:baseline;gap:4px;font-family:'Cairo';font-weight:800;unicode-bidi:plaintext}
-#cue,.cue{margin-top:0;display:flex;flex-direction:column;align-items:center}
-.cue i{width:9px;height:9px;border-right:1.6px solid var(--gold);border-bottom:1.6px solid var(--gold);transform:rotate(45deg);animation:drop 1.9s ease-in-out infinite}
-@keyframes drop{0%,100%{transform:translateY(0) rotate(45deg);opacity:.5}50%{transform:translateY(6px) rotate(45deg);opacity:1}}
-
-/* ---------------- MENU ---------------- */
-.topbar{position:sticky;top:var(--bh,40px);z-index:20;background:rgba(11,9,8,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.topbar .in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 18px;width:min(880px,100%);margin-inline:auto}
-.brand{font-size:16px;font-weight:800}
-.count{font-size:12.5px;color:var(--dim)}
-nav.rail{display:flex;gap:9px;overflow-x:auto;padding:0 18px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch;width:min(880px,100%);margin-inline:auto}
-nav.rail::-webkit-scrollbar{display:none}
-nav.rail a{flex:0 0 auto;font-size:13px;color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 13px;white-space:nowrap;transition:.25s}
-nav.rail a:hover,nav.rail a:active{color:var(--ink);border-color:rgba(201,162,39,.5)}
-main{width:min(880px,100%);margin-inline:auto;padding:26px 18px 60px}
-.sec{margin-bottom:36px;scroll-margin-top:120px}
-.sec h2{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;color:var(--gold);margin-bottom:12px}
-.sec h2 b{font-weight:800}
-.sec h2 em{font-style:normal;font-family:'Tajawal';font-size:11.5px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
-.sec h2::after{content:"";flex:1;min-width:20px;height:1px;background:var(--line)}
-ul{list-style:none}
-.it{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(246,239,228,.055);min-width:0}
-.txt{min-width:0}
-.txt h3{overflow-wrap:anywhere}
-.it:last-child{border-bottom:0}
-.it.pic{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:13px}
-.th{width:76px;height:76px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#151110}
-.txt h3{font-size:18px;font-weight:600;line-height:1.4}
-.txt p{margin-top:4px;font-size:12.5px;color:var(--dim);font-weight:300;line-height:1.6;max-width:34ch}
-.pr{flex:0 0 auto;font-family:'Cairo';font-size:21px;font-weight:800;color:var(--ink);letter-spacing:-.2px;white-space:nowrap;display:flex;align-items:baseline;gap:5px}
-.pr em{font-style:normal;font-family:'Tajawal';font-size:12.5px;font-weight:500;color:var(--gold)}
-
-/* ---------------- CTA + FOOTER ---------------- */
-.cta{position:fixed;inset-inline:0;bottom:0;z-index:30;padding:10px 16px calc(44px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 62%,rgba(11,9,8,0));display:flex;flex-direction:column;align-items:center;gap:7px}
-.cta .waBar{display:flex;flex-direction:column;align-items:center;gap:1px;background:none!important;padding:0!important;border-radius:0!important;box-shadow:none!important;width:auto!important;max-width:none!important;text-decoration:none}
-.cta .waBar .q{font-family:'Tajawal';font-size:12.5px;font-weight:400;color:var(--dim)}
-.cta .waBar .c{font-family:'Tajawal';font-size:14px;font-weight:700;color:var(--gold);letter-spacing:.01em}
-.cta .waBar .c b{font-family:'Cairo';font-weight:800;color:var(--ink);letter-spacing:.03em}
-.cta a{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:420px;margin-inline:auto;background:var(--gold);color:#1A1204;text-decoration:none;font-family:'Cairo';font-weight:800;font-size:16px;padding:15px 18px;border-radius:14px}
-.cta a svg{width:20px;height:20px;flex:0 0 auto}
-footer{padding:0 18px 46px;text-align:center;color:var(--dim);font-size:12px;line-height:1.9}
-footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;letter-spacing:.04em}
-
-/* ---------------- DESKTOP ---------------- */
-@media(min-width:900px){
-  .hero{min-height:auto;padding:28px 24px 130px}
-  .band{max-width:min(980px,100%);margin:0 auto}
-  .band img{aspect-ratio:16/9;max-height:230px}
-  .hero-in{max-width:820px}
-  h1{font-size:clamp(54px,6.4vw,92px);letter-spacing:.4px}
-  .rule{margin:8px 0}
-  .sub{font-size:16.5px}
-  .trio{flex-direction:row;max-width:none;gap:12px;margin-top:0;justify-content:center}
-  .trio li{flex:1 1 0;max-width:250px;flex-direction:column;align-items:flex-start;text-align:start;gap:8px;padding:14px 16px}
-  .tn{font-size:15px}
-  .tp{font-size:17px}
-  .cue{margin-top:0}
-  main{padding:34px 24px 60px}
-  .cta{padding:12px 24px calc(18px + env(safe-area-inset-bottom));background:rgba(11,9,8,.97);border-top:1px solid var(--line);backdrop-filter:blur(10px);flex-direction:row;justify-content:center;align-items:center;gap:18px}
-  .cta a{max-width:360px;margin:0}
-  .cta .waBar{align-items:flex-start}
-  body{padding-bottom:120px}
-  .topbar .in,nav.rail{width:min(980px,100%)}
-  main{width:min(980px,100%)}
-  .sec h2{font-size:16px}
-  .it{padding:15px 0}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{
+  --bg:#0A0A0B;--surface:#141416;--line:rgba(255,255,255,.07);
+  --ink:#F7F4EE;--dim:#9C978D;--gold:#D9B46A;--r:18px;
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<style>:root{--bg:#14110C;--gold:#B98A45;--acc2:#E3C48D}body{--tone:sand}.hero{padding-bottom:calc(var(--barh,150px) + 20px)}
-body{padding-bottom:calc(var(--barh,150px) + 100px)}
+html{background:var(--bg);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html::-webkit-scrollbar{width:0;height:0}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,-apple-system,sans-serif;
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.brand{font-family:'Cairo',system-ui,sans-serif}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+/* ---------- opening: fast lines cut the curtain open, then shatter into dashes ---------- */
+.intro{position:fixed;inset:0;z-index:200;overflow:hidden;background:transparent}
+.intro canvas{display:block;width:100%;height:100%}
+.intro.gone{display:none}
+@media(prefers-reduced-motion:reduce){.intro{display:none}}
+
+/* ---------- demo banner ---------- */
+.demo{position:relative;z-index:70;background:#171716;border-bottom:1px solid var(--line);
+  color:var(--gold);font-size:12.5px;letter-spacing:.02em;text-align:center;padding:9px 14px}
+
+/* ---------- top bar ---------- */
+.top{position:fixed;inset-inline:0;top:0;z-index:60;display:flex;align-items:center;justify-content:center;
+  height:54px;background:rgba(10,10,11,.72);backdrop-filter:saturate(180%) blur(18px);
+  -webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid transparent;
+  opacity:0;transform:translateY(-8px);transition:opacity .45s ease,transform .45s ease,border-color .45s}
+.top.on{opacity:1;transform:none;border-bottom-color:var(--line)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+
+/* ---------- hero ---------- */
+.hero{position:relative;height:94svh;min-height:520px;overflow:hidden;display:flex;align-items:flex-end}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transform:scale(1.06);animation:heroIn 1.6s cubic-bezier(.16,1,.3,1) forwards}
+@keyframes heroIn{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(10,10,11,.55) 0%,rgba(10,10,11,.15) 32%,rgba(10,10,11,.72) 74%,var(--bg) 100%)}
+.heroIn{position:relative;z-index:2;width:100%;max-width:1200px;margin:0 auto;
+  padding:0 22px calc(34px + env(safe-area-inset-bottom))}
+.hero h1{font-family:'Amiri',serif;font-size:clamp(46px,15vw,108px);font-weight:400;line-height:1.06;
+  letter-spacing:0;text-wrap:balance}
+.hero p{margin-top:14px;color:rgba(247,244,238,.82);font-size:clamp(14px,4vw,17px);font-weight:500}
+.go .hero h1{animation:up var(--d1) var(--vEase) var(--t1) both}
+.go .hero p{animation:up var(--d2) var(--vEase) var(--t2) both}
+.go .cue{animation:up var(--d3) var(--vEase) var(--t3) both}
+@keyframes up{from{opacity:0;transform:translateY(var(--y))}to{opacity:1;transform:none}}
+.cue{position:absolute;inset-inline-start:22px;bottom:calc(22px + env(safe-area-inset-bottom));z-index:3;
+  display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.12em;color:rgba(247,244,238,.55);opacity:0}
+.cue i{display:block;width:56px;height:1px;background:rgba(247,244,238,.6);transform:scaleX(0);
+  transform-origin:inline-start}
+.go .cue i{animation:lineIn .7s var(--vEase) var(--t3) forwards}
+@keyframes lineIn{to{transform:scaleX(1)}}
+
+/* ---------- section chips ---------- */
+.chips{position:sticky;top:0;z-index:50;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
+  padding:12px 16px;background:linear-gradient(180deg,rgba(10,10,11,.96),rgba(10,10,11,.82));
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:0 0 auto;padding:8px 15px;border-radius:999px;border:1px solid var(--line);
+  color:var(--dim);font-size:14px;font-weight:500;text-decoration:none;white-space:nowrap;
+  transition:color .3s,border-color .3s,background .3s}
+.chips a.on{color:#171205;background:var(--gold);border-color:var(--gold);font-weight:700}
+
+/* ---------- menu ---------- */
+main{max-width:1200px;margin:0 auto;padding:0 16px 40px}
+.sec{scroll-margin-top:64px;padding-top:34px}
+.sec h2{font-size:clamp(26px,7.5vw,40px);font-weight:900;letter-spacing:-.01em;margin:0 4px 18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr);gap:16px}main{padding:0 24px 60px}}
+@media(min-width:1080px){.grid{grid-template-columns:repeat(4,1fr);gap:20px}}
+
+.card{display:block;width:100%;text-align:start;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--r);overflow:hidden;transition:transform .45s cubic-bezier(.16,1,.3,1),border-color .45s}
+.card:active{transform:scale(.975)}
+@media(hover:hover){.card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.14)}}
+.ph{display:block;aspect-ratio:1/1;overflow:hidden;background:#1B1B1E}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+@media(hover:hover){.card:hover .ph img{transform:scale(1.05)}}
+.cn{display:block;padding:12px 13px 0;font-size:15px;font-weight:600;line-height:1.35}
+.cp{display:block;padding:5px 13px 15px;font-size:15px;font-weight:700;color:var(--gold)}
+.cp em{font-style:normal;font-size:11px;font-weight:500;color:var(--dim)}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(26px);
+  transition:opacity .85s cubic-bezier(.16,1,.3,1),transform .85s cubic-bezier(.16,1,.3,1);
+  transition-delay:calc(var(--i,0) * 45ms)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}
+  .hero>img{animation:none}.go .hero h1,.go .hero p,.go .cue{animation:none;opacity:1;transform:none}
+  .go .cue i{transform:none;animation:none}}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);padding:34px 22px calc(44px + env(safe-area-inset-bottom));
+  text-align:center;color:var(--dim);font-size:13px}
+footer b{display:block;font-family:'Cairo';font-size:15px;color:var(--ink);margin-bottom:6px}
+
+/* ---------- item page ---------- */
+.detail{position:fixed;inset:0;z-index:100;background:var(--bg);overflow-y:auto;overscroll-behavior:contain;
+  transform:translateY(100%);visibility:hidden;transition:transform .5s cubic-bezier(.16,1,.3,1),visibility .5s}
+.detail.open{transform:none;visibility:visible}
+.dImg{position:relative;height:min(58svh,520px);overflow:hidden;background:#1B1B1E}
+.dImg img{width:100%;height:100%;object-fit:cover}
+.dImg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,.5),transparent 34%,transparent 62%,var(--bg))}
+.back{position:absolute;top:calc(14px + env(safe-area-inset-top));inset-inline-start:14px;z-index:3;
+  width:42px;height:42px;border-radius:50%;background:rgba(20,20,22,.66);border:1px solid var(--line);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:grid;place-items:center}
+.back svg{width:19px;height:19px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dBody{max-width:760px;margin:0 auto;padding:6px 22px calc(120px + env(safe-area-inset-bottom))}
+.dKick{color:var(--gold);font-size:12.5px;font-weight:600;letter-spacing:.16em}
+.dBody h2{font-size:clamp(30px,9vw,48px);font-weight:900;line-height:1.12;letter-spacing:-.01em;margin:10px 0 0}
+.dPrice{display:flex;align-items:baseline;gap:6px;margin-top:14px;font-family:'Cairo';font-size:26px;font-weight:800;color:var(--gold)}
+.dPrice em{font-style:normal;font-family:'Tajawal';font-size:13px;font-weight:500;color:var(--dim)}
+.dBody p{margin-top:20px;color:#CFC9BE;font-size:16.5px;line-height:1.85}
+.dBar{position:fixed;inset-inline:0;bottom:0;z-index:2;padding:14px 16px calc(14px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg,transparent,rgba(10,10,11,.9) 30%);display:flex;justify-content:center}
+.order{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:460px;
+  padding:16px 22px;border-radius:999px;background:var(--gold);color:#171205;font-weight:700;font-size:16px;
+  text-decoration:none;box-shadow:0 10px 30px rgba(217,180,106,.18)}
+.order:active{transform:scale(.985)}
+
+/* ---------- order form ---------- */
+.of{position:fixed;inset:0;z-index:300;display:none;align-items:flex-end;justify-content:center;
+  background:rgba(6,6,7,.74);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.of.open{display:flex}
+.ofBox{width:100%;max-width:520px;background:var(--surface);border:1px solid var(--line);
+  border-radius:22px 22px 0 0;padding:18px 18px calc(16px + env(safe-area-inset-bottom));
+  max-height:92svh;overflow-y:auto;animation:ofIn .3s cubic-bezier(.16,1,.3,1)}
+@keyframes ofIn{from{transform:translateY(26px)}to{transform:none}}
+.ofTop{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.ofTop b{font-family:'Cairo';font-size:18px;font-weight:700}
+.ofX{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.06);display:grid;place-items:center;
+  font-size:19px;line-height:1;color:var(--dim)}
+.f{margin-bottom:11px}
+.f label{display:block;font-size:12.5px;color:var(--dim);margin-bottom:6px}
+.f input,.f textarea{width:100%;background:#0E0E10;border:1px solid var(--line);border-radius:14px;
+  padding:13px 14px;color:var(--ink);font:inherit;font-size:15px;outline:none}
+.f input:focus,.f textarea:focus{border-color:rgba(217,180,106,.55)}
+.f textarea{min-height:72px;resize:none;line-height:1.6}
+.f.err input,.f.err textarea{border-color:#E06A5A}
+.f em{display:none;color:#E06A5A;font-style:normal;font-size:12px;margin-top:6px}
+.f.err em{display:block}
+.ofSend{width:100%;padding:16px;border-radius:999px;background:var(--gold);color:#171205;
+  font-weight:700;font-size:16px;margin-top:6px}
+.ofSend:active{transform:scale(.985)}
+
+/* ===== LEGACY opening (grid + tiles) kept for revert, not used =====
+/* ---------- opening: thin lines sweep in fast, hold, then the layer breaks apart piece by piece ---------- * /
+.intro{position:fixed;inset:0;z-index:200;overflow:hidden;background:transparent}
+.tiles{position:absolute;inset:0;z-index:1;direction:ltr;display:grid;
+  grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(8,1fr)}
+.tile{position:relative;overflow:hidden;background:#0A0907;will-change:transform,opacity}
+.tile .tin{position:absolute;left:calc(var(--cx,0) * -100%);top:calc(var(--cy,0) * -100%);
+  width:600%;height:800%}
+.lines{position:absolute;inset:0}
+.lines.full{position:absolute;inset:0;z-index:9;pointer-events:none}
+.line{position:absolute;will-change:transform,opacity;background:#fff;opacity:0}
+.line.h{height:2px;left:0;width:100%;box-shadow:0 0 10px rgba(255,255,255,.62),0 0 30px rgba(255,255,255,.26)}
+.line.v{width:2px;top:0;height:100%;box-shadow:0 0 10px rgba(255,255,255,.62),0 0 30px rgba(255,255,255,.26)}
+.frag{position:absolute;background:#fff;
+  box-shadow:0 0 10px rgba(255,255,255,.6),0 0 26px rgba(255,255,255,.22)}
+.frag.h{height:2px;left:0;width:100%}
+.frag.v{width:2px;top:0;height:100%}
+.intro.gone{display:none}
+@media(prefers-reduced-motion:reduce){.intro{display:none}}
+/* ===== end legacy ===== */
 </style>
 </head>
 <body>
+<div class="intro" id="intro" aria-hidden="true"><canvas id="cv"></canvas></div>
+<div class="demo">نسخة تجريبية · صفحة عرض للمنيو</div>
 
-<div class="demoNote" role="note"><b>نسخة تجريبية</b> — دي صفحة عملها فريق سايتلي عشان المطعم يشوف شكل المنيو. مش الموقع الرسمي.</div>
+<header class="top" id="top"><span class="brand">مطعم كيري</span></header>
 
-
-
-
-<header class="hero nophoto">
-  <span class="corner" aria-hidden="true"></span>
-  <div class="hero-in">
-    <div class="kicker">المنيو</div>
-    <h1><span>مطعم كيري</span></h1>
-    <div class="rule"></div>
-    <p class="sub">أسيوط</p>
-    <ul class="trio"><li><span class="tn">كباب</span><span class="tp"><span class="pn">من ٣٠٠ لـ ١١٩٠<em>ج.م</em></span></span></li><li><span class="tn">طاجن خضار باللحم</span><span class="tp"><span class="pn">‏٢٢٥‏<em>ج.م</em></span></span></li><li><span class="tn">بيتزا فور سيزون</span><span class="tp"><span class="pn">‏٢١٧‏<em>ج.م</em></span></span></li></ul>
-    <div class="cue"><i></i></div>
+<section class="hero">
+  <img src="assets/hero.jpg" alt="مطعم كيري" width="1600" height="1000" fetchpriority="high" decoding="async">
+  <div class="heroIn">
+    <h1>مطعم كيري</h1>
+    <p>كريب وحلويات</p>
   </div>
-</header>
+  <span class="cue">اسحب<i></i></span>
+</section>
 
+<nav class="chips" id="chips"><a href="#s0" data-s="0">السلطات</a><a href="#s1" data-s="1">المقبلات</a><a href="#s2" data-s="2">مكرونة</a><a href="#s3" data-s="3">ركن الساندوتشات</a><a href="#s4" data-s="4">مشويات</a><a href="#s5" data-s="5">كريب</a><a href="#s6" data-s="6">بيتزا</a><a href="#s7" data-s="7">الركن الشرقي</a></nav>
 
-<div class="topbar">
-  <div class="in"><span class="brand">مطعم كيري</span><span class="count">١٧٢ صنف</span></div>
-  <nav class="rail"><a href="#s0">الشوربة</a><a href="#s1">السلطات</a><a href="#s2">المقبلات</a><a href="#s3">مكرونة</a><a href="#s4">ركن الساندوتشات</a><a href="#s5">كيري بوم</a><a href="#s6">مشويات</a><a href="#s7">فطير حادق</a><a href="#s8">كريب</a><a href="#s9">بيتزا</a><a href="#s10">الركن الغربي</a><a href="#s11">الركن الشرقي</a><a href="#s12">طاسة جبنة</a><a href="#s13">طاسة مكرونة</a><a href="#s14">الاطباق الجانيبية</a><a href="#s15">فطير حلو</a></nav>
+<main><section class="sec" id="s0"><h2 class="reveal">السلطات</h2><div class="grid"><button class="card reveal" data-id="0" style="--i:0"><span class="ph"><img src="../img/salad/38928450.jpg" alt="مخلل بلدي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مخلل بلدي</span><span class="cp">25 <em>ج.م</em></span></button><button class="card reveal" data-id="1" style="--i:1"><span class="ph"><img src="../img/breakfast/39104669.jpg" alt="باذنجان مخلل" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">باذنجان مخلل</span><span class="cp">25 <em>ج.م</em></span></button><button class="card reveal" data-id="2" style="--i:2"><span class="ph"><img src="../img/salad/38706540.jpg" alt="سلطة بلدي بالثوم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سلطة بلدي بالثوم</span><span class="cp">30 <em>ج.م</em></span></button><button class="card reveal" data-id="3" style="--i:3"><span class="ph"><img src="../img/salad/38399725.jpg" alt="سلطة خضراء" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سلطة خضراء</span><span class="cp">30 <em>ج.م</em></span></button><button class="card reveal" data-id="4" style="--i:4"><span class="ph"><img src="../img/salad/37338047.jpg" alt="سلطة دقوس" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سلطة دقوس</span><span class="cp">30 <em>ج.م</em></span></button><button class="card reveal" data-id="5" style="--i:5"><span class="ph"><img src="../img/salad/37315861.jpg" alt="طحينة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">طحينة</span><span class="cp">30 <em>ج.م</em></span></button><button class="card reveal" data-id="6" style="--i:6"><span class="ph"><img src="../img/salad/37019701.jpg" alt="بابا غنوج" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بابا غنوج</span><span class="cp">30 <em>ج.م</em></span></button><button class="card reveal" data-id="7" style="--i:7"><span class="ph"><img src="../img/salad/36879177.jpg" alt="ثومية" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ثومية</span><span class="cp">30 <em>ج.م</em></span></button><button class="card reveal" data-id="8" style="--i:8"><span class="ph"><img src="../img/salad/36367566.jpg" alt="كول سلو" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كول سلو</span><span class="cp">38 <em>ج.م</em></span></button><button class="card reveal" data-id="9" style="--i:9"><span class="ph"><img src="../img/salad/35532838.jpg" alt="فتوش" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">فتوش</span><span class="cp">67 <em>ج.م</em></span></button><button class="card reveal" data-id="10" style="--i:10"><span class="ph"><img src="../img/salad/35479269.jpg" alt="سلطة يوناني" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سلطة يوناني</span><span class="cp">80 <em>ج.م</em></span></button><button class="card reveal" data-id="11" style="--i:11"><span class="ph"><img src="../img/fish/29721167.jpg" alt="سلطة تونة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سلطة تونة</span><span class="cp">120 <em>ج.م</em></span></button><button class="card reveal" data-id="12" style="--i:12"><span class="ph"><img src="../img/chicken/37137697.jpg" alt="سلطة سيزر بالفراخ" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سلطة سيزر بالفراخ</span><span class="cp">117 <em>ج.م</em></span></button><button class="card reveal" data-id="13" style="--i:13"><span class="ph"><img src="../img/shrimp/8522768.jpg" alt="سلطة سي فود" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سلطة سي فود</span><span class="cp">130 <em>ج.م</em></span></button><button class="card reveal" data-id="14" style="--i:14"><span class="ph"><img src="../img/salad/35290622.jpg" alt="سلطة كيري" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سلطة كيري</span><span class="cp">165 <em>ج.م</em></span></button></div></section><section class="sec" id="s1"><h2 class="reveal">المقبلات</h2><div class="grid"><button class="card reveal" data-id="15" style="--i:0"><span class="ph"><img src="../img/salad/34902490.jpg" alt="سمبوسك لحم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سمبوسك لحم</span><span class="cp">74 <em>ج.م</em></span></button><button class="card reveal" data-id="16" style="--i:1"><span class="ph"><img src="../img/salad/34636897.jpg" alt="سمبوسك جبنة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سمبوسك جبنة</span><span class="cp">74 <em>ج.م</em></span></button><button class="card reveal" data-id="17" style="--i:2"><span class="ph"><img src="../img/salad/34337563.jpg" alt="كبيبة شامي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كبيبة شامي</span><span class="cp">93 <em>ج.م</em></span></button><button class="card reveal" data-id="18" style="--i:3"><span class="ph"><img src="../img/liver/5848435.jpg" alt="ممبار كندوز" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ممبار كندوز</span><span class="cp">99 <em>ج.م</em></span></button><button class="card reveal" data-id="19" style="--i:4"><span class="ph"><img src="../img/salad/34337560.jpg" alt="مشكل محاشي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مشكل محاشي</span><span class="cp">87 <em>ج.م</em></span></button><button class="card reveal" data-id="20" style="--i:5"><span class="ph"><img src="../img/appetizer/37322861.jpg" alt="ورق عنب" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ورق عنب</span><span class="cp">70 <em>ج.م</em></span></button><button class="card reveal" data-id="21" style="--i:6"><span class="ph"><img src="../img/salad/34287152.jpg" alt="موتزاريلا مقلية" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">موتزاريلا مقلية</span><span class="cp">92 <em>ج.م</em></span></button><button class="card reveal" data-id="22" style="--i:7"><span class="ph"><img src="../img/liver/37261923.jpg" alt="سجق بدبس الرمان" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سجق بدبس الرمان</span><span class="cp">105 <em>ج.م</em></span></button><button class="card reveal" data-id="23" style="--i:8"><span class="ph"><img src="../img/salad/34259570.jpg" alt="مقبلات مشكلة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مقبلات مشكلة</span><span class="cp">219 <em>ج.م</em></span></button></div></section><section class="sec" id="s2"><h2 class="reveal">مكرونة</h2><div class="grid"><button class="card reveal" data-id="24" style="--i:0"><span class="ph"><img src="../img/pasta/36430170.jpg" alt="اسباجيتي نابولتيان" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">اسباجيتي نابولتيان</span><span class="cp">70 <em>ج.م</em></span></button><button class="card reveal" data-id="25" style="--i:1"><span class="ph"><img src="../img/pasta/36430169.jpg" alt="مكرونة ارابياتا" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مكرونة ارابياتا</span><span class="cp">83 <em>ج.م</em></span></button><button class="card reveal" data-id="26" style="--i:2"><span class="ph"><img src="../img/pasta/35719590.jpg" alt="مكرونة اسباجيتي بولونيز" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مكرونة اسباجيتي بولونيز</span><span class="cp">105 <em>ج.م</em></span></button><button class="card reveal" data-id="27" style="--i:3"><span class="ph"><img src="../img/pasta/34326273.jpg" alt="مكرونة فرن" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مكرونة فرن</span><span class="cp">120 <em>ج.م</em></span></button><button class="card reveal" data-id="28" style="--i:4"><span class="ph"><img src="../img/pasta/3214159.jpg" alt="مكرونة الفريدو" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مكرونة الفريدو</span><span class="cp">130 <em>ج.م</em></span></button><button class="card reveal" data-id="29" style="--i:5"><span class="ph"><img src="../img/pasta/31846718.jpg" alt="مكرونة نجرسكو" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مكرونة نجرسكو</span><span class="cp">130 <em>ج.م</em></span></button><button class="card reveal" data-id="30" style="--i:6"><span class="ph"><img src="../img/pasta/31094842.jpg" alt="مكرونة لازانيا" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مكرونة لازانيا</span><span class="cp">113 <em>ج.م</em></span></button><button class="card reveal" data-id="31" style="--i:7"><span class="ph"><img src="../img/pasta/30373423.jpg" alt="مكرونة سي فود" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مكرونة سي فود</span><span class="cp">170 <em>ج.م</em></span></button><button class="card reveal" data-id="32" style="--i:8"><span class="ph"><img src="../img/pasta/28936956.jpg" alt="مكرونة جمبري" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مكرونة جمبري</span><span class="cp">200 <em>ج.م</em></span></button><button class="card reveal" data-id="33" style="--i:9"><span class="ph"><img src="../img/pasta/28314074.jpg" alt="مكرونة إسباجيتي بكرات اللحم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مكرونة إسباجيتي بكرات اللحم</span><span class="cp">130 <em>ج.م</em></span></button></div></section><section class="sec" id="s3"><h2 class="reveal">ركن الساندوتشات</h2><div class="grid"><button class="card reveal" data-id="34" style="--i:0"><span class="ph"><img src="../img/sandwich/25048970.jpg" alt="ساندوتش كبدة اسكندراني" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش كبدة اسكندراني</span><span class="cp">79 <em>ج.م</em></span></button><button class="card reveal" data-id="35" style="--i:1"><span class="ph"><img src="../img/sandwich/23996598.jpg" alt="ساندوتش سجق بلدي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش سجق بلدي</span><span class="cp">100 <em>ج.م</em></span></button><button class="card reveal" data-id="36" style="--i:2"><span class="ph"><img src="../img/sandwich/20879771.jpg" alt="ساندوتش كفتة بلدي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش كفتة بلدي</span><span class="cp">115 <em>ج.م</em></span></button><button class="card reveal" data-id="37" style="--i:3"><span class="ph"><img src="../img/sandwich/20718486.jpg" alt="ساندوتش طرب" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش طرب</span><span class="cp">115 <em>ج.م</em></span></button><button class="card reveal" data-id="38" style="--i:4"><span class="ph"><img src="../img/sandwich/19674144.jpg" alt="ساندوتش شيش طاووق" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش شيش طاووق</span><span class="cp">106 <em>ج.م</em></span></button><button class="card reveal" data-id="39" style="--i:5"><span class="ph"><img src="../img/sandwich/19202829.jpg" alt="ساندوتش فاهيتا لحم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش فاهيتا لحم</span><span class="cp">125 <em>ج.م</em></span></button><button class="card reveal" data-id="40" style="--i:6"><span class="ph"><img src="../img/sandwich/19202827.jpg" alt="ساندوتش ستيك كيري" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش ستيك كيري</span><span class="cp">140 <em>ج.م</em></span></button><button class="card reveal" data-id="41" style="--i:7"><span class="ph"><img src="../img/sandwich/18852568.jpg" alt="ساندوتش دجاج كيري" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش دجاج كيري</span><span class="cp">115 <em>ج.م</em></span></button><button class="card reveal" data-id="42" style="--i:8"><span class="ph"><img src="../img/sandwich/18177339.jpg" alt="ساندوتش دجاج كرسبي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش دجاج كرسبي</span><span class="cp">110 <em>ج.م</em></span></button><button class="card reveal" data-id="43" style="--i:9"><span class="ph"><img src="../img/sandwich/18177330.jpg" alt="ساندوتش دجاج باربيكيو" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش دجاج باربيكيو</span><span class="cp">110 <em>ج.م</em></span></button><button class="card reveal" data-id="44" style="--i:10"><span class="ph"><img src="../img/sandwich/17322390.jpg" alt="ساندوتش فاهيتا دجاج" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش فاهيتا دجاج</span><span class="cp">110 <em>ج.م</em></span></button><button class="card reveal" data-id="45" style="--i:11"><span class="ph"><img src="../img/sandwich/17301619.jpg" alt="ساندوتش دجاج بانيه" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش دجاج بانيه</span><span class="cp">110 <em>ج.م</em></span></button><button class="card reveal" data-id="46" style="--i:12"><span class="ph"><img src="../img/sandwich/1603898.jpg" alt="ساندوتش كوردن بلو" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش كوردن بلو</span><span class="cp">123 <em>ج.م</em></span></button><button class="card reveal" data-id="47" style="--i:13"><span class="ph"><img src="../img/hawawshi/21758719.jpg" alt="حواوشي علي الفحم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">حواوشي علي الفحم</span><span class="cp">77 <em>ج.م</em></span></button><button class="card reveal" data-id="48" style="--i:14"><span class="ph"><img src="../img/burger/10065181.jpg" alt="ساندوتش برجر جبنة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش برجر جبنة</span><span class="cp">123 <em>ج.م</em></span></button><button class="card reveal" data-id="49" style="--i:15"><span class="ph"><img src="../img/burger/9606137.jpg" alt="ساندوتش برجر شيري بيف" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش برجر شيري بيف</span><span class="cp">134 <em>ج.م</em></span></button><button class="card reveal" data-id="50" style="--i:16"><span class="ph"><img src="../img/burger/9061494.jpg" alt="ساندوتش برجر تكساس" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش برجر تكساس</span><span class="cp">128 <em>ج.م</em></span></button><button class="card reveal" data-id="51" style="--i:17"><span class="ph"><img src="../img/burger/8983403.jpg" alt="ساندوتش برجر بي اند بي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش برجر بي اند بي</span><span class="cp">134 <em>ج.م</em></span></button><button class="card reveal" data-id="52" style="--i:18"><span class="ph"><img src="../img/burger/7828570.jpg" alt="ساندوتش برجر دجاج كرسبرز مدخن" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش برجر دجاج كرسبرز مدخن</span><span class="cp">134 <em>ج.م</em></span></button><button class="card reveal" data-id="53" style="--i:19"><span class="ph"><img src="../img/burger/7159268.jpg" alt="ساندوتش برجر دجاج بي اند بي كرسبرز" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش برجر دجاج بي اند بي كرسبرز</span><span class="cp">134 <em>ج.م</em></span></button><button class="card reveal" data-id="54" style="--i:20"><span class="ph"><img src="../img/burger/4229096.jpg" alt="ساندوتش برجر دجاج هالبينيو كرسبرز" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ساندوتش برجر دجاج هالبينيو كرسبرز</span><span class="cp">128 <em>ج.م</em></span></button></div></section><section class="sec" id="s4"><h2 class="reveal">مشويات</h2><div class="grid"><button class="card reveal" data-id="55" style="--i:0"><span class="ph"><img src="../img/grill/28559482.jpg" alt="مشكل مشاوي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مشكل مشاوي</span><span class="cp">180 <em>ج.م</em></span></button><button class="card reveal" data-id="56" style="--i:1"><span class="ph"><img src="../img/grill/27643020.jpg" alt="مكس جريل كيري" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مكس جريل كيري</span><span class="cp">298 <em>ج.م</em></span></button><button class="card reveal" data-id="57" style="--i:2"><span class="ph"><img src="../img/grill/21558631.jpg" alt="مشكل مشاوي مخصوص" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مشكل مشاوي مخصوص</span><span class="cp">من 84 لـ 150 <em>ج.م</em></span></button><button class="card reveal" data-id="58" style="--i:3"><span class="ph"><img src="../img/kebab/17824753.jpg" alt="كباب" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كباب</span><span class="cp">من 300 لـ 1190 <em>ج.م</em></span></button><button class="card reveal" data-id="59" style="--i:4"><span class="ph"><img src="../img/kebab/17138059.jpg" alt="ريش" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ريش</span><span class="cp">من 300 لـ 1190 <em>ج.م</em></span></button><button class="card reveal" data-id="60" style="--i:5"><span class="ph"><img src="../img/kebab/16790801.jpg" alt="كباب و كفتة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كباب و كفتة</span><span class="cp">من 215 لـ 850 <em>ج.م</em></span></button><button class="card reveal" data-id="61" style="--i:6"><span class="ph"><img src="../img/kofta/37331151.jpg" alt="كفتة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كفتة</span><span class="cp">من 190 لـ 750 <em>ج.م</em></span></button><button class="card reveal" data-id="62" style="--i:7"><span class="ph"><img src="../img/kebab/16230557.jpg" alt="طرب" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">طرب</span><span class="cp">من 198 لـ 790 <em>ج.م</em></span></button><button class="card reveal" data-id="63" style="--i:8"><span class="ph"><img src="../img/kebab/1566872.jpg" alt="شيش طاووق" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">شيش طاووق</span><span class="cp">من 108 لـ 432 <em>ج.م</em></span></button><button class="card reveal" data-id="64" style="--i:9"><span class="ph"><img src="../img/kebab/15388082.jpg" alt="سجق ضاني مشوي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">سجق ضاني مشوي</span><span class="cp">من 168 لـ 672 <em>ج.م</em></span></button><button class="card reveal" data-id="65" style="--i:10"><span class="ph"><img src="../img/grill/20150382.jpg" alt="نيفة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">نيفة</span><span class="cp">من 316 لـ 830 <em>ج.م</em></span></button><button class="card reveal" data-id="66" style="--i:11"><span class="ph"><img src="../img/grill/18824029.jpg" alt="فرخة تيكا علي الفحم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">فرخة تيكا علي الفحم</span><span class="cp">من 168 لـ 336 <em>ج.م</em></span></button><button class="card reveal" data-id="67" style="--i:12"><span class="ph"><img src="../img/kebab/13201008.jpg" alt="فرخة شيش مشوية علي الفحم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">فرخة شيش مشوية علي الفحم</span><span class="cp">من 168 لـ 336 <em>ج.م</em></span></button><button class="card reveal" data-id="68" style="--i:13"><span class="ph"><img src="../img/grill/18824023.jpg" alt="طبق فياجرا" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">طبق فياجرا</span><span class="cp">180 <em>ج.م</em></span></button></div></section><section class="sec" id="s5"><h2 class="reveal">كريب</h2><div class="grid"><button class="card reveal" data-id="69" style="--i:0"><span class="ph"><img src="../img/crepe/5738531.jpg" alt="كريب مشكل لحوم كيري" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كريب مشكل لحوم كيري</span><span class="cp">113 <em>ج.م</em></span></button><button class="card reveal" data-id="70" style="--i:1"><span class="ph"><img src="../img/crepe/39412995.jpg" alt="كريب فراخ مقرمشة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كريب فراخ مقرمشة</span><span class="cp">99 <em>ج.م</em></span></button><button class="card reveal" data-id="71" style="--i:2"><span class="ph"><img src="../img/crepe/37465872.jpg" alt="كريب شيش طاووق" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كريب شيش طاووق</span><span class="cp">99 <em>ج.م</em></span></button><button class="card reveal" data-id="72" style="--i:3"><span class="ph"><img src="../img/crepe/37417624.jpg" alt="كريب كفتة بلدي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كريب كفتة بلدي</span><span class="cp">100 <em>ج.م</em></span></button><button class="card reveal" data-id="73" style="--i:4"><span class="ph"><img src="../img/crepe/37050196.jpg" alt="كريب هوت دوج" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كريب هوت دوج</span><span class="cp">85 <em>ج.م</em></span></button><button class="card reveal" data-id="74" style="--i:5"><span class="ph"><img src="../img/crepe/37050195.jpg" alt="كريب سجق بلدى" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كريب سجق بلدى</span><span class="cp">100 <em>ج.م</em></span></button><button class="card reveal" data-id="75" style="--i:6"><span class="ph"><img src="../img/crepe/36355009.jpg" alt="كريب بانيه" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كريب بانيه</span><span class="cp">99 <em>ج.م</em></span></button><button class="card reveal" data-id="76" style="--i:7"><span class="ph"><img src="../img/crepe/35727292.jpg" alt="كريب فاهيتا" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كريب فاهيتا</span><span class="cp">100 <em>ج.م</em></span></button><button class="card reveal" data-id="77" style="--i:8"><span class="ph"><img src="../img/crepe/35487016.jpg" alt="كريب جمبري" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كريب جمبري</span><span class="cp">125 <em>ج.م</em></span></button><button class="card reveal" data-id="78" style="--i:9"><span class="ph"><img src="../img/crepe/34112838.jpg" alt="كريب بوم فريت" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كريب بوم فريت</span><span class="cp">65 <em>ج.م</em></span></button></div></section><section class="sec" id="s6"><h2 class="reveal">بيتزا</h2><div class="grid"><button class="card reveal" data-id="79" style="--i:0"><span class="ph"><img src="../img/pizza/29039060.jpg" alt="بيتزا كيري" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا كيري</span><span class="cp">194 <em>ج.م</em></span></button><button class="card reveal" data-id="80" style="--i:1"><span class="ph"><img src="../img/pizza/29021747.jpg" alt="بيتزا مارجريتا" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا مارجريتا</span><span class="cp">105 <em>ج.م</em></span></button><button class="card reveal" data-id="81" style="--i:2"><span class="ph"><img src="../img/pizza/27647973.jpg" alt="بيتزا خضروات" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا خضروات</span><span class="cp">113 <em>ج.م</em></span></button><button class="card reveal" data-id="82" style="--i:3"><span class="ph"><img src="../img/pizza/27582711.jpg" alt="بيتزا باربيكيو" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا باربيكيو</span><span class="cp">165 <em>ج.م</em></span></button><button class="card reveal" data-id="83" style="--i:4"><span class="ph"><img src="../img/pizza/2741457.jpg" alt="بيتزا كواترو فورماجي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا كواترو فورماجي</span><span class="cp">178 <em>ج.م</em></span></button><button class="card reveal" data-id="84" style="--i:5"><span class="ph"><img src="../img/pizza/20882533.jpg" alt="بيتزا لحم مفروم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا لحم مفروم</span><span class="cp">153 <em>ج.م</em></span></button><button class="card reveal" data-id="85" style="--i:6"><span class="ph"><img src="../img/pizza/19786200.jpg" alt="بيتزا جمبري" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا جمبري</span><span class="cp">210 <em>ج.م</em></span></button><button class="card reveal" data-id="86" style="--i:7"><span class="ph"><img src="../img/pizza/19260728.jpg" alt="بيتزا فياجرا" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا فياجرا</span><span class="cp">200 <em>ج.م</em></span></button><button class="card reveal" data-id="87" style="--i:8"><span class="ph"><img src="../img/pizza/18542518.jpg" alt="بيتزا هوت دوج" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا هوت دوج</span><span class="cp">150 <em>ج.م</em></span></button><button class="card reveal" data-id="88" style="--i:9"><span class="ph"><img src="../img/pizza/15891394.jpg" alt="بيتزا تونة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا تونة</span><span class="cp">200 <em>ج.م</em></span></button><button class="card reveal" data-id="89" style="--i:10"><span class="ph"><img src="../img/pizza/15478006.jpg" alt="بيتزا الكابوني" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا الكابوني</span><span class="cp">169 <em>ج.م</em></span></button><button class="card reveal" data-id="90" style="--i:11"><span class="ph"><img src="../img/pizza/15215605.jpg" alt="بيتزا الفريدو" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا الفريدو</span><span class="cp">170 <em>ج.م</em></span></button><button class="card reveal" data-id="91" style="--i:12"><span class="ph"><img src="../img/pizza/13427801.jpg" alt="بيتزا سوبر سوبريم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا سوبر سوبريم</span><span class="cp">175 <em>ج.م</em></span></button><button class="card reveal" data-id="92" style="--i:13"><span class="ph"><img src="../img/pizza/13214430.jpg" alt="بيتزا بيبروني" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا بيبروني</span><span class="cp">170 <em>ج.م</em></span></button><button class="card reveal" data-id="93" style="--i:14"><span class="ph"><img src="../img/pizza/11230267.jpg" alt="بيتزا سجق" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا سجق</span><span class="cp">157 <em>ج.م</em></span></button><button class="card reveal" data-id="94" style="--i:15"><span class="ph"><img src="../img/pizza/10423637.jpg" alt="بيتزا بسطرمة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا بسطرمة</span><span class="cp">159 <em>ج.م</em></span></button><button class="card reveal" data-id="95" style="--i:16"><span class="ph"><img src="../img/burger/39948106.jpg" alt="بيتزا برجر" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا برجر</span><span class="cp">169 <em>ج.م</em></span></button><button class="card reveal" data-id="96" style="--i:17"><span class="ph"><img src="../img/pizza/9708719.jpg" alt="بيتزا دجاج رانش" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا دجاج رانش</span><span class="cp">165 <em>ج.م</em></span></button><button class="card reveal" data-id="97" style="--i:18"><span class="ph"><img src="../img/pizza/874500.jpg" alt="بيتزا دجاج مقلية" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا دجاج مقلية</span><span class="cp">165 <em>ج.م</em></span></button><button class="card reveal" data-id="98" style="--i:19"><span class="ph"><img src="../img/pizza/7813580.jpg" alt="بيتزا دجاج بافلو" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا دجاج بافلو</span><span class="cp">165 <em>ج.م</em></span></button><button class="card reveal" data-id="99" style="--i:20"><span class="ph"><img src="../img/pizza/6493562.jpg" alt="بيتزا تركي مدخن" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا تركي مدخن</span><span class="cp">180 <em>ج.م</em></span></button><button class="card reveal" data-id="100" style="--i:21"><span class="ph"><img src="../img/pizza/6223177.jpg" alt="بيتزا فور سيزون" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا فور سيزون</span><span class="cp">217 <em>ج.م</em></span></button><button class="card reveal" data-id="101" style="--i:22"><span class="ph"><img src="../img/pizza/5848255.jpg" alt="بيتزا بيكون بيف" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا بيكون بيف</span><span class="cp">170 <em>ج.م</em></span></button></div></section><section class="sec" id="s7"><h2 class="reveal">الركن الشرقي</h2><div class="grid"><button class="card reveal" data-id="102" style="--i:0"><span class="ph"><img src="../img/appetizer/37305401.jpg" alt="فتة سادة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">فتة سادة</span><span class="cp">78 <em>ج.م</em></span></button><button class="card reveal" data-id="103" style="--i:1"><span class="ph"><img src="../img/kebab/6419732.jpg" alt="فتة موزه ضاني" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">فتة موزه ضاني</span><span class="cp">420 <em>ج.م</em></span></button><button class="card reveal" data-id="104" style="--i:2"><span class="ph"><img src="../img/kebab/5779829.jpg" alt="فتة زند ضاني" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">فتة زند ضاني</span><span class="cp">600 <em>ج.م</em></span></button><button class="card reveal" data-id="105" style="--i:3"><span class="ph"><img src="../img/grill/17988080.jpg" alt="فتة لحمة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">فتة لحمة</span><span class="cp">220 <em>ج.م</em></span></button><button class="card reveal" data-id="106" style="--i:4"><span class="ph"><img src="../img/liver/37080266.jpg" alt="فتة كوارع" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">فتة كوارع</span><span class="cp">240 <em>ج.م</em></span></button><button class="card reveal" data-id="107" style="--i:5"><span class="ph"><img src="../img/tagin/10859908.jpg" alt="طاجن خضار باللحم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">طاجن خضار باللحم</span><span class="cp">225 <em>ج.م</em></span></button><button class="card reveal" data-id="108" style="--i:6"><span class="ph"><img src="../img/appetizer/37279725.jpg" alt="الملك فاروق بالحمام" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">الملك فاروق بالحمام</span><span class="cp">188 <em>ج.م</em></span></button><button class="card reveal" data-id="109" style="--i:7"><span class="ph"><img src="../img/rice/17650198.jpg" alt="أرز معمر" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">أرز معمر</span><span class="cp">245 <em>ج.م</em></span></button><button class="card reveal" data-id="110" style="--i:8"><span class="ph"><img src="../img/grill/17794709.jpg" alt="طاجن عكاوي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">طاجن عكاوي</span><span class="cp">288 <em>ج.م</em></span></button><button class="card reveal" data-id="111" style="--i:9"><span class="ph"><img src="../img/liver/37080255.jpg" alt="حمام محشي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">حمام محشي</span><span class="cp">175 <em>ج.م</em></span></button><button class="card reveal" data-id="112" style="--i:10"><span class="ph"><img src="../img/chicken/37126785.jpg" alt="طاجن ورق عنب بالفراخ" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">طاجن ورق عنب بالفراخ</span><span class="cp">225 <em>ج.م</em></span></button><button class="card reveal" data-id="113" style="--i:11"><span class="ph"><img src="../img/grill/16849913.jpg" alt="ورق عنب بالعكاوي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ورق عنب بالعكاوي</span><span class="cp">312 <em>ج.م</em></span></button><button class="card reveal" data-id="114" style="--i:12"><span class="ph"><img src="../img/liver/37058630.jpg" alt="ورق عنب بالكوارع" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ورق عنب بالكوارع</span><span class="cp">264 <em>ج.م</em></span></button><button class="card reveal" data-id="115" style="--i:13"><span class="ph"><img src="../img/grill/15382848.jpg" alt="لسان عصفور باللحمة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">لسان عصفور باللحمة</span><span class="cp">220 <em>ج.م</em></span></button><button class="card reveal" data-id="116" style="--i:14"><span class="ph"><img src="../img/grill/13304044.jpg" alt="ورقة لحمة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ورقة لحمة</span><span class="cp">225 <em>ج.م</em></span></button><button class="card reveal" data-id="117" style="--i:15"><span class="ph"><img src="../img/liver/37017244.jpg" alt="ورقة سجق" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ورقة سجق</span><span class="cp">225 <em>ج.م</em></span></button><button class="card reveal" data-id="118" style="--i:16"><span class="ph"><img src="../img/kebab/37800424.jpg" alt="ورقة كبدة ضاني" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ورقة كبدة ضاني</span><span class="cp">250 <em>ج.م</em></span></button><button class="card reveal" data-id="119" style="--i:17"><span class="ph"><img src="../img/appetizer/37245312.jpg" alt="خضار سادة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">خضار سادة</span><span class="cp">57 <em>ج.م</em></span></button></div></section></main>
+
+<footer><b>مطعم كيري</b>الأسعار بالجنيه المصري</footer>
+
+<div class="detail" id="detail" aria-hidden="true">
+  <div class="dImg">
+    <img id="dImg" alt="" width="1200" height="1200">
+    <button class="back" id="dBack" aria-label="رجوع">
+      <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+  <div class="dBody">
+    <div class="dKick" id="dKick"></div>
+    <h2 id="dName"></h2>
+    <div class="dPrice"><span id="dPrice"></span><em>ج.م</em></div>
+    <p id="dDesc"></p>
+  </div>
+  <div class="dBar"><button class="order" id="dOrder">اطلب</button></div>
 </div>
 
-<main>
-<section class="sec" id="s0"><h2><b>الشوربة</b></h2><ul><li class="it"><div class="txt"><h3>شوربة خضار</h3></div><div class="pr">‏٤٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شوربة لسان عصفور</h3></div><div class="pr">‏٣٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شوربة عدس</h3></div><div class="pr">‏٥٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شوربة كريمة بالفراخ</h3></div><div class="pr">‏١٠٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شوربة كريمة بالمشروم</h3></div><div class="pr">‏١٠٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شوربة سي فود</h3></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شوربة كوارع مخلية</h3></div><div class="pr">‏١٣٠‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s1"><h2><b>السلطات</b></h2><ul><li class="it"><div class="txt"><h3>مخلل بلدي</h3></div><div class="pr">‏٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>باذنجان مخلل</h3></div><div class="pr">‏٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سلطة بلدي بالثوم</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سلطة خضراء</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سلطة دقوس</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طحينة</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بابا غنوج</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ثومية</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كول سلو</h3></div><div class="pr">‏٣٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتوش</h3></div><div class="pr">‏٦٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سلطة يوناني</h3></div><div class="pr">‏٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سلطة تونة</h3></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سلطة سيزر بالفراخ</h3></div><div class="pr">‏١١٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سلطة سي فود</h3></div><div class="pr">‏١٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سلطة كيري</h3></div><div class="pr">‏١٦٥‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s2"><h2><b>المقبلات</b></h2><ul><li class="it"><div class="txt"><h3>سمبوسك لحم</h3></div><div class="pr">‏٧٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سمبوسك جبنة</h3></div><div class="pr">‏٧٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كبيبة شامي</h3></div><div class="pr">‏٩٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ممبار كندوز</h3></div><div class="pr">‏٩٩‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشكل محاشي</h3></div><div class="pr">‏٨٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ورق عنب</h3></div><div class="pr">‏٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>موتزاريلا مقلية</h3></div><div class="pr">‏٩٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سجق بدبس الرمان</h3></div><div class="pr">‏١٠٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مقبلات مشكلة</h3></div><div class="pr">‏٢١٩‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s3"><h2><b>مكرونة</b></h2><ul><li class="it"><div class="txt"><h3>اسباجيتي نابولتيان</h3><p>صوص احمر</p></div><div class="pr">‏٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة ارابياتا</h3><p>صوص ارابياتا حار و خضروات</p></div><div class="pr">‏٨٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة اسباجيتي بولونيز</h3><p>لحم مفروم و صوص بولونيز</p></div><div class="pr">‏١٠٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة فرن</h3><p>مكرومة بنا، لحم مفروم و موتزاريلا</p></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة الفريدو</h3><p>دجاج، مشروم، كريمة و بارميزان</p></div><div class="pr">‏١٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة نجرسكو</h3><p>بنا، دجاج، زيتون، كريمة و مشروم</p></div><div class="pr">‏١٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة لازانيا</h3><p>شرائح لازانيا، لحمة او دجاج، كريمة و موتزاريلا</p></div><div class="pr">‏١١٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة سي فود</h3><p>سي فود، صوص احمر او ابيض</p></div><div class="pr">‏١٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة جمبري</h3><p>جمبري، روزية صوص، كريمة و شبت</p></div><div class="pr">‏٢٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكرونة إسباجيتي بكرات اللحم</h3><p>مكرونة إسباجيتي، كرات لحم و صوص احمر</p></div><div class="pr">‏١٣٠‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s4"><h2><b>ركن الساندوتشات</b></h2><ul><li class="it"><div class="txt"><h3>ساندوتش كبدة اسكندراني</h3></div><div class="pr">‏٧٩‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش سجق بلدي</h3></div><div class="pr">‏١٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش كفتة بلدي</h3><p>كفتة عالفحم مع عيش سوري</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش طرب</h3><p>طرب عالفحم مع عيش سوري</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش شيش طاووق</h3><p>شيش طاووق عالفحم و عيش سوري</p></div><div class="pr">‏١٠٦‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فاهيتا لحم</h3><p>لحم جوليان، صوص فاهيتا، فلفل الوان، مشروم، بصل و زيتون</p></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش ستيك كيري</h3><p>لحم ستيك، بصل، مشروم و جبنة موتزاريلا</p></div><div class="pr">‏١٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش دجاج كيري</h3><p>صدور دجاج بانيه، جبنة شيدر و جبنة موتزاريلا</p></div><div class="pr">‏١١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش دجاج كرسبي</h3><p>صدور دجاج كرسبي، بهارات كيري، خس، طماطم، مايونيز و خيار مخلل</p></div><div class="pr">‏١١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش دجاج باربيكيو</h3><p>قطع دجاج متبلة، صوص باربيكيون فلفل الوان، زيتون و بصل</p></div><div class="pr">‏١١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش فاهيتا دجاج</h3><p>دجاج جوليان، هاليبينو صوص، فلفل الوان، بصل، زيتون و مشروم</p></div><div class="pr">‏١١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش دجاج بانيه</h3><p>صدور دجاج، مايونيز، خس و جبنة شيدر</p></div><div class="pr">‏١١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش كوردن بلو</h3><p>صدور دجاج، سلامي، تركي مدخن، جبنة شيدر، جبنة موتزاريلا و مشروم</p></div><div class="pr">‏١٢٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>حواوشي علي الفحم</h3></div><div class="pr">‏٧٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش برجر جبنة</h3><p>قطعة برجر، جبنة شيدر، بيض، مايونيز، خس و خيار مخلل</p></div><div class="pr">‏١٢٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش برجر شيري بيف</h3><p>برجر لحم، مايونيز، كاتشب، خس، صوص لحم مفروم مع جبنة</p></div><div class="pr">‏١٣٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش برجر تكساس</h3><p>برجر لحم، صوص تكساس، خس و حلقات البصل</p></div><div class="pr">‏١٢٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش برجر بي اند بي</h3><p>برجر لحم، صوص باربيكيو، خس و بيف مدخن</p></div><div class="pr">‏١٣٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش برجر دجاج كرسبرز مدخن</h3><p>دجاج كرسبي، مايونيز مدخن و خس</p></div><div class="pr">‏١٣٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش برجر دجاج بي اند بي كرسبرز</h3><p>دجاج كرسبي، صوص باربيكيو، خس و بيف مدخن</p></div><div class="pr">‏١٣٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ساندوتش برجر دجاج هالبينيو كرسبرز</h3><p>دجاج كرسبي، صوص هالبينيو حار و خس</p></div><div class="pr">‏١٢٨‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s5"><h2><b>كيري بوم</b></h2><ul><li class="it"><div class="txt"><h3>فراخ كرسبي</h3></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سجق</h3></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جبنة</h3></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s6"><h2><b>مشويات</b></h2><ul><li class="it"><div class="txt"><h3>مشكل مشاوي</h3><p>ربع فرخة، كفتة و أرز بالشعرية</p></div><div class="pr">‏١٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مكس جريل كيري</h3><p>كباب، كفتة، ربع فرخة و أرز بالشعرية</p></div><div class="pr">‏٢٩٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مشكل مشاوي مخصوص</h3></div><div class="pr">من ٨٤ لـ ١٥٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كباب</h3></div><div class="pr">من ٣٠٠ لـ ١١٩٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ريش</h3></div><div class="pr">من ٣٠٠ لـ ١١٩٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كباب و كفتة</h3></div><div class="pr">من ٢١٥ لـ ٨٥٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كفتة</h3></div><div class="pr">من ١٩٠ لـ ٧٥٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طرب</h3></div><div class="pr">من ١٩٨ لـ ٧٩٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>شيش طاووق</h3></div><div class="pr">من ١٠٨ لـ ٤٣٢<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>سجق ضاني مشوي</h3></div><div class="pr">من ١٦٨ لـ ٦٧٢<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>نيفة</h3></div><div class="pr">من ٣١٦ لـ ٨٣٠<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فرخة تيكا علي الفحم</h3></div><div class="pr">من ١٦٨ لـ ٣٣٦<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فرخة شيش مشوية علي الفحم</h3></div><div class="pr">من ١٦٨ لـ ٣٣٦<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طبق فياجرا</h3></div><div class="pr">‏١٨٠‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s7"><h2><b>فطير حادق</b></h2><ul><li class="it"><div class="txt"><h3>فطير فراخ</h3></div><div class="pr">‏١٦٩‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطير فطير</h3></div><div class="pr">‏١٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطير سجق</h3></div><div class="pr">‏١٦٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطير بسطرمة</h3></div><div class="pr">‏١٦٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطير تونة</h3></div><div class="pr">‏١٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطير جمبري</h3></div><div class="pr">‏١٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطير سي فود</h3></div><div class="pr">‏١٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطير مكس جبن</h3></div><div class="pr">‏١٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطير كيري</h3></div><div class="pr">‏٢٠٠‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s8"><h2><b>كريب</b></h2><ul><li class="it"><div class="txt"><h3>كريب مشكل لحوم كيري</h3></div><div class="pr">‏١١٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب فراخ مقرمشة</h3></div><div class="pr">‏٩٩‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب شيش طاووق</h3></div><div class="pr">‏٩٩‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب كفتة بلدي</h3></div><div class="pr">‏١٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب هوت دوج</h3></div><div class="pr">‏٨٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب سجق بلدى</h3></div><div class="pr">‏١٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب بانيه</h3></div><div class="pr">‏٩٩‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب فاهيتا</h3></div><div class="pr">‏١٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب جمبري</h3></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كريب بوم فريت</h3></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s9"><h2><b>بيتزا</b></h2><ul><li class="it"><div class="txt"><h3>بيتزا كيري</h3><p>دجاج، سلامي، هوت دوج، فلفل و موتزاريلا</p></div><div class="pr">‏١٩٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا مارجريتا</h3><p>جبنة، صوص طماطم، ريحان و موتزاريلا</p></div><div class="pr">‏١٠٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا خضروات</h3><p>فلفل الوان، طماطم، مشروم و موتزاريلا</p></div><div class="pr">‏١١٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا باربيكيو</h3><p>دجاج، زيتون، جبنة موتزاريلا، صوص باربيكيو و فلفل</p></div><div class="pr">‏١٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا كواترو فورماجي</h3><p>ريكفورد، جبنة شيدر، جبنة رومي و جبنة موتزاريلا</p></div><div class="pr">‏١٧٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا لحم مفروم</h3><p>لحم مفروم، فلفل، زيتون، موتزاريلا و طماطم</p></div><div class="pr">‏١٥٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا جمبري</h3><p>جمبري، فلفل الوان و موتزاريلا</p></div><div class="pr">‏٢١٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا فياجرا</h3><p>جمبري، كاليماري، سمك، فلفل و موتزاريلا</p></div><div class="pr">‏٢٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا هوت دوج</h3><p>هوت دوج، زيتون، فلفل و موتزاريلا</p></div><div class="pr">‏١٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا تونة</h3><p>تونة، زيتون، موتزاريلا و فلفل</p></div><div class="pr">‏٢٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا الكابوني</h3><p>سلامي، ديك رومي، لحم مدخن، زيتون، فلفل، مشروم و موتزاريلا</p></div><div class="pr">‏١٦٩‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا الفريدو</h3><p>صدور دجاج، شيدر، مشروم، موتزاريلا، و صوص الفريدو</p></div><div class="pr">‏١٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا سوبر سوبريم</h3><p>لحم مفروم، سوسيس، سلامي، فلفل، زيتون و موتزاريلا</p></div><div class="pr">‏١٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا بيبروني</h3><p>بيبروني، صوص طماطم، زيتون، فلفل الوان و موتزاريلا</p></div><div class="pr">‏١٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا سجق</h3><p>سجق، فلفل الوان، موتزاريلا و صوص طماطم</p></div><div class="pr">‏١٥٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا بسطرمة</h3><p>صوص طماطم، بسطرمة، فلفل الوان، زيتون و موتزاريلا</p></div><div class="pr">‏١٥٩‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا برجر</h3><p>٢ بيتزا مارجريتا،١ قطعة برجر و صوص جبنة حريقة</p></div><div class="pr">‏١٦٩‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا دجاج رانش</h3><p>قطع صدور دجاج مع صوص الرانش</p></div><div class="pr">‏١٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا دجاج مقلية</h3><p>صوص بيتزا، دجاج مقلية، جبنة موتزاريلا و صوص شيدر</p></div><div class="pr">‏١٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا دجاج بافلو</h3><p>صوص بافلو، دجاج، جبنة شيدر، فلفل هالبينو و جبنة موتزاريلا</p></div><div class="pr">‏١٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا تركي مدخن</h3><p>صوص بيتزا، تركي مدخن، جبنة موتزاريلا، جبنة شيدر، جبنة رومي و هالبينو</p></div><div class="pr">‏١٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا فور سيزون</h3><p>صوص بيتزا، شريحتين هوت دوج، شرحتين سلامي، شرحتين باربيكيو، شرحتين رانش و جبنة موتزاريلا</p></div><div class="pr">‏٢١٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بيتزا بيكون بيف</h3><p>صوص بيتزا، بيكون بيف، فلفل هالبينو، جبنة بارميزان، طماطم و موتزاريلا</p></div><div class="pr">‏١٧٠‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s10"><h2><b>الركن الغربي</b></h2><ul><li class="it"><div class="txt"><h3>طبق ستيك كيري</h3><p>مشروم و صوص بيبر</p></div><div class="pr">‏٣٣٦‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طبق بيكاتا مشروم</h3></div><div class="pr">‏٣١٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طبق إسكالوب بانيه</h3></div><div class="pr">‏٣٢٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طبق ستيك توماهوك</h3><p>ريش بتلو مع صوص فلفل</p></div><div class="pr">‏٤٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طبق بانيه فراخ</h3></div><div class="pr">‏٢٤٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طبق فراخ بالليمون</h3></div><div class="pr">‏٢٤٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طبق كوردن بلو فراخ</h3><p>صدور فراخ محشية بحشو مميز</p></div><div class="pr">‏٢٤٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طبق مشكل مقلي</h3><p>قطعة إسكالوب، قطعة بانية و قطعة كرسبي</p></div><div class="pr">‏٢٩٥‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s11"><h2><b>الركن الشرقي</b></h2><ul><li class="it"><div class="txt"><h3>فتة سادة</h3></div><div class="pr">‏٧٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتة موزه ضاني</h3></div><div class="pr">‏٤٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتة زند ضاني</h3></div><div class="pr">‏٦٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتة لحمة</h3></div><div class="pr">‏٢٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فتة كوارع</h3></div><div class="pr">‏٢٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاجن خضار باللحم</h3><p>تورلي، بطاطس و بامية</p></div><div class="pr">‏٢٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>الملك فاروق بالحمام</h3><p>حمام بالفريك و البشاميل</p></div><div class="pr">‏١٨٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>أرز معمر</h3><p>لحمة</p></div><div class="pr">‏٢٤٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاجن عكاوي</h3></div><div class="pr">‏٢٨٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>حمام محشي</h3></div><div class="pr">‏١٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاجن ورق عنب بالفراخ</h3></div><div class="pr">‏٢٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ورق عنب بالعكاوي</h3></div><div class="pr">‏٣١٢‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ورق عنب بالكوارع</h3></div><div class="pr">‏٢٦٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>لسان عصفور باللحمة</h3></div><div class="pr">‏٢٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ورقة لحمة</h3></div><div class="pr">‏٢٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ورقة سجق</h3></div><div class="pr">‏٢٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ورقة كبدة ضاني</h3></div><div class="pr">‏٢٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>خضار سادة</h3><p>ملوخية، بطاطس، بامية و خضار مشكل</p></div><div class="pr">‏٥٧‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s12"><h2><b>طاسة جبنة</b></h2><ul><li class="it"><div class="txt"><h3>طاسة كبدة</h3><p>كبدة، بصل و فلفل الوان</p></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة سجق</h3><p>سجق، فلفل الوان و مكس جبن</p></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة فراخ كرسبي</h3><p>صدور فراخ و مكس جبن</p></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة زنجر</h3><p>فراخ كرسبي و خلطة زنجر</p></div><div class="pr">‏١٣٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة فاهيتا لحم</h3></div><div class="pr">‏١٣٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة فاهيتا فراخ</h3></div><div class="pr">‏١٣٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة مشكل لحوم</h3><p>سجق، هوت دوج، فراخ و فلفل الوان</p></div><div class="pr">‏١٤٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة سي فود</h3></div><div class="pr">‏١٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة جمبري</h3></div><div class="pr">‏٢١٧‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s13"><h2><b>طاسة مكرونة</b></h2><ul><li class="it"><div class="txt"><h3>طاسة مكرونة سجق</h3><p>صوص احمر</p></div><div class="pr">‏١٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة مكرونة فراخ جبنة</h3><p>صوص ابيض</p></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة مكرونة مكسيكي</h3><p>فراخ، خضراوات و صوص احمر حار</p></div><div class="pr">‏١٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة مكرونة مشكل جبن</h3><p>صوص ابيض</p></div><div class="pr">‏١٣٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>طاسة مكرونة كيري</h3><p>هوت دوج، سلامي، لحم مفروم، سجق و صوص احمر</p></div><div class="pr">‏١٤٥‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s14"><h2><b>الاطباق الجانيبية</b></h2><ul><li class="it"><div class="txt"><h3>أرز ابيض</h3></div><div class="pr">‏٣٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>أرز خلطة</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>أرز شعرية</h3></div><div class="pr">‏٣٣‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>أرز مندي</h3></div><div class="pr">‏٤٤‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بوم فريت</h3></div><div class="pr">‏٣٨‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>خضار سوتيه</h3></div><div class="pr">‏٣٤‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s15"><h2><b>فطير حلو</b></h2><ul><li class="it"><div class="txt"><h3>فطير كيري</h3></div><div class="pr">‏١٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطير نوتيلا</h3></div><div class="pr">‏١٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطير فواكه</h3></div><div class="pr">‏١٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطير قشطة و عسل</h3></div><div class="pr">‏١٤٧‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطير كاسترد</h3></div><div class="pr">‏١٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فطير بغاشة</h3></div><div class="pr">‏١٠٠‏<em>ج.م</em></div></li></ul></section>
-</main>
 
-<div class="cta">
-  <a class="ord" href="https://wa.me/201156244433" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6 0-1.2.6-1.8.9-2.1.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.2.1.6-.1 1.1Z"/></svg>
-    اطلب من مطعم كيري
-  </a>
-  <a class="waBar" id="waBar" href="https://wa.me/201229137671?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D8%AF%D9%87%20%D9%84%D9%85%D8%B7%D8%B9%D9%85%D9%8A" target="_blank" rel="noopener"><span class="q">عايز موقع زي ده لمطعمك؟</span><span class="c">كلمني واتساب · <b>٠١٢٢٩١٣٧٦٧١</b></span></a>
+<div class="of" id="of" aria-hidden="true">
+  <div class="ofBox" role="dialog" aria-modal="true" aria-label="اطلب">
+    <div class="ofTop"><b>اطلب</b><button class="ofX" id="ofX" aria-label="قفل">×</button></div>
+    <div class="f" id="fName"><label for="oName">الاسم</label><input id="oName" type="text" autocomplete="name"><em>اكتب اسمك</em></div>
+    <div class="f" id="fPhone"><label for="oPhone">الموبايل</label><input id="oPhone" type="tel" inputmode="numeric" maxlength="11" autocomplete="tel"><em>رقم مصري 11 رقم يبدأ بـ 010 أو 011 أو 012 أو 015</em></div>
+    <div class="f" id="fAddr"><label for="oAddr">العنوان</label><input id="oAddr" type="text" autocomplete="street-address"></div>
+    <div class="f" id="fNote"><label for="oNote">الطلب / ملاحظات</label><textarea id="oNote"></textarea></div>
+    <button class="ofSend" id="ofSend">ابعت الطلب</button>
+  </div>
 </div>
+<script>
+(function(){
+  /* opening: thin lines sweep across a black screen, then the whole layer
+     breaks into tiles that fall away one by one, uncovering the real page */
+  var intro = document.getElementById('intro');
+  if (intro) {
+    /* opening: a handful of thin lines race across a black curtain. when a line
+       reaches the far edge it breaks into short dashes, head first: each dash
+       flies off and fades, and the strip the line occupied opens up behind it,
+       so the page shows through along that line's path. one line at a time. */
+    var seen = false;
+    try { seen = sessionStorage.getItem('veilSeen') === '1'; } catch (e) {}
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var FREEZE = null, mfreeze = /[?&]t=([0-9.]+)/.exec(location.search);
+    if (mfreeze) FREEZE = parseFloat(mfreeze[1]);
+    if ((seen || reduce) && FREEZE === null) {
+      intro.parentNode.removeChild(intro);
+      document.documentElement.classList.add('go');
+    } else {
+      if (FREEZE === null) { try { sessionStorage.setItem('veilSeen', '1'); } catch (e) {} }
+      var cv = document.getElementById('cv');
+      var ctx = cv.getContext('2d');
+      var W = 0, H = 0, DPR = Math.min(window.devicePixelRatio || 1, 2);
+      var seed = 20261228;
+      var rnd = function () {
+        seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+        var t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+        t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+        return ((t ^ t >>> 14) >>> 0) / 4294967296;
+      };
+      var FLY = 0.18, END = 1.00;
+      var bands = [];
 
-<footer>
-  <div class="ph">هاتف المطعم: ٠١١٥٦٢٤٤٤٣٣</div>
-  الأسعار والمنيو من مطعم مطعم كيري<br>
-  صفحة تجريبية من إنستنكت
-</footer>
+      var build = function () {
+        W = cv.clientWidth || window.innerWidth;
+        H = cv.clientHeight || window.innerHeight;
+        cv.width = Math.round(W * DPR);
+        cv.height = Math.round(H * DPR);
+        ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+        bands = [];
+        var wts = [0.9, 1.15, 0.95, 1.25, 0.8, 1.1, 0.85], tot = 0, i;
+        for (i = 0; i < wts.length; i++) tot += wts[i];
+        var acc = 0;
+        seed = 20261228;
+        for (i = 0; i < wts.length; i++) {
+          var bh = H * wts[i] / tot;
+          var b = {
+            y0: acc, y1: acc + bh, cy: acc + bh / 2, h: bh,
+            thick: 2 + (i % 2),
+            dur: 0.22 + (i % 3) * 0.025,
+            delay: 0.05,
+            dir: i % 2 ? -1 : 1,
+            gold: i % 3 === 2,
+            dashes: []
+          };
+          acc += bh;
+          var sPos = 0;
+          while (sPos < W) {
+            var len = 8 + rnd() * 12;
+            b.dashes.push({
+              s: sPos, len: Math.min(len, W - sPos),
+              vx: (rnd() * 2 - 1) * 120,
+              vy: (rnd() * 2 - 1) * 90,
+              rot: (rnd() * 2 - 1) * 0.4
+            });
+            sPos += len + 9 + rnd() * 15;
+          }
+          bands.push(b);
+        }
+        /* reveal order is scattered, so the screen opens in strips all over,
+           not in one sweep from one corner */
+        var order = [3, 0, 5, 1, 6, 2, 4];
+        for (i = 0; i < order.length; i++) {
+          bands[order[i]].delay = 0.05 + i * 0.075;
+        }
+      };
+      build();
+      window.addEventListener('resize', function () { if (FREEZE === null) build(); });
 
-<script>(function(){var b=document.querySelector('.demoNote');function s(){document.documentElement.style.setProperty('--bh',(b?b.offsetHeight:40)+'px')}s();addEventListener('resize',s)})();</script>
-<script>function _bh(){var b=document.querySelector('.cta');if(b)document.documentElement.style.setProperty('--barh',b.offsetHeight+'px')}_bh();addEventListener('load',_bh);addEventListener('resize',_bh);</script>
+      var clamp01 = function (v) { return v < 0 ? 0 : (v > 1 ? 1 : v); };
+
+      var frame = function (T) {
+        var i, b, p, q;
+        ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+        ctx.clearRect(0, 0, W, H);
+        ctx.fillStyle = '#0A0907';
+        ctx.fillRect(0, 0, W, H);
+
+        /* the strip a line occupied opens behind its own break-up */
+        ctx.globalCompositeOperation = 'destination-out';
+        for (i = 0; i < bands.length; i++) {
+          b = bands[i];
+          if (T < b.delay + b.dur) continue;
+          ctx.fillRect(0, b.y0, W, b.h);
+        }
+        ctx.globalCompositeOperation = 'source-over';
+
+        for (i = 0; i < bands.length; i++) {
+          b = bands[i];
+          if (T < b.delay) continue;
+          var tc = b.delay + b.dur;
+          var col = b.gold ? '217,180,106' : '255,255,255';
+          if (T < tc) {
+            p = clamp01((T - b.delay) / b.dur);
+            var sHead = W * p;
+            ctx.save();
+            ctx.lineCap = 'round';
+            ctx.strokeStyle = 'rgba(' + col + ',0.22)';
+            ctx.lineWidth = b.thick + 6;
+            ctx.beginPath();
+            if (b.dir > 0) { ctx.moveTo(0, b.cy); ctx.lineTo(sHead, b.cy); }
+            else { ctx.moveTo(W, b.cy); ctx.lineTo(W - sHead, b.cy); }
+            ctx.stroke();
+            ctx.strokeStyle = 'rgba(' + col + ',1)';
+            ctx.lineWidth = b.thick;
+            ctx.shadowColor = 'rgba(' + col + ',0.95)';
+            ctx.shadowBlur = 18;
+            ctx.beginPath();
+            if (b.dir > 0) { ctx.moveTo(0, b.cy); ctx.lineTo(sHead, b.cy); }
+            else { ctx.moveTo(W, b.cy); ctx.lineTo(W - sHead, b.cy); }
+            ctx.stroke();
+            ctx.restore();
+          } else {
+            for (var j = 0; j < b.dashes.length; j++) {
+              var d = b.dashes[j];
+              var tk = tc + (1 - (d.s + d.len) / W) * 0.13;
+              var bx = b.dir > 0 ? d.s : W - d.s - d.len;
+              var age = T - tk;
+              if (age < 0) {
+                ctx.fillStyle = 'rgba(' + col + ',0.95)';
+                ctx.fillRect(bx, b.cy - b.thick / 2, d.len, b.thick);
+              } else if (age < FLY) {
+                var a = 1 - age / FLY;
+                var dx = bx + d.vx * age * (b.dir > 0 ? 1 : -1);
+                var dy = b.cy + d.vy * age;
+                ctx.save();
+                ctx.globalAlpha = a * 0.95;
+                ctx.fillStyle = 'rgb(' + col + ')';
+                ctx.translate(dx + d.len / 2, dy);
+                ctx.rotate(d.rot * (age / FLY));
+                ctx.fillRect(-d.len / 2, -b.thick / 2, d.len, b.thick);
+                ctx.restore();
+              }
+            }
+          }
+        }
+      };
+
+      var done = false;
+      var finish = function () {
+        if (done) return;
+        done = true;
+        document.documentElement.classList.add('go');
+        intro.classList.add('gone');
+        if (intro.parentNode) intro.parentNode.removeChild(intro);
+      };
+
+      if (FREEZE !== null) {
+        frame(FREEZE);
+        if (FREEZE >= END) finish();
+      } else {
+        var t0 = null;
+        var tick = function (ts) {
+          if (t0 === null) t0 = ts;
+          var T = (ts - t0) / 1000;
+          frame(T);
+          if (T < END) requestAnimationFrame(tick); else finish();
+        };
+        frame(0);
+        requestAnimationFrame(tick);
+        setTimeout(function () { finish(); }, END * 1000 + 300);
+      }
+    }
+  }
+  /* ===== LEGACY opening JS (grid + tiles) kept for revert, not executed =====
+  var intro = document.getElementById('intro');
+  if (intro) {
+    /* opening: thin lines sweep in fast, hold, then the layer breaks apart piece by piece.
+       driven by one rAF clock so a captured frame is exactly what a visitor sees. * /
+    var seen = false;
+    try { seen = sessionStorage.getItem('veilSeen') === '1'; } catch (e) {}
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var FREEZE = null, mfreeze = /[?&]t=([0-9.]+)/.exec(location.search);
+    if (mfreeze) FREEZE = parseFloat(mfreeze[1]);
+    if ((seen || reduce) && FREEZE === null) {
+      intro.parentNode.removeChild(intro);
+      document.documentElement.classList.add('go');
+    } else {
+      if (FREEZE === null) { try { sessionStorage.setItem('veilSeen', '1'); } catch (e) {} }
+      var COLS = 6, ROWS = 8;
+      var seed = 20261228;
+      var rnd = function () {
+        seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+        var t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+        t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+        return ((t ^ t >>> 14) >>> 0) / 4294967296;
+      };
+      var bez = function (x1, y1, x2, y2) {
+        return function (x) {
+          if (x <= 0) return 0;
+          if (x >= 1) return 1;
+          var t = x, i, xx, dx, d;
+          for (i = 0; i < 6; i++) {
+            xx = 3 * (1 - t) * (1 - t) * t * x1 + 3 * (1 - t) * t * t * x2 + t * t * t;
+            dx = xx - x;
+            if (Math.abs(dx) < 0.0008) break;
+            d = 3 * (1 - t) * (1 - t) * x1 + 6 * (1 - t) * t * (x2 - x1) + 3 * t * t * (1 - x2);
+            if (Math.abs(d) < 0.0001) break;
+            t -= dx / d;
+          }
+          return 3 * (1 - t) * (1 - t) * t * y1 + 3 * (1 - t) * t * t * y2 + t * t * t;
+        };
+      };
+      var easeLine = bez(0.1, 0.9, 0.2, 1);
+      var easeTile = bez(0.55, 0, 0.9, 0.45);
+      var clamp01 = function (v) { return v < 0 ? 0 : (v > 1 ? 1 : v); };
+
+      var LDUR = 0.15, SHATTER = 0.60, TDUR = 0.38, END = 1.50;
+      var plan = [], i;
+      var hs = [9, 22, 37, 51, 68, 84], vs = [7, 19, 34, 49, 65, 82];
+      for (i = 0; i < 6; i++) {
+        plan.push({k: 'h', p: hs[i], d: 0.050 + i * 0.037,
+                   o: i % 3 === 2 ? 0.9 : 1, c: i % 3 === 2 ? '#D9B46A' : '#FFFFFF'});
+      }
+      for (i = 0; i < 6; i++) {
+        plan.push({k: 'v', p: vs[i], d: 0.068 + i * 0.037,
+                   o: i % 3 === 2 ? 0.9 : 1, c: i % 3 === 2 ? '#D9B46A' : '#FFFFFF'});
+      }
+
+      var tiles = document.getElementById('tiles');
+      var frag = document.createDocumentFragment();
+      var tileEls = [], fragEls = [];
+      for (var r = 0; r < ROWS; r++) {
+        for (var c = 0; c < COLS; c++) {
+          var tl = document.createElement('div');
+          tl.className = 'tile';
+          tl.style.setProperty('--cx', c);
+          tl.style.setProperty('--cy', r);
+          tl.__d = SHATTER + rnd() * 0.30;
+          var inner = document.createElement('div');
+          inner.className = 'tin';
+          var lines = document.createElement('div');
+          lines.className = 'lines';
+          for (var j = 0; j < plan.length; j++) {
+            var L = plan[j], el = document.createElement('div');
+            el.className = 'frag ' + L.k;
+            if (L.k === 'h') el.style.top = L.p + '%'; else el.style.left = L.p + '%';
+            el.style.opacity = 0;
+            el.style.background = L.c;
+            el.__o = L.o;
+            lines.appendChild(el);
+            fragEls.push(el);
+          }
+          inner.appendChild(lines);
+          tl.appendChild(inner);
+          frag.appendChild(tl);
+          tileEls.push(tl);
+        }
+      }
+      tiles.appendChild(frag);
+
+      var full = document.getElementById('fulllines');
+      var lineEls = [];
+      for (var q = 0; q < plan.length; q++) {
+        var Lf = plan[q], fe = document.createElement('div');
+        fe.className = 'line ' + Lf.k;
+        if (Lf.k === 'h') fe.style.top = Lf.p + '%'; else fe.style.left = Lf.p + '%';
+        fe.style.background = Lf.c;
+        fe.__d = Lf.d; fe.__o = Lf.o; fe.__k = Lf.k;
+        full.appendChild(fe);
+        lineEls.push(fe);
+      }
+
+      var done = false;
+      var finish = function () {
+        if (done) return;
+        done = true;
+        document.documentElement.classList.add('go');
+        intro.classList.add('gone');
+        if (intro.parentNode) intro.parentNode.removeChild(intro);
+      };
+
+      var frame = function (T) {
+        var n, e, p;
+        for (n = 0; n < lineEls.length; n++) {
+          var le = lineEls[n];
+          p = clamp01((T - le.__d) / LDUR);
+          e = easeLine(p);
+          le.style.opacity = p <= 0 ? 0 : (p < 0.2 ? (le.__o * (p / 0.2)).toFixed(3) : le.__o);
+          le.style.transform = le.__k === 'h'
+            ? 'translateX(' + (-101 * (1 - e)).toFixed(2) + '%)'
+            : 'translateY(' + (-101 * (1 - e)).toFixed(2) + '%)';
+        }
+        if (full) full.style.opacity = T < SHATTER ? 1 : 0;
+        for (n = 0; n < fragEls.length; n++) {
+          fragEls[n].style.opacity = T < SHATTER ? 0 : fragEls[n].__o;
+        }
+        for (n = 0; n < tileEls.length; n++) {
+          var te = tileEls[n];
+          p = clamp01((T - te.__d) / TDUR);
+          e = easeTile(p);
+          te.style.transform = 'translateY(' + (13 * e).toFixed(2) + 'vh) scale(' + (1 - 0.06 * e).toFixed(3) + ')';
+          te.style.opacity = (1 - e).toFixed(3);
+        }
+      };
+
+      if (FREEZE !== null) {
+        frame(FREEZE);
+        if (FREEZE >= END) finish();
+      } else {
+        var t0 = null;
+        var tick = function (ts) {
+          if (t0 === null) t0 = ts;
+          var T = (ts - t0) / 1000;
+          frame(T);
+          if (T < END) requestAnimationFrame(tick); else finish();
+        };
+        frame(0);
+        requestAnimationFrame(tick);
+        /* hard stop: the curtain can never outlive its 1.5s, whatever the frame clock does * /
+        setTimeout(function () { frame(END); finish(); }, END * 1000 + 250);
+      }
+    }
+  }
+
+  ===== end legacy ===== */
+  var DATA = {"items": [{"id": 0, "name": "مخلل بلدي", "desc": "", "price": "25", "sec": "السلطات", "img": "../img/salad/38928450.jpg"}, {"id": 1, "name": "باذنجان مخلل", "desc": "", "price": "25", "sec": "السلطات", "img": "../img/breakfast/39104669.jpg"}, {"id": 2, "name": "سلطة بلدي بالثوم", "desc": "", "price": "30", "sec": "السلطات", "img": "../img/salad/38706540.jpg"}, {"id": 3, "name": "سلطة خضراء", "desc": "", "price": "30", "sec": "السلطات", "img": "../img/salad/38399725.jpg"}, {"id": 4, "name": "سلطة دقوس", "desc": "", "price": "30", "sec": "السلطات", "img": "../img/salad/37338047.jpg"}, {"id": 5, "name": "طحينة", "desc": "", "price": "30", "sec": "السلطات", "img": "../img/salad/37315861.jpg"}, {"id": 6, "name": "بابا غنوج", "desc": "", "price": "30", "sec": "السلطات", "img": "../img/salad/37019701.jpg"}, {"id": 7, "name": "ثومية", "desc": "", "price": "30", "sec": "السلطات", "img": "../img/salad/36879177.jpg"}, {"id": 8, "name": "كول سلو", "desc": "", "price": "38", "sec": "السلطات", "img": "../img/salad/36367566.jpg"}, {"id": 9, "name": "فتوش", "desc": "", "price": "67", "sec": "السلطات", "img": "../img/salad/35532838.jpg"}, {"id": 10, "name": "سلطة يوناني", "desc": "", "price": "80", "sec": "السلطات", "img": "../img/salad/35479269.jpg"}, {"id": 11, "name": "سلطة تونة", "desc": "", "price": "120", "sec": "السلطات", "img": "../img/fish/29721167.jpg"}, {"id": 12, "name": "سلطة سيزر بالفراخ", "desc": "", "price": "117", "sec": "السلطات", "img": "../img/chicken/37137697.jpg"}, {"id": 13, "name": "سلطة سي فود", "desc": "", "price": "130", "sec": "السلطات", "img": "../img/shrimp/8522768.jpg"}, {"id": 14, "name": "سلطة كيري", "desc": "", "price": "165", "sec": "السلطات", "img": "../img/salad/35290622.jpg"}, {"id": 15, "name": "سمبوسك لحم", "desc": "", "price": "74", "sec": "المقبلات", "img": "../img/salad/34902490.jpg"}, {"id": 16, "name": "سمبوسك جبنة", "desc": "", "price": "74", "sec": "المقبلات", "img": "../img/salad/34636897.jpg"}, {"id": 17, "name": "كبيبة شامي", "desc": "", "price": "93", "sec": "المقبلات", "img": "../img/salad/34337563.jpg"}, {"id": 18, "name": "ممبار كندوز", "desc": "", "price": "99", "sec": "المقبلات", "img": "../img/liver/5848435.jpg"}, {"id": 19, "name": "مشكل محاشي", "desc": "", "price": "87", "sec": "المقبلات", "img": "../img/salad/34337560.jpg"}, {"id": 20, "name": "ورق عنب", "desc": "", "price": "70", "sec": "المقبلات", "img": "../img/appetizer/37322861.jpg"}, {"id": 21, "name": "موتزاريلا مقلية", "desc": "", "price": "92", "sec": "المقبلات", "img": "../img/salad/34287152.jpg"}, {"id": 22, "name": "سجق بدبس الرمان", "desc": "", "price": "105", "sec": "المقبلات", "img": "../img/liver/37261923.jpg"}, {"id": 23, "name": "مقبلات مشكلة", "desc": "", "price": "219", "sec": "المقبلات", "img": "../img/salad/34259570.jpg"}, {"id": 24, "name": "اسباجيتي نابولتيان", "desc": "صوص احمر", "price": "70", "sec": "مكرونة", "img": "../img/pasta/36430170.jpg"}, {"id": 25, "name": "مكرونة ارابياتا", "desc": "صوص ارابياتا حار و خضروات", "price": "83", "sec": "مكرونة", "img": "../img/pasta/36430169.jpg"}, {"id": 26, "name": "مكرونة اسباجيتي بولونيز", "desc": "لحم مفروم و صوص بولونيز", "price": "105", "sec": "مكرونة", "img": "../img/pasta/35719590.jpg"}, {"id": 27, "name": "مكرونة فرن", "desc": "مكرومة بنا، لحم مفروم و موتزاريلا", "price": "120", "sec": "مكرونة", "img": "../img/pasta/34326273.jpg"}, {"id": 28, "name": "مكرونة الفريدو", "desc": "دجاج، مشروم، كريمة و بارميزان", "price": "130", "sec": "مكرونة", "img": "../img/pasta/3214159.jpg"}, {"id": 29, "name": "مكرونة نجرسكو", "desc": "بنا، دجاج، زيتون، كريمة و مشروم", "price": "130", "sec": "مكرونة", "img": "../img/pasta/31846718.jpg"}, {"id": 30, "name": "مكرونة لازانيا", "desc": "شرائح لازانيا، لحمة او دجاج، كريمة و موتزاريلا", "price": "113", "sec": "مكرونة", "img": "../img/pasta/31094842.jpg"}, {"id": 31, "name": "مكرونة سي فود", "desc": "سي فود، صوص احمر او ابيض", "price": "170", "sec": "مكرونة", "img": "../img/pasta/30373423.jpg"}, {"id": 32, "name": "مكرونة جمبري", "desc": "جمبري، روزية صوص، كريمة و شبت", "price": "200", "sec": "مكرونة", "img": "../img/pasta/28936956.jpg"}, {"id": 33, "name": "مكرونة إسباجيتي بكرات اللحم", "desc": "مكرونة إسباجيتي، كرات لحم و صوص احمر", "price": "130", "sec": "مكرونة", "img": "../img/pasta/28314074.jpg"}, {"id": 34, "name": "ساندوتش كبدة اسكندراني", "desc": "", "price": "79", "sec": "ركن الساندوتشات", "img": "../img/sandwich/25048970.jpg"}, {"id": 35, "name": "ساندوتش سجق بلدي", "desc": "", "price": "100", "sec": "ركن الساندوتشات", "img": "../img/sandwich/23996598.jpg"}, {"id": 36, "name": "ساندوتش كفتة بلدي", "desc": "كفتة عالفحم مع عيش سوري", "price": "115", "sec": "ركن الساندوتشات", "img": "../img/sandwich/20879771.jpg"}, {"id": 37, "name": "ساندوتش طرب", "desc": "طرب عالفحم مع عيش سوري", "price": "115", "sec": "ركن الساندوتشات", "img": "../img/sandwich/20718486.jpg"}, {"id": 38, "name": "ساندوتش شيش طاووق", "desc": "شيش طاووق عالفحم و عيش سوري", "price": "106", "sec": "ركن الساندوتشات", "img": "../img/sandwich/19674144.jpg"}, {"id": 39, "name": "ساندوتش فاهيتا لحم", "desc": "لحم جوليان، صوص فاهيتا، فلفل الوان، مشروم، بصل و زيتون", "price": "125", "sec": "ركن الساندوتشات", "img": "../img/sandwich/19202829.jpg"}, {"id": 40, "name": "ساندوتش ستيك كيري", "desc": "لحم ستيك، بصل، مشروم و جبنة موتزاريلا", "price": "140", "sec": "ركن الساندوتشات", "img": "../img/sandwich/19202827.jpg"}, {"id": 41, "name": "ساندوتش دجاج كيري", "desc": "صدور دجاج بانيه، جبنة شيدر و جبنة موتزاريلا", "price": "115", "sec": "ركن الساندوتشات", "img": "../img/sandwich/18852568.jpg"}, {"id": 42, "name": "ساندوتش دجاج كرسبي", "desc": "صدور دجاج كرسبي، بهارات كيري، خس، طماطم، مايونيز و خيار مخلل", "price": "110", "sec": "ركن الساندوتشات", "img": "../img/sandwich/18177339.jpg"}, {"id": 43, "name": "ساندوتش دجاج باربيكيو", "desc": "قطع دجاج متبلة، صوص باربيكيون فلفل الوان، زيتون و بصل", "price": "110", "sec": "ركن الساندوتشات", "img": "../img/sandwich/18177330.jpg"}, {"id": 44, "name": "ساندوتش فاهيتا دجاج", "desc": "دجاج جوليان، هاليبينو صوص، فلفل الوان، بصل، زيتون و مشروم", "price": "110", "sec": "ركن الساندوتشات", "img": "../img/sandwich/17322390.jpg"}, {"id": 45, "name": "ساندوتش دجاج بانيه", "desc": "صدور دجاج، مايونيز، خس و جبنة شيدر", "price": "110", "sec": "ركن الساندوتشات", "img": "../img/sandwich/17301619.jpg"}, {"id": 46, "name": "ساندوتش كوردن بلو", "desc": "صدور دجاج، سلامي، تركي مدخن، جبنة شيدر، جبنة موتزاريلا و مشروم", "price": "123", "sec": "ركن الساندوتشات", "img": "../img/sandwich/1603898.jpg"}, {"id": 47, "name": "حواوشي علي الفحم", "desc": "", "price": "77", "sec": "ركن الساندوتشات", "img": "../img/hawawshi/21758719.jpg"}, {"id": 48, "name": "ساندوتش برجر جبنة", "desc": "قطعة برجر، جبنة شيدر، بيض، مايونيز، خس و خيار مخلل", "price": "123", "sec": "ركن الساندوتشات", "img": "../img/burger/10065181.jpg"}, {"id": 49, "name": "ساندوتش برجر شيري بيف", "desc": "برجر لحم، مايونيز، كاتشب، خس، صوص لحم مفروم مع جبنة", "price": "134", "sec": "ركن الساندوتشات", "img": "../img/burger/9606137.jpg"}, {"id": 50, "name": "ساندوتش برجر تكساس", "desc": "برجر لحم، صوص تكساس، خس و حلقات البصل", "price": "128", "sec": "ركن الساندوتشات", "img": "../img/burger/9061494.jpg"}, {"id": 51, "name": "ساندوتش برجر بي اند بي", "desc": "برجر لحم، صوص باربيكيو، خس و بيف مدخن", "price": "134", "sec": "ركن الساندوتشات", "img": "../img/burger/8983403.jpg"}, {"id": 52, "name": "ساندوتش برجر دجاج كرسبرز مدخن", "desc": "دجاج كرسبي، مايونيز مدخن و خس", "price": "134", "sec": "ركن الساندوتشات", "img": "../img/burger/7828570.jpg"}, {"id": 53, "name": "ساندوتش برجر دجاج بي اند بي كرسبرز", "desc": "دجاج كرسبي، صوص باربيكيو، خس و بيف مدخن", "price": "134", "sec": "ركن الساندوتشات", "img": "../img/burger/7159268.jpg"}, {"id": 54, "name": "ساندوتش برجر دجاج هالبينيو كرسبرز", "desc": "دجاج كرسبي، صوص هالبينيو حار و خس", "price": "128", "sec": "ركن الساندوتشات", "img": "../img/burger/4229096.jpg"}, {"id": 55, "name": "مشكل مشاوي", "desc": "ربع فرخة، كفتة و أرز بالشعرية", "price": "180", "sec": "مشويات", "img": "../img/grill/28559482.jpg"}, {"id": 56, "name": "مكس جريل كيري", "desc": "كباب، كفتة، ربع فرخة و أرز بالشعرية", "price": "298", "sec": "مشويات", "img": "../img/grill/27643020.jpg"}, {"id": 57, "name": "مشكل مشاوي مخصوص", "desc": "", "price": "من 84 لـ 150", "sec": "مشويات", "img": "../img/grill/21558631.jpg"}, {"id": 58, "name": "كباب", "desc": "", "price": "من 300 لـ 1190", "sec": "مشويات", "img": "../img/kebab/17824753.jpg"}, {"id": 59, "name": "ريش", "desc": "", "price": "من 300 لـ 1190", "sec": "مشويات", "img": "../img/kebab/17138059.jpg"}, {"id": 60, "name": "كباب و كفتة", "desc": "", "price": "من 215 لـ 850", "sec": "مشويات", "img": "../img/kebab/16790801.jpg"}, {"id": 61, "name": "كفتة", "desc": "", "price": "من 190 لـ 750", "sec": "مشويات", "img": "../img/kofta/37331151.jpg"}, {"id": 62, "name": "طرب", "desc": "", "price": "من 198 لـ 790", "sec": "مشويات", "img": "../img/kebab/16230557.jpg"}, {"id": 63, "name": "شيش طاووق", "desc": "", "price": "من 108 لـ 432", "sec": "مشويات", "img": "../img/kebab/1566872.jpg"}, {"id": 64, "name": "سجق ضاني مشوي", "desc": "", "price": "من 168 لـ 672", "sec": "مشويات", "img": "../img/kebab/15388082.jpg"}, {"id": 65, "name": "نيفة", "desc": "", "price": "من 316 لـ 830", "sec": "مشويات", "img": "../img/grill/20150382.jpg"}, {"id": 66, "name": "فرخة تيكا علي الفحم", "desc": "", "price": "من 168 لـ 336", "sec": "مشويات", "img": "../img/grill/18824029.jpg"}, {"id": 67, "name": "فرخة شيش مشوية علي الفحم", "desc": "", "price": "من 168 لـ 336", "sec": "مشويات", "img": "../img/kebab/13201008.jpg"}, {"id": 68, "name": "طبق فياجرا", "desc": "", "price": "180", "sec": "مشويات", "img": "../img/grill/18824023.jpg"}, {"id": 69, "name": "كريب مشكل لحوم كيري", "desc": "", "price": "113", "sec": "كريب", "img": "../img/crepe/5738531.jpg"}, {"id": 70, "name": "كريب فراخ مقرمشة", "desc": "", "price": "99", "sec": "كريب", "img": "../img/crepe/39412995.jpg"}, {"id": 71, "name": "كريب شيش طاووق", "desc": "", "price": "99", "sec": "كريب", "img": "../img/crepe/37465872.jpg"}, {"id": 72, "name": "كريب كفتة بلدي", "desc": "", "price": "100", "sec": "كريب", "img": "../img/crepe/37417624.jpg"}, {"id": 73, "name": "كريب هوت دوج", "desc": "", "price": "85", "sec": "كريب", "img": "../img/crepe/37050196.jpg"}, {"id": 74, "name": "كريب سجق بلدى", "desc": "", "price": "100", "sec": "كريب", "img": "../img/crepe/37050195.jpg"}, {"id": 75, "name": "كريب بانيه", "desc": "", "price": "99", "sec": "كريب", "img": "../img/crepe/36355009.jpg"}, {"id": 76, "name": "كريب فاهيتا", "desc": "", "price": "100", "sec": "كريب", "img": "../img/crepe/35727292.jpg"}, {"id": 77, "name": "كريب جمبري", "desc": "", "price": "125", "sec": "كريب", "img": "../img/crepe/35487016.jpg"}, {"id": 78, "name": "كريب بوم فريت", "desc": "", "price": "65", "sec": "كريب", "img": "../img/crepe/34112838.jpg"}, {"id": 79, "name": "بيتزا كيري", "desc": "دجاج، سلامي، هوت دوج، فلفل و موتزاريلا", "price": "194", "sec": "بيتزا", "img": "../img/pizza/29039060.jpg"}, {"id": 80, "name": "بيتزا مارجريتا", "desc": "جبنة، صوص طماطم، ريحان و موتزاريلا", "price": "105", "sec": "بيتزا", "img": "../img/pizza/29021747.jpg"}, {"id": 81, "name": "بيتزا خضروات", "desc": "فلفل الوان، طماطم، مشروم و موتزاريلا", "price": "113", "sec": "بيتزا", "img": "../img/pizza/27647973.jpg"}, {"id": 82, "name": "بيتزا باربيكيو", "desc": "دجاج، زيتون، جبنة موتزاريلا، صوص باربيكيو و فلفل", "price": "165", "sec": "بيتزا", "img": "../img/pizza/27582711.jpg"}, {"id": 83, "name": "بيتزا كواترو فورماجي", "desc": "ريكفورد، جبنة شيدر، جبنة رومي و جبنة موتزاريلا", "price": "178", "sec": "بيتزا", "img": "../img/pizza/2741457.jpg"}, {"id": 84, "name": "بيتزا لحم مفروم", "desc": "لحم مفروم، فلفل، زيتون، موتزاريلا و طماطم", "price": "153", "sec": "بيتزا", "img": "../img/pizza/20882533.jpg"}, {"id": 85, "name": "بيتزا جمبري", "desc": "جمبري، فلفل الوان و موتزاريلا", "price": "210", "sec": "بيتزا", "img": "../img/pizza/19786200.jpg"}, {"id": 86, "name": "بيتزا فياجرا", "desc": "جمبري، كاليماري، سمك، فلفل و موتزاريلا", "price": "200", "sec": "بيتزا", "img": "../img/pizza/19260728.jpg"}, {"id": 87, "name": "بيتزا هوت دوج", "desc": "هوت دوج، زيتون، فلفل و موتزاريلا", "price": "150", "sec": "بيتزا", "img": "../img/pizza/18542518.jpg"}, {"id": 88, "name": "بيتزا تونة", "desc": "تونة، زيتون، موتزاريلا و فلفل", "price": "200", "sec": "بيتزا", "img": "../img/pizza/15891394.jpg"}, {"id": 89, "name": "بيتزا الكابوني", "desc": "سلامي، ديك رومي، لحم مدخن، زيتون، فلفل، مشروم و موتزاريلا", "price": "169", "sec": "بيتزا", "img": "../img/pizza/15478006.jpg"}, {"id": 90, "name": "بيتزا الفريدو", "desc": "صدور دجاج، شيدر، مشروم، موتزاريلا، و صوص الفريدو", "price": "170", "sec": "بيتزا", "img": "../img/pizza/15215605.jpg"}, {"id": 91, "name": "بيتزا سوبر سوبريم", "desc": "لحم مفروم، سوسيس، سلامي، فلفل، زيتون و موتزاريلا", "price": "175", "sec": "بيتزا", "img": "../img/pizza/13427801.jpg"}, {"id": 92, "name": "بيتزا بيبروني", "desc": "بيبروني، صوص طماطم، زيتون، فلفل الوان و موتزاريلا", "price": "170", "sec": "بيتزا", "img": "../img/pizza/13214430.jpg"}, {"id": 93, "name": "بيتزا سجق", "desc": "سجق، فلفل الوان، موتزاريلا و صوص طماطم", "price": "157", "sec": "بيتزا", "img": "../img/pizza/11230267.jpg"}, {"id": 94, "name": "بيتزا بسطرمة", "desc": "صوص طماطم، بسطرمة، فلفل الوان، زيتون و موتزاريلا", "price": "159", "sec": "بيتزا", "img": "../img/pizza/10423637.jpg"}, {"id": 95, "name": "بيتزا برجر", "desc": "2 بيتزا مارجريتا،1 قطعة برجر و صوص جبنة حريقة", "price": "169", "sec": "بيتزا", "img": "../img/burger/39948106.jpg"}, {"id": 96, "name": "بيتزا دجاج رانش", "desc": "قطع صدور دجاج مع صوص الرانش", "price": "165", "sec": "بيتزا", "img": "../img/pizza/9708719.jpg"}, {"id": 97, "name": "بيتزا دجاج مقلية", "desc": "صوص بيتزا، دجاج مقلية، جبنة موتزاريلا و صوص شيدر", "price": "165", "sec": "بيتزا", "img": "../img/pizza/874500.jpg"}, {"id": 98, "name": "بيتزا دجاج بافلو", "desc": "صوص بافلو، دجاج، جبنة شيدر، فلفل هالبينو و جبنة موتزاريلا", "price": "165", "sec": "بيتزا", "img": "../img/pizza/7813580.jpg"}, {"id": 99, "name": "بيتزا تركي مدخن", "desc": "صوص بيتزا، تركي مدخن، جبنة موتزاريلا، جبنة شيدر، جبنة رومي و هالبينو", "price": "180", "sec": "بيتزا", "img": "../img/pizza/6493562.jpg"}, {"id": 100, "name": "بيتزا فور سيزون", "desc": "صوص بيتزا، شريحتين هوت دوج، شرحتين سلامي، شرحتين باربيكيو، شرحتين رانش و جبنة موتزاريلا", "price": "217", "sec": "بيتزا", "img": "../img/pizza/6223177.jpg"}, {"id": 101, "name": "بيتزا بيكون بيف", "desc": "صوص بيتزا، بيكون بيف، فلفل هالبينو، جبنة بارميزان، طماطم و موتزاريلا", "price": "170", "sec": "بيتزا", "img": "../img/pizza/5848255.jpg"}, {"id": 102, "name": "فتة سادة", "desc": "", "price": "78", "sec": "الركن الشرقي", "img": "../img/appetizer/37305401.jpg"}, {"id": 103, "name": "فتة موزه ضاني", "desc": "", "price": "420", "sec": "الركن الشرقي", "img": "../img/kebab/6419732.jpg"}, {"id": 104, "name": "فتة زند ضاني", "desc": "", "price": "600", "sec": "الركن الشرقي", "img": "../img/kebab/5779829.jpg"}, {"id": 105, "name": "فتة لحمة", "desc": "", "price": "220", "sec": "الركن الشرقي", "img": "../img/grill/17988080.jpg"}, {"id": 106, "name": "فتة كوارع", "desc": "", "price": "240", "sec": "الركن الشرقي", "img": "../img/liver/37080266.jpg"}, {"id": 107, "name": "طاجن خضار باللحم", "desc": "تورلي، بطاطس و بامية", "price": "225", "sec": "الركن الشرقي", "img": "../img/tagin/10859908.jpg"}, {"id": 108, "name": "الملك فاروق بالحمام", "desc": "حمام بالفريك و البشاميل", "price": "188", "sec": "الركن الشرقي", "img": "../img/appetizer/37279725.jpg"}, {"id": 109, "name": "أرز معمر", "desc": "لحمة", "price": "245", "sec": "الركن الشرقي", "img": "../img/rice/17650198.jpg"}, {"id": 110, "name": "طاجن عكاوي", "desc": "", "price": "288", "sec": "الركن الشرقي", "img": "../img/grill/17794709.jpg"}, {"id": 111, "name": "حمام محشي", "desc": "", "price": "175", "sec": "الركن الشرقي", "img": "../img/liver/37080255.jpg"}, {"id": 112, "name": "طاجن ورق عنب بالفراخ", "desc": "", "price": "225", "sec": "الركن الشرقي", "img": "../img/chicken/37126785.jpg"}, {"id": 113, "name": "ورق عنب بالعكاوي", "desc": "", "price": "312", "sec": "الركن الشرقي", "img": "../img/grill/16849913.jpg"}, {"id": 114, "name": "ورق عنب بالكوارع", "desc": "", "price": "264", "sec": "الركن الشرقي", "img": "../img/liver/37058630.jpg"}, {"id": 115, "name": "لسان عصفور باللحمة", "desc": "", "price": "220", "sec": "الركن الشرقي", "img": "../img/grill/15382848.jpg"}, {"id": 116, "name": "ورقة لحمة", "desc": "", "price": "225", "sec": "الركن الشرقي", "img": "../img/grill/13304044.jpg"}, {"id": 117, "name": "ورقة سجق", "desc": "", "price": "225", "sec": "الركن الشرقي", "img": "../img/liver/37017244.jpg"}, {"id": 118, "name": "ورقة كبدة ضاني", "desc": "", "price": "250", "sec": "الركن الشرقي", "img": "../img/kebab/37800424.jpg"}, {"id": 119, "name": "خضار سادة", "desc": "ملوخية، بطاطس، بامية و خضار مشكل", "price": "57", "sec": "الركن الشرقي", "img": "../img/appetizer/37245312.jpg"}]};
+  var PHONE = "201156244433";
+  var byId = {};
+  DATA.items.forEach(function(it){ byId[it.id] = it; });
+
+  /* scroll reveal */
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  /* top bar */
+  var top = document.getElementById('top');
+  var hero = document.querySelector('.hero');
+  var onScroll = function(){
+    top.classList.toggle('on', window.scrollY > hero.offsetHeight - 120);
+  };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  /* chips active */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips a'));
+  var secs = Array.prototype.slice.call(document.querySelectorAll('.sec'));
+  var so = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        var i = secs.indexOf(e.target);
+        chips.forEach(function(c,j){ c.classList.toggle('on', j === i); });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){ so.observe(s); });
+  chips[0] && chips[0].classList.add('on');
+
+  /* item page */
+  var d = document.getElementById('detail');
+  var dImg = document.getElementById('dImg'), dName = document.getElementById('dName'),
+      dDesc = document.getElementById('dDesc'), dPrice = document.getElementById('dPrice'),
+      dKick = document.getElementById('dKick'), dOrder = document.getElementById('dOrder');
+  var openId = null;
+
+  function fill(it){
+    dImg.src = 'assets/f/' + it.img;
+    dImg.alt = it.name;
+    dKick.textContent = it.sec;
+    dName.textContent = it.name;
+    dPrice.textContent = it.price;
+    dDesc.textContent = it.desc;
+    dOrder.__item = it.name + ' — ' + it.price + ' جنيه';
+  }
+  function open(id, push){
+    var it = byId[id]; if(!it) return;
+    fill(it); openId = id;
+    d.classList.add('open'); d.setAttribute('aria-hidden','false');
+    d.scrollTop = 0; document.body.style.overflow = 'hidden';
+    if(push !== false) history.pushState({item:id}, '', '#/i/' + id);
+  }
+  function close(pop){
+    d.classList.remove('open'); d.setAttribute('aria-hidden','true');
+    document.body.style.overflow = ''; openId = null;
+    if(pop !== false) history.back();
+  }
+  document.addEventListener('click', function(e){
+    var c = e.target.closest('.card');
+    if(c){ open(+c.dataset.id); }
+  });
+  document.getElementById('dBack').addEventListener('click', function(){ close(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && openId !== null) close();
+  });
+  window.addEventListener('popstate', function(){
+    var m = location.hash.match(/^#\/i\/(\d+)$/);
+    if(m){ open(+m[1], false); }
+    else if(openId !== null){ close(false); }
+  });
+
+  /* order form: builds a whatsapp message to the restaurant, nothing is stored or sent */
+  var of = document.getElementById('of'), ofX = document.getElementById('ofX'),
+      fName = document.getElementById('fName'), fPhone = document.getElementById('fPhone'),
+      oName = document.getElementById('oName'), oPhone = document.getElementById('oPhone'),
+      oAddr = document.getElementById('oAddr'), oNote = document.getElementById('oNote');
+  var validPhone = function (v) { return /^01[0125][0-9]{8}$/.test(v); };
+  function openOrder(pre){
+    oNote.value = pre || '';
+    fName.classList.remove('err'); fPhone.classList.remove('err');
+    of.classList.add('open'); of.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeOrder(){
+    of.classList.remove('open'); of.setAttribute('aria-hidden','true');
+    document.body.style.overflow = openId !== null ? 'hidden' : '';
+  }
+  dOrder.addEventListener('click', function(){ openOrder(dOrder.__item || ''); });
+  ofX.addEventListener('click', closeOrder);
+  of.addEventListener('click', function(e){ if(e.target === of) closeOrder(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && of.classList.contains('open')) closeOrder();
+  });
+  oPhone.addEventListener('input', function(){
+    oPhone.value = oPhone.value.replace(/[^0-9]/g, '').slice(0, 11);
+    fPhone.classList.remove('err');
+  });
+  oName.addEventListener('input', function(){ fName.classList.remove('err'); });
+  document.getElementById('ofSend').addEventListener('click', function(){
+    var name = oName.value.trim(), phone = oPhone.value.replace(/[^0-9]/g, ''),
+        addr = oAddr.value.trim(), note = oNote.value.trim(), ok = true;
+    fName.classList.toggle('err', !name); if(!name) ok = false;
+    fPhone.classList.toggle('err', !validPhone(phone)); if(!validPhone(phone)) ok = false;
+    if(!ok){ (name ? oPhone : oName).focus(); return; }
+    var lines = ['طلب من منيو مطعم كيري', '', 'الاسم: ' + name, 'الموبايل: ' + phone];
+    if(addr) lines.push('العنوان: ' + addr);
+    if(note) lines.push('الطلب: ' + note);
+    window.open('https://wa.me/' + PHONE + '?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+  });
+  var m0 = location.hash.match(/^#\/i\/(\d+)$/);
+  if(m0){ open(+m0[1], false); }
+})();
+</script>
 </body>
 </html>
