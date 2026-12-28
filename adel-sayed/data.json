@@ -1,24 +1,21 @@
 {
+ "slug": "adel-sayed",
  "name": "اسماك عادل السيد",
- "cuisine": "أسماك",
+ "cuisine": "أسماك ومأكولات بحرية",
  "city": "القاهرة",
  "phone": "01090286335",
- "wa": "201090286335",
  "items": 42,
- "distinct": 42,
- "sections": [
-  "الشوربة",
-  "السلطات",
-  "الأرز",
-  "الوجبات",
-  "الطواجن",
-  "الساندوتشات"
- ],
- "style": "type-hero",
- "photos": 0,
- "trio": [
-  "طاجن سوبر مكس",
-  "وجبة جمبري",
-  "ساندوتش فيليه"
- ]
+ "sections": 6,
+ "cats": {
+  "sandwich": 4,
+  "fish": 3,
+  "soup": 2,
+  "breakfast": 1,
+  "salad": 9,
+  "tagin": 4,
+  "juice": 1,
+  "shrimp": 9,
+  "rice": 4,
+  "appetizer": 5
+ }
 }

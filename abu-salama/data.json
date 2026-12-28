@@ -1,24 +1,24 @@
 {
+ "slug": "abu-salama",
  "name": "كشري و كريب ابو سلامة",
- "cuisine": "مطعم",
- "city": "القاهرة",
+ "cuisine": "كشري ومأكولات مصرية",
+ "city": "",
  "phone": "201229709090",
- "wa": "201229709090",
- "items": 50,
- "distinct": 50,
- "sections": [
-  "كشري",
-  "طواجن",
-  "ساندوتشات",
-  "كريب",
-  "ساندوتشات سوري",
-  "ركن الاسكندراني"
- ],
- "style": "type-hero",
- "photos": 9,
- "trio": [
-  "كريب مشكل أبو سلامة",
-  "كشري سوبر",
-  "بيتزا دجاج اسكندراني"
- ]
+ "items": 62,
+ "sections": 8,
+ "cats": {
+  "sandwich": 12,
+  "chicken": 2,
+  "dessert": 1,
+  "tagin": 1,
+  "salad": 3,
+  "burger": 2,
+  "pizza": 3,
+  "rice": 6,
+  "liver": 4,
+  "appetizer": 8,
+  "hawawshi": 5,
+  "grill": 1,
+  "crepe": 14
+ }
 }
