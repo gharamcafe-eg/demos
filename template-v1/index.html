@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0A0A0B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 :root{
@@ -22,6 +22,15 @@ body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,-appl
 h1,h2,h3,.brand{font-family:'Cairo',system-ui,sans-serif}
 img{display:block;max-width:100%}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+/* ---------- veil (opening) ---------- */
+.veil{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:#0A0907;
+  transition:opacity .7s ease,visibility .7s}
+.veil span{font-family:'Amiri',serif;font-size:clamp(44px,9vw,76px);line-height:1.2;color:#F7F4EE;
+  opacity:0;transform:translateY(8px);animation:veilIn 1s cubic-bezier(.2,.7,.2,1) .05s both}
+@keyframes veilIn{to{opacity:1;transform:none}}
+.veil.gone{opacity:0;visibility:hidden}
+@media(prefers-reduced-motion:reduce){.veil{display:none}}
 
 /* ---------- demo banner ---------- */
 .demo{position:relative;z-index:70;background:#171716;border-bottom:1px solid var(--line);
@@ -44,11 +53,17 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   background:linear-gradient(180deg,rgba(10,10,11,.55) 0%,rgba(10,10,11,.15) 32%,rgba(10,10,11,.72) 74%,var(--bg) 100%)}
 .heroIn{position:relative;z-index:2;width:100%;max-width:1200px;margin:0 auto;
   padding:0 22px calc(34px + env(safe-area-inset-bottom))}
-.hero h1{font-size:clamp(46px,15vw,108px);font-weight:900;line-height:.98;letter-spacing:-.02em;
-  text-wrap:balance;animation:up 1.1s .15s cubic-bezier(.16,1,.3,1) both}
+.hero h1{font-family:'Amiri',serif;font-size:clamp(46px,15vw,108px);font-weight:400;line-height:1.06;
+  letter-spacing:0;text-wrap:balance;animation:up .95s cubic-bezier(.2,.7,.2,1) .66s both}
 .hero p{margin-top:14px;color:rgba(247,244,238,.82);font-size:clamp(14px,4vw,17px);
-  font-weight:500;animation:up 1.1s .3s cubic-bezier(.16,1,.3,1) both}
+  font-weight:500;animation:up .95s cubic-bezier(.2,.7,.2,1) .78s both}
 @keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.cue{position:absolute;inset-inline-start:22px;bottom:calc(22px + env(safe-area-inset-bottom));z-index:3;
+  display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.12em;color:rgba(247,244,238,.55);
+  animation:up .95s cubic-bezier(.2,.7,.2,1) .92s both}
+.cue i{display:block;width:56px;height:1px;background:rgba(247,244,238,.6);transform:scaleX(0);
+  transform-origin:inline-start;animation:lineIn 1s cubic-bezier(.2,.7,.2,1) 1.12s forwards}
+@keyframes lineIn{to{transform:scaleX(1)}}
 
 /* ---------- section chips ---------- */
 .chips{position:sticky;top:0;z-index:50;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
@@ -85,7 +100,7 @@ main{max-width:1200px;margin:0 auto;padding:0 16px 40px}
   transition-delay:calc(var(--i,0) * 45ms)}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}
-  .hero>img{animation:none}.hero h1,.hero p{animation:none}}
+  .hero>img{animation:none}.hero h1,.hero p,.cue{animation:none}.cue i{transform:none;animation:none}}
 
 /* ---------- footer ---------- */
 footer{border-top:1px solid var(--line);padding:34px 22px calc(44px + env(safe-area-inset-bottom));
@@ -118,6 +133,7 @@ footer b{display:block;font-family:'Cairo';font-size:15px;color:var(--ink);margi
 </style>
 </head>
 <body>
+<div class="veil" id="veil" aria-hidden="true"><span>دار الضيافة</span></div>
 <div class="demo">نسخة تجريبية · صفحة عرض للمنيو</div>
 
 <header class="top" id="top"><span class="brand">دار الضيافة</span></header>
@@ -128,6 +144,7 @@ footer b{display:block;font-family:'Cairo';font-size:15px;color:var(--ink);margi
     <h1>دار الضيافة</h1>
     <p>مشويات ومأكولات شرقية · القاهرة</p>
   </div>
+  <span class="cue">اسحب<i></i></span>
 </section>
 
 <nav class="chips" id="chips"><a href="#s0" data-s="0">المشويات</a><a href="#s1" data-s="1">البرجر</a><a href="#s2" data-s="2">المقبلات</a><a href="#s3" data-s="3">السلطات</a><a href="#s4" data-s="4">الحلويات</a><a href="#s5" data-s="5">المشروبات</a></nav>
@@ -154,6 +171,27 @@ footer b{display:block;font-family:'Cairo';font-size:15px;color:var(--ink);margi
 
 <script>
 (function(){
+  /* opening veil: lifts when the page is ready, never holds it hostage */
+  var veil = document.getElementById('veil');
+  if (veil) {
+    var seen = false;
+    try { seen = sessionStorage.getItem('veilSeen') === '1'; } catch (e) {}
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (seen || reduce) {
+      veil.parentNode.removeChild(veil);
+    } else {
+      try { sessionStorage.setItem('veilSeen', '1'); } catch (e) {}
+      var lifted = false;
+      var lift = function () {
+        if (lifted) return;
+        lifted = true;
+        veil.classList.add('gone');
+        setTimeout(function () { if (veil.parentNode) veil.parentNode.removeChild(veil); }, 800);
+      };
+      if (document.readyState === 'complete') lift();
+      else { window.addEventListener('load', lift); setTimeout(lift, 1400); }
+    }
+  }
   var DATA = {"items": [{"id": 0, "name": "كباب لحم", "desc": "لحم بقري مفروم على الفحم، بصوص الطحينة والبقدونس", "price": 340, "sec": "المشويات", "img": "15388082.jpg", "src": "https://www.pexels.com/photo/15388082/"}, {"id": 1, "name": "ريش ضاني", "desc": "ريش مشوية على الفحم، ملح وفلفل أسود وبس", "price": 520, "sec": "المشويات", "img": "21558631.jpg", "src": "https://www.pexels.com/photo/21558631/"}, {"id": 2, "name": "شيش طاووق", "desc": "صدور دجاج متبّلة بالزبادي والليمون، مشوية على السيخ", "price": 290, "sec": "المشويات", "img": "31748663.jpg", "src": "https://www.pexels.com/photo/31748663/"}, {"id": 3, "name": "كفتة مشوية", "desc": "كفتة لحم بالبصل والبقدونس، مع طماطم مشوية", "price": 310, "sec": "المشويات", "img": "18330993.jpg", "src": "https://www.pexels.com/photo/18330993/"}, {"id": 4, "name": "فراخ مشوية", "desc": "نصف فرخة متبّلة، مشوية بالكامل على الفحم", "price": 275, "sec": "المشويات", "img": "34463131.jpg", "src": "https://www.pexels.com/photo/34463131/"}, {"id": 5, "name": "ضلوع مشوية", "desc": "ضلوع بقري مطهوة ببطء، بصوص الباربكيو", "price": 465, "sec": "المشويات", "img": "5635340.jpg", "src": "https://www.pexels.com/photo/5635340/"}, {"id": 6, "name": "برجر كلاسيك", "desc": "قطعة لحم ١٥٠ جرام، جبنة شيدر، خس، طماطم، صوص خاص", "price": 185, "sec": "البرجر", "img": "2657960.jpg", "src": "https://www.pexels.com/photo/2657960/"}, {"id": 7, "name": "دبل تشيز برجر", "desc": "قطعتين لحم، دبل جبنة شيدر، بصل مكرمل", "price": 235, "sec": "البرجر", "img": "34600218.jpg", "src": "https://www.pexels.com/photo/34600218/"}, {"id": 8, "name": "برجر دجاج مقرمش", "desc": "فيليه دجاج مقرمش، كول سلو، صوص حار خفيف", "price": 195, "sec": "البرجر", "img": "8983403.jpg", "src": "https://www.pexels.com/photo/8983403/"}, {"id": 9, "name": "برجر مشروم", "desc": "لحم وجبنة سويسرية ومشروم مشوي بصوص الترفل", "price": 245, "sec": "البرجر", "img": "18811742.jpg", "src": "https://www.pexels.com/photo/18811742/"}, {"id": 10, "name": "حمص بالطحينة", "desc": "حمص كريمي بزيت الزيتون والكمون، مع خبز طازج", "price": 85, "sec": "المقبلات", "img": "18674112.jpg", "src": "https://www.pexels.com/photo/18674112/"}, {"id": 11, "name": "بابا غنوج", "desc": "باذنجان مشوي على الفحم، طحينة وليمون", "price": 80, "sec": "المقبلات", "img": "19408481.jpg", "src": "https://www.pexels.com/photo/19408481/"}, {"id": 12, "name": "موزاريلا مقلية", "desc": "أصابع موزاريلا مقرمشة، مع صوص المارينارا", "price": 110, "sec": "المقبلات", "img": "12758949.jpg", "src": "https://www.pexels.com/photo/12758949/"}, {"id": 13, "name": "بطاطس مقلية", "desc": "بطاطس مقرمشة بالملح والفلفل الأسود", "price": 65, "sec": "المقبلات", "img": "15695868.jpg", "src": "https://www.pexels.com/photo/15695868/"}, {"id": 14, "name": "بطاطس بالجبنة", "desc": "بطاطس مغطاة بصوص الجبنة الشيدر والبيكون", "price": 120, "sec": "المقبلات", "img": "34989176.jpg", "src": "https://www.pexels.com/photo/34989176/"}, {"id": 15, "name": "سلطة سيزر", "desc": "خس رومي، بارميزان، خبز محمص، صوص سيزر", "price": 95, "sec": "السلطات", "img": "28618645.jpg", "src": "https://www.pexels.com/photo/28618645/"}, {"id": 16, "name": "سلطة خضراء", "desc": "خس وطماطم وخيار وبصل، بزيت الزيتون والليمون", "price": 70, "sec": "السلطات", "img": "20352390.jpg", "src": "https://www.pexels.com/photo/20352390/"}, {"id": 17, "name": "تبولة", "desc": "بقدونس وبرغل وطماطم ونعناع، بزيت الزيتون", "price": 85, "sec": "السلطات", "img": "30446181.jpg", "src": "https://www.pexels.com/photo/30446181/"}, {"id": 18, "name": "لافا كيك", "desc": "كيك شوكولاتة ساخن بقلب سائل، مع آيس كريم فانيليا", "price": 145, "sec": "الحلويات", "img": "16785686.jpg", "src": "https://www.pexels.com/photo/16785686/"}, {"id": 19, "name": "تشيز كيك", "desc": "تشيز كيك بارد بقاعدة بسكويت، مع صوص فراولة", "price": 130, "sec": "الحلويات", "img": "21424384.jpg", "src": "https://www.pexels.com/photo/21424384/"}, {"id": 20, "name": "كنافة", "desc": "كنافة بالجبنة والمكسرات، مقطّرة بالشربات", "price": 120, "sec": "الحلويات", "img": "37871273.jpg", "src": "https://www.pexels.com/photo/37871273/"}, {"id": 21, "name": "عصير برتقال", "desc": "برتقال طازج معصور، بدون سكر مضاف", "price": 55, "sec": "المشروبات", "img": "30620868.jpg", "src": "https://www.pexels.com/photo/30620868/"}, {"id": 22, "name": "ليمون بالنعناع", "desc": "ليمون طازج ونعناع ومياه غازية", "price": 50, "sec": "المشروبات", "img": "36963691.jpg", "src": "https://www.pexels.com/photo/36963691/"}, {"id": 23, "name": "قهوة", "desc": "قهوة تركي محضّرة على الرمل", "price": 40, "sec": "المشروبات", "img": "12821522.jpg", "src": "https://www.pexels.com/photo/12821522/"}, {"id": 24, "name": "مياه معدنية", "desc": "زجاجة ٦٠٠ مل", "price": 25, "sec": "المشروبات", "img": "113734.jpg", "src": "https://www.pexels.com/photo/113734/"}, {"id": 25, "name": "كولا", "desc": "كوب كولا بالثلج والليمون", "price": 35, "sec": "المشروبات", "img": "8879611.jpg", "src": "https://www.pexels.com/photo/8879611/"}]};
   var PHONE = "201000000000";
   var byId = {};
