@@ -7,12 +7,13 @@
  "items": 30,
  "sections": 5,
  "cats": {
-  "kebab": 10,
+  "chicken": 6,
+  "kebab": 5,
   "salad": 1,
-  "kofta": 8,
+  "kofta": 6,
   "rice": 1,
   "liver": 2,
-  "appetizer": 3,
-  "hawawshi": 5
+  "hawawshi": 4,
+  "grill": 5
  }
 }
