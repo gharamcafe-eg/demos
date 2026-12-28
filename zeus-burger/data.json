@@ -1,25 +1,20 @@
 {
+ "slug": "zeus-burger",
  "name": "زيوس برجر",
- "cuisine": "برجر",
+ "cuisine": "كريب وحلويات",
  "city": "القاهرة",
  "phone": "01070902867",
- "wa": "201070902867",
- "items": 59,
- "distinct": 59,
- "sections": [
-  "مقبلات",
-  "سندوتشات دجاج",
-  "السندوتشات",
-  "برجر",
-  "كريب",
-  "الوجبات",
-  "صوصات"
- ],
- "style": "type-hero",
- "photos": 0,
- "trio": [
-  "برجر نيزو",
-  "كريب دجاج ميكس",
-  "وجبة كرنشى بوكس"
- ]
+ "items": 63,
+ "sections": 8,
+ "cats": {
+  "sandwich": 15,
+  "chicken": 1,
+  "salad": 2,
+  "burger": 12,
+  "juice": 1,
+  "rice": 1,
+  "appetizer": 22,
+  "soda": 3,
+  "crepe": 6
+ }
 }
