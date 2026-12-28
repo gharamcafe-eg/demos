@@ -3,16 +3,16 @@
  "name": "مشويات حمزه و مؤمن",
  "cuisine": "مشويات ومأكولات شرقية",
  "city": "القاهرة",
- "phone": "201111952434",
- "items": 18,
- "sections": 4,
+ "phone": "01111952434",
+ "items": 30,
+ "sections": 5,
  "cats": {
-  "pasta": 1,
-  "kebab": 3,
-  "kofta": 5,
+  "kebab": 10,
+  "salad": 1,
+  "kofta": 8,
   "rice": 1,
-  "liver": 1,
-  "hawawshi": 3,
-  "grill": 4
+  "liver": 2,
+  "appetizer": 3,
+  "hawawshi": 5
  }
 }
