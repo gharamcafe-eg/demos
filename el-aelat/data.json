@@ -1,1 +1,22 @@
-{"name": "مطعم العائلات", "cuisine": "أكل بيتي", "city": "القاهرة", "phone": "01149165529", "wa": "201149165529", "items": 46, "distinct": 46, "sections": ["المنيو"], "style": "type-hero", "photos": 0, "trio": ["كباب سادة", "حمام محشي", "طاجن خضار باللحمة"]}
+{
+ "slug": "el-aelat",
+ "name": "مطعم العائلات",
+ "cuisine": "مطعم",
+ "city": "القاهرة",
+ "phone": "01149165529",
+ "items": 46,
+ "sections": 1,
+ "cats": {
+  "bakery": 1,
+  "soup": 1,
+  "chicken": 1,
+  "pasta": 1,
+  "kebab": 13,
+  "salad": 4,
+  "rice": 3,
+  "liver": 2,
+  "appetizer": 11,
+  "soda": 1,
+  "grill": 8
+ }
+}

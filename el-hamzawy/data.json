@@ -1,1 +1,24 @@
-{"name": "الحمزاوي", "cuisine": "مشويات", "city": "القاهرة", "phone": "01151753816", "wa": "201151753816", "items": 47, "distinct": 47, "sections": ["العروض", "الشوربة", "السلطات", "الساندوتشات", "الوجبات", "الطواجن", "المشويات"], "style": "type-hero", "photos": 0, "trio": ["حمام مشوى", "مكرونة بشاميل", "كيلو ريش ضانى"]}
+{
+ "slug": "el-hamzawy",
+ "name": "الحمزاوي",
+ "cuisine": "مشويات ومأكولات شرقية",
+ "city": "القاهرة",
+ "phone": "01151753816",
+ "items": 49,
+ "sections": 8,
+ "cats": {
+  "soup": 1,
+  "pasta": 1,
+  "breakfast": 1,
+  "kebab": 12,
+  "salad": 3,
+  "tagin": 4,
+  "kofta": 2,
+  "rice": 5,
+  "liver": 2,
+  "appetizer": 7,
+  "soda": 2,
+  "hawawshi": 3,
+  "grill": 6
+ }
+}

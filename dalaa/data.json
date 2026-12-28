@@ -1,1 +1,23 @@
-{"name": "دلع", "cuisine": "ساندوتشات", "city": "بورسعيد", "phone": "01279731476", "wa": "201279731476", "items": 84, "distinct": 84, "sections": ["المقبلات", "ساندوتشات اللحوم", "ساندوتشات سي فود", "ساندوتشات الجبن", "ساندوتشات دلع", "التوست"], "style": "type-hero", "photos": 0, "trio": ["ساندوتش شيش طاووق مارين", "توست دجاج", "توست بطارخ كافيار"]}
+{
+ "slug": "dalaa",
+ "name": "دلع",
+ "cuisine": "مطعم",
+ "city": "بورسعيد",
+ "phone": "01279731476",
+ "items": 106,
+ "sections": 8,
+ "cats": {
+  "sandwich": 63,
+  "bakery": 9,
+  "fish": 1,
+  "chicken": 2,
+  "soup": 1,
+  "breakfast": 1,
+  "salad": 1,
+  "burger": 7,
+  "juice": 1,
+  "appetizer": 6,
+  "soda": 13,
+  "hawawshi": 1
+ }
+}

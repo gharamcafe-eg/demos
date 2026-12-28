@@ -1,1 +1,16 @@
-{"name": "إيدن بيكري", "cuisine": "مخبوزات وقهوة", "city": "القاهرة", "phone": "01050385065", "wa": "201050385065", "items": 63, "distinct": 51, "sections": ["الأكثر طلبًا", "كرواسون", "ميني بيتزا", "دونات", "مفن", "قهوة مثلجة", "عصائر", "دانش", "تيك أواي"], "style": "type-hero", "photos": 0, "trio": ["Iced Latte", "Mocha Frappe", "Nutella Croissant"]}
+{
+ "slug": "eden-bakery",
+ "name": "ايدن بيكري",
+ "cuisine": "بيتزا ومأكولات إيطالية",
+ "city": "القاهرة",
+ "phone": "01050385065",
+ "items": 68,
+ "sections": 8,
+ "cats": {
+  "bakery": 10,
+  "coffee": 15,
+  "pizza": 3,
+  "appetizer": 16,
+  "soda": 24
+ }
+}
