@@ -1,1 +1,27 @@
-{"name": "ابو صلاح", "cuisine": "مشويات", "city": "سوهاج", "phone": "01210089171", "wa": "201210089171", "items": 77, "distinct": 77, "sections": ["الشوربة", "السلطات", "المقبلات", "الساندوتشات", "المشويات", "الطيور", "الطواجن", "الاطباق الرئيسية", "الاطباق الجانبية"], "style": "type-hero", "photos": 0, "trio": ["ريش", "ساندوتش كباب", "طاجن لحم بالبصل"]}
+{
+ "slug": "abu-salah",
+ "name": "ابو صلاح",
+ "cuisine": "مشويات ومأكولات شرقية",
+ "city": "سوهاج",
+ "phone": "01210089171",
+ "items": 82,
+ "sections": 8,
+ "cats": {
+  "sandwich": 6,
+  "coffee": 1,
+  "pasta": 1,
+  "breakfast": 1,
+  "kebab": 11,
+  "salad": 8,
+  "tagin": 7,
+  "kofta": 3,
+  "juice": 4,
+  "rice": 4,
+  "liver": 7,
+  "appetizer": 3,
+  "tea": 2,
+  "soda": 5,
+  "hawawshi": 1,
+  "grill": 18
+ }
+}
