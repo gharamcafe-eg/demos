@@ -1,19 +1,17 @@
 {
+ "slug": "mshwyat-alabasy-2",
  "name": "مشويات العباسي",
- "cuisine": "مطعم",
+ "cuisine": "مشويات ومأكولات شرقية",
  "city": "الإسكندرية",
- "phone": "01221037186",
- "wa": "201221037186",
- "items": 20,
- "distinct": 20,
- "sections": [
-  "المنيو"
- ],
- "style": "type-hero",
- "photos": 7,
- "trio": [
-  "ريش ضاني",
-  "فيليه دجاج",
-  "ريش بتلو"
- ]
+ "phone": "201221037186",
+ "items": 34,
+ "sections": 1,
+ "cats": {
+  "chicken": 5,
+  "kebab": 6,
+  "kofta": 3,
+  "liver": 1,
+  "appetizer": 16,
+  "grill": 3
+ }
 }

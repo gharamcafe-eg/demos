@@ -1,24 +1,21 @@
 {
+ "slug": "maweyat-el-khediwi",
  "name": "مشويات الخديوي",
- "cuisine": "مطعم",
- "city": "الإسكندرية",
+ "cuisine": "مشويات ومأكولات شرقية",
+ "city": "",
  "phone": "201221247619",
- "wa": "201221247619",
  "items": 46,
- "distinct": 46,
- "sections": [
-  "المطبخ",
-  "مشويات",
-  "حواوشي",
-  "طيور",
-  "الساندوتشات",
-  "الوجبات"
- ],
- "style": "type-hero",
- "photos": 0,
- "trio": [
-  "كيلو ريش ضاني",
-  "دجاج محشي",
-  "مكرونة بالباشميل"
- ]
+ "sections": 6,
+ "cats": {
+  "sandwich": 2,
+  "chicken": 6,
+  "pasta": 2,
+  "kebab": 7,
+  "kofta": 5,
+  "rice": 4,
+  "liver": 3,
+  "appetizer": 7,
+  "hawawshi": 4,
+  "grill": 6
+ }
 }
