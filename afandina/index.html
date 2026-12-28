@@ -23,20 +23,11 @@ h1,h2,h3,.brand{font-family:'Cairo',system-ui,sans-serif}
 img{display:block;max-width:100%}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
-/* ---------- opening: veil + staggered hero lines ---------- */
-body{
-  --vIn:.75s; --vDelay:.05s; --vY:10px; --vEase:cubic-bezier(.16,1,.3,1);
-  --lift:.5s;
-  --t1:.30s; --d1:.60s; --t2:.90s; --d2:.30s; --t3:1.15s; --d3:.25s; --y:26px;
-}
-.veil{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:#0A0907;
-  transition:opacity var(--lift) var(--vEase),visibility var(--lift)}
-.veil span{font-family:'Amiri',serif;font-size:clamp(44px,9vw,76px);line-height:1.25;color:#FFFFFF;
-  opacity:0;transform:translateY(var(--vY));
-  animation:veilIn var(--vIn) var(--vEase) var(--vDelay) both}
-@keyframes veilIn{to{opacity:1;transform:none}}
-.veil.gone{opacity:0;visibility:hidden}
-@media(prefers-reduced-motion:reduce){.veil{display:none}}
+/* ---------- opening: fast lines cut the curtain open, then shatter into dashes ---------- */
+.intro{position:fixed;inset:0;z-index:200;overflow:hidden;background:transparent}
+.intro canvas{display:block;width:100%;height:100%}
+.intro.gone{display:none}
+@media(prefers-reduced-motion:reduce){.intro{display:none}}
 
 /* ---------- demo banner ---------- */
 .demo{position:relative;z-index:70;background:#171716;border-bottom:1px solid var(--line);
@@ -62,15 +53,15 @@ body{
 .hero h1{font-family:'Amiri',serif;font-size:clamp(46px,15vw,108px);font-weight:400;line-height:1.06;
   letter-spacing:0;text-wrap:balance}
 .hero p{margin-top:14px;color:rgba(247,244,238,.82);font-size:clamp(14px,4vw,17px);font-weight:500}
-.intro .hero h1{animation:up var(--d1) var(--vEase) var(--t1) both}
-.intro .hero p{animation:up var(--d2) var(--vEase) var(--t2) both}
-.intro .cue{animation:up var(--d3) var(--vEase) var(--t3) both}
+.go .hero h1{animation:up var(--d1) var(--vEase) var(--t1) both}
+.go .hero p{animation:up var(--d2) var(--vEase) var(--t2) both}
+.go .cue{animation:up var(--d3) var(--vEase) var(--t3) both}
 @keyframes up{from{opacity:0;transform:translateY(var(--y))}to{opacity:1;transform:none}}
 .cue{position:absolute;inset-inline-start:22px;bottom:calc(22px + env(safe-area-inset-bottom));z-index:3;
   display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.12em;color:rgba(247,244,238,.55);opacity:0}
 .cue i{display:block;width:56px;height:1px;background:rgba(247,244,238,.6);transform:scaleX(0);
   transform-origin:inline-start}
-.intro .cue i{animation:lineIn .7s var(--vEase) var(--t3) forwards}
+.go .cue i{animation:lineIn .7s var(--vEase) var(--t3) forwards}
 @keyframes lineIn{to{transform:scaleX(1)}}
 
 /* ---------- section chips ---------- */
@@ -108,8 +99,8 @@ main{max-width:1200px;margin:0 auto;padding:0 16px 40px}
   transition-delay:calc(var(--i,0) * 45ms)}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}
-  .hero>img{animation:none}.intro .hero h1,.intro .hero p,.intro .cue{animation:none;opacity:1;transform:none}
-  .intro .cue i{transform:none;animation:none}}
+  .hero>img{animation:none}.go .hero h1,.go .hero p,.go .cue{animation:none;opacity:1;transform:none}
+  .go .cue i{transform:none;animation:none}}
 
 /* ---------- footer ---------- */
 footer{border-top:1px solid var(--line);padding:34px 22px calc(44px + env(safe-area-inset-bottom));
@@ -139,10 +130,56 @@ footer b{display:block;font-family:'Cairo';font-size:15px;color:var(--ink);margi
   padding:16px 22px;border-radius:999px;background:var(--gold);color:#171205;font-weight:700;font-size:16px;
   text-decoration:none;box-shadow:0 10px 30px rgba(217,180,106,.18)}
 .order:active{transform:scale(.985)}
+
+/* ---------- order form ---------- */
+.of{position:fixed;inset:0;z-index:300;display:none;align-items:flex-end;justify-content:center;
+  background:rgba(6,6,7,.74);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.of.open{display:flex}
+.ofBox{width:100%;max-width:520px;background:var(--surface);border:1px solid var(--line);
+  border-radius:22px 22px 0 0;padding:18px 18px calc(16px + env(safe-area-inset-bottom));
+  max-height:92svh;overflow-y:auto;animation:ofIn .3s cubic-bezier(.16,1,.3,1)}
+@keyframes ofIn{from{transform:translateY(26px)}to{transform:none}}
+.ofTop{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.ofTop b{font-family:'Cairo';font-size:18px;font-weight:700}
+.ofX{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.06);display:grid;place-items:center;
+  font-size:19px;line-height:1;color:var(--dim)}
+.f{margin-bottom:11px}
+.f label{display:block;font-size:12.5px;color:var(--dim);margin-bottom:6px}
+.f input,.f textarea{width:100%;background:#0E0E10;border:1px solid var(--line);border-radius:14px;
+  padding:13px 14px;color:var(--ink);font:inherit;font-size:15px;outline:none}
+.f input:focus,.f textarea:focus{border-color:rgba(217,180,106,.55)}
+.f textarea{min-height:72px;resize:none;line-height:1.6}
+.f.err input,.f.err textarea{border-color:#E06A5A}
+.f em{display:none;color:#E06A5A;font-style:normal;font-size:12px;margin-top:6px}
+.f.err em{display:block}
+.ofSend{width:100%;padding:16px;border-radius:999px;background:var(--gold);color:#171205;
+  font-weight:700;font-size:16px;margin-top:6px}
+.ofSend:active{transform:scale(.985)}
+
+/* ===== LEGACY opening (grid + tiles) kept for revert, not used =====
+/* ---------- opening: thin lines sweep in fast, hold, then the layer breaks apart piece by piece ---------- * /
+.intro{position:fixed;inset:0;z-index:200;overflow:hidden;background:transparent}
+.tiles{position:absolute;inset:0;z-index:1;direction:ltr;display:grid;
+  grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(8,1fr)}
+.tile{position:relative;overflow:hidden;background:#0A0907;will-change:transform,opacity}
+.tile .tin{position:absolute;left:calc(var(--cx,0) * -100%);top:calc(var(--cy,0) * -100%);
+  width:600%;height:800%}
+.lines{position:absolute;inset:0}
+.lines.full{position:absolute;inset:0;z-index:9;pointer-events:none}
+.line{position:absolute;will-change:transform,opacity;background:#fff;opacity:0}
+.line.h{height:2px;left:0;width:100%;box-shadow:0 0 10px rgba(255,255,255,.62),0 0 30px rgba(255,255,255,.26)}
+.line.v{width:2px;top:0;height:100%;box-shadow:0 0 10px rgba(255,255,255,.62),0 0 30px rgba(255,255,255,.26)}
+.frag{position:absolute;background:#fff;
+  box-shadow:0 0 10px rgba(255,255,255,.6),0 0 26px rgba(255,255,255,.22)}
+.frag.h{height:2px;left:0;width:100%}
+.frag.v{width:2px;top:0;height:100%}
+.intro.gone{display:none}
+@media(prefers-reduced-motion:reduce){.intro{display:none}}
+/* ===== end legacy ===== */
 </style>
 </head>
 <body>
-<div class="veil" id="veil" aria-hidden="true"><span>مطعم افندينا</span></div>
+<div class="intro" id="intro" aria-hidden="true"><canvas id="cv"></canvas></div>
 <div class="demo">نسخة تجريبية · صفحة عرض للمنيو</div>
 
 <header class="top" id="top"><span class="brand">مطعم افندينا</span></header>
@@ -175,36 +212,346 @@ footer b{display:block;font-family:'Cairo';font-size:15px;color:var(--ink);margi
     <div class="dPrice"><span id="dPrice"></span><em>ج.م</em></div>
     <p id="dDesc"></p>
   </div>
-  <div class="dBar"><a class="order" id="dOrder" href="#" target="_blank" rel="noopener">اطلب على واتساب</a></div>
+  <div class="dBar"><button class="order" id="dOrder">اطلب</button></div>
 </div>
 
+
+<div class="of" id="of" aria-hidden="true">
+  <div class="ofBox" role="dialog" aria-modal="true" aria-label="اطلب">
+    <div class="ofTop"><b>اطلب</b><button class="ofX" id="ofX" aria-label="قفل">×</button></div>
+    <div class="f" id="fName"><label for="oName">الاسم</label><input id="oName" type="text" autocomplete="name"><em>اكتب اسمك</em></div>
+    <div class="f" id="fPhone"><label for="oPhone">الموبايل</label><input id="oPhone" type="tel" inputmode="numeric" maxlength="11" autocomplete="tel"><em>رقم مصري 11 رقم يبدأ بـ 010 أو 011 أو 012 أو 015</em></div>
+    <div class="f" id="fAddr"><label for="oAddr">العنوان</label><input id="oAddr" type="text" autocomplete="street-address"></div>
+    <div class="f" id="fNote"><label for="oNote">الطلب / ملاحظات</label><textarea id="oNote"></textarea></div>
+    <button class="ofSend" id="ofSend">ابعت الطلب</button>
+  </div>
+</div>
 <script>
 (function(){
-  /* opening veil: lifts when the page is ready, never holds it hostage */
-  var veil = document.getElementById('veil');
-  if (veil) {
+  /* opening: thin lines sweep across a black screen, then the whole layer
+     breaks into tiles that fall away one by one, uncovering the real page */
+  var intro = document.getElementById('intro');
+  if (intro) {
+    /* opening: a handful of thin lines race across a black curtain. when a line
+       reaches the far edge it breaks into short dashes, head first: each dash
+       flies off and fades, and the strip the line occupied opens up behind it,
+       so the page shows through along that line's path. one line at a time. */
     var seen = false;
     try { seen = sessionStorage.getItem('veilSeen') === '1'; } catch (e) {}
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (seen || reduce) {
-      veil.parentNode.removeChild(veil);
+    var FREEZE = null, mfreeze = /[?&]t=([0-9.]+)/.exec(location.search);
+    if (mfreeze) FREEZE = parseFloat(mfreeze[1]);
+    if ((seen || reduce) && FREEZE === null) {
+      intro.parentNode.removeChild(intro);
+      document.documentElement.classList.add('go');
     } else {
-      try { sessionStorage.setItem('veilSeen', '1'); } catch (e) {}
-      var lifted = false;
-      var lift = function () {
-        if (lifted) return;
-        lifted = true;
-        document.documentElement.classList.add('intro');
-        veil.classList.add('gone');
-        setTimeout(function () { if (veil.parentNode) veil.parentNode.removeChild(veil); }, 900);
+      if (FREEZE === null) { try { sessionStorage.setItem('veilSeen', '1'); } catch (e) {} }
+      var cv = document.getElementById('cv');
+      var ctx = cv.getContext('2d');
+      var W = 0, H = 0, DPR = Math.min(window.devicePixelRatio || 1, 2);
+      var seed = 20261228;
+      var rnd = function () {
+        seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+        var t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+        t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+        return ((t ^ t >>> 14) >>> 0) / 4294967296;
       };
-      var cs = getComputedStyle(document.body);
-      var settle = (parseFloat(cs.getPropertyValue('--vIn')) || 0.75) +
-                    (parseFloat(cs.getPropertyValue('--vDelay')) || 0.05);
-      setTimeout(lift, Math.round(settle * 1000) + 250);
-      setTimeout(lift, 1500);
+      var FLY = 0.18, END = 1.00;
+      var bands = [];
+
+      var build = function () {
+        W = cv.clientWidth || window.innerWidth;
+        H = cv.clientHeight || window.innerHeight;
+        cv.width = Math.round(W * DPR);
+        cv.height = Math.round(H * DPR);
+        ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+        bands = [];
+        var wts = [0.9, 1.15, 0.95, 1.25, 0.8, 1.1, 0.85], tot = 0, i;
+        for (i = 0; i < wts.length; i++) tot += wts[i];
+        var acc = 0;
+        seed = 20261228;
+        for (i = 0; i < wts.length; i++) {
+          var bh = H * wts[i] / tot;
+          var b = {
+            y0: acc, y1: acc + bh, cy: acc + bh / 2, h: bh,
+            thick: 2 + (i % 2),
+            dur: 0.22 + (i % 3) * 0.025,
+            delay: 0.05,
+            dir: i % 2 ? -1 : 1,
+            gold: i % 3 === 2,
+            dashes: []
+          };
+          acc += bh;
+          var sPos = 0;
+          while (sPos < W) {
+            var len = 8 + rnd() * 12;
+            b.dashes.push({
+              s: sPos, len: Math.min(len, W - sPos),
+              vx: (rnd() * 2 - 1) * 120,
+              vy: (rnd() * 2 - 1) * 90,
+              rot: (rnd() * 2 - 1) * 0.4
+            });
+            sPos += len + 9 + rnd() * 15;
+          }
+          bands.push(b);
+        }
+        /* reveal order is scattered, so the screen opens in strips all over,
+           not in one sweep from one corner */
+        var order = [3, 0, 5, 1, 6, 2, 4];
+        for (i = 0; i < order.length; i++) {
+          bands[order[i]].delay = 0.05 + i * 0.075;
+        }
+      };
+      build();
+      window.addEventListener('resize', function () { if (FREEZE === null) build(); });
+
+      var clamp01 = function (v) { return v < 0 ? 0 : (v > 1 ? 1 : v); };
+
+      var frame = function (T) {
+        var i, b, p, q;
+        ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+        ctx.clearRect(0, 0, W, H);
+        ctx.fillStyle = '#0A0907';
+        ctx.fillRect(0, 0, W, H);
+
+        /* the strip a line occupied opens behind its own break-up */
+        ctx.globalCompositeOperation = 'destination-out';
+        for (i = 0; i < bands.length; i++) {
+          b = bands[i];
+          if (T < b.delay + b.dur) continue;
+          ctx.fillRect(0, b.y0, W, b.h);
+        }
+        ctx.globalCompositeOperation = 'source-over';
+
+        for (i = 0; i < bands.length; i++) {
+          b = bands[i];
+          if (T < b.delay) continue;
+          var tc = b.delay + b.dur;
+          var col = b.gold ? '217,180,106' : '255,255,255';
+          if (T < tc) {
+            p = clamp01((T - b.delay) / b.dur);
+            var sHead = W * p;
+            ctx.save();
+            ctx.lineCap = 'round';
+            ctx.strokeStyle = 'rgba(' + col + ',0.22)';
+            ctx.lineWidth = b.thick + 6;
+            ctx.beginPath();
+            if (b.dir > 0) { ctx.moveTo(0, b.cy); ctx.lineTo(sHead, b.cy); }
+            else { ctx.moveTo(W, b.cy); ctx.lineTo(W - sHead, b.cy); }
+            ctx.stroke();
+            ctx.strokeStyle = 'rgba(' + col + ',1)';
+            ctx.lineWidth = b.thick;
+            ctx.shadowColor = 'rgba(' + col + ',0.95)';
+            ctx.shadowBlur = 18;
+            ctx.beginPath();
+            if (b.dir > 0) { ctx.moveTo(0, b.cy); ctx.lineTo(sHead, b.cy); }
+            else { ctx.moveTo(W, b.cy); ctx.lineTo(W - sHead, b.cy); }
+            ctx.stroke();
+            ctx.restore();
+          } else {
+            for (var j = 0; j < b.dashes.length; j++) {
+              var d = b.dashes[j];
+              var tk = tc + (1 - (d.s + d.len) / W) * 0.13;
+              var bx = b.dir > 0 ? d.s : W - d.s - d.len;
+              var age = T - tk;
+              if (age < 0) {
+                ctx.fillStyle = 'rgba(' + col + ',0.95)';
+                ctx.fillRect(bx, b.cy - b.thick / 2, d.len, b.thick);
+              } else if (age < FLY) {
+                var a = 1 - age / FLY;
+                var dx = bx + d.vx * age * (b.dir > 0 ? 1 : -1);
+                var dy = b.cy + d.vy * age;
+                ctx.save();
+                ctx.globalAlpha = a * 0.95;
+                ctx.fillStyle = 'rgb(' + col + ')';
+                ctx.translate(dx + d.len / 2, dy);
+                ctx.rotate(d.rot * (age / FLY));
+                ctx.fillRect(-d.len / 2, -b.thick / 2, d.len, b.thick);
+                ctx.restore();
+              }
+            }
+          }
+        }
+      };
+
+      var done = false;
+      var finish = function () {
+        if (done) return;
+        done = true;
+        document.documentElement.classList.add('go');
+        intro.classList.add('gone');
+        if (intro.parentNode) intro.parentNode.removeChild(intro);
+      };
+
+      if (FREEZE !== null) {
+        frame(FREEZE);
+        if (FREEZE >= END) finish();
+      } else {
+        var t0 = null;
+        var tick = function (ts) {
+          if (t0 === null) t0 = ts;
+          var T = (ts - t0) / 1000;
+          frame(T);
+          if (T < END) requestAnimationFrame(tick); else finish();
+        };
+        frame(0);
+        requestAnimationFrame(tick);
+        setTimeout(function () { finish(); }, END * 1000 + 300);
+      }
     }
   }
+  /* ===== LEGACY opening JS (grid + tiles) kept for revert, not executed =====
+  var intro = document.getElementById('intro');
+  if (intro) {
+    /* opening: thin lines sweep in fast, hold, then the layer breaks apart piece by piece.
+       driven by one rAF clock so a captured frame is exactly what a visitor sees. * /
+    var seen = false;
+    try { seen = sessionStorage.getItem('veilSeen') === '1'; } catch (e) {}
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var FREEZE = null, mfreeze = /[?&]t=([0-9.]+)/.exec(location.search);
+    if (mfreeze) FREEZE = parseFloat(mfreeze[1]);
+    if ((seen || reduce) && FREEZE === null) {
+      intro.parentNode.removeChild(intro);
+      document.documentElement.classList.add('go');
+    } else {
+      if (FREEZE === null) { try { sessionStorage.setItem('veilSeen', '1'); } catch (e) {} }
+      var COLS = 6, ROWS = 8;
+      var seed = 20261228;
+      var rnd = function () {
+        seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+        var t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+        t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+        return ((t ^ t >>> 14) >>> 0) / 4294967296;
+      };
+      var bez = function (x1, y1, x2, y2) {
+        return function (x) {
+          if (x <= 0) return 0;
+          if (x >= 1) return 1;
+          var t = x, i, xx, dx, d;
+          for (i = 0; i < 6; i++) {
+            xx = 3 * (1 - t) * (1 - t) * t * x1 + 3 * (1 - t) * t * t * x2 + t * t * t;
+            dx = xx - x;
+            if (Math.abs(dx) < 0.0008) break;
+            d = 3 * (1 - t) * (1 - t) * x1 + 6 * (1 - t) * t * (x2 - x1) + 3 * t * t * (1 - x2);
+            if (Math.abs(d) < 0.0001) break;
+            t -= dx / d;
+          }
+          return 3 * (1 - t) * (1 - t) * t * y1 + 3 * (1 - t) * t * t * y2 + t * t * t;
+        };
+      };
+      var easeLine = bez(0.1, 0.9, 0.2, 1);
+      var easeTile = bez(0.55, 0, 0.9, 0.45);
+      var clamp01 = function (v) { return v < 0 ? 0 : (v > 1 ? 1 : v); };
+
+      var LDUR = 0.15, SHATTER = 0.60, TDUR = 0.38, END = 1.50;
+      var plan = [], i;
+      var hs = [9, 22, 37, 51, 68, 84], vs = [7, 19, 34, 49, 65, 82];
+      for (i = 0; i < 6; i++) {
+        plan.push({k: 'h', p: hs[i], d: 0.050 + i * 0.037,
+                   o: i % 3 === 2 ? 0.9 : 1, c: i % 3 === 2 ? '#D9B46A' : '#FFFFFF'});
+      }
+      for (i = 0; i < 6; i++) {
+        plan.push({k: 'v', p: vs[i], d: 0.068 + i * 0.037,
+                   o: i % 3 === 2 ? 0.9 : 1, c: i % 3 === 2 ? '#D9B46A' : '#FFFFFF'});
+      }
+
+      var tiles = document.getElementById('tiles');
+      var frag = document.createDocumentFragment();
+      var tileEls = [], fragEls = [];
+      for (var r = 0; r < ROWS; r++) {
+        for (var c = 0; c < COLS; c++) {
+          var tl = document.createElement('div');
+          tl.className = 'tile';
+          tl.style.setProperty('--cx', c);
+          tl.style.setProperty('--cy', r);
+          tl.__d = SHATTER + rnd() * 0.30;
+          var inner = document.createElement('div');
+          inner.className = 'tin';
+          var lines = document.createElement('div');
+          lines.className = 'lines';
+          for (var j = 0; j < plan.length; j++) {
+            var L = plan[j], el = document.createElement('div');
+            el.className = 'frag ' + L.k;
+            if (L.k === 'h') el.style.top = L.p + '%'; else el.style.left = L.p + '%';
+            el.style.opacity = 0;
+            el.style.background = L.c;
+            el.__o = L.o;
+            lines.appendChild(el);
+            fragEls.push(el);
+          }
+          inner.appendChild(lines);
+          tl.appendChild(inner);
+          frag.appendChild(tl);
+          tileEls.push(tl);
+        }
+      }
+      tiles.appendChild(frag);
+
+      var full = document.getElementById('fulllines');
+      var lineEls = [];
+      for (var q = 0; q < plan.length; q++) {
+        var Lf = plan[q], fe = document.createElement('div');
+        fe.className = 'line ' + Lf.k;
+        if (Lf.k === 'h') fe.style.top = Lf.p + '%'; else fe.style.left = Lf.p + '%';
+        fe.style.background = Lf.c;
+        fe.__d = Lf.d; fe.__o = Lf.o; fe.__k = Lf.k;
+        full.appendChild(fe);
+        lineEls.push(fe);
+      }
+
+      var done = false;
+      var finish = function () {
+        if (done) return;
+        done = true;
+        document.documentElement.classList.add('go');
+        intro.classList.add('gone');
+        if (intro.parentNode) intro.parentNode.removeChild(intro);
+      };
+
+      var frame = function (T) {
+        var n, e, p;
+        for (n = 0; n < lineEls.length; n++) {
+          var le = lineEls[n];
+          p = clamp01((T - le.__d) / LDUR);
+          e = easeLine(p);
+          le.style.opacity = p <= 0 ? 0 : (p < 0.2 ? (le.__o * (p / 0.2)).toFixed(3) : le.__o);
+          le.style.transform = le.__k === 'h'
+            ? 'translateX(' + (-101 * (1 - e)).toFixed(2) + '%)'
+            : 'translateY(' + (-101 * (1 - e)).toFixed(2) + '%)';
+        }
+        if (full) full.style.opacity = T < SHATTER ? 1 : 0;
+        for (n = 0; n < fragEls.length; n++) {
+          fragEls[n].style.opacity = T < SHATTER ? 0 : fragEls[n].__o;
+        }
+        for (n = 0; n < tileEls.length; n++) {
+          var te = tileEls[n];
+          p = clamp01((T - te.__d) / TDUR);
+          e = easeTile(p);
+          te.style.transform = 'translateY(' + (13 * e).toFixed(2) + 'vh) scale(' + (1 - 0.06 * e).toFixed(3) + ')';
+          te.style.opacity = (1 - e).toFixed(3);
+        }
+      };
+
+      if (FREEZE !== null) {
+        frame(FREEZE);
+        if (FREEZE >= END) finish();
+      } else {
+        var t0 = null;
+        var tick = function (ts) {
+          if (t0 === null) t0 = ts;
+          var T = (ts - t0) / 1000;
+          frame(T);
+          if (T < END) requestAnimationFrame(tick); else finish();
+        };
+        frame(0);
+        requestAnimationFrame(tick);
+        /* hard stop: the curtain can never outlive its 1.5s, whatever the frame clock does * /
+        setTimeout(function () { frame(END); finish(); }, END * 1000 + 250);
+      }
+    }
+  }
+
+  ===== end legacy ===== */
   var DATA = {"items": [{"id": 0, "name": "اسبيشال", "desc": "", "price": "7", "sec": "كشري", "img": "../img/rice/29177219.jpg"}, {"id": 1, "name": "عالمي", "desc": "", "price": "8", "sec": "كشري", "img": "../img/rice/32986473.jpg"}, {"id": 2, "name": "شبح", "desc": "", "price": "10", "sec": "كشري", "img": "../img/rice/33776459.jpg"}, {"id": 3, "name": "مخصوص", "desc": "", "price": "12", "sec": "كشري", "img": "../img/rice/35540044.jpg"}, {"id": 4, "name": "أفندينا", "desc": "", "price": "15", "sec": "كشري", "img": "../img/rice/37121072.jpg"}, {"id": 5, "name": "جامبو", "desc": "", "price": "20", "sec": "كشري", "img": "../img/rice/38412298.jpg"}, {"id": 6, "name": "مكرونة باللحمة", "desc": "", "price": "13", "sec": "طواجن", "img": "../img/pasta/36841077.jpg"}, {"id": 7, "name": "مكرونة بالكبدة", "desc": "", "price": "13", "sec": "طواجن", "img": "../img/pasta/37389058.jpg"}, {"id": 8, "name": "مكرونة بالفراخ", "desc": "", "price": "15", "sec": "طواجن", "img": "../img/pasta/4039704.jpg"}, {"id": 9, "name": "كيلو كفتة", "desc": "", "price": "من 45 لـ 160", "sec": "المشويات", "img": "../img/kofta/37550973.jpg"}, {"id": 10, "name": "فرخة شيش", "desc": "", "price": "من 60 لـ 110", "sec": "المشويات", "img": "../img/kebab/18330996.jpg"}, {"id": 11, "name": "فرخة تكا", "desc": "", "price": "من 60 لـ 110", "sec": "المشويات", "img": "../img/grill/33233599.jpg"}, {"id": 12, "name": "فرخة مشوية على الفحم", "desc": "", "price": "من 60 لـ 110", "sec": "المشويات", "img": "../img/grill/33691829.jpg"}, {"id": 13, "name": "برجر سادة", "desc": "", "price": "15", "sec": "ساندوتشات", "img": "../img/burger/12325035.jpg"}, {"id": 14, "name": "برجر بالبيض", "desc": "", "price": "17", "sec": "ساندوتشات", "img": "../img/burger/15029514.jpg"}, {"id": 15, "name": "برجر بالجبنة", "desc": "", "price": "17", "sec": "ساندوتشات", "img": "../img/burger/15476360.jpg"}, {"id": 16, "name": "برجر بالبيض والجبنة", "desc": "", "price": "20", "sec": "ساندوتشات", "img": "../img/burger/16148038.jpg"}, {"id": 17, "name": "هوت دوج", "desc": "", "price": "20", "sec": "ساندوتشات", "img": "../img/sandwich/37417625.jpg"}, {"id": 18, "name": "حواوشي", "desc": "", "price": "15", "sec": "ساندوتشات", "img": "../img/hawawshi/34106240.jpg"}, {"id": 19, "name": "كفتة", "desc": "", "price": "15", "sec": "ساندوتشات", "img": "../img/kofta/37941216.jpg"}, {"id": 20, "name": "فراخ بانيه", "desc": "", "price": "22", "sec": "ساندوتشات", "img": "../img/chicken/37538485.jpg"}, {"id": 21, "name": "شيش طاووق", "desc": "", "price": "22", "sec": "ساندوتشات", "img": "../img/kebab/18877581.jpg"}, {"id": 22, "name": "1/2 كيلو كفتة", "desc": "", "price": "85", "sec": "الوجبات", "img": "../img/kofta/38934831.jpg"}, {"id": 23, "name": "1/4 كيلو كفتة", "desc": "", "price": "45", "sec": "الوجبات", "img": "../img/kofta/5419329.jpg"}, {"id": 24, "name": "1/2 فرخة شيش", "desc": "", "price": "60", "sec": "الوجبات", "img": "../img/kebab/19120311.jpg"}, {"id": 25, "name": "1/4 فرخة شيش", "desc": "", "price": "30", "sec": "الوجبات", "img": "../img/kebab/20258772.jpg"}, {"id": 26, "name": "1/2 فرخة مشوية على الفحم", "desc": "", "price": "60", "sec": "الوجبات", "img": "../img/grill/34422177.jpg"}, {"id": 27, "name": "1/4 فرخة مشوية على الفحم ورك", "desc": "", "price": "30", "sec": "الوجبات", "img": "../img/grill/34434635.jpg"}, {"id": 28, "name": "1/4 فرخة مشوية على الفحم صدر", "desc": "", "price": "35", "sec": "الوجبات", "img": "../img/grill/34574561.jpg"}, {"id": 29, "name": "1/2 فرخة تكا", "desc": "", "price": "60", "sec": "الوجبات", "img": "../img/appetizer/9134588.jpg"}, {"id": 30, "name": "1/4 فرخة تكا", "desc": "", "price": "30", "sec": "الوجبات", "img": "../img/appetizer/9650081.jpg"}]};
   var PHONE = "201226045103";
   var byId = {};
@@ -252,8 +599,7 @@ footer b{display:block;font-family:'Cairo';font-size:15px;color:var(--ink);margi
     dName.textContent = it.name;
     dPrice.textContent = it.price;
     dDesc.textContent = it.desc;
-    dOrder.href = 'https://wa.me/' + PHONE + '?text=' +
-      encodeURIComponent('عايز أطلب من منيو مطعم افندينا: ' + it.name + ' — ' + it.price + ' جنيه');
+    dOrder.__item = it.name + ' — ' + it.price + ' جنيه';
   }
   function open(id, push){
     var it = byId[id]; if(!it) return;
@@ -279,6 +625,45 @@ footer b{display:block;font-family:'Cairo';font-size:15px;color:var(--ink);margi
     var m = location.hash.match(/^#\/i\/(\d+)$/);
     if(m){ open(+m[1], false); }
     else if(openId !== null){ close(false); }
+  });
+
+  /* order form: builds a whatsapp message to the restaurant, nothing is stored or sent */
+  var of = document.getElementById('of'), ofX = document.getElementById('ofX'),
+      fName = document.getElementById('fName'), fPhone = document.getElementById('fPhone'),
+      oName = document.getElementById('oName'), oPhone = document.getElementById('oPhone'),
+      oAddr = document.getElementById('oAddr'), oNote = document.getElementById('oNote');
+  var validPhone = function (v) { return /^01[0125][0-9]{8}$/.test(v); };
+  function openOrder(pre){
+    oNote.value = pre || '';
+    fName.classList.remove('err'); fPhone.classList.remove('err');
+    of.classList.add('open'); of.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeOrder(){
+    of.classList.remove('open'); of.setAttribute('aria-hidden','true');
+    document.body.style.overflow = openId !== null ? 'hidden' : '';
+  }
+  dOrder.addEventListener('click', function(){ openOrder(dOrder.__item || ''); });
+  ofX.addEventListener('click', closeOrder);
+  of.addEventListener('click', function(e){ if(e.target === of) closeOrder(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && of.classList.contains('open')) closeOrder();
+  });
+  oPhone.addEventListener('input', function(){
+    oPhone.value = oPhone.value.replace(/[^0-9]/g, '').slice(0, 11);
+    fPhone.classList.remove('err');
+  });
+  oName.addEventListener('input', function(){ fName.classList.remove('err'); });
+  document.getElementById('ofSend').addEventListener('click', function(){
+    var name = oName.value.trim(), phone = oPhone.value.replace(/[^0-9]/g, ''),
+        addr = oAddr.value.trim(), note = oNote.value.trim(), ok = true;
+    fName.classList.toggle('err', !name); if(!name) ok = false;
+    fPhone.classList.toggle('err', !validPhone(phone)); if(!validPhone(phone)) ok = false;
+    if(!ok){ (name ? oPhone : oName).focus(); return; }
+    var lines = ['طلب من منيو مطعم افندينا', '', 'الاسم: ' + name, 'الموبايل: ' + phone];
+    if(addr) lines.push('العنوان: ' + addr);
+    if(note) lines.push('الطلب: ' + note);
+    window.open('https://wa.me/' + PHONE + '?text=' + encodeURIComponent(lines.join('\n')), '_blank');
   });
   var m0 = location.hash.match(/^#\/i\/(\d+)$/);
   if(m0){ open(+m0[1], false); }
