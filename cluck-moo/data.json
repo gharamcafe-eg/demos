@@ -1,1 +1,24 @@
-{"name": "Cluck&Moo", "cuisine": "همبرغر ودجاج", "city": "المنصورة", "phone": "01055112323", "wa": "201055112323", "items": 64, "distinct": 64, "sections": ["وجبات كلاك الفردية", "وجبات كلاك العائلية", "ساندوتشات كلاك المميزة", "الهوت دوج", "المقبلات", "الحلويات", "الإضافات", "المشروبات", "العروض"], "style": "type-hero", "photos": 0, "trio": ["قطعة برجر بيف", "كلاك أوبريشن - ٢١ بروست", "كلاك أوبريشن - ٢٠ ستربس"]}
+{
+ "slug": "cluck-moo",
+ "name": "Cluck&Moo",
+ "cuisine": "مطعم",
+ "city": "المنصورة",
+ "phone": "01055112323",
+ "items": 61,
+ "sections": 8,
+ "cats": {
+  "sandwich": 6,
+  "bakery": 1,
+  "dessert": 5,
+  "chicken": 4,
+  "kebab": 7,
+  "salad": 2,
+  "burger": 1,
+  "juice": 6,
+  "rice": 2,
+  "appetizer": 15,
+  "tea": 1,
+  "soda": 8,
+  "crepe": 3
+ }
+}

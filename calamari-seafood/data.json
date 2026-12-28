@@ -1,1 +1,23 @@
-{"name": "كالماري سي فود", "cuisine": "أسماك", "city": "السويس", "phone": "01271200995", "wa": "201271200995", "items": 76, "distinct": 76, "sections": ["الشوربة", "السلطات", "الساندوتشات", "الوجبات", "الاطباق", "الطلبات", "الارز والمكرونة"], "style": "type-hero", "photos": 0, "trio": ["وجبة سمك بلطي", "طاجن بطارخ", "مكرونة جمبري ميكس جبن روقان"]}
+{
+ "slug": "calamari-seafood",
+ "name": "كالماري سي فود",
+ "cuisine": "مطعم",
+ "city": "السويس",
+ "phone": "01271200995",
+ "items": 76,
+ "sections": 7,
+ "cats": {
+  "sandwich": 17,
+  "fish": 5,
+  "soup": 1,
+  "pasta": 2,
+  "breakfast": 4,
+  "salad": 10,
+  "tagin": 5,
+  "juice": 1,
+  "shrimp": 18,
+  "rice": 1,
+  "appetizer": 10,
+  "grill": 2
+ }
+}

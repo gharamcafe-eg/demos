@@ -2,196 +2,672 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cluck&Moo — المنيو والأسعار</title>
-<meta name="description" content="منيو Cluck&Moo بأسعاره — همبرغر ودجاج في المنصورة.">
-<meta name="theme-color" content="#0B0908">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cluck&Moo — المنيو</title>
+<meta name="description" content="منيو Cluck&Moo — مطعم في المنصورة.">
+<meta name="theme-color" content="#0A0A0B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#0B0908;--ink:#F6EFE4;--dim:#A2957F;--gold:#C9A227;--line:rgba(246,239,228,.10)}
-html{scroll-behavior:smooth;background:var(--bg);scrollbar-width:none;-ms-overflow-style:none;overflow-x:hidden}
-html::-webkit-scrollbar{display:none;width:0}
-html::-webkit-scrollbar-thumb{background:transparent}
-html::-webkit-scrollbar-track{background:transparent}
-body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:270px}
-h1,h2,h3,.brand{font-family:'Cairo',sans-serif}
-
-/* ---------------- DEMO NOTE (never removed) ---------------- */
-.demoNote{position:sticky;top:0;z-index:60;background:#C9A227;color:#1A1204;font-family:'Tajawal',system-ui,sans-serif;font-size:13px;font-weight:500;line-height:1.55;padding:9px 16px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.35)}
-.demoNote b{font-family:'Cairo',sans-serif;font-weight:900}
-
-/* ---------------- PHOTO BAND ---------------- */
-.band{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px}
-.band img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;background:#151110}
-.band.one{grid-template-columns:1fr}
-.band.one img{aspect-ratio:16/10;border-radius:10px}
-.band.two{grid-template-columns:repeat(2,1fr)}
-
-/* ---------------- HERO : type only ---------------- */
-.hero{position:relative;min-height:100svh;display:flex;align-items:stretch;padding:30px 20px 132px;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 460px at 50% 34%,rgba(201,162,39,.10),transparent 70%);pointer-events:none}
-.hero-in{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;text-align:center;max-width:760px;margin-inline:auto;gap:10px}
-.hero.alt .hero-in{align-items:center;text-align:center}
-.hero.alt .rule{margin-inline:auto}
-.hero.alt .cue{align-self:center}
-.hero.long h1{font-size:clamp(30px,9.2vw,62px);line-height:1.12}
-.hero.long .trio li{padding:8px 12px}
-.hero.long .tn{font-size:13.5px}
-.hero.long .tp{font-size:16px}
-/* ---- nophoto mode: typography is the hero ---- */
-.hero.nophoto{background:radial-gradient(760px 520px at 50% 16%,rgba(255,255,255,.05),transparent 70%),repeating-linear-gradient(135deg,rgba(246,239,228,.028) 0 1px,transparent 1px 26px)}
-.hero.nophoto .hbg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.15;filter:saturate(.7);z-index:1}
-.hero.nophoto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,.60) 55%,rgba(0,0,0,.88) 100%);z-index:1}
-.hero.nophoto .hero-in{position:relative;z-index:2}
-.hero.nophoto h1{font-size:clamp(44px,13.5vw,92px);letter-spacing:1px}
-.hero.nophoto .kicker{letter-spacing:.52em}
-.hero.nophoto .trio li{background:rgba(0,0,0,.28);border-color:rgba(246,239,228,.15)}
-main .sec:nth-of-type(3n+2) h2{color:var(--acc2)}
-main .sec:nth-of-type(3n) h2{color:#E7D9A8}
-main .sec:nth-of-type(2n) h2::after{background:linear-gradient(90deg,var(--line),rgba(246,239,228,.02))}
-.corner{position:absolute;top:22px;inset-inline-start:22px;width:26px;height:26px;border-top:1px solid rgba(201,162,39,.55);border-inline-start:1px solid rgba(201,162,39,.55);pointer-events:none}
-.kicker{font-size:11.5px;letter-spacing:.34em;color:var(--gold)}
-h1{font-weight:800;font-size:clamp(38px,11.4vw,80px);line-height:1.1;letter-spacing:.4px;display:flex;flex-direction:column;gap:2px}
-h1 span{display:block}
-.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);width:0;margin:6px 0;animation:grow 1.3s .3s cubic-bezier(.2,.7,.2,1) forwards}
-@keyframes grow{to{width:min(220px,60vw)}}
-.sub{color:var(--dim);font-size:15px;font-weight:400}
-.sub b{color:var(--ink);font-weight:500}
-.trio{list-style:none;margin-top:0;display:flex;flex-direction:column;gap:9px;width:100%;max-width:420px}
-.trio li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:12px;padding:11px 14px;background:rgba(246,239,228,.02)}
-.tn{font-size:14.5px;font-weight:500;text-align:start}
-.tp{flex:0 0 auto;font-family:'Cairo';font-size:18px;font-weight:800;color:var(--ink);display:flex;align-items:baseline;gap:4px}
-.tp em{font-style:normal;font-family:'Tajawal';font-size:12px;font-weight:500;color:var(--gold)}
-.tp.range{flex-direction:column;align-items:flex-start;gap:2px}
-.tp.range .fr{font-family:'Tajawal';font-size:11px;font-weight:500;color:var(--gold);letter-spacing:.02em;unicode-bidi:plaintext}
-.tp .pn{display:flex;align-items:baseline;gap:4px;font-family:'Cairo';font-weight:800;unicode-bidi:plaintext}
-#cue,.cue{margin-top:0;display:flex;flex-direction:column;align-items:center}
-.cue i{width:9px;height:9px;border-right:1.6px solid var(--gold);border-bottom:1.6px solid var(--gold);transform:rotate(45deg);animation:drop 1.9s ease-in-out infinite}
-@keyframes drop{0%,100%{transform:translateY(0) rotate(45deg);opacity:.5}50%{transform:translateY(6px) rotate(45deg);opacity:1}}
-
-/* ---------------- MENU ---------------- */
-.topbar{position:sticky;top:var(--bh,40px);z-index:20;background:rgba(11,9,8,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.topbar .in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 18px;width:min(880px,100%);margin-inline:auto}
-.brand{font-size:16px;font-weight:800}
-.count{font-size:12.5px;color:var(--dim)}
-nav.rail{display:flex;gap:9px;overflow-x:auto;padding:0 18px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch;width:min(880px,100%);margin-inline:auto}
-nav.rail::-webkit-scrollbar{display:none}
-nav.rail a{flex:0 0 auto;font-size:13px;color:var(--dim);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 13px;white-space:nowrap;transition:.25s}
-nav.rail a:hover,nav.rail a:active{color:var(--ink);border-color:rgba(201,162,39,.5)}
-main{width:min(880px,100%);margin-inline:auto;padding:26px 18px 60px}
-.sec{margin-bottom:36px;scroll-margin-top:120px}
-.sec h2{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;color:var(--gold);margin-bottom:12px}
-.sec h2 b{font-weight:800}
-.sec h2 em{font-style:normal;font-family:'Tajawal';font-size:11.5px;font-weight:500;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
-.sec h2::after{content:"";flex:1;min-width:20px;height:1px;background:var(--line)}
-ul{list-style:none}
-.it{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(246,239,228,.055);min-width:0}
-.txt{min-width:0}
-.txt h3{overflow-wrap:anywhere}
-.it:last-child{border-bottom:0}
-.it.pic{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:13px}
-.th{width:76px;height:76px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:#151110}
-.txt h3{font-size:18px;font-weight:600;line-height:1.4}
-.txt p{margin-top:4px;font-size:12.5px;color:var(--dim);font-weight:300;line-height:1.6;max-width:34ch}
-.pr{flex:0 0 auto;font-family:'Cairo';font-size:21px;font-weight:800;color:var(--ink);letter-spacing:-.2px;white-space:nowrap;display:flex;align-items:baseline;gap:5px}
-.pr em{font-style:normal;font-family:'Tajawal';font-size:12.5px;font-weight:500;color:var(--gold)}
-
-/* ---------------- CTA + FOOTER ---------------- */
-.cta{position:fixed;inset-inline:0;bottom:0;z-index:30;padding:10px 16px calc(44px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 62%,rgba(11,9,8,0));display:flex;flex-direction:column;align-items:center;gap:7px}
-.cta .waBar{display:flex;flex-direction:column;align-items:center;gap:1px;background:none!important;padding:0!important;border-radius:0!important;box-shadow:none!important;width:auto!important;max-width:none!important;text-decoration:none}
-.cta .waBar .q{font-family:'Tajawal';font-size:12.5px;font-weight:400;color:var(--dim)}
-.cta .waBar .c{font-family:'Tajawal';font-size:14px;font-weight:700;color:var(--gold);letter-spacing:.01em}
-.cta .waBar .c b{font-family:'Cairo';font-weight:800;color:var(--ink);letter-spacing:.03em}
-.cta a{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:420px;margin-inline:auto;background:var(--gold);color:#1A1204;text-decoration:none;font-family:'Cairo';font-weight:800;font-size:16px;padding:15px 18px;border-radius:14px}
-.cta a svg{width:20px;height:20px;flex:0 0 auto}
-footer{padding:0 18px 46px;text-align:center;color:var(--dim);font-size:12px;line-height:1.9}
-footer .ph{color:var(--ink);font-family:'Cairo';font-weight:700;font-size:15px;letter-spacing:.04em}
-
-/* ---------------- DESKTOP ---------------- */
-@media(min-width:900px){
-  .hero{min-height:auto;padding:28px 24px 130px}
-  .band{max-width:min(980px,100%);margin:0 auto}
-  .band img{aspect-ratio:16/9;max-height:230px}
-  .hero-in{max-width:820px}
-  h1{font-size:clamp(54px,6.4vw,92px);letter-spacing:.4px}
-  .rule{margin:8px 0}
-  .sub{font-size:16.5px}
-  .trio{flex-direction:row;max-width:none;gap:12px;margin-top:0;justify-content:center}
-  .trio li{flex:1 1 0;max-width:250px;flex-direction:column;align-items:flex-start;text-align:start;gap:8px;padding:14px 16px}
-  .tn{font-size:15px}
-  .tp{font-size:17px}
-  .cue{margin-top:0}
-  main{padding:34px 24px 60px}
-  .cta{padding:12px 24px calc(18px + env(safe-area-inset-bottom));background:rgba(11,9,8,.97);border-top:1px solid var(--line);backdrop-filter:blur(10px);flex-direction:row;justify-content:center;align-items:center;gap:18px}
-  .cta a{max-width:360px;margin:0}
-  .cta .waBar{align-items:flex-start}
-  body{padding-bottom:120px}
-  .topbar .in,nav.rail{width:min(980px,100%)}
-  main{width:min(980px,100%)}
-  .sec h2{font-size:16px}
-  .it{padding:15px 0}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{
+  --bg:#0A0A0B;--surface:#141416;--line:rgba(255,255,255,.07);
+  --ink:#F7F4EE;--dim:#9C978D;--gold:#D9B46A;--r:18px;
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
-<style>:root{--bg:#0B0908;--gold:#C9A227;--acc2:#E4C765}body{--tone:gold}.hero{padding-bottom:calc(var(--barh,150px) + 20px)}
-body{padding-bottom:calc(var(--barh,150px) + 100px)}
+html{background:var(--bg);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html::-webkit-scrollbar{width:0;height:0}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,-apple-system,sans-serif;
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.brand{font-family:'Cairo',system-ui,sans-serif}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+/* ---------- opening: fast lines cut the curtain open, then shatter into dashes ---------- */
+.intro{position:fixed;inset:0;z-index:200;overflow:hidden;background:transparent}
+.intro canvas{display:block;width:100%;height:100%}
+.intro.gone{display:none}
+@media(prefers-reduced-motion:reduce){.intro{display:none}}
+
+/* ---------- demo banner ---------- */
+.demo{position:relative;z-index:70;background:#171716;border-bottom:1px solid var(--line);
+  color:var(--gold);font-size:12.5px;letter-spacing:.02em;text-align:center;padding:9px 14px}
+
+/* ---------- top bar ---------- */
+.top{position:fixed;inset-inline:0;top:0;z-index:60;display:flex;align-items:center;justify-content:center;
+  height:54px;background:rgba(10,10,11,.72);backdrop-filter:saturate(180%) blur(18px);
+  -webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid transparent;
+  opacity:0;transform:translateY(-8px);transition:opacity .45s ease,transform .45s ease,border-color .45s}
+.top.on{opacity:1;transform:none;border-bottom-color:var(--line)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+
+/* ---------- hero ---------- */
+.hero{position:relative;height:94svh;min-height:520px;overflow:hidden;display:flex;align-items:flex-end}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transform:scale(1.06);animation:heroIn 1.6s cubic-bezier(.16,1,.3,1) forwards}
+@keyframes heroIn{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(10,10,11,.55) 0%,rgba(10,10,11,.15) 32%,rgba(10,10,11,.72) 74%,var(--bg) 100%)}
+.heroIn{position:relative;z-index:2;width:100%;max-width:1200px;margin:0 auto;
+  padding:0 22px calc(34px + env(safe-area-inset-bottom))}
+.hero h1{font-family:'Amiri',serif;font-size:clamp(46px,15vw,108px);font-weight:400;line-height:1.06;
+  letter-spacing:0;text-wrap:balance}
+.hero p{margin-top:14px;color:rgba(247,244,238,.82);font-size:clamp(14px,4vw,17px);font-weight:500}
+.go .hero h1{animation:up var(--d1) var(--vEase) var(--t1) both}
+.go .hero p{animation:up var(--d2) var(--vEase) var(--t2) both}
+.go .cue{animation:up var(--d3) var(--vEase) var(--t3) both}
+@keyframes up{from{opacity:0;transform:translateY(var(--y))}to{opacity:1;transform:none}}
+.cue{position:absolute;inset-inline-start:22px;bottom:calc(22px + env(safe-area-inset-bottom));z-index:3;
+  display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.12em;color:rgba(247,244,238,.55);opacity:0}
+.cue i{display:block;width:56px;height:1px;background:rgba(247,244,238,.6);transform:scaleX(0);
+  transform-origin:inline-start}
+.go .cue i{animation:lineIn .7s var(--vEase) var(--t3) forwards}
+@keyframes lineIn{to{transform:scaleX(1)}}
+
+/* ---------- section chips ---------- */
+.chips{position:sticky;top:0;z-index:50;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
+  padding:12px 16px;background:linear-gradient(180deg,rgba(10,10,11,.96),rgba(10,10,11,.82));
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:0 0 auto;padding:8px 15px;border-radius:999px;border:1px solid var(--line);
+  color:var(--dim);font-size:14px;font-weight:500;text-decoration:none;white-space:nowrap;
+  transition:color .3s,border-color .3s,background .3s}
+.chips a.on{color:#171205;background:var(--gold);border-color:var(--gold);font-weight:700}
+
+/* ---------- menu ---------- */
+main{max-width:1200px;margin:0 auto;padding:0 16px 40px}
+.sec{scroll-margin-top:64px;padding-top:34px}
+.sec h2{font-size:clamp(26px,7.5vw,40px);font-weight:900;letter-spacing:-.01em;margin:0 4px 18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr);gap:16px}main{padding:0 24px 60px}}
+@media(min-width:1080px){.grid{grid-template-columns:repeat(4,1fr);gap:20px}}
+
+.card{display:block;width:100%;text-align:start;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--r);overflow:hidden;transition:transform .45s cubic-bezier(.16,1,.3,1),border-color .45s}
+.card:active{transform:scale(.975)}
+@media(hover:hover){.card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.14)}}
+.ph{display:block;aspect-ratio:1/1;overflow:hidden;background:#1B1B1E}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+@media(hover:hover){.card:hover .ph img{transform:scale(1.05)}}
+.cn{display:block;padding:12px 13px 0;font-size:15px;font-weight:600;line-height:1.35}
+.cp{display:block;padding:5px 13px 15px;font-size:15px;font-weight:700;color:var(--gold)}
+.cp em{font-style:normal;font-size:11px;font-weight:500;color:var(--dim)}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(26px);
+  transition:opacity .85s cubic-bezier(.16,1,.3,1),transform .85s cubic-bezier(.16,1,.3,1);
+  transition-delay:calc(var(--i,0) * 45ms)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}
+  .hero>img{animation:none}.go .hero h1,.go .hero p,.go .cue{animation:none;opacity:1;transform:none}
+  .go .cue i{transform:none;animation:none}}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);padding:34px 22px calc(44px + env(safe-area-inset-bottom));
+  text-align:center;color:var(--dim);font-size:13px}
+footer b{display:block;font-family:'Cairo';font-size:15px;color:var(--ink);margin-bottom:6px}
+
+/* ---------- item page ---------- */
+.detail{position:fixed;inset:0;z-index:100;background:var(--bg);overflow-y:auto;overscroll-behavior:contain;
+  transform:translateY(100%);visibility:hidden;transition:transform .5s cubic-bezier(.16,1,.3,1),visibility .5s}
+.detail.open{transform:none;visibility:visible}
+.dImg{position:relative;height:min(58svh,520px);overflow:hidden;background:#1B1B1E}
+.dImg img{width:100%;height:100%;object-fit:cover}
+.dImg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,.5),transparent 34%,transparent 62%,var(--bg))}
+.back{position:absolute;top:calc(14px + env(safe-area-inset-top));inset-inline-start:14px;z-index:3;
+  width:42px;height:42px;border-radius:50%;background:rgba(20,20,22,.66);border:1px solid var(--line);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:grid;place-items:center}
+.back svg{width:19px;height:19px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dBody{max-width:760px;margin:0 auto;padding:6px 22px calc(120px + env(safe-area-inset-bottom))}
+.dKick{color:var(--gold);font-size:12.5px;font-weight:600;letter-spacing:.16em}
+.dBody h2{font-size:clamp(30px,9vw,48px);font-weight:900;line-height:1.12;letter-spacing:-.01em;margin:10px 0 0}
+.dPrice{display:flex;align-items:baseline;gap:6px;margin-top:14px;font-family:'Cairo';font-size:26px;font-weight:800;color:var(--gold)}
+.dPrice em{font-style:normal;font-family:'Tajawal';font-size:13px;font-weight:500;color:var(--dim)}
+.dBody p{margin-top:20px;color:#CFC9BE;font-size:16.5px;line-height:1.85}
+.dBar{position:fixed;inset-inline:0;bottom:0;z-index:2;padding:14px 16px calc(14px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg,transparent,rgba(10,10,11,.9) 30%);display:flex;justify-content:center}
+.order{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:460px;
+  padding:16px 22px;border-radius:999px;background:var(--gold);color:#171205;font-weight:700;font-size:16px;
+  text-decoration:none;box-shadow:0 10px 30px rgba(217,180,106,.18)}
+.order:active{transform:scale(.985)}
+
+/* ---------- order form ---------- */
+.of{position:fixed;inset:0;z-index:300;display:none;align-items:flex-end;justify-content:center;
+  background:rgba(6,6,7,.74);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.of.open{display:flex}
+.ofBox{width:100%;max-width:520px;background:var(--surface);border:1px solid var(--line);
+  border-radius:22px 22px 0 0;padding:18px 18px calc(16px + env(safe-area-inset-bottom));
+  max-height:92svh;overflow-y:auto;animation:ofIn .3s cubic-bezier(.16,1,.3,1)}
+@keyframes ofIn{from{transform:translateY(26px)}to{transform:none}}
+.ofTop{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.ofTop b{font-family:'Cairo';font-size:18px;font-weight:700}
+.ofX{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.06);display:grid;place-items:center;
+  font-size:19px;line-height:1;color:var(--dim)}
+.f{margin-bottom:11px}
+.f label{display:block;font-size:12.5px;color:var(--dim);margin-bottom:6px}
+.f input,.f textarea{width:100%;background:#0E0E10;border:1px solid var(--line);border-radius:14px;
+  padding:13px 14px;color:var(--ink);font:inherit;font-size:15px;outline:none}
+.f input:focus,.f textarea:focus{border-color:rgba(217,180,106,.55)}
+.f textarea{min-height:72px;resize:none;line-height:1.6}
+.f.err input,.f.err textarea{border-color:#E06A5A}
+.f em{display:none;color:#E06A5A;font-style:normal;font-size:12px;margin-top:6px}
+.f.err em{display:block}
+.ofSend{width:100%;padding:16px;border-radius:999px;background:var(--gold);color:#171205;
+  font-weight:700;font-size:16px;margin-top:6px}
+.ofSend:active{transform:scale(.985)}
+
+/* ===== LEGACY opening (grid + tiles) kept for revert, not used =====
+/* ---------- opening: thin lines sweep in fast, hold, then the layer breaks apart piece by piece ---------- * /
+.intro{position:fixed;inset:0;z-index:200;overflow:hidden;background:transparent}
+.tiles{position:absolute;inset:0;z-index:1;direction:ltr;display:grid;
+  grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(8,1fr)}
+.tile{position:relative;overflow:hidden;background:#0A0907;will-change:transform,opacity}
+.tile .tin{position:absolute;left:calc(var(--cx,0) * -100%);top:calc(var(--cy,0) * -100%);
+  width:600%;height:800%}
+.lines{position:absolute;inset:0}
+.lines.full{position:absolute;inset:0;z-index:9;pointer-events:none}
+.line{position:absolute;will-change:transform,opacity;background:#fff;opacity:0}
+.line.h{height:2px;left:0;width:100%;box-shadow:0 0 10px rgba(255,255,255,.62),0 0 30px rgba(255,255,255,.26)}
+.line.v{width:2px;top:0;height:100%;box-shadow:0 0 10px rgba(255,255,255,.62),0 0 30px rgba(255,255,255,.26)}
+.frag{position:absolute;background:#fff;
+  box-shadow:0 0 10px rgba(255,255,255,.6),0 0 26px rgba(255,255,255,.22)}
+.frag.h{height:2px;left:0;width:100%}
+.frag.v{width:2px;top:0;height:100%}
+.intro.gone{display:none}
+@media(prefers-reduced-motion:reduce){.intro{display:none}}
+/* ===== end legacy ===== */
 </style>
 </head>
 <body>
+<div class="intro" id="intro" aria-hidden="true"><canvas id="cv"></canvas></div>
+<div class="demo">نسخة تجريبية · صفحة عرض للمنيو</div>
 
-<div class="demoNote" role="note"><b>نسخة تجريبية</b> — دي صفحة عملها فريق سايتلي عشان المطعم يشوف شكل المنيو. مش الموقع الرسمي.</div>
+<header class="top" id="top"><span class="brand">Cluck&Moo</span></header>
 
-
-
-
-<header class="hero alt nophoto">
-  <span class="corner" aria-hidden="true"></span>
-  <div class="hero-in">
-    <div class="kicker">المنيو</div>
-    <h1><span>Cluck&Moo</span></h1>
-    <div class="rule"></div>
-    <p class="sub"><b>همبرغر ودجاج</b> · المنصورة</p>
-    <ul class="trio"><li><span class="tn">قطعة برجر بيف</span><span class="tp"><span class="pn">‏٧٥‏<em>ج.م</em></span></span></li><li><span class="tn">كلاك أوبريشن - ٢١ بروست</span><span class="tp"><span class="pn">‏٩٩٠‏<em>ج.م</em></span></span></li><li><span class="tn">كلاك أوبريشن - ٢٠ ستربس</span><span class="tp"><span class="pn">‏٨٠٠‏<em>ج.م</em></span></span></li></ul>
-    <div class="cue"><i></i></div>
+<section class="hero">
+  <img src="assets/hero.jpg" alt="Cluck&Moo" width="1600" height="1000" fetchpriority="high" decoding="async">
+  <div class="heroIn">
+    <h1>Cluck&Moo</h1>
+    <p>مطعم · المنصورة</p>
   </div>
-</header>
+  <span class="cue">اسحب<i></i></span>
+</section>
 
+<nav class="chips" id="chips"><a href="#s0" data-s="0">وجبات كلاك الفردية</a><a href="#s1" data-s="1">وجبات كلاك العائلية</a><a href="#s2" data-s="2">ساندوتشات كلاك المميزة</a><a href="#s3" data-s="3">الهوت دوج</a><a href="#s4" data-s="4">المقبلات</a><a href="#s5" data-s="5">الحلويات</a><a href="#s6" data-s="6">الإضافات</a><a href="#s7" data-s="7">المشروبات</a></nav>
 
-<div class="topbar">
-  <div class="in"><span class="brand">Cluck&Moo</span><span class="count">٦٤ صنف</span></div>
-  <nav class="rail"><a href="#s0">وجبات كلاك الفردية</a><a href="#s1">وجبات كلاك العائلية</a><a href="#s2">ساندوتشات كلاك المميزة</a><a href="#s3">الهوت دوج</a><a href="#s4">المقبلات</a><a href="#s5">الحلويات</a><a href="#s6">الإضافات</a><a href="#s7">المشروبات</a><a href="#s8">العروض</a></nav>
+<main><section class="sec" id="s0"><h2 class="reveal">وجبات كلاك الفردية</h2><div class="grid"><button class="card reveal" data-id="0" style="--i:0"><span class="ph"><img src="../img/appetizer/1200354.jpg" alt="كلاك سناك ميشن" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك سناك ميشن</span><span class="cp">150 <em>ج.م</em></span></button><button class="card reveal" data-id="1" style="--i:1"><span class="ph"><img src="../img/appetizer/12557549.jpg" alt="كلاك راب ميشن" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك راب ميشن</span><span class="cp">165 <em>ج.م</em></span></button><button class="card reveal" data-id="2" style="--i:2"><span class="ph"><img src="../img/sandwich/20718486.jpg" alt="كلاك ساندوتش ميشن" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك ساندوتش ميشن</span><span class="cp">160 <em>ج.م</em></span></button><button class="card reveal" data-id="3" style="--i:3"><span class="ph"><img src="../img/appetizer/12557556.jpg" alt="كلاك دينر ميشن" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك دينر ميشن</span><span class="cp">175 <em>ج.م</em></span></button><button class="card reveal" data-id="4" style="--i:4"><span class="ph"><img src="../img/chicken/8697537.jpg" alt="كلاك ميشن - 3 ستربس" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك ميشن - 3 ستربس</span><span class="cp">150 <em>ج.م</em></span></button><button class="card reveal" data-id="5" style="--i:5"><span class="ph"><img src="../img/chicken/8973352.jpg" alt="كلاك ميشن - 5 ستربس" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك ميشن - 5 ستربس</span><span class="cp">200 <em>ج.م</em></span></button></div></section><section class="sec" id="s1"><h2 class="reveal">وجبات كلاك العائلية</h2><div class="grid"><button class="card reveal" data-id="6" style="--i:0"><span class="ph"><img src="../img/kebab/17824753.jpg" alt="كلاك أوبريشن - 10 ستربس" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك أوبريشن - 10 ستربس</span><span class="cp">425 <em>ج.م</em></span></button><button class="card reveal" data-id="7" style="--i:1"><span class="ph"><img src="../img/kebab/18330993.jpg" alt="كلاك أوبريشن - 20 ستربس" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك أوبريشن - 20 ستربس</span><span class="cp">800 <em>ج.م</em></span></button><button class="card reveal" data-id="8" style="--i:2"><span class="ph"><img src="../img/kebab/18330996.jpg" alt="كلاك أوبريشن - 12 ميكس" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك أوبريشن - 12 ميكس</span><span class="cp">570 <em>ج.م</em></span></button><button class="card reveal" data-id="9" style="--i:3"><span class="ph"><img src="../img/kebab/18877581.jpg" alt="كلاك أوبريشن - 9 بروست" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك أوبريشن - 9 بروست</span><span class="cp">520 <em>ج.م</em></span></button><button class="card reveal" data-id="10" style="--i:4"><span class="ph"><img src="../img/kebab/19120311.jpg" alt="كلاك أوبريشن - 12 بروست" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك أوبريشن - 12 بروست</span><span class="cp">630 <em>ج.م</em></span></button><button class="card reveal" data-id="11" style="--i:5"><span class="ph"><img src="../img/kebab/20258772.jpg" alt="كلاك أوبريشن - 16 بروست" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك أوبريشن - 16 بروست</span><span class="cp">750 <em>ج.م</em></span></button><button class="card reveal" data-id="12" style="--i:6"><span class="ph"><img src="../img/kebab/2233730.jpg" alt="كلاك أوبريشن - 21 بروست" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك أوبريشن - 21 بروست</span><span class="cp">990 <em>ج.م</em></span></button></div></section><section class="sec" id="s2"><h2 class="reveal">ساندوتشات كلاك المميزة</h2><div class="grid"><button class="card reveal" data-id="13" style="--i:0"><span class="ph"><img src="../img/sandwich/20879771.jpg" alt="إيجنت راب" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">إيجنت راب</span><span class="cp">90 <em>ج.م</em></span></button><button class="card reveal" data-id="14" style="--i:1"><span class="ph"><img src="../img/sandwich/23996598.jpg" alt="ذا كرانشر" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ذا كرانشر</span><span class="cp">160 <em>ج.م</em></span></button><button class="card reveal" data-id="15" style="--i:2"><span class="ph"><img src="../img/sandwich/25048970.jpg" alt="دبل إيجنت" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">دبل إيجنت</span><span class="cp">200 <em>ج.م</em></span></button></div></section><section class="sec" id="s3"><h2 class="reveal">الهوت دوج</h2><div class="grid"><button class="card reveal" data-id="16" style="--i:0"><span class="ph"><img src="../img/appetizer/12557603.jpg" alt="ذا روكي دوج" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ذا روكي دوج</span><span class="cp">80 <em>ج.م</em></span></button><button class="card reveal" data-id="17" style="--i:1"><span class="ph"><img src="../img/dessert/33530220.jpg" alt="ذا تشيزي دوج" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ذا تشيزي دوج</span><span class="cp">85 <em>ج.م</em></span></button><button class="card reveal" data-id="18" style="--i:2"><span class="ph"><img src="../img/appetizer/12758949.jpg" alt="ذا بوس دوج" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ذا بوس دوج</span><span class="cp">95 <em>ج.م</em></span></button><button class="card reveal" data-id="19" style="--i:3"><span class="ph"><img src="../img/appetizer/14930573.jpg" alt="ذا دون دوج" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ذا دون دوج</span><span class="cp">95 <em>ج.م</em></span></button></div></section><section class="sec" id="s4"><h2 class="reveal">المقبلات</h2><div class="grid"><button class="card reveal" data-id="20" style="--i:0"><span class="ph"><img src="../img/appetizer/14930577.jpg" alt="تشيزي فرايز" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">تشيزي فرايز</span><span class="cp">60 <em>ج.م</em></span></button><button class="card reveal" data-id="21" style="--i:1"><span class="ph"><img src="../img/appetizer/15695868.jpg" alt="موو فرايز" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">موو فرايز</span><span class="cp">90 <em>ج.م</em></span></button><button class="card reveal" data-id="22" style="--i:2"><span class="ph"><img src="../img/appetizer/1618898.jpg" alt="جود فاذر فرايز" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">جود فاذر فرايز</span><span class="cp">85 <em>ج.م</em></span></button><button class="card reveal" data-id="23" style="--i:3"><span class="ph"><img src="../img/sandwich/28681955.jpg" alt="أصابع موزاريلا" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">أصابع موزاريلا</span><span class="cp">60 <em>ج.م</em></span></button><button class="card reveal" data-id="24" style="--i:4"><span class="ph"><img src="../img/appetizer/17321087.jpg" alt="فاير فرايز" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">فاير فرايز</span><span class="cp">65 <em>ج.م</em></span></button><button class="card reveal" data-id="25" style="--i:5"><span class="ph"><img src="../img/appetizer/18330025.jpg" alt="كلاك فرايز" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك فرايز</span><span class="cp">85 <em>ج.م</em></span></button><button class="card reveal" data-id="26" style="--i:6"><span class="ph"><img src="../img/salad/5639360.jpg" alt="كلاك بوب كورن" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كلاك بوب كورن</span><span class="cp">60 <em>ج.م</em></span></button><button class="card reveal" data-id="27" style="--i:7"><span class="ph"><img src="../img/salad/6653876.jpg" alt="حلقات بصل مقرمشة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">حلقات بصل مقرمشة</span><span class="cp">45 <em>ج.م</em></span></button><button class="card reveal" data-id="28" style="--i:8"><span class="ph"><img src="../img/sandwich/28897047.jpg" alt="أصابع شيدر هالبينو" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">أصابع شيدر هالبينو</span><span class="cp">80 <em>ج.م</em></span></button><button class="card reveal" data-id="29" style="--i:9"><span class="ph"><img src="../img/rice/17650198.jpg" alt="ريزو" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ريزو</span><span class="cp">75 <em>ج.م</em></span></button></div></section><section class="sec" id="s5"><h2 class="reveal">الحلويات</h2><div class="grid"><button class="card reveal" data-id="30" style="--i:0"><span class="ph"><img src="../img/crepe/37417624.jpg" alt="ميني بان كيك - كيندر" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ميني بان كيك - كيندر</span><span class="cp">95 <em>ج.م</em></span></button><button class="card reveal" data-id="31" style="--i:1"><span class="ph"><img src="../img/crepe/37465872.jpg" alt="ميني بان كيك - نوتيلا" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ميني بان كيك - نوتيلا</span><span class="cp">75 <em>ج.م</em></span></button><button class="card reveal" data-id="32" style="--i:2"><span class="ph"><img src="../img/crepe/39412995.jpg" alt="ميني بان كيك - كراميل" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ميني بان كيك - كراميل</span><span class="cp">75 <em>ج.م</em></span></button><button class="card reveal" data-id="33" style="--i:3"><span class="ph"><img src="../img/dessert/33674416.jpg" alt="آيس كريم كون" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">آيس كريم كون</span><span class="cp">20 <em>ج.م</em></span></button><button class="card reveal" data-id="34" style="--i:4"><span class="ph"><img src="../img/dessert/33803906.jpg" alt="آيس كريم شوكولاتة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">آيس كريم شوكولاتة</span><span class="cp">50 <em>ج.م</em></span></button><button class="card reveal" data-id="35" style="--i:5"><span class="ph"><img src="../img/dessert/33813614.jpg" alt="آيس كريم فراولة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">آيس كريم فراولة</span><span class="cp">50 <em>ج.م</em></span></button><button class="card reveal" data-id="36" style="--i:6"><span class="ph"><img src="../img/dessert/33853813.jpg" alt="آيس كريم كراميل" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">آيس كريم كراميل</span><span class="cp">50 <em>ج.م</em></span></button></div></section><section class="sec" id="s6"><h2 class="reveal">الإضافات</h2><div class="grid"><button class="card reveal" data-id="37" style="--i:0"><span class="ph"><img src="../img/appetizer/18674112.jpg" alt="برطمان جبنة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">برطمان جبنة</span><span class="cp">70 <em>ج.م</em></span></button><button class="card reveal" data-id="38" style="--i:1"><span class="ph"><img src="../img/appetizer/18976993.jpg" alt="كوب صوص" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كوب صوص</span><span class="cp">30 <em>ج.م</em></span></button><button class="card reveal" data-id="39" style="--i:2"><span class="ph"><img src="../img/rice/24206920.jpg" alt="أرز" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">أرز</span><span class="cp">30 <em>ج.م</em></span></button><button class="card reveal" data-id="40" style="--i:3"><span class="ph"><img src="../img/dessert/34073605.jpg" alt="خبز" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">خبز</span><span class="cp">5 <em>ج.م</em></span></button><button class="card reveal" data-id="41" style="--i:4"><span class="ph"><img src="../img/chicken/8998353.jpg" alt="قطعة بروست" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">قطعة بروست</span><span class="cp">60 <em>ج.م</em></span></button><button class="card reveal" data-id="42" style="--i:5"><span class="ph"><img src="../img/chicken/9646859.jpg" alt="قطعة ستربس" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">قطعة ستربس</span><span class="cp">50 <em>ج.م</em></span></button><button class="card reveal" data-id="43" style="--i:6"><span class="ph"><img src="../img/burger/28496640.jpg" alt="قطعة برجر بيف" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">قطعة برجر بيف</span><span class="cp">75 <em>ج.م</em></span></button><button class="card reveal" data-id="44" style="--i:7"><span class="ph"><img src="../img/appetizer/19408481.jpg" alt="قطعة بترفلاي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">قطعة بترفلاي</span><span class="cp">50 <em>ج.م</em></span></button><button class="card reveal" data-id="45" style="--i:8"><span class="ph"><img src="../img/appetizer/19408482.jpg" alt="كومبو V" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">كومبو V</span><span class="cp">55 <em>ج.م</em></span></button></div></section><section class="sec" id="s7"><h2 class="reveal">المشروبات</h2><div class="grid"><button class="card reveal" data-id="46" style="--i:0"><span class="ph"><img src="../img/juice/14692486.jpg" alt="ميلك شيك أوريو" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ميلك شيك أوريو</span><span class="cp">75 <em>ج.م</em></span></button><button class="card reveal" data-id="47" style="--i:1"><span class="ph"><img src="../img/juice/16392254.jpg" alt="ميلك شيك نوتيلا" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ميلك شيك نوتيلا</span><span class="cp">80 <em>ج.م</em></span></button><button class="card reveal" data-id="48" style="--i:2"><span class="ph"><img src="../img/juice/16724962.jpg" alt="ميلك شيك كراميل" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ميلك شيك كراميل</span><span class="cp">80 <em>ج.م</em></span></button><button class="card reveal" data-id="49" style="--i:3"><span class="ph"><img src="../img/juice/16966950.jpg" alt="ميلك شيك فراولة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ميلك شيك فراولة</span><span class="cp">70 <em>ج.م</em></span></button><button class="card reveal" data-id="50" style="--i:4"><span class="ph"><img src="../img/tea/29387144.jpg" alt="موهيتو نعناع" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">موهيتو نعناع</span><span class="cp">75 <em>ج.م</em></span></button><button class="card reveal" data-id="51" style="--i:5"><span class="ph"><img src="../img/soda/19733810.jpg" alt="موهيتو بلوبيري" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">موهيتو بلوبيري</span><span class="cp">75 <em>ج.م</em></span></button><button class="card reveal" data-id="52" style="--i:6"><span class="ph"><img src="../img/juice/17874090.jpg" alt="موهيتو فراولة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">موهيتو فراولة</span><span class="cp">75 <em>ج.م</em></span></button><button class="card reveal" data-id="53" style="--i:7"><span class="ph"><img src="../img/soda/19771998.jpg" alt="موهيتو باشن فروت" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">موهيتو باشن فروت</span><span class="cp">75 <em>ج.م</em></span></button><button class="card reveal" data-id="54" style="--i:8"><span class="ph"><img src="../img/soda/20045266.jpg" alt="موهيتو شيري كولا" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">موهيتو شيري كولا</span><span class="cp">75 <em>ج.م</em></span></button><button class="card reveal" data-id="55" style="--i:9"><span class="ph"><img src="../img/soda/2832062.jpg" alt="موهيتو خوخ" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">موهيتو خوخ</span><span class="cp">75 <em>ج.م</em></span></button><button class="card reveal" data-id="56" style="--i:10"><span class="ph"><img src="../img/soda/31357346.jpg" alt="ڤي كولا" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ڤي كولا</span><span class="cp">25 <em>ج.م</em></span></button><button class="card reveal" data-id="57" style="--i:11"><span class="ph"><img src="../img/soda/35020123.jpg" alt="مياه معدنية" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">مياه معدنية</span><span class="cp">15 <em>ج.م</em></span></button><button class="card reveal" data-id="58" style="--i:12"><span class="ph"><img src="../img/soda/36717700.jpg" alt="ماكسي لتر" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ماكسي لتر</span><span class="cp">40 <em>ج.م</em></span></button><button class="card reveal" data-id="59" style="--i:13"><span class="ph"><img src="../img/juice/18187120.jpg" alt="عصير" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">عصير</span><span class="cp">25 <em>ج.م</em></span></button><button class="card reveal" data-id="60" style="--i:14"><span class="ph"><img src="../img/soda/3737800.jpg" alt="ريد بول" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">ريد بول</span><span class="cp">75 <em>ج.م</em></span></button></div></section></main>
+
+<footer><b>Cluck&Moo</b>الأسعار بالجنيه المصري</footer>
+
+<div class="detail" id="detail" aria-hidden="true">
+  <div class="dImg">
+    <img id="dImg" alt="" width="1200" height="1200">
+    <button class="back" id="dBack" aria-label="رجوع">
+      <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+  <div class="dBody">
+    <div class="dKick" id="dKick"></div>
+    <h2 id="dName"></h2>
+    <div class="dPrice"><span id="dPrice"></span><em>ج.م</em></div>
+    <p id="dDesc"></p>
+  </div>
+  <div class="dBar"><button class="order" id="dOrder">اطلب</button></div>
 </div>
 
-<main>
-<section class="sec" id="s0"><h2><b>وجبات كلاك الفردية</b></h2><ul><li class="it"><div class="txt"><h3>كلاك سناك ميشن</h3><p>٢ بروست، خبز، فرايز وسط، كولسلو وسط، أرز سادة وكاتشب.</p></div><div class="pr">‏١٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كلاك راب ميشن</h3><p>قطعة بروست، ساندوتش تشيكن راب، فرايز وسط وكاتشب.</p></div><div class="pr">‏١٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كلاك ساندوتش ميشن</h3><p>قطعة بروست، ساندوتش تشيكن أوريجينال، فرايز وسط وكاتشب.</p></div><div class="pr">‏١٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كلاك دينر ميشن</h3><p>٣ بروست، خبز، فرايز وسط، كولسلو وسط، أرز سادة وكاتشب.</p></div><div class="pr">‏١٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كلاك ميشن - ٣ ستربس</h3><p>٣ ستربس، خبز، فرايز وسط، كولسلو وسط، أرز سادة وكاتشب.</p></div><div class="pr">‏١٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كلاك ميشن - ٥ ستربس</h3><p>٥ ستربس، ٢ خبز، فرايز وسط، كولسلو وسط، أرز سادة وكاتشب.</p></div><div class="pr">‏٢٠٠‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s1"><h2><b>وجبات كلاك العائلية</b></h2><ul><li class="it"><div class="txt"><h3>كلاك أوبريشن - ١٠ ستربس</h3><p>١٠ ستربس، ٤ خبز، فرايز كبير، كولسلو كبير، ١ لتر كولا و٤ كاتشب.</p></div><div class="pr">‏٤٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كلاك أوبريشن - ٢٠ ستربس</h3><p>٢٠ ستربس، ٨ خبز، ٢ فرايز كبير، ٢ كولسلو كبير، ٢ لتر كولا و٨ كاتشب.</p></div><div class="pr">‏٨٠٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كلاك أوبريشن - ١٢ ميكس</h3><p>٦ بروست، ٦ ستربس، ٦ خبز، فرايز كبير، كولسلو كبير، ٦ كاتشب و١ لتر كولا.</p></div><div class="pr">‏٥٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كلاك أوبريشن - ٩ بروست</h3><p>٩ بروست، ٤ خبز، فرايز كبير، كولسلو كبير، ٤ كاتشب و١ لتر كولا.</p></div><div class="pr">‏٥٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كلاك أوبريشن - ١٢ بروست</h3><p>١٢ بروست، ٦ خبز، فرايز كبير، كولسلو كبير، كاتشب و١ لتر كولا.</p></div><div class="pr">‏٦٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كلاك أوبريشن - ١٦ بروست</h3><p>١٦ بروست، ٨ خبز، فرايز كبير، كولسلو كبير، ٨ كاتشب و١ لتر كولا.</p></div><div class="pr">‏٧٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كلاك أوبريشن - ٢١ بروست</h3><p>٢١ بروست، ١٠ خبز، ٢ فرايز كبير، ٢ كولسلو كبير، ١٠ كاتشب و٢ لتر كولا.</p></div><div class="pr">‏٩٩٠‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s2"><h2><b>ساندوتشات كلاك المميزة</b></h2><ul><li class="it"><div class="txt"><h3>إيجنت راب</h3><p>خبز تورتيلا، خس كابوتشا، ستربس وصوص ثاوزند آيلاند.</p></div><div class="pr">‏٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ذا كرانشر</h3><p>خبز، صدور دجاج، خس كابوتشا، مايونيز، شريحة جبنة وتركي مدخن.</p></div><div class="pr">‏١٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>دبل إيجنت</h3><p>خبز، صدور دجاج، مايونيز، خيار مخلل، خس كابوتشا، طماطم، قطعة برجر، شريحة جبنة، صوص تكساس وبيف بيكون.</p></div><div class="pr">‏٢٠٠‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s3"><h2><b>الهوت دوج</b></h2><ul><li class="it"><div class="txt"><h3>ذا روكي دوج</h3><p>خبز صب، هوت دوج، كاتشب، مستردة وبصل فريش.</p></div><div class="pr">‏٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ذا تشيزي دوج</h3><p>خبز صب، هوت دوج وصوص جبنة.</p></div><div class="pr">‏٨٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ذا بوس دوج</h3><p>خبز صب، هوت دوج، صوص جبنة ولحم تكساس.</p></div><div class="pr">‏٩٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ذا دون دوج</h3><p>خبز صب، هوت دوج، باربيكيو، بصل مقطع محمر وبيف بيكون.</p></div><div class="pr">‏٩٥‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s4"><h2><b>المقبلات</b></h2><ul><li class="it"><div class="txt"><h3>تشيزي فرايز</h3><p>فرايز وصوص جبنة.</p></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>موو فرايز</h3><p>فرايز، صوص جبنة ولحم تكساس.</p></div><div class="pr">‏٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>جود فاذر فرايز</h3><p>فرايز، صوص جبنة، بيف بيكون وهالبينو.</p></div><div class="pr">‏٨٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>أصابع موزاريلا</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>فاير فرايز</h3><p>فرايز، مايونيز حار وصوص جبنة.</p></div><div class="pr">‏٦٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كلاك فرايز</h3><p>فرايز، صوص جبنة وتشيكن بايتس.</p></div><div class="pr">‏٨٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كلاك بوب كورن</h3><p>تشيكن بايتس وصوص من اختيار العميل.</p></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>حلقات بصل مقرمشة</h3></div><div class="pr">‏٤٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>أصابع شيدر هالبينو</h3></div><div class="pr">‏٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ريزو</h3><p>تشيكن بايتس، صوص من اختيار العميل وأرز سادة.</p></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s5"><h2><b>الحلويات</b></h2><ul><li class="it"><div class="txt"><h3>ميني بان كيك - كيندر</h3></div><div class="pr">‏٩٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ميني بان كيك - نوتيلا</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ميني بان كيك - كراميل</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>آيس كريم كون</h3></div><div class="pr">‏٢٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>آيس كريم شوكولاتة</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>آيس كريم فراولة</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>آيس كريم كراميل</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s6"><h2><b>الإضافات</b></h2><ul><li class="it"><div class="txt"><h3>برطمان جبنة</h3></div><div class="pr">‏٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كوب صوص</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>أرز</h3></div><div class="pr">‏٣٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>خبز</h3></div><div class="pr">‏٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قطعة بروست</h3></div><div class="pr">‏٦٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قطعة ستربس</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قطعة برجر بيف</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>قطعة بترفلاي</h3></div><div class="pr">‏٥٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>كومبو V</h3></div><div class="pr">‏٥٥‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s7"><h2><b>المشروبات</b></h2><ul><li class="it"><div class="txt"><h3>ميلك شيك أوريو</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ميلك شيك نوتيلا</h3></div><div class="pr">‏٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ميلك شيك كراميل</h3></div><div class="pr">‏٨٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ميلك شيك فراولة</h3></div><div class="pr">‏٧٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>موهيتو نعناع</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>موهيتو بلوبيري</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>موهيتو فراولة</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>موهيتو باشن فروت</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>موهيتو شيري كولا</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>موهيتو خوخ</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ڤي كولا</h3></div><div class="pr">‏٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>مياه معدنية</h3></div><div class="pr">‏١٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ماكسي لتر</h3></div><div class="pr">‏٤٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>عصير</h3></div><div class="pr">‏٢٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>ريد بول</h3></div><div class="pr">‏٧٥‏<em>ج.م</em></div></li></ul></section>
-<section class="sec" id="s8"><h2><b>العروض</b></h2><ul><li class="it"><div class="txt"><h3>٢ راب و٢ كرانشر مع فرايز</h3><p>٢ راب و٢ كرانشر مع ٤ بطاطس.</p></div><div class="pr">‏٥٩٠‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>بروست وستربس مع ريزو</h3><p>قطعة بروست وقطعة ستربس مع ريزو.</p></div><div class="pr">‏١٥٥‏<em>ج.م</em></div></li><li class="it"><div class="txt"><h3>٤ قطع بروست مع أرز وكول سلو</h3><p>٤ قطع بروست مع أرز وعيش وكول سلو.</p></div><div class="pr">‏٢٠٠‏<em>ج.م</em></div></li></ul></section>
-</main>
 
-<div class="cta">
-  <a class="ord" href="https://wa.me/201055112323" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6 0-1.2.6-1.8.9-2.1.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.3.1.2.1.6-.1 1.1Z"/></svg>
-    اطلب من Cluck&Moo
-  </a>
-  <a class="waBar" id="waBar" href="https://wa.me/201229137671?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B2%D9%8A%20%D8%AF%D9%87%20%D9%84%D9%85%D8%B7%D8%B9%D9%85%D9%8A" target="_blank" rel="noopener"><span class="q">عايز موقع زي ده لمطعمك؟</span><span class="c">كلمني واتساب · <b>٠١٢٢٩١٣٧٦٧١</b></span></a>
+<div class="of" id="of" aria-hidden="true">
+  <div class="ofBox" role="dialog" aria-modal="true" aria-label="اطلب">
+    <div class="ofTop"><b>اطلب</b><button class="ofX" id="ofX" aria-label="قفل">×</button></div>
+    <div class="f" id="fName"><label for="oName">الاسم</label><input id="oName" type="text" autocomplete="name"><em>اكتب اسمك</em></div>
+    <div class="f" id="fPhone"><label for="oPhone">الموبايل</label><input id="oPhone" type="tel" inputmode="numeric" maxlength="11" autocomplete="tel"><em>رقم مصري 11 رقم يبدأ بـ 010 أو 011 أو 012 أو 015</em></div>
+    <div class="f" id="fAddr"><label for="oAddr">العنوان</label><input id="oAddr" type="text" autocomplete="street-address"></div>
+    <div class="f" id="fNote"><label for="oNote">الطلب / ملاحظات</label><textarea id="oNote"></textarea></div>
+    <button class="ofSend" id="ofSend">ابعت الطلب</button>
+  </div>
 </div>
+<script>
+(function(){
+  /* opening: thin lines sweep across a black screen, then the whole layer
+     breaks into tiles that fall away one by one, uncovering the real page */
+  var intro = document.getElementById('intro');
+  if (intro) {
+    /* opening: a handful of thin lines race across a black curtain. when a line
+       reaches the far edge it breaks into short dashes, head first: each dash
+       flies off and fades, and the strip the line occupied opens up behind it,
+       so the page shows through along that line's path. one line at a time. */
+    var seen = false;
+    try { seen = sessionStorage.getItem('veilSeen') === '1'; } catch (e) {}
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var FREEZE = null, mfreeze = /[?&]t=([0-9.]+)/.exec(location.search);
+    if (mfreeze) FREEZE = parseFloat(mfreeze[1]);
+    if ((seen || reduce) && FREEZE === null) {
+      intro.parentNode.removeChild(intro);
+      document.documentElement.classList.add('go');
+    } else {
+      if (FREEZE === null) { try { sessionStorage.setItem('veilSeen', '1'); } catch (e) {} }
+      var cv = document.getElementById('cv');
+      var ctx = cv.getContext('2d');
+      var W = 0, H = 0, DPR = Math.min(window.devicePixelRatio || 1, 2);
+      var seed = 20261228;
+      var rnd = function () {
+        seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+        var t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+        t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+        return ((t ^ t >>> 14) >>> 0) / 4294967296;
+      };
+      var FLY = 0.18, END = 1.00;
+      var bands = [];
 
-<footer>
-  <div class="ph">هاتف المطعم: ٠١٠٥٥١١٢٣٢٣</div>
-  الأسعار والمنيو من مطعم Cluck&Moo<br>
-  صفحة تجريبية من إنستنكت
-</footer>
+      var build = function () {
+        W = cv.clientWidth || window.innerWidth;
+        H = cv.clientHeight || window.innerHeight;
+        cv.width = Math.round(W * DPR);
+        cv.height = Math.round(H * DPR);
+        ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+        bands = [];
+        var wts = [0.9, 1.15, 0.95, 1.25, 0.8, 1.1, 0.85], tot = 0, i;
+        for (i = 0; i < wts.length; i++) tot += wts[i];
+        var acc = 0;
+        seed = 20261228;
+        for (i = 0; i < wts.length; i++) {
+          var bh = H * wts[i] / tot;
+          var b = {
+            y0: acc, y1: acc + bh, cy: acc + bh / 2, h: bh,
+            thick: 2 + (i % 2),
+            dur: 0.22 + (i % 3) * 0.025,
+            delay: 0.05,
+            dir: i % 2 ? -1 : 1,
+            gold: i % 3 === 2,
+            dashes: []
+          };
+          acc += bh;
+          var sPos = 0;
+          while (sPos < W) {
+            var len = 8 + rnd() * 12;
+            b.dashes.push({
+              s: sPos, len: Math.min(len, W - sPos),
+              vx: (rnd() * 2 - 1) * 120,
+              vy: (rnd() * 2 - 1) * 90,
+              rot: (rnd() * 2 - 1) * 0.4
+            });
+            sPos += len + 9 + rnd() * 15;
+          }
+          bands.push(b);
+        }
+        /* reveal order is scattered, so the screen opens in strips all over,
+           not in one sweep from one corner */
+        var order = [3, 0, 5, 1, 6, 2, 4];
+        for (i = 0; i < order.length; i++) {
+          bands[order[i]].delay = 0.05 + i * 0.075;
+        }
+      };
+      build();
+      window.addEventListener('resize', function () { if (FREEZE === null) build(); });
 
-<script>(function(){var b=document.querySelector('.demoNote');function s(){document.documentElement.style.setProperty('--bh',(b?b.offsetHeight:40)+'px')}s();addEventListener('resize',s)})();</script>
-<script>function _bh(){var b=document.querySelector('.cta');if(b)document.documentElement.style.setProperty('--barh',b.offsetHeight+'px')}_bh();addEventListener('load',_bh);addEventListener('resize',_bh);</script>
+      var clamp01 = function (v) { return v < 0 ? 0 : (v > 1 ? 1 : v); };
+
+      var frame = function (T) {
+        var i, b, p, q;
+        ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+        ctx.clearRect(0, 0, W, H);
+        ctx.fillStyle = '#0A0907';
+        ctx.fillRect(0, 0, W, H);
+
+        /* the strip a line occupied opens behind its own break-up */
+        ctx.globalCompositeOperation = 'destination-out';
+        for (i = 0; i < bands.length; i++) {
+          b = bands[i];
+          if (T < b.delay + b.dur) continue;
+          ctx.fillRect(0, b.y0, W, b.h);
+        }
+        ctx.globalCompositeOperation = 'source-over';
+
+        for (i = 0; i < bands.length; i++) {
+          b = bands[i];
+          if (T < b.delay) continue;
+          var tc = b.delay + b.dur;
+          var col = b.gold ? '217,180,106' : '255,255,255';
+          if (T < tc) {
+            p = clamp01((T - b.delay) / b.dur);
+            var sHead = W * p;
+            ctx.save();
+            ctx.lineCap = 'round';
+            ctx.strokeStyle = 'rgba(' + col + ',0.22)';
+            ctx.lineWidth = b.thick + 6;
+            ctx.beginPath();
+            if (b.dir > 0) { ctx.moveTo(0, b.cy); ctx.lineTo(sHead, b.cy); }
+            else { ctx.moveTo(W, b.cy); ctx.lineTo(W - sHead, b.cy); }
+            ctx.stroke();
+            ctx.strokeStyle = 'rgba(' + col + ',1)';
+            ctx.lineWidth = b.thick;
+            ctx.shadowColor = 'rgba(' + col + ',0.95)';
+            ctx.shadowBlur = 18;
+            ctx.beginPath();
+            if (b.dir > 0) { ctx.moveTo(0, b.cy); ctx.lineTo(sHead, b.cy); }
+            else { ctx.moveTo(W, b.cy); ctx.lineTo(W - sHead, b.cy); }
+            ctx.stroke();
+            ctx.restore();
+          } else {
+            for (var j = 0; j < b.dashes.length; j++) {
+              var d = b.dashes[j];
+              var tk = tc + (1 - (d.s + d.len) / W) * 0.13;
+              var bx = b.dir > 0 ? d.s : W - d.s - d.len;
+              var age = T - tk;
+              if (age < 0) {
+                ctx.fillStyle = 'rgba(' + col + ',0.95)';
+                ctx.fillRect(bx, b.cy - b.thick / 2, d.len, b.thick);
+              } else if (age < FLY) {
+                var a = 1 - age / FLY;
+                var dx = bx + d.vx * age * (b.dir > 0 ? 1 : -1);
+                var dy = b.cy + d.vy * age;
+                ctx.save();
+                ctx.globalAlpha = a * 0.95;
+                ctx.fillStyle = 'rgb(' + col + ')';
+                ctx.translate(dx + d.len / 2, dy);
+                ctx.rotate(d.rot * (age / FLY));
+                ctx.fillRect(-d.len / 2, -b.thick / 2, d.len, b.thick);
+                ctx.restore();
+              }
+            }
+          }
+        }
+      };
+
+      var done = false;
+      var finish = function () {
+        if (done) return;
+        done = true;
+        document.documentElement.classList.add('go');
+        intro.classList.add('gone');
+        if (intro.parentNode) intro.parentNode.removeChild(intro);
+      };
+
+      if (FREEZE !== null) {
+        frame(FREEZE);
+        if (FREEZE >= END) finish();
+      } else {
+        var t0 = null;
+        var tick = function (ts) {
+          if (t0 === null) t0 = ts;
+          var T = (ts - t0) / 1000;
+          frame(T);
+          if (T < END) requestAnimationFrame(tick); else finish();
+        };
+        frame(0);
+        requestAnimationFrame(tick);
+        setTimeout(function () { finish(); }, END * 1000 + 300);
+      }
+    }
+  }
+  /* ===== LEGACY opening JS (grid + tiles) kept for revert, not executed =====
+  var intro = document.getElementById('intro');
+  if (intro) {
+    /* opening: thin lines sweep in fast, hold, then the layer breaks apart piece by piece.
+       driven by one rAF clock so a captured frame is exactly what a visitor sees. * /
+    var seen = false;
+    try { seen = sessionStorage.getItem('veilSeen') === '1'; } catch (e) {}
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var FREEZE = null, mfreeze = /[?&]t=([0-9.]+)/.exec(location.search);
+    if (mfreeze) FREEZE = parseFloat(mfreeze[1]);
+    if ((seen || reduce) && FREEZE === null) {
+      intro.parentNode.removeChild(intro);
+      document.documentElement.classList.add('go');
+    } else {
+      if (FREEZE === null) { try { sessionStorage.setItem('veilSeen', '1'); } catch (e) {} }
+      var COLS = 6, ROWS = 8;
+      var seed = 20261228;
+      var rnd = function () {
+        seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+        var t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+        t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+        return ((t ^ t >>> 14) >>> 0) / 4294967296;
+      };
+      var bez = function (x1, y1, x2, y2) {
+        return function (x) {
+          if (x <= 0) return 0;
+          if (x >= 1) return 1;
+          var t = x, i, xx, dx, d;
+          for (i = 0; i < 6; i++) {
+            xx = 3 * (1 - t) * (1 - t) * t * x1 + 3 * (1 - t) * t * t * x2 + t * t * t;
+            dx = xx - x;
+            if (Math.abs(dx) < 0.0008) break;
+            d = 3 * (1 - t) * (1 - t) * x1 + 6 * (1 - t) * t * (x2 - x1) + 3 * t * t * (1 - x2);
+            if (Math.abs(d) < 0.0001) break;
+            t -= dx / d;
+          }
+          return 3 * (1 - t) * (1 - t) * t * y1 + 3 * (1 - t) * t * t * y2 + t * t * t;
+        };
+      };
+      var easeLine = bez(0.1, 0.9, 0.2, 1);
+      var easeTile = bez(0.55, 0, 0.9, 0.45);
+      var clamp01 = function (v) { return v < 0 ? 0 : (v > 1 ? 1 : v); };
+
+      var LDUR = 0.15, SHATTER = 0.60, TDUR = 0.38, END = 1.50;
+      var plan = [], i;
+      var hs = [9, 22, 37, 51, 68, 84], vs = [7, 19, 34, 49, 65, 82];
+      for (i = 0; i < 6; i++) {
+        plan.push({k: 'h', p: hs[i], d: 0.050 + i * 0.037,
+                   o: i % 3 === 2 ? 0.9 : 1, c: i % 3 === 2 ? '#D9B46A' : '#FFFFFF'});
+      }
+      for (i = 0; i < 6; i++) {
+        plan.push({k: 'v', p: vs[i], d: 0.068 + i * 0.037,
+                   o: i % 3 === 2 ? 0.9 : 1, c: i % 3 === 2 ? '#D9B46A' : '#FFFFFF'});
+      }
+
+      var tiles = document.getElementById('tiles');
+      var frag = document.createDocumentFragment();
+      var tileEls = [], fragEls = [];
+      for (var r = 0; r < ROWS; r++) {
+        for (var c = 0; c < COLS; c++) {
+          var tl = document.createElement('div');
+          tl.className = 'tile';
+          tl.style.setProperty('--cx', c);
+          tl.style.setProperty('--cy', r);
+          tl.__d = SHATTER + rnd() * 0.30;
+          var inner = document.createElement('div');
+          inner.className = 'tin';
+          var lines = document.createElement('div');
+          lines.className = 'lines';
+          for (var j = 0; j < plan.length; j++) {
+            var L = plan[j], el = document.createElement('div');
+            el.className = 'frag ' + L.k;
+            if (L.k === 'h') el.style.top = L.p + '%'; else el.style.left = L.p + '%';
+            el.style.opacity = 0;
+            el.style.background = L.c;
+            el.__o = L.o;
+            lines.appendChild(el);
+            fragEls.push(el);
+          }
+          inner.appendChild(lines);
+          tl.appendChild(inner);
+          frag.appendChild(tl);
+          tileEls.push(tl);
+        }
+      }
+      tiles.appendChild(frag);
+
+      var full = document.getElementById('fulllines');
+      var lineEls = [];
+      for (var q = 0; q < plan.length; q++) {
+        var Lf = plan[q], fe = document.createElement('div');
+        fe.className = 'line ' + Lf.k;
+        if (Lf.k === 'h') fe.style.top = Lf.p + '%'; else fe.style.left = Lf.p + '%';
+        fe.style.background = Lf.c;
+        fe.__d = Lf.d; fe.__o = Lf.o; fe.__k = Lf.k;
+        full.appendChild(fe);
+        lineEls.push(fe);
+      }
+
+      var done = false;
+      var finish = function () {
+        if (done) return;
+        done = true;
+        document.documentElement.classList.add('go');
+        intro.classList.add('gone');
+        if (intro.parentNode) intro.parentNode.removeChild(intro);
+      };
+
+      var frame = function (T) {
+        var n, e, p;
+        for (n = 0; n < lineEls.length; n++) {
+          var le = lineEls[n];
+          p = clamp01((T - le.__d) / LDUR);
+          e = easeLine(p);
+          le.style.opacity = p <= 0 ? 0 : (p < 0.2 ? (le.__o * (p / 0.2)).toFixed(3) : le.__o);
+          le.style.transform = le.__k === 'h'
+            ? 'translateX(' + (-101 * (1 - e)).toFixed(2) + '%)'
+            : 'translateY(' + (-101 * (1 - e)).toFixed(2) + '%)';
+        }
+        if (full) full.style.opacity = T < SHATTER ? 1 : 0;
+        for (n = 0; n < fragEls.length; n++) {
+          fragEls[n].style.opacity = T < SHATTER ? 0 : fragEls[n].__o;
+        }
+        for (n = 0; n < tileEls.length; n++) {
+          var te = tileEls[n];
+          p = clamp01((T - te.__d) / TDUR);
+          e = easeTile(p);
+          te.style.transform = 'translateY(' + (13 * e).toFixed(2) + 'vh) scale(' + (1 - 0.06 * e).toFixed(3) + ')';
+          te.style.opacity = (1 - e).toFixed(3);
+        }
+      };
+
+      if (FREEZE !== null) {
+        frame(FREEZE);
+        if (FREEZE >= END) finish();
+      } else {
+        var t0 = null;
+        var tick = function (ts) {
+          if (t0 === null) t0 = ts;
+          var T = (ts - t0) / 1000;
+          frame(T);
+          if (T < END) requestAnimationFrame(tick); else finish();
+        };
+        frame(0);
+        requestAnimationFrame(tick);
+        /* hard stop: the curtain can never outlive its 1.5s, whatever the frame clock does * /
+        setTimeout(function () { frame(END); finish(); }, END * 1000 + 250);
+      }
+    }
+  }
+
+  ===== end legacy ===== */
+  var DATA = {"items": [{"id": 0, "name": "كلاك سناك ميشن", "desc": "2 بروست، خبز، فرايز وسط، كولسلو وسط، أرز سادة وكاتشب.", "price": "150", "sec": "وجبات كلاك الفردية", "img": "../img/appetizer/1200354.jpg"}, {"id": 1, "name": "كلاك راب ميشن", "desc": "قطعة بروست، ساندوتش تشيكن راب، فرايز وسط وكاتشب.", "price": "165", "sec": "وجبات كلاك الفردية", "img": "../img/appetizer/12557549.jpg"}, {"id": 2, "name": "كلاك ساندوتش ميشن", "desc": "قطعة بروست، ساندوتش تشيكن أوريجينال، فرايز وسط وكاتشب.", "price": "160", "sec": "وجبات كلاك الفردية", "img": "../img/sandwich/20718486.jpg"}, {"id": 3, "name": "كلاك دينر ميشن", "desc": "3 بروست، خبز، فرايز وسط، كولسلو وسط، أرز سادة وكاتشب.", "price": "175", "sec": "وجبات كلاك الفردية", "img": "../img/appetizer/12557556.jpg"}, {"id": 4, "name": "كلاك ميشن - 3 ستربس", "desc": "3 ستربس، خبز، فرايز وسط، كولسلو وسط، أرز سادة وكاتشب.", "price": "150", "sec": "وجبات كلاك الفردية", "img": "../img/chicken/8697537.jpg"}, {"id": 5, "name": "كلاك ميشن - 5 ستربس", "desc": "5 ستربس، 2 خبز، فرايز وسط، كولسلو وسط، أرز سادة وكاتشب.", "price": "200", "sec": "وجبات كلاك الفردية", "img": "../img/chicken/8973352.jpg"}, {"id": 6, "name": "كلاك أوبريشن - 10 ستربس", "desc": "10 ستربس، 4 خبز، فرايز كبير، كولسلو كبير، 1 لتر كولا و4 كاتشب.", "price": "425", "sec": "وجبات كلاك العائلية", "img": "../img/kebab/17824753.jpg"}, {"id": 7, "name": "كلاك أوبريشن - 20 ستربس", "desc": "20 ستربس، 8 خبز، 2 فرايز كبير، 2 كولسلو كبير، 2 لتر كولا و8 كاتشب.", "price": "800", "sec": "وجبات كلاك العائلية", "img": "../img/kebab/18330993.jpg"}, {"id": 8, "name": "كلاك أوبريشن - 12 ميكس", "desc": "6 بروست، 6 ستربس، 6 خبز، فرايز كبير، كولسلو كبير، 6 كاتشب و1 لتر كولا.", "price": "570", "sec": "وجبات كلاك العائلية", "img": "../img/kebab/18330996.jpg"}, {"id": 9, "name": "كلاك أوبريشن - 9 بروست", "desc": "9 بروست، 4 خبز، فرايز كبير، كولسلو كبير، 4 كاتشب و1 لتر كولا.", "price": "520", "sec": "وجبات كلاك العائلية", "img": "../img/kebab/18877581.jpg"}, {"id": 10, "name": "كلاك أوبريشن - 12 بروست", "desc": "12 بروست، 6 خبز، فرايز كبير، كولسلو كبير، كاتشب و1 لتر كولا.", "price": "630", "sec": "وجبات كلاك العائلية", "img": "../img/kebab/19120311.jpg"}, {"id": 11, "name": "كلاك أوبريشن - 16 بروست", "desc": "16 بروست، 8 خبز، فرايز كبير، كولسلو كبير، 8 كاتشب و1 لتر كولا.", "price": "750", "sec": "وجبات كلاك العائلية", "img": "../img/kebab/20258772.jpg"}, {"id": 12, "name": "كلاك أوبريشن - 21 بروست", "desc": "21 بروست، 10 خبز، 2 فرايز كبير، 2 كولسلو كبير، 10 كاتشب و2 لتر كولا.", "price": "990", "sec": "وجبات كلاك العائلية", "img": "../img/kebab/2233730.jpg"}, {"id": 13, "name": "إيجنت راب", "desc": "خبز تورتيلا، خس كابوتشا، ستربس وصوص ثاوزند آيلاند.", "price": "90", "sec": "ساندوتشات كلاك المميزة", "img": "../img/sandwich/20879771.jpg"}, {"id": 14, "name": "ذا كرانشر", "desc": "خبز، صدور دجاج، خس كابوتشا، مايونيز، شريحة جبنة وتركي مدخن.", "price": "160", "sec": "ساندوتشات كلاك المميزة", "img": "../img/sandwich/23996598.jpg"}, {"id": 15, "name": "دبل إيجنت", "desc": "خبز، صدور دجاج، مايونيز، خيار مخلل، خس كابوتشا، طماطم، قطعة برجر، شريحة جبنة، صوص تكساس وبيف بيكون.", "price": "200", "sec": "ساندوتشات كلاك المميزة", "img": "../img/sandwich/25048970.jpg"}, {"id": 16, "name": "ذا روكي دوج", "desc": "خبز صب، هوت دوج، كاتشب، مستردة وبصل فريش.", "price": "80", "sec": "الهوت دوج", "img": "../img/appetizer/12557603.jpg"}, {"id": 17, "name": "ذا تشيزي دوج", "desc": "خبز صب، هوت دوج وصوص جبنة.", "price": "85", "sec": "الهوت دوج", "img": "../img/dessert/33530220.jpg"}, {"id": 18, "name": "ذا بوس دوج", "desc": "خبز صب، هوت دوج، صوص جبنة ولحم تكساس.", "price": "95", "sec": "الهوت دوج", "img": "../img/appetizer/12758949.jpg"}, {"id": 19, "name": "ذا دون دوج", "desc": "خبز صب، هوت دوج، باربيكيو، بصل مقطع محمر وبيف بيكون.", "price": "95", "sec": "الهوت دوج", "img": "../img/appetizer/14930573.jpg"}, {"id": 20, "name": "تشيزي فرايز", "desc": "فرايز وصوص جبنة.", "price": "60", "sec": "المقبلات", "img": "../img/appetizer/14930577.jpg"}, {"id": 21, "name": "موو فرايز", "desc": "فرايز، صوص جبنة ولحم تكساس.", "price": "90", "sec": "المقبلات", "img": "../img/appetizer/15695868.jpg"}, {"id": 22, "name": "جود فاذر فرايز", "desc": "فرايز، صوص جبنة، بيف بيكون وهالبينو.", "price": "85", "sec": "المقبلات", "img": "../img/appetizer/1618898.jpg"}, {"id": 23, "name": "أصابع موزاريلا", "desc": "", "price": "60", "sec": "المقبلات", "img": "../img/sandwich/28681955.jpg"}, {"id": 24, "name": "فاير فرايز", "desc": "فرايز، مايونيز حار وصوص جبنة.", "price": "65", "sec": "المقبلات", "img": "../img/appetizer/17321087.jpg"}, {"id": 25, "name": "كلاك فرايز", "desc": "فرايز، صوص جبنة وتشيكن بايتس.", "price": "85", "sec": "المقبلات", "img": "../img/appetizer/18330025.jpg"}, {"id": 26, "name": "كلاك بوب كورن", "desc": "تشيكن بايتس وصوص من اختيار العميل.", "price": "60", "sec": "المقبلات", "img": "../img/salad/5639360.jpg"}, {"id": 27, "name": "حلقات بصل مقرمشة", "desc": "", "price": "45", "sec": "المقبلات", "img": "../img/salad/6653876.jpg"}, {"id": 28, "name": "أصابع شيدر هالبينو", "desc": "", "price": "80", "sec": "المقبلات", "img": "../img/sandwich/28897047.jpg"}, {"id": 29, "name": "ريزو", "desc": "تشيكن بايتس، صوص من اختيار العميل وأرز سادة.", "price": "75", "sec": "المقبلات", "img": "../img/rice/17650198.jpg"}, {"id": 30, "name": "ميني بان كيك - كيندر", "desc": "", "price": "95", "sec": "الحلويات", "img": "../img/crepe/37417624.jpg"}, {"id": 31, "name": "ميني بان كيك - نوتيلا", "desc": "", "price": "75", "sec": "الحلويات", "img": "../img/crepe/37465872.jpg"}, {"id": 32, "name": "ميني بان كيك - كراميل", "desc": "", "price": "75", "sec": "الحلويات", "img": "../img/crepe/39412995.jpg"}, {"id": 33, "name": "آيس كريم كون", "desc": "", "price": "20", "sec": "الحلويات", "img": "../img/dessert/33674416.jpg"}, {"id": 34, "name": "آيس كريم شوكولاتة", "desc": "", "price": "50", "sec": "الحلويات", "img": "../img/dessert/33803906.jpg"}, {"id": 35, "name": "آيس كريم فراولة", "desc": "", "price": "50", "sec": "الحلويات", "img": "../img/dessert/33813614.jpg"}, {"id": 36, "name": "آيس كريم كراميل", "desc": "", "price": "50", "sec": "الحلويات", "img": "../img/dessert/33853813.jpg"}, {"id": 37, "name": "برطمان جبنة", "desc": "", "price": "70", "sec": "الإضافات", "img": "../img/appetizer/18674112.jpg"}, {"id": 38, "name": "كوب صوص", "desc": "", "price": "30", "sec": "الإضافات", "img": "../img/appetizer/18976993.jpg"}, {"id": 39, "name": "أرز", "desc": "", "price": "30", "sec": "الإضافات", "img": "../img/rice/24206920.jpg"}, {"id": 40, "name": "خبز", "desc": "", "price": "5", "sec": "الإضافات", "img": "../img/dessert/34073605.jpg"}, {"id": 41, "name": "قطعة بروست", "desc": "", "price": "60", "sec": "الإضافات", "img": "../img/chicken/8998353.jpg"}, {"id": 42, "name": "قطعة ستربس", "desc": "", "price": "50", "sec": "الإضافات", "img": "../img/chicken/9646859.jpg"}, {"id": 43, "name": "قطعة برجر بيف", "desc": "", "price": "75", "sec": "الإضافات", "img": "../img/burger/28496640.jpg"}, {"id": 44, "name": "قطعة بترفلاي", "desc": "", "price": "50", "sec": "الإضافات", "img": "../img/appetizer/19408481.jpg"}, {"id": 45, "name": "كومبو V", "desc": "", "price": "55", "sec": "الإضافات", "img": "../img/appetizer/19408482.jpg"}, {"id": 46, "name": "ميلك شيك أوريو", "desc": "", "price": "75", "sec": "المشروبات", "img": "../img/juice/14692486.jpg"}, {"id": 47, "name": "ميلك شيك نوتيلا", "desc": "", "price": "80", "sec": "المشروبات", "img": "../img/juice/16392254.jpg"}, {"id": 48, "name": "ميلك شيك كراميل", "desc": "", "price": "80", "sec": "المشروبات", "img": "../img/juice/16724962.jpg"}, {"id": 49, "name": "ميلك شيك فراولة", "desc": "", "price": "70", "sec": "المشروبات", "img": "../img/juice/16966950.jpg"}, {"id": 50, "name": "موهيتو نعناع", "desc": "", "price": "75", "sec": "المشروبات", "img": "../img/tea/29387144.jpg"}, {"id": 51, "name": "موهيتو بلوبيري", "desc": "", "price": "75", "sec": "المشروبات", "img": "../img/soda/19733810.jpg"}, {"id": 52, "name": "موهيتو فراولة", "desc": "", "price": "75", "sec": "المشروبات", "img": "../img/juice/17874090.jpg"}, {"id": 53, "name": "موهيتو باشن فروت", "desc": "", "price": "75", "sec": "المشروبات", "img": "../img/soda/19771998.jpg"}, {"id": 54, "name": "موهيتو شيري كولا", "desc": "", "price": "75", "sec": "المشروبات", "img": "../img/soda/20045266.jpg"}, {"id": 55, "name": "موهيتو خوخ", "desc": "", "price": "75", "sec": "المشروبات", "img": "../img/soda/2832062.jpg"}, {"id": 56, "name": "ڤي كولا", "desc": "", "price": "25", "sec": "المشروبات", "img": "../img/soda/31357346.jpg"}, {"id": 57, "name": "مياه معدنية", "desc": "", "price": "15", "sec": "المشروبات", "img": "../img/soda/35020123.jpg"}, {"id": 58, "name": "ماكسي لتر", "desc": "", "price": "40", "sec": "المشروبات", "img": "../img/soda/36717700.jpg"}, {"id": 59, "name": "عصير", "desc": "", "price": "25", "sec": "المشروبات", "img": "../img/juice/18187120.jpg"}, {"id": 60, "name": "ريد بول", "desc": "", "price": "75", "sec": "المشروبات", "img": "../img/soda/3737800.jpg"}]};
+  var PHONE = "201055112323";
+  var byId = {};
+  DATA.items.forEach(function(it){ byId[it.id] = it; });
+
+  /* scroll reveal */
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  /* top bar */
+  var top = document.getElementById('top');
+  var hero = document.querySelector('.hero');
+  var onScroll = function(){
+    top.classList.toggle('on', window.scrollY > hero.offsetHeight - 120);
+  };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  /* chips active */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips a'));
+  var secs = Array.prototype.slice.call(document.querySelectorAll('.sec'));
+  var so = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        var i = secs.indexOf(e.target);
+        chips.forEach(function(c,j){ c.classList.toggle('on', j === i); });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){ so.observe(s); });
+  chips[0] && chips[0].classList.add('on');
+
+  /* item page */
+  var d = document.getElementById('detail');
+  var dImg = document.getElementById('dImg'), dName = document.getElementById('dName'),
+      dDesc = document.getElementById('dDesc'), dPrice = document.getElementById('dPrice'),
+      dKick = document.getElementById('dKick'), dOrder = document.getElementById('dOrder');
+  var openId = null;
+
+  function fill(it){
+    dImg.src = 'assets/f/' + it.img;
+    dImg.alt = it.name;
+    dKick.textContent = it.sec;
+    dName.textContent = it.name;
+    dPrice.textContent = it.price;
+    dDesc.textContent = it.desc;
+    dOrder.__item = it.name + ' — ' + it.price + ' جنيه';
+  }
+  function open(id, push){
+    var it = byId[id]; if(!it) return;
+    fill(it); openId = id;
+    d.classList.add('open'); d.setAttribute('aria-hidden','false');
+    d.scrollTop = 0; document.body.style.overflow = 'hidden';
+    if(push !== false) history.pushState({item:id}, '', '#/i/' + id);
+  }
+  function close(pop){
+    d.classList.remove('open'); d.setAttribute('aria-hidden','true');
+    document.body.style.overflow = ''; openId = null;
+    if(pop !== false) history.back();
+  }
+  document.addEventListener('click', function(e){
+    var c = e.target.closest('.card');
+    if(c){ open(+c.dataset.id); }
+  });
+  document.getElementById('dBack').addEventListener('click', function(){ close(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && openId !== null) close();
+  });
+  window.addEventListener('popstate', function(){
+    var m = location.hash.match(/^#\/i\/(\d+)$/);
+    if(m){ open(+m[1], false); }
+    else if(openId !== null){ close(false); }
+  });
+
+  /* order form: builds a whatsapp message to the restaurant, nothing is stored or sent */
+  var of = document.getElementById('of'), ofX = document.getElementById('ofX'),
+      fName = document.getElementById('fName'), fPhone = document.getElementById('fPhone'),
+      oName = document.getElementById('oName'), oPhone = document.getElementById('oPhone'),
+      oAddr = document.getElementById('oAddr'), oNote = document.getElementById('oNote');
+  var validPhone = function (v) { return /^01[0125][0-9]{8}$/.test(v); };
+  function openOrder(pre){
+    oNote.value = pre || '';
+    fName.classList.remove('err'); fPhone.classList.remove('err');
+    of.classList.add('open'); of.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeOrder(){
+    of.classList.remove('open'); of.setAttribute('aria-hidden','true');
+    document.body.style.overflow = openId !== null ? 'hidden' : '';
+  }
+  dOrder.addEventListener('click', function(){ openOrder(dOrder.__item || ''); });
+  ofX.addEventListener('click', closeOrder);
+  of.addEventListener('click', function(e){ if(e.target === of) closeOrder(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && of.classList.contains('open')) closeOrder();
+  });
+  oPhone.addEventListener('input', function(){
+    oPhone.value = oPhone.value.replace(/[^0-9]/g, '').slice(0, 11);
+    fPhone.classList.remove('err');
+  });
+  oName.addEventListener('input', function(){ fName.classList.remove('err'); });
+  document.getElementById('ofSend').addEventListener('click', function(){
+    var name = oName.value.trim(), phone = oPhone.value.replace(/[^0-9]/g, ''),
+        addr = oAddr.value.trim(), note = oNote.value.trim(), ok = true;
+    fName.classList.toggle('err', !name); if(!name) ok = false;
+    fPhone.classList.toggle('err', !validPhone(phone)); if(!validPhone(phone)) ok = false;
+    if(!ok){ (name ? oPhone : oName).focus(); return; }
+    var lines = ['طلب من منيو Cluck&Moo', '', 'الاسم: ' + name, 'الموبايل: ' + phone];
+    if(addr) lines.push('العنوان: ' + addr);
+    if(note) lines.push('الطلب: ' + note);
+    window.open('https://wa.me/' + PHONE + '?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+  });
+  var m0 = location.hash.match(/^#\/i\/(\d+)$/);
+  if(m0){ open(+m0[1], false); }
+})();
+</script>
 </body>
 </html>
