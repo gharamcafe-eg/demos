@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-intro="off">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -231,6 +231,12 @@ footer b{display:block;font-family:'Cairo';font-size:15px;color:var(--ink);margi
   /* opening: thin lines sweep across a black screen, then the whole layer
      breaks into tiles that fall away one by one, uncovering the real page */
   var intro = document.getElementById('intro');
+  /* master switch: data-intro="on" on <html> brings the opening back */
+  if (intro && document.documentElement.getAttribute('data-intro') === 'off') {
+    intro.parentNode.removeChild(intro);
+    document.documentElement.classList.add('go');
+    intro = null;
+  }
   if (intro) {
     /* opening: a handful of thin lines race across a black curtain. when a line
        reaches the far edge it breaks into short dashes, head first: each dash
