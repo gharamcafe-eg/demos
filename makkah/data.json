@@ -1,25 +1,24 @@
 {
+ "slug": "makkah",
  "name": "كبابجي مكة",
- "cuisine": "مطعم",
- "city": "إمبابة، الجيزة",
- "phone": "01121602070",
- "wa": "201121602070",
- "items": 92,
- "distinct": 92,
- "sections": [
-  "سلطات",
-  "سندوتشات",
-  "حواوشي",
-  "طيور",
-  "لحوم & كفتة",
-  "صوانى",
-  "وجبات"
- ],
- "style": "type-hero",
- "photos": 8,
- "trio": [
-  "كيلو كباب ضاني",
-  "ساندوتش بانيه مشوى",
-  "صينية مكة"
- ]
+ "cuisine": "مشويات ومأكولات شرقية",
+ "city": "",
+ "phone": "201121602070",
+ "items": 97,
+ "sections": 8,
+ "cats": {
+  "sandwich": 5,
+  "chicken": 1,
+  "pasta": 1,
+  "breakfast": 1,
+  "kebab": 10,
+  "salad": 5,
+  "tagin": 27,
+  "kofta": 1,
+  "rice": 2,
+  "liver": 4,
+  "appetizer": 19,
+  "hawawshi": 15,
+  "grill": 6
+ }
 }

@@ -1,1 +1,22 @@
-{"name": "الملك", "cuisine": "مشويات", "city": "التجمع الخامس", "phone": "01114475827", "wa": "201114475827", "items": 69, "distinct": 69, "sections": ["عروض الملك", "الوجبات", "المشويات", "السندوتشات", "المطبخ"], "style": "type-hero", "photos": 0, "trio": ["كيلو ريش ضاني", "ساندوتش كفتة مشوية", "جوز حمام محشي"]}
+{
+ "slug": "malek-grill",
+ "name": "الملك",
+ "cuisine": "مشويات ومأكولات شرقية",
+ "city": "التجمع الخامس",
+ "phone": "201114475827",
+ "items": 71,
+ "sections": 5,
+ "cats": {
+  "sandwich": 6,
+  "chicken": 3,
+  "pasta": 1,
+  "kebab": 11,
+  "tagin": 1,
+  "kofta": 6,
+  "rice": 2,
+  "liver": 7,
+  "appetizer": 15,
+  "hawawshi": 5,
+  "grill": 14
+ }
+}
