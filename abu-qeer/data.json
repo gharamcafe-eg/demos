@@ -1,24 +1,22 @@
 {
+ "slug": "abu-qeer",
  "name": "أسماك أبو قير",
- "cuisine": "أسماك",
+ "cuisine": "أسماك ومأكولات بحرية",
  "city": "القاهرة",
  "phone": "01005279170",
- "wa": "201005279170",
- "items": 60,
- "distinct": 60,
- "sections": [
-  "الشوربة",
-  "سلطات",
-  "الطواجن",
-  "الاطباق",
-  "ساندوتشات",
-  "وجبات"
- ],
- "style": "type-hero",
- "photos": 0,
- "trio": [
-  "طاجن ابو قير",
-  "وجبة جمبري مشوي",
-  "ساندوتش فيليه"
- ]
+ "items": 65,
+ "sections": 7,
+ "cats": {
+  "sandwich": 7,
+  "fish": 4,
+  "soup": 4,
+  "pasta": 2,
+  "tagin": 9,
+  "salad": 11,
+  "juice": 1,
+  "shrimp": 13,
+  "rice": 6,
+  "appetizer": 4,
+  "soda": 4
+ }
 }
