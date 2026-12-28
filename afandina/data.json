@@ -1,23 +1,21 @@
 {
+ "slug": "afandina",
  "name": "مطعم افندينا",
  "cuisine": "مطعم",
- "city": "الجيزة",
+ "city": "",
  "phone": "201226045103",
- "wa": "201226045103",
  "items": 31,
- "distinct": 31,
- "sections": [
-  "كشري",
-  "طواجن",
-  "المشويات",
-  "ساندوتشات",
-  "الوجبات"
- ],
- "style": "type-hero",
- "photos": 0,
- "trio": [
-  "فرخة شيش",
-  "فراخ بانيه",
-  "برجر بالبيض والجبنة"
- ]
+ "sections": 5,
+ "cats": {
+  "sandwich": 1,
+  "chicken": 1,
+  "pasta": 3,
+  "kebab": 4,
+  "kofta": 4,
+  "burger": 4,
+  "rice": 6,
+  "appetizer": 2,
+  "hawawshi": 1,
+  "grill": 5
+ }
 }
