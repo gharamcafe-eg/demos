@@ -1,0 +1,17 @@
+{
+ "slug": "eissa-ismailia",
+ "name": "عيسى",
+ "cuisine": "مشاوي",
+ "city": "الإسماعيلية",
+ "phone": "01200291191",
+ "items": 14,
+ "sections": 1,
+ "cats": {
+  "soup": 1,
+  "liver": 1,
+  "none": 6,
+  "appetizer": 1,
+  "soda": 2,
+  "grill": 3
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "slug": "kosh-basha",
+ "name": "كشري الباشا",
+ "cuisine": "كشري",
+ "city": "القاهرة",
+ "phone": "01100918272",
+ "items": 19,
+ "sections": 4,
+ "cats": {
+  "bakery": 1,
+  "chicken": 1,
+  "tagin": 1,
+  "salad": 2,
+  "rice": 9,
+  "none": 4,
+  "grill": 1
+ }
+}

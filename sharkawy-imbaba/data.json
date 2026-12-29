@@ -1,0 +1,16 @@
+{
+ "slug": "sharkawy-imbaba",
+ "name": "الشرقاوي امبابة",
+ "cuisine": "ساندويتش",
+ "city": "الجيزة",
+ "phone": "01152246626",
+ "items": 11,
+ "sections": 3,
+ "cats": {
+  "sandwich": 1,
+  "shrimp": 3,
+  "liver": 3,
+  "none": 2,
+  "soda": 2
+ }
+}
