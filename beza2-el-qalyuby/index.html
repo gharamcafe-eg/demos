@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-intro="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>بيتزا القليوبي — المنيو</title>
+<meta name="description" content="منيو بيتزا القليوبي — بيتزا وفطير في القاهرة.">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{
+  --bg:#0A0A0B;--surface:#141416;--line:rgba(255,255,255,.07);
+  --ink:#F7F4EE;--dim:#9C978D;--gold:#D9B46A;--r:18px;
+}
+html{background:var(--bg);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html::-webkit-scrollbar{width:0;height:0}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,-apple-system,sans-serif;
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.brand{font-family:'Cairo',system-ui,sans-serif}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+/* ---------- opening: fast lines cut the curtain open, then shatter into dashes ---------- */
+.intro{position:fixed;inset:0;z-index:200;overflow:hidden;background:transparent}
+.intro canvas{display:block;width:100%;height:100%}
+.intro.gone{display:none}
+@media(prefers-reduced-motion:reduce){.intro{display:none}}
+
+/* ---------- demo banner ---------- */
+.demo{position:relative;z-index:70;background:#171716;border-bottom:1px solid var(--line);
+  color:var(--gold);font-size:12.5px;letter-spacing:.02em;text-align:center;padding:9px 14px}
+
+/* ---------- top bar ---------- */
+.top{position:fixed;inset-inline:0;top:0;z-index:60;display:flex;align-items:center;justify-content:center;
+  height:54px;background:rgba(10,10,11,.72);backdrop-filter:saturate(180%) blur(18px);
+  -webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid transparent;
+  opacity:0;transform:translateY(-8px);transition:opacity .45s ease,transform .45s ease,border-color .45s}
+.top.on{opacity:1;transform:none;border-bottom-color:var(--line)}
+.brand{font-size:16px;font-weight:700;letter-spacing:.01em}
+
+/* ---------- hero ---------- */
+.hero{position:relative;height:94svh;min-height:520px;overflow:hidden;display:flex;align-items:flex-end}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transform:scale(1.06);animation:heroIn 1.6s cubic-bezier(.16,1,.3,1) forwards}
+@keyframes heroIn{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(10,10,11,.55) 0%,rgba(10,10,11,.15) 32%,rgba(10,10,11,.72) 74%,var(--bg) 100%)}
+.heroIn{position:relative;z-index:2;width:100%;max-width:1200px;margin:0 auto;
+  padding:0 22px calc(34px + env(safe-area-inset-bottom))}
+.hero h1{font-family:'Amiri',serif;font-size:clamp(46px,15vw,108px);font-weight:400;line-height:1.06;
+  letter-spacing:0;text-wrap:balance}
+.hero p{margin-top:14px;color:rgba(247,244,238,.82);font-size:clamp(14px,4vw,17px);font-weight:500}
+.go .hero h1{animation:up var(--d1) var(--vEase) var(--t1) both}
+.go .hero p{animation:up var(--d2) var(--vEase) var(--t2) both}
+.go .cue{animation:up var(--d3) var(--vEase) var(--t3) both}
+@keyframes up{from{opacity:0;transform:translateY(var(--y))}to{opacity:1;transform:none}}
+.cue{position:absolute;inset-inline-start:22px;bottom:calc(22px + env(safe-area-inset-bottom));z-index:3;
+  display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.12em;color:rgba(247,244,238,.55);opacity:0}
+.cue i{display:block;width:56px;height:1px;background:rgba(247,244,238,.6);transform:scaleX(0);
+  transform-origin:inline-start}
+.go .cue i{animation:lineIn .7s var(--vEase) var(--t3) forwards}
+@keyframes lineIn{to{transform:scaleX(1)}}
+
+/* ---------- section chips ---------- */
+.chips{position:sticky;top:0;z-index:50;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
+  padding:12px 16px;background:linear-gradient(180deg,rgba(10,10,11,.96),rgba(10,10,11,.82));
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:0 0 auto;padding:8px 15px;border-radius:999px;border:1px solid var(--line);
+  color:var(--dim);font-size:14px;font-weight:500;text-decoration:none;white-space:nowrap;
+  transition:color .3s,border-color .3s,background .3s}
+.chips a.on{color:#171205;background:var(--gold);border-color:var(--gold);font-weight:700}
+
+/* ---------- menu ---------- */
+main{max-width:1200px;margin:0 auto;padding:0 16px 40px}
+.sec{scroll-margin-top:64px;padding-top:34px}
+.sec h2{font-size:clamp(26px,7.5vw,40px);font-weight:900;letter-spacing:-.01em;margin:0 4px 18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr);gap:16px}main{padding:0 24px 60px}}
+@media(min-width:1080px){.grid{grid-template-columns:repeat(4,1fr);gap:20px}}
+
+.card{display:block;width:100%;text-align:start;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--r);overflow:hidden;transition:transform .45s cubic-bezier(.16,1,.3,1),border-color .45s}
+.card:active{transform:scale(.975)}
+@media(hover:hover){.card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.14)}}
+.ph{display:block;aspect-ratio:1/1;overflow:hidden;background:#1B1B1E}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+@media(hover:hover){.card:hover .ph img{transform:scale(1.05)}}
+.cn{display:block;padding:12px 13px 0;font-size:15px;font-weight:600;line-height:1.35}
+.cp{display:block;padding:5px 13px 15px;font-size:15px;font-weight:700;color:var(--gold)}
+.cp em{font-style:normal;font-size:11px;font-weight:500;color:var(--dim)}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(26px);
+  transition:opacity .85s cubic-bezier(.16,1,.3,1),transform .85s cubic-bezier(.16,1,.3,1);
+  transition-delay:calc(var(--i,0) * 45ms)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}
+  .hero>img{animation:none}.go .hero h1,.go .hero p,.go .cue{animation:none;opacity:1;transform:none}
+  .go .cue i{transform:none;animation:none}}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);padding:34px 22px calc(44px + env(safe-area-inset-bottom));
+  text-align:center;color:var(--dim);font-size:13px}
+footer b{display:block;font-family:'Cairo';font-size:15px;color:var(--ink);margin-bottom:6px}
+
+/* ---------- item page ---------- */
+.detail{position:fixed;inset:0;z-index:100;background:var(--bg);overflow-y:auto;overscroll-behavior:contain;
+  transform:translateY(100%);visibility:hidden;transition:transform .5s cubic-bezier(.16,1,.3,1),visibility .5s}
+.detail.open{transform:none;visibility:visible}
+.dImg{position:relative;height:min(58svh,520px);overflow:hidden;background:#1B1B1E}
+.dImg img{width:100%;height:100%;object-fit:cover}
+.dImg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,.5),transparent 34%,transparent 62%,var(--bg))}
+.back{position:absolute;top:calc(14px + env(safe-area-inset-top));inset-inline-start:14px;z-index:3;
+  width:42px;height:42px;border-radius:50%;background:rgba(20,20,22,.66);border:1px solid var(--line);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:grid;place-items:center}
+.back svg{width:19px;height:19px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dBody{max-width:760px;margin:0 auto;padding:6px 22px calc(120px + env(safe-area-inset-bottom))}
+.dKick{color:var(--gold);font-size:12.5px;font-weight:600;letter-spacing:.16em}
+.dBody h2{font-size:clamp(30px,9vw,48px);font-weight:900;line-height:1.12;letter-spacing:-.01em;margin:10px 0 0}
+.dPrice{display:flex;align-items:baseline;gap:6px;margin-top:14px;font-family:'Cairo';font-size:26px;font-weight:800;color:var(--gold)}
+.dPrice em{font-style:normal;font-family:'Tajawal';font-size:13px;font-weight:500;color:var(--dim)}
+.dBody p{margin-top:20px;color:#CFC9BE;font-size:16.5px;line-height:1.85}
+.dBar{position:fixed;inset-inline:0;bottom:0;z-index:2;padding:14px 16px calc(14px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg,transparent,rgba(10,10,11,.9) 30%);display:flex;justify-content:center}
+.order{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:460px;
+  padding:16px 22px;border-radius:999px;background:var(--gold);color:#171205;font-weight:700;font-size:16px;
+  text-decoration:none;box-shadow:0 10px 30px rgba(217,180,106,.18)}
+.order:active{transform:scale(.985)}
+
+/* ---------- order form ---------- */
+.of{position:fixed;inset:0;z-index:300;display:none;align-items:flex-end;justify-content:center;
+  background:rgba(6,6,7,.74);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.of.open{display:flex}
+.ofBox{width:100%;max-width:520px;background:var(--surface);border:1px solid var(--line);
+  border-radius:22px 22px 0 0;padding:18px 18px calc(16px + env(safe-area-inset-bottom));
+  max-height:92svh;overflow-y:auto;animation:ofIn .3s cubic-bezier(.16,1,.3,1)}
+@keyframes ofIn{from{transform:translateY(26px)}to{transform:none}}
+.ofTop{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.ofTop b{font-family:'Cairo';font-size:18px;font-weight:700}
+.ofX{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.06);display:grid;place-items:center;
+  font-size:19px;line-height:1;color:var(--dim)}
+.f{margin-bottom:11px}
+.f label{display:block;font-size:12.5px;color:var(--dim);margin-bottom:6px}
+.f input,.f textarea{width:100%;background:#0E0E10;border:1px solid var(--line);border-radius:14px;
+  padding:13px 14px;color:var(--ink);font:inherit;font-size:15px;outline:none}
+.f input:focus,.f textarea:focus{border-color:rgba(217,180,106,.55)}
+.f textarea{min-height:72px;resize:none;line-height:1.6}
+.f.err input,.f.err textarea{border-color:#E06A5A}
+.f em{display:none;color:#E06A5A;font-style:normal;font-size:12px;margin-top:6px}
+.f.err em{display:block}
+.ofSend{width:100%;padding:16px;border-radius:999px;background:var(--gold);color:#171205;
+  font-weight:700;font-size:16px;margin-top:6px}
+.ofSend:active{transform:scale(.985)}
+
+/* ===== LEGACY opening (grid + tiles) kept for revert, not used =====
+/* ---------- opening: thin lines sweep in fast, hold, then the layer breaks apart piece by piece ---------- * /
+.intro{position:fixed;inset:0;z-index:200;overflow:hidden;background:transparent}
+.tiles{position:absolute;inset:0;z-index:1;direction:ltr;display:grid;
+  grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(8,1fr)}
+.tile{position:relative;overflow:hidden;background:#0A0907;will-change:transform,opacity}
+.tile .tin{position:absolute;left:calc(var(--cx,0) * -100%);top:calc(var(--cy,0) * -100%);
+  width:600%;height:800%}
+.lines{position:absolute;inset:0}
+.lines.full{position:absolute;inset:0;z-index:9;pointer-events:none}
+.line{position:absolute;will-change:transform,opacity;background:#fff;opacity:0}
+.line.h{height:2px;left:0;width:100%;box-shadow:0 0 10px rgba(255,255,255,.62),0 0 30px rgba(255,255,255,.26)}
+.line.v{width:2px;top:0;height:100%;box-shadow:0 0 10px rgba(255,255,255,.62),0 0 30px rgba(255,255,255,.26)}
+.frag{position:absolute;background:#fff;
+  box-shadow:0 0 10px rgba(255,255,255,.6),0 0 26px rgba(255,255,255,.22)}
+.frag.h{height:2px;left:0;width:100%}
+.frag.v{width:2px;top:0;height:100%}
+.intro.gone{display:none}
+@media(prefers-reduced-motion:reduce){.intro{display:none}}
+/* ===== end legacy ===== */
+</style>
+<style>.ph-none{display:none!important}.tcard{padding:16px 14px!important;min-height:0!important;justify-content:center}.tcard .ph{display:none!important}</style></head>
+<body>
+<div class="intro" id="intro" aria-hidden="true"><canvas id="cv"></canvas></div>
+
+<header class="top" id="top"><span class="brand">بيتزا القليوبي</span></header>
+
+<section class="hero">
+  <img src="assets/hero.jpg" alt="بيتزا القليوبي" width="1600" height="1000" fetchpriority="high" decoding="async">
+  <div class="heroIn">
+    <h1>بيتزا القليوبي</h1>
+    <p>بيتزا وفطير · القاهرة</p>
+  </div>
+  <span class="cue">اسحب<i></i></span>
+</section>
+
+<nav class="chips" id="chips"><a href="#s0" data-s="0">فطير كيري</a><a href="#s1" data-s="1">حواوشي إيطالي</a><a href="#s2" data-s="2">صاروخ القليوبي</a><a href="#s3" data-s="3">مكرونات القليوبي</a><a href="#s4" data-s="4">إسباني القليوبي</a><a href="#s5" data-s="5">قسم الصيامي</a><a href="#s6" data-s="6">بيتزا شرقي</a><a href="#s7" data-s="7">إضافات</a></nav>
+
+<main><section class="sec" id="s0"><h2 class="reveal">فطير كيري</h2><div class="grid"><button class="card reveal tcard" data-id="0" style="--i:0"><span class="ph ph-none"></span><span class="cn">فطير سجق كيري</span><span class="cp">من 190 لـ 350 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="1" style="--i:1"><span class="ph ph-none"></span><span class="cn">فطير بسطرمة كيري</span><span class="cp">من 215 لـ 355 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="2" style="--i:2"><span class="ph ph-none"></span><span class="cn">فطير استربس كيري</span><span class="cp">من 235 لـ 420 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="3" style="--i:3"><span class="ph ph-none"></span><span class="cn">فطير فراخ كيري</span><span class="cp">من 215 لـ 370 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="4" style="--i:4"><span class="ph ph-none"></span><span class="cn">فطير ميكس لحوم كيري</span><span class="cp">من 220 لـ 380 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="5" style="--i:5"><span class="ph ph-none"></span><span class="cn">فطير لحمة كيري</span><span class="cp">من 195 لـ 365 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="6" style="--i:6"><span class="ph ph-none"></span><span class="cn">فطير فراخ رانش</span><span class="cp">من 215 لـ 360 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="7" style="--i:7"><span class="ph ph-none"></span><span class="cn">فطير سوبر رانش</span><span class="cp">من 360 لـ 530 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="8" style="--i:8"><span class="ph ph-none"></span><span class="cn">فطيرة سجق بسطرمة كيري</span><span class="cp">من 250 لـ 400 <em>ج.م</em></span></button></div></section><section class="sec" id="s1"><h2 class="reveal">حواوشي إيطالي</h2><div class="grid"><button class="card reveal tcard" data-id="9" style="--i:0"><span class="ph ph-none"></span><span class="cn">حواوشي إيطالي لحمة</span><span class="cp">من 170 لـ 270 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="10" style="--i:1"><span class="ph ph-none"></span><span class="cn">حواوشي إيطالي سجق بلدي</span><span class="cp">من 165 لـ 255 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="11" style="--i:2"><span class="ph ph-none"></span><span class="cn">حواوشي إيطالي فراخ</span><span class="cp">من 185 لـ 285 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="12" style="--i:3"><span class="ph ph-none"></span><span class="cn">حواوشي إيطالي سوسيس</span><span class="cp">من 160 لـ 250 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="13" style="--i:4"><span class="ph ph-none"></span><span class="cn">حواوشي ميكس لحوم</span><span class="cp">من 190 لـ 290 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="14" style="--i:5"><span class="ph ph-none"></span><span class="cn">حواوشي بسطرمة</span><span class="cp">من 185 لـ 285 <em>ج.م</em></span></button></div></section><section class="sec" id="s2"><h2 class="reveal">صاروخ القليوبي</h2><div class="grid"><button class="card reveal tcard" data-id="15" style="--i:0"><span class="ph ph-none"></span><span class="cn">صاروخ سوسيس</span><span class="cp">150 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="16" style="--i:1"><span class="ph ph-none"></span><span class="cn">صاروخ سجق بلدي</span><span class="cp">150 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="17" style="--i:2"><span class="ph ph-none"></span><span class="cn">صاروخ لحمة بلدي</span><span class="cp">155 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="18" style="--i:3"><span class="ph ph-none"></span><span class="cn">صاروخ فراخ</span><span class="cp">175 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="19" style="--i:4"><span class="ph ph-none"></span><span class="cn">صاروخ فواكه البحر</span><span class="cp">320 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="20" style="--i:5"><span class="ph ph-none"></span><span class="cn">صاروخ بسطرمة</span><span class="cp">175 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="21" style="--i:6"><span class="ph ph-none"></span><span class="cn">صاروخ ميكس لحوم</span><span class="cp">180 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="22" style="--i:7"><span class="ph ph-none"></span><span class="cn">صاروخ جبنة مشكلة</span><span class="cp">150 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="23" style="--i:8"><span class="ph ph-none"></span><span class="cn">صاروخ جمبري</span><span class="cp">290 <em>ج.م</em></span></button></div></section><section class="sec" id="s3"><h2 class="reveal">مكرونات القليوبي</h2><div class="grid"><button class="card reveal tcard" data-id="24" style="--i:0"><span class="ph ph-none"></span><span class="cn">مكرونة لزانيا</span><span class="cp">135 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="25" style="--i:1"><span class="ph ph-none"></span><span class="cn">مكرونة بشاميل لحمة</span><span class="cp">135 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="26" style="--i:2"><span class="ph ph-none"></span><span class="cn">مكرونة تشيز الفريدو</span><span class="cp">130 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="27" style="--i:3"><span class="ph ph-none"></span><span class="cn">مكرونة تشرتسكو</span><span class="cp">150 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="28" style="--i:4"><span class="ph ph-none"></span><span class="cn">مكرونة بشاميل فراخ</span><span class="cp">160 <em>ج.م</em></span></button></div></section><section class="sec" id="s4"><h2 class="reveal">إسباني القليوبي</h2><div class="grid"><button class="card reveal tcard" data-id="29" style="--i:0"><span class="ph ph-none"></span><span class="cn">إسباني سادة</span><span class="cp">90 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="30" style="--i:1"><span class="ph ph-none"></span><span class="cn">إسباني بولو تيز</span><span class="cp">120 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="31" style="--i:2"><span class="ph ph-none"></span><span class="cn">إسباني سجق بلدي</span><span class="cp">125 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="32" style="--i:3"><span class="ph ph-none"></span><span class="cn">إسباني مشروم</span><span class="cp">125 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="33" style="--i:4"><span class="ph ph-none"></span><span class="cn">إسباني سوبر سبيشل</span><span class="cp">145 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="34" style="--i:5"><span class="ph ph-none"></span><span class="cn">إسباني فراخ</span><span class="cp">120 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="35" style="--i:6"><span class="ph ph-none"></span><span class="cn">إسباني ميكس لحوم</span><span class="cp">165 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="36" style="--i:7"><span class="ph ph-none"></span><span class="cn">إسباني جمبري</span><span class="cp">250 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="37" style="--i:8"><span class="ph ph-none"></span><span class="cn">إسباني ميكس فراخ</span><span class="cp">275 <em>ج.م</em></span></button></div></section><section class="sec" id="s5"><h2 class="reveal">قسم الصيامي</h2><div class="grid"><button class="card reveal tcard" data-id="38" style="--i:0"><span class="ph ph-none"></span><span class="cn">خضار</span><span class="cp">من 130 لـ 250 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="39" style="--i:1"><span class="ph ph-none"></span><span class="cn">تونة</span><span class="cp">من 180 لـ 310 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="40" style="--i:2"><span class="ph ph-none"></span><span class="cn">جمبري</span><span class="cp">من 230 لـ 380 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="41" style="--i:3"><span class="ph ph-none"></span><span class="cn">مشروم</span><span class="cp">من 160 لـ 290 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="42" style="--i:4"><span class="ph ph-none"></span><span class="cn">فواكه البحر</span><span class="cp">من 280 لـ 435 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="43" style="--i:5"><span class="ph ph-none"></span><span class="cn">سالمون</span><span class="cp">من 310 لـ 475 <em>ج.م</em></span></button></div></section><section class="sec" id="s6"><h2 class="reveal">بيتزا شرقي</h2><div class="grid"><button class="card reveal" data-id="44" style="--i:0"><span class="ph"><img src="../img/pizza/27582711.jpg" alt="بيتزا سجق مدخن" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا سجق مدخن</span><span class="cp">من 160 لـ 300 <em>ج.م</em></span></button><button class="card reveal" data-id="45" style="--i:1"><span class="ph"><img src="../img/pizza/27647973.jpg" alt="بيتزا سجق عادي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا سجق عادي</span><span class="cp">من 155 لـ 290 <em>ج.م</em></span></button><button class="card reveal" data-id="46" style="--i:2"><span class="ph"><img src="../img/pizza/29021747.jpg" alt="بيتزا سجق بلدي" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا سجق بلدي</span><span class="cp">من 160 لـ 300 <em>ج.م</em></span></button><button class="card reveal" data-id="47" style="--i:3"><span class="ph"><img src="../img/pizza/29039060.jpg" alt="بيتزا بالتونة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا بالتونة</span><span class="cp">من 200 لـ 350 <em>ج.م</em></span></button><button class="card reveal" data-id="48" style="--i:4"><span class="ph"><img src="../img/pizza/29039068.jpg" alt="بيتزا تونة قطع" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا تونة قطع</span><span class="cp">من 250 لـ 400 <em>ج.م</em></span></button><button class="card reveal" data-id="49" style="--i:5"><span class="ph"><img src="../img/pizza/29039071.jpg" alt="بيتزا بلوبيف" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا بلوبيف</span><span class="cp">من 210 لـ 360 <em>ج.م</em></span></button><button class="card reveal" data-id="50" style="--i:6"><span class="ph"><img src="../img/pizza/29177192.jpg" alt="بيتزا بالخضار" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا بالخضار</span><span class="cp">من 145 لـ 265 <em>ج.م</em></span></button><button class="card reveal" data-id="51" style="--i:7"><span class="ph"><img src="../img/pizza/29609013.jpg" alt="بيتزا بالمشروم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا بالمشروم</span><span class="cp">من 170 لـ 300 <em>ج.م</em></span></button><button class="card reveal" data-id="52" style="--i:8"><span class="ph"><img src="../img/pizza/29966770.jpg" alt="بيتزا بالفراخ" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا بالفراخ</span><span class="cp">من 185 لـ 310 <em>ج.م</em></span></button><button class="card reveal" data-id="53" style="--i:9"><span class="ph"><img src="../img/pizza/31587821.jpg" alt="بيتزا فراخ مشكل" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا فراخ مشكل</span><span class="cp">من 210 لـ 360 <em>ج.م</em></span></button><button class="card reveal" data-id="54" style="--i:10"><span class="ph"><img src="../img/pizza/31596394.jpg" alt="بيتزا بالبسطرمة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا بالبسطرمة</span><span class="cp">من 185 لـ 320 <em>ج.م</em></span></button><button class="card reveal" data-id="55" style="--i:11"><span class="ph"><img src="../img/pizza/31706370.jpg" alt="بيتزا باللحمة البلدية" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا باللحمة البلدية</span><span class="cp">من 165 لـ 310 <em>ج.م</em></span></button><button class="card reveal" data-id="56" style="--i:12"><span class="ph"><img src="../img/pizza/32235261.jpg" alt="بيتزا جبن مشكلة" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا جبن مشكلة</span><span class="cp">من 160 لـ 300 <em>ج.م</em></span></button><button class="card reveal" data-id="57" style="--i:13"><span class="ph"><img src="../img/pizza/32872507.jpg" alt="بيتزا ميكس لحوم" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا ميكس لحوم</span><span class="cp">من 190 لـ 350 <em>ج.م</em></span></button><button class="card reveal" data-id="58" style="--i:14"><span class="ph"><img src="../img/pizza/32872596.jpg" alt="بيتزا جمبري" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا جمبري</span><span class="cp">من 300 لـ 455 <em>ج.م</em></span></button><button class="card reveal" data-id="59" style="--i:15"><span class="ph"><img src="../img/pizza/33457949.jpg" alt="بيتزا فواكه البحر" width="800" height="800" loading="lazy" decoding="async"></span><span class="cn">بيتزا فواكه البحر</span><span class="cp">من 330 لـ 495 <em>ج.م</em></span></button></div></section><section class="sec" id="s7"><h2 class="reveal">إضافات</h2><div class="grid"><button class="card reveal tcard" data-id="60" style="--i:0"><span class="ph ph-none"></span><span class="cn">جبنة رومي</span><span class="cp">50 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="61" style="--i:1"><span class="ph ph-none"></span><span class="cn">موتزاريلا</span><span class="cp">50 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="62" style="--i:2"><span class="ph ph-none"></span><span class="cn">لحوم</span><span class="cp">70 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="63" style="--i:3"><span class="ph ph-none"></span><span class="cn">جبنة كيري</span><span class="cp">70 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="64" style="--i:4"><span class="ph ph-none"></span><span class="cn">إضافة جمبري</span><span class="cp">160 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="65" style="--i:5"><span class="ph ph-none"></span><span class="cn">إضافة فراخ</span><span class="cp">75 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="66" style="--i:6"><span class="ph ph-none"></span><span class="cn">إضافة بسطرمة</span><span class="cp">75 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="67" style="--i:7"><span class="ph ph-none"></span><span class="cn">صوص باربيكيو</span><span class="cp">35 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="68" style="--i:8"><span class="ph ph-none"></span><span class="cn">صوص رانش</span><span class="cp">40 <em>ج.م</em></span></button><button class="card reveal tcard" data-id="69" style="--i:9"><span class="ph ph-none"></span><span class="cn">كول سلو</span><span class="cp">20 <em>ج.م</em></span></button></div></section></main>
+
+<footer><b>بيتزا القليوبي</b>الأسعار بالجنيه المصري</footer>
+
+<div class="detail" id="detail" aria-hidden="true">
+  <div class="dImg">
+    <img id="dImg" alt="" width="1200" height="1200">
+    <button class="back" id="dBack" aria-label="رجوع">
+      <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+  <div class="dBody">
+    <div class="dKick" id="dKick"></div>
+    <h2 id="dName"></h2>
+    <div class="dPrice"><span id="dPrice"></span><em>ج.م</em></div>
+    <p id="dDesc"></p>
+  </div>
+  <div class="dBar"><button class="order" id="dOrder">اطلب</button></div>
+</div>
+
+
+<div class="of" id="of" aria-hidden="true">
+  <div class="ofBox" role="dialog" aria-modal="true" aria-label="اطلب">
+    <div class="ofTop"><b>اطلب</b><button class="ofX" id="ofX" aria-label="قفل">×</button></div>
+    <div class="f" id="fName"><label for="oName">الاسم</label><input id="oName" type="text" autocomplete="name"><em>اكتب اسمك</em></div>
+    <div class="f" id="fPhone"><label for="oPhone">الموبايل</label><input id="oPhone" type="tel" inputmode="numeric" maxlength="11" autocomplete="tel"><em>رقم مصري 11 رقم يبدأ بـ 010 أو 011 أو 012 أو 015</em></div>
+    <div class="f" id="fAddr"><label for="oAddr">العنوان</label><input id="oAddr" type="text" autocomplete="street-address"></div>
+    <div class="f" id="fNote"><label for="oNote">الطلب / ملاحظات</label><textarea id="oNote"></textarea></div>
+    <button class="ofSend" id="ofSend">ابعت الطلب</button>
+  </div>
+</div>
+<script>
+(function(){
+  /* opening: thin lines sweep across a black screen, then the whole layer
+     breaks into tiles that fall away one by one, uncovering the real page */
+  var intro = document.getElementById('intro');
+  /* master switch: data-intro="on" on <html> brings the opening back */
+  if (intro && document.documentElement.getAttribute('data-intro') === 'off') {
+    intro.parentNode.removeChild(intro);
+    document.documentElement.classList.add('go');
+    intro = null;
+  }
+  if (intro) {
+    /* opening: a handful of thin lines race across a black curtain. when a line
+       reaches the far edge it breaks into short dashes, head first: each dash
+       flies off and fades, and the strip the line occupied opens up behind it,
+       so the page shows through along that line's path. one line at a time. */
+    var seen = false;
+    try { seen = sessionStorage.getItem('veilSeen') === '1'; } catch (e) {}
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var FREEZE = null, mfreeze = /[?&]t=([0-9.]+)/.exec(location.search);
+    if (mfreeze) FREEZE = parseFloat(mfreeze[1]);
+    if ((seen || reduce) && FREEZE === null) {
+      intro.parentNode.removeChild(intro);
+      document.documentElement.classList.add('go');
+    } else {
+      if (FREEZE === null) { try { sessionStorage.setItem('veilSeen', '1'); } catch (e) {} }
+      var cv = document.getElementById('cv');
+      var ctx = cv.getContext('2d');
+      var W = 0, H = 0, DPR = Math.min(window.devicePixelRatio || 1, 2);
+      var seed = 20261228;
+      var rnd = function () {
+        seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+        var t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+        t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+        return ((t ^ t >>> 14) >>> 0) / 4294967296;
+      };
+      var FLY = 0.18, END = 1.00;
+      var bands = [];
+
+      var build = function () {
+        W = cv.clientWidth || window.innerWidth;
+        H = cv.clientHeight || window.innerHeight;
+        cv.width = Math.round(W * DPR);
+        cv.height = Math.round(H * DPR);
+        ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+        bands = [];
+        var wts = [0.9, 1.15, 0.95, 1.25, 0.8, 1.1, 0.85], tot = 0, i;
+        for (i = 0; i < wts.length; i++) tot += wts[i];
+        var acc = 0;
+        seed = 20261228;
+        for (i = 0; i < wts.length; i++) {
+          var bh = H * wts[i] / tot;
+          var b = {
+            y0: acc, y1: acc + bh, cy: acc + bh / 2, h: bh,
+            thick: 2 + (i % 2),
+            dur: 0.22 + (i % 3) * 0.025,
+            delay: 0.05,
+            dir: i % 2 ? -1 : 1,
+            gold: i % 3 === 2,
+            dashes: []
+          };
+          acc += bh;
+          var sPos = 0;
+          while (sPos < W) {
+            var len = 8 + rnd() * 12;
+            b.dashes.push({
+              s: sPos, len: Math.min(len, W - sPos),
+              vx: (rnd() * 2 - 1) * 120,
+              vy: (rnd() * 2 - 1) * 90,
+              rot: (rnd() * 2 - 1) * 0.4
+            });
+            sPos += len + 9 + rnd() * 15;
+          }
+          bands.push(b);
+        }
+        /* reveal order is scattered, so the screen opens in strips all over,
+           not in one sweep from one corner */
+        var order = [3, 0, 5, 1, 6, 2, 4];
+        for (i = 0; i < order.length; i++) {
+          bands[order[i]].delay = 0.05 + i * 0.075;
+        }
+      };
+      build();
+      window.addEventListener('resize', function () { if (FREEZE === null) build(); });
+
+      var clamp01 = function (v) { return v < 0 ? 0 : (v > 1 ? 1 : v); };
+
+      var frame = function (T) {
+        var i, b, p, q;
+        ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+        ctx.clearRect(0, 0, W, H);
+        ctx.fillStyle = '#0A0907';
+        ctx.fillRect(0, 0, W, H);
+
+        /* the strip a line occupied opens behind its own break-up */
+        ctx.globalCompositeOperation = 'destination-out';
+        for (i = 0; i < bands.length; i++) {
+          b = bands[i];
+          if (T < b.delay + b.dur) continue;
+          ctx.fillRect(0, b.y0, W, b.h);
+        }
+        ctx.globalCompositeOperation = 'source-over';
+
+        for (i = 0; i < bands.length; i++) {
+          b = bands[i];
+          if (T < b.delay) continue;
+          var tc = b.delay + b.dur;
+          var col = b.gold ? '217,180,106' : '255,255,255';
+          if (T < tc) {
+            p = clamp01((T - b.delay) / b.dur);
+            var sHead = W * p;
+            ctx.save();
+            ctx.lineCap = 'round';
+            ctx.strokeStyle = 'rgba(' + col + ',0.22)';
+            ctx.lineWidth = b.thick + 6;
+            ctx.beginPath();
+            if (b.dir > 0) { ctx.moveTo(0, b.cy); ctx.lineTo(sHead, b.cy); }
+            else { ctx.moveTo(W, b.cy); ctx.lineTo(W - sHead, b.cy); }
+            ctx.stroke();
+            ctx.strokeStyle = 'rgba(' + col + ',1)';
+            ctx.lineWidth = b.thick;
+            ctx.shadowColor = 'rgba(' + col + ',0.95)';
+            ctx.shadowBlur = 18;
+            ctx.beginPath();
+            if (b.dir > 0) { ctx.moveTo(0, b.cy); ctx.lineTo(sHead, b.cy); }
+            else { ctx.moveTo(W, b.cy); ctx.lineTo(W - sHead, b.cy); }
+            ctx.stroke();
+            ctx.restore();
+          } else {
+            for (var j = 0; j < b.dashes.length; j++) {
+              var d = b.dashes[j];
+              var tk = tc + (1 - (d.s + d.len) / W) * 0.13;
+              var bx = b.dir > 0 ? d.s : W - d.s - d.len;
+              var age = T - tk;
+              if (age < 0) {
+                ctx.fillStyle = 'rgba(' + col + ',0.95)';
+                ctx.fillRect(bx, b.cy - b.thick / 2, d.len, b.thick);
+              } else if (age < FLY) {
+                var a = 1 - age / FLY;
+                var dx = bx + d.vx * age * (b.dir > 0 ? 1 : -1);
+                var dy = b.cy + d.vy * age;
+                ctx.save();
+                ctx.globalAlpha = a * 0.95;
+                ctx.fillStyle = 'rgb(' + col + ')';
+                ctx.translate(dx + d.len / 2, dy);
+                ctx.rotate(d.rot * (age / FLY));
+                ctx.fillRect(-d.len / 2, -b.thick / 2, d.len, b.thick);
+                ctx.restore();
+              }
+            }
+          }
+        }
+      };
+
+      var done = false;
+      var finish = function () {
+        if (done) return;
+        done = true;
+        document.documentElement.classList.add('go');
+        intro.classList.add('gone');
+        if (intro.parentNode) intro.parentNode.removeChild(intro);
+      };
+
+      if (FREEZE !== null) {
+        frame(FREEZE);
+        if (FREEZE >= END) finish();
+      } else {
+        var t0 = null;
+        var tick = function (ts) {
+          if (t0 === null) t0 = ts;
+          var T = (ts - t0) / 1000;
+          frame(T);
+          if (T < END) requestAnimationFrame(tick); else finish();
+        };
+        frame(0);
+        requestAnimationFrame(tick);
+        setTimeout(function () { finish(); }, END * 1000 + 300);
+      }
+    }
+  }
+  /* ===== LEGACY opening JS (grid + tiles) kept for revert, not executed =====
+  var intro = document.getElementById('intro');
+  if (intro) {
+    /* opening: thin lines sweep in fast, hold, then the layer breaks apart piece by piece.
+       driven by one rAF clock so a captured frame is exactly what a visitor sees. * /
+    var seen = false;
+    try { seen = sessionStorage.getItem('veilSeen') === '1'; } catch (e) {}
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var FREEZE = null, mfreeze = /[?&]t=([0-9.]+)/.exec(location.search);
+    if (mfreeze) FREEZE = parseFloat(mfreeze[1]);
+    if ((seen || reduce) && FREEZE === null) {
+      intro.parentNode.removeChild(intro);
+      document.documentElement.classList.add('go');
+    } else {
+      if (FREEZE === null) { try { sessionStorage.setItem('veilSeen', '1'); } catch (e) {} }
+      var COLS = 6, ROWS = 8;
+      var seed = 20261228;
+      var rnd = function () {
+        seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+        var t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+        t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+        return ((t ^ t >>> 14) >>> 0) / 4294967296;
+      };
+      var bez = function (x1, y1, x2, y2) {
+        return function (x) {
+          if (x <= 0) return 0;
+          if (x >= 1) return 1;
+          var t = x, i, xx, dx, d;
+          for (i = 0; i < 6; i++) {
+            xx = 3 * (1 - t) * (1 - t) * t * x1 + 3 * (1 - t) * t * t * x2 + t * t * t;
+            dx = xx - x;
+            if (Math.abs(dx) < 0.0008) break;
+            d = 3 * (1 - t) * (1 - t) * x1 + 6 * (1 - t) * t * (x2 - x1) + 3 * t * t * (1 - x2);
+            if (Math.abs(d) < 0.0001) break;
+            t -= dx / d;
+          }
+          return 3 * (1 - t) * (1 - t) * t * y1 + 3 * (1 - t) * t * t * y2 + t * t * t;
+        };
+      };
+      var easeLine = bez(0.1, 0.9, 0.2, 1);
+      var easeTile = bez(0.55, 0, 0.9, 0.45);
+      var clamp01 = function (v) { return v < 0 ? 0 : (v > 1 ? 1 : v); };
+
+      var LDUR = 0.15, SHATTER = 0.60, TDUR = 0.38, END = 1.50;
+      var plan = [], i;
+      var hs = [9, 22, 37, 51, 68, 84], vs = [7, 19, 34, 49, 65, 82];
+      for (i = 0; i < 6; i++) {
+        plan.push({k: 'h', p: hs[i], d: 0.050 + i * 0.037,
+                   o: i % 3 === 2 ? 0.9 : 1, c: i % 3 === 2 ? '#D9B46A' : '#FFFFFF'});
+      }
+      for (i = 0; i < 6; i++) {
+        plan.push({k: 'v', p: vs[i], d: 0.068 + i * 0.037,
+                   o: i % 3 === 2 ? 0.9 : 1, c: i % 3 === 2 ? '#D9B46A' : '#FFFFFF'});
+      }
+
+      var tiles = document.getElementById('tiles');
+      var frag = document.createDocumentFragment();
+      var tileEls = [], fragEls = [];
+      for (var r = 0; r < ROWS; r++) {
+        for (var c = 0; c < COLS; c++) {
+          var tl = document.createElement('div');
+          tl.className = 'tile';
+          tl.style.setProperty('--cx', c);
+          tl.style.setProperty('--cy', r);
+          tl.__d = SHATTER + rnd() * 0.30;
+          var inner = document.createElement('div');
+          inner.className = 'tin';
+          var lines = document.createElement('div');
+          lines.className = 'lines';
+          for (var j = 0; j < plan.length; j++) {
+            var L = plan[j], el = document.createElement('div');
+            el.className = 'frag ' + L.k;
+            if (L.k === 'h') el.style.top = L.p + '%'; else el.style.left = L.p + '%';
+            el.style.opacity = 0;
+            el.style.background = L.c;
+            el.__o = L.o;
+            lines.appendChild(el);
+            fragEls.push(el);
+          }
+          inner.appendChild(lines);
+          tl.appendChild(inner);
+          frag.appendChild(tl);
+          tileEls.push(tl);
+        }
+      }
+      tiles.appendChild(frag);
+
+      var full = document.getElementById('fulllines');
+      var lineEls = [];
+      for (var q = 0; q < plan.length; q++) {
+        var Lf = plan[q], fe = document.createElement('div');
+        fe.className = 'line ' + Lf.k;
+        if (Lf.k === 'h') fe.style.top = Lf.p + '%'; else fe.style.left = Lf.p + '%';
+        fe.style.background = Lf.c;
+        fe.__d = Lf.d; fe.__o = Lf.o; fe.__k = Lf.k;
+        full.appendChild(fe);
+        lineEls.push(fe);
+      }
+
+      var done = false;
+      var finish = function () {
+        if (done) return;
+        done = true;
+        document.documentElement.classList.add('go');
+        intro.classList.add('gone');
+        if (intro.parentNode) intro.parentNode.removeChild(intro);
+      };
+
+      var frame = function (T) {
+        var n, e, p;
+        for (n = 0; n < lineEls.length; n++) {
+          var le = lineEls[n];
+          p = clamp01((T - le.__d) / LDUR);
+          e = easeLine(p);
+          le.style.opacity = p <= 0 ? 0 : (p < 0.2 ? (le.__o * (p / 0.2)).toFixed(3) : le.__o);
+          le.style.transform = le.__k === 'h'
+            ? 'translateX(' + (-101 * (1 - e)).toFixed(2) + '%)'
+            : 'translateY(' + (-101 * (1 - e)).toFixed(2) + '%)';
+        }
+        if (full) full.style.opacity = T < SHATTER ? 1 : 0;
+        for (n = 0; n < fragEls.length; n++) {
+          fragEls[n].style.opacity = T < SHATTER ? 0 : fragEls[n].__o;
+        }
+        for (n = 0; n < tileEls.length; n++) {
+          var te = tileEls[n];
+          p = clamp01((T - te.__d) / TDUR);
+          e = easeTile(p);
+          te.style.transform = 'translateY(' + (13 * e).toFixed(2) + 'vh) scale(' + (1 - 0.06 * e).toFixed(3) + ')';
+          te.style.opacity = (1 - e).toFixed(3);
+        }
+      };
+
+      if (FREEZE !== null) {
+        frame(FREEZE);
+        if (FREEZE >= END) finish();
+      } else {
+        var t0 = null;
+        var tick = function (ts) {
+          if (t0 === null) t0 = ts;
+          var T = (ts - t0) / 1000;
+          frame(T);
+          if (T < END) requestAnimationFrame(tick); else finish();
+        };
+        frame(0);
+        requestAnimationFrame(tick);
+        /* hard stop: the curtain can never outlive its 1.5s, whatever the frame clock does * /
+        setTimeout(function () { frame(END); finish(); }, END * 1000 + 250);
+      }
+    }
+  }
+
+  ===== end legacy ===== */
+  var DATA = {"items": [{"id": 0, "name": "فطير سجق كيري", "desc": "", "price": "من 190 لـ 350", "sec": "فطير كيري", "img": ""}, {"id": 1, "name": "فطير بسطرمة كيري", "desc": "", "price": "من 215 لـ 355", "sec": "فطير كيري", "img": ""}, {"id": 2, "name": "فطير استربس كيري", "desc": "", "price": "من 235 لـ 420", "sec": "فطير كيري", "img": ""}, {"id": 3, "name": "فطير فراخ كيري", "desc": "", "price": "من 215 لـ 370", "sec": "فطير كيري", "img": ""}, {"id": 4, "name": "فطير ميكس لحوم كيري", "desc": "", "price": "من 220 لـ 380", "sec": "فطير كيري", "img": ""}, {"id": 5, "name": "فطير لحمة كيري", "desc": "", "price": "من 195 لـ 365", "sec": "فطير كيري", "img": ""}, {"id": 6, "name": "فطير فراخ رانش", "desc": "", "price": "من 215 لـ 360", "sec": "فطير كيري", "img": ""}, {"id": 7, "name": "فطير سوبر رانش", "desc": "", "price": "من 360 لـ 530", "sec": "فطير كيري", "img": ""}, {"id": 8, "name": "فطيرة سجق بسطرمة كيري", "desc": "", "price": "من 250 لـ 400", "sec": "فطير كيري", "img": ""}, {"id": 9, "name": "حواوشي إيطالي لحمة", "desc": "", "price": "من 170 لـ 270", "sec": "حواوشي إيطالي", "img": ""}, {"id": 10, "name": "حواوشي إيطالي سجق بلدي", "desc": "", "price": "من 165 لـ 255", "sec": "حواوشي إيطالي", "img": ""}, {"id": 11, "name": "حواوشي إيطالي فراخ", "desc": "", "price": "من 185 لـ 285", "sec": "حواوشي إيطالي", "img": ""}, {"id": 12, "name": "حواوشي إيطالي سوسيس", "desc": "", "price": "من 160 لـ 250", "sec": "حواوشي إيطالي", "img": ""}, {"id": 13, "name": "حواوشي ميكس لحوم", "desc": "", "price": "من 190 لـ 290", "sec": "حواوشي إيطالي", "img": ""}, {"id": 14, "name": "حواوشي بسطرمة", "desc": "", "price": "من 185 لـ 285", "sec": "حواوشي إيطالي", "img": ""}, {"id": 15, "name": "صاروخ سوسيس", "desc": "", "price": "150", "sec": "صاروخ القليوبي", "img": ""}, {"id": 16, "name": "صاروخ سجق بلدي", "desc": "", "price": "150", "sec": "صاروخ القليوبي", "img": ""}, {"id": 17, "name": "صاروخ لحمة بلدي", "desc": "", "price": "155", "sec": "صاروخ القليوبي", "img": ""}, {"id": 18, "name": "صاروخ فراخ", "desc": "", "price": "175", "sec": "صاروخ القليوبي", "img": ""}, {"id": 19, "name": "صاروخ فواكه البحر", "desc": "", "price": "320", "sec": "صاروخ القليوبي", "img": ""}, {"id": 20, "name": "صاروخ بسطرمة", "desc": "", "price": "175", "sec": "صاروخ القليوبي", "img": ""}, {"id": 21, "name": "صاروخ ميكس لحوم", "desc": "", "price": "180", "sec": "صاروخ القليوبي", "img": ""}, {"id": 22, "name": "صاروخ جبنة مشكلة", "desc": "", "price": "150", "sec": "صاروخ القليوبي", "img": ""}, {"id": 23, "name": "صاروخ جمبري", "desc": "", "price": "290", "sec": "صاروخ القليوبي", "img": ""}, {"id": 24, "name": "مكرونة لزانيا", "desc": "", "price": "135", "sec": "مكرونات القليوبي", "img": ""}, {"id": 25, "name": "مكرونة بشاميل لحمة", "desc": "", "price": "135", "sec": "مكرونات القليوبي", "img": ""}, {"id": 26, "name": "مكرونة تشيز الفريدو", "desc": "", "price": "130", "sec": "مكرونات القليوبي", "img": ""}, {"id": 27, "name": "مكرونة تشرتسكو", "desc": "", "price": "150", "sec": "مكرونات القليوبي", "img": ""}, {"id": 28, "name": "مكرونة بشاميل فراخ", "desc": "", "price": "160", "sec": "مكرونات القليوبي", "img": ""}, {"id": 29, "name": "إسباني سادة", "desc": "", "price": "90", "sec": "إسباني القليوبي", "img": ""}, {"id": 30, "name": "إسباني بولو تيز", "desc": "", "price": "120", "sec": "إسباني القليوبي", "img": ""}, {"id": 31, "name": "إسباني سجق بلدي", "desc": "", "price": "125", "sec": "إسباني القليوبي", "img": ""}, {"id": 32, "name": "إسباني مشروم", "desc": "", "price": "125", "sec": "إسباني القليوبي", "img": ""}, {"id": 33, "name": "إسباني سوبر سبيشل", "desc": "", "price": "145", "sec": "إسباني القليوبي", "img": ""}, {"id": 34, "name": "إسباني فراخ", "desc": "", "price": "120", "sec": "إسباني القليوبي", "img": ""}, {"id": 35, "name": "إسباني ميكس لحوم", "desc": "", "price": "165", "sec": "إسباني القليوبي", "img": ""}, {"id": 36, "name": "إسباني جمبري", "desc": "", "price": "250", "sec": "إسباني القليوبي", "img": ""}, {"id": 37, "name": "إسباني ميكس فراخ", "desc": "", "price": "275", "sec": "إسباني القليوبي", "img": ""}, {"id": 38, "name": "خضار", "desc": "", "price": "من 130 لـ 250", "sec": "قسم الصيامي", "img": ""}, {"id": 39, "name": "تونة", "desc": "", "price": "من 180 لـ 310", "sec": "قسم الصيامي", "img": ""}, {"id": 40, "name": "جمبري", "desc": "", "price": "من 230 لـ 380", "sec": "قسم الصيامي", "img": ""}, {"id": 41, "name": "مشروم", "desc": "", "price": "من 160 لـ 290", "sec": "قسم الصيامي", "img": ""}, {"id": 42, "name": "فواكه البحر", "desc": "", "price": "من 280 لـ 435", "sec": "قسم الصيامي", "img": ""}, {"id": 43, "name": "سالمون", "desc": "", "price": "من 310 لـ 475", "sec": "قسم الصيامي", "img": ""}, {"id": 44, "name": "بيتزا سجق مدخن", "desc": "", "price": "من 160 لـ 300", "sec": "بيتزا شرقي", "img": "../img/pizza/27582711.jpg"}, {"id": 45, "name": "بيتزا سجق عادي", "desc": "", "price": "من 155 لـ 290", "sec": "بيتزا شرقي", "img": "../img/pizza/27647973.jpg"}, {"id": 46, "name": "بيتزا سجق بلدي", "desc": "", "price": "من 160 لـ 300", "sec": "بيتزا شرقي", "img": "../img/pizza/29021747.jpg"}, {"id": 47, "name": "بيتزا بالتونة", "desc": "", "price": "من 200 لـ 350", "sec": "بيتزا شرقي", "img": "../img/pizza/29039060.jpg"}, {"id": 48, "name": "بيتزا تونة قطع", "desc": "", "price": "من 250 لـ 400", "sec": "بيتزا شرقي", "img": "../img/pizza/29039068.jpg"}, {"id": 49, "name": "بيتزا بلوبيف", "desc": "", "price": "من 210 لـ 360", "sec": "بيتزا شرقي", "img": "../img/pizza/29039071.jpg"}, {"id": 50, "name": "بيتزا بالخضار", "desc": "", "price": "من 145 لـ 265", "sec": "بيتزا شرقي", "img": "../img/pizza/29177192.jpg"}, {"id": 51, "name": "بيتزا بالمشروم", "desc": "", "price": "من 170 لـ 300", "sec": "بيتزا شرقي", "img": "../img/pizza/29609013.jpg"}, {"id": 52, "name": "بيتزا بالفراخ", "desc": "", "price": "من 185 لـ 310", "sec": "بيتزا شرقي", "img": "../img/pizza/29966770.jpg"}, {"id": 53, "name": "بيتزا فراخ مشكل", "desc": "", "price": "من 210 لـ 360", "sec": "بيتزا شرقي", "img": "../img/pizza/31587821.jpg"}, {"id": 54, "name": "بيتزا بالبسطرمة", "desc": "", "price": "من 185 لـ 320", "sec": "بيتزا شرقي", "img": "../img/pizza/31596394.jpg"}, {"id": 55, "name": "بيتزا باللحمة البلدية", "desc": "", "price": "من 165 لـ 310", "sec": "بيتزا شرقي", "img": "../img/pizza/31706370.jpg"}, {"id": 56, "name": "بيتزا جبن مشكلة", "desc": "", "price": "من 160 لـ 300", "sec": "بيتزا شرقي", "img": "../img/pizza/32235261.jpg"}, {"id": 57, "name": "بيتزا ميكس لحوم", "desc": "", "price": "من 190 لـ 350", "sec": "بيتزا شرقي", "img": "../img/pizza/32872507.jpg"}, {"id": 58, "name": "بيتزا جمبري", "desc": "", "price": "من 300 لـ 455", "sec": "بيتزا شرقي", "img": "../img/pizza/32872596.jpg"}, {"id": 59, "name": "بيتزا فواكه البحر", "desc": "", "price": "من 330 لـ 495", "sec": "بيتزا شرقي", "img": "../img/pizza/33457949.jpg"}, {"id": 60, "name": "جبنة رومي", "desc": "", "price": "50", "sec": "إضافات", "img": ""}, {"id": 61, "name": "موتزاريلا", "desc": "", "price": "50", "sec": "إضافات", "img": ""}, {"id": 62, "name": "لحوم", "desc": "", "price": "70", "sec": "إضافات", "img": ""}, {"id": 63, "name": "جبنة كيري", "desc": "", "price": "70", "sec": "إضافات", "img": ""}, {"id": 64, "name": "إضافة جمبري", "desc": "", "price": "160", "sec": "إضافات", "img": ""}, {"id": 65, "name": "إضافة فراخ", "desc": "", "price": "75", "sec": "إضافات", "img": ""}, {"id": 66, "name": "إضافة بسطرمة", "desc": "", "price": "75", "sec": "إضافات", "img": ""}, {"id": 67, "name": "صوص باربيكيو", "desc": "", "price": "35", "sec": "إضافات", "img": ""}, {"id": 68, "name": "صوص رانش", "desc": "", "price": "40", "sec": "إضافات", "img": ""}, {"id": 69, "name": "كول سلو", "desc": "", "price": "20", "sec": "إضافات", "img": ""}]};
+  var PHONE = "201002489480";
+  var byId = {};
+  DATA.items.forEach(function(it){ byId[it.id] = it; });
+
+  /* scroll reveal */
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  /* top bar */
+  var top = document.getElementById('top');
+  var hero = document.querySelector('.hero');
+  var onScroll = function(){
+    top.classList.toggle('on', window.scrollY > hero.offsetHeight - 120);
+  };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  /* chips active */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips a'));
+  var secs = Array.prototype.slice.call(document.querySelectorAll('.sec'));
+  var so = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        var i = secs.indexOf(e.target);
+        chips.forEach(function(c,j){ c.classList.toggle('on', j === i); });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){ so.observe(s); });
+  chips[0] && chips[0].classList.add('on');
+
+  /* item page */
+  var d = document.getElementById('detail');
+  var dImg = document.getElementById('dImg'), dName = document.getElementById('dName'),
+      dDesc = document.getElementById('dDesc'), dPrice = document.getElementById('dPrice'),
+      dKick = document.getElementById('dKick'), dOrder = document.getElementById('dOrder');
+  var openId = null;
+
+  function fill(it){
+    dImg.src = 'assets/f/' + it.img;
+    dImg.alt = it.name;
+    dKick.textContent = it.sec;
+    dName.textContent = it.name;
+    dPrice.textContent = it.price;
+    dDesc.textContent = it.desc;
+    dOrder.__item = it.name + ' — ' + it.price + ' جنيه';
+  }
+  function open(id, push){
+    var it = byId[id]; if(!it) return;
+    fill(it); openId = id;
+    d.classList.add('open'); d.setAttribute('aria-hidden','false');
+    d.scrollTop = 0; document.body.style.overflow = 'hidden';
+    if(push !== false) history.pushState({item:id}, '', '#/i/' + id);
+  }
+  function close(pop){
+    d.classList.remove('open'); d.setAttribute('aria-hidden','true');
+    document.body.style.overflow = ''; openId = null;
+    if(pop !== false) history.back();
+  }
+  document.addEventListener('click', function(e){
+    var c = e.target.closest('.card');
+    if(c){ open(+c.dataset.id); }
+  });
+  document.getElementById('dBack').addEventListener('click', function(){ close(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && openId !== null) close();
+  });
+  window.addEventListener('popstate', function(){
+    var m = location.hash.match(/^#\/i\/(\d+)$/);
+    if(m){ open(+m[1], false); }
+    else if(openId !== null){ close(false); }
+  });
+
+  /* order form: builds a whatsapp message to the restaurant, nothing is stored or sent */
+  var of = document.getElementById('of'), ofX = document.getElementById('ofX'),
+      fName = document.getElementById('fName'), fPhone = document.getElementById('fPhone'),
+      oName = document.getElementById('oName'), oPhone = document.getElementById('oPhone'),
+      oAddr = document.getElementById('oAddr'), oNote = document.getElementById('oNote');
+  var validPhone = function (v) { return /^01[0125][0-9]{8}$/.test(v); };
+  function openOrder(pre){
+    oNote.value = pre || '';
+    fName.classList.remove('err'); fPhone.classList.remove('err');
+    of.classList.add('open'); of.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeOrder(){
+    of.classList.remove('open'); of.setAttribute('aria-hidden','true');
+    document.body.style.overflow = openId !== null ? 'hidden' : '';
+  }
+  dOrder.addEventListener('click', function(){ openOrder(dOrder.__item || ''); });
+  ofX.addEventListener('click', closeOrder);
+  of.addEventListener('click', function(e){ if(e.target === of) closeOrder(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && of.classList.contains('open')) closeOrder();
+  });
+  oPhone.addEventListener('input', function(){
+    oPhone.value = oPhone.value.replace(/[^0-9]/g, '').slice(0, 11);
+    fPhone.classList.remove('err');
+  });
+  oName.addEventListener('input', function(){ fName.classList.remove('err'); });
+  document.getElementById('ofSend').addEventListener('click', function(){
+    var name = oName.value.trim(), phone = oPhone.value.replace(/[^0-9]/g, ''),
+        addr = oAddr.value.trim(), note = oNote.value.trim(), ok = true;
+    fName.classList.toggle('err', !name); if(!name) ok = false;
+    fPhone.classList.toggle('err', !validPhone(phone)); if(!validPhone(phone)) ok = false;
+    if(!ok){ (name ? oPhone : oName).focus(); return; }
+    var lines = ['طلب من منيو بيتزا القليوبي', '', 'الاسم: ' + name, 'الموبايل: ' + phone];
+    if(addr) lines.push('العنوان: ' + addr);
+    if(note) lines.push('الطلب: ' + note);
+    window.open('https://wa.me/' + PHONE + '?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+  });
+  var m0 = location.hash.match(/^#\/i\/(\d+)$/);
+  if(m0){ open(+m0[1], false); }
+})();
+</script>
+</body>
+</html>

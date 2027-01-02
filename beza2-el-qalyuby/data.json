@@ -1,0 +1,13 @@
+{
+ "slug": "beza2-el-qalyuby",
+ "name": "بيتزا القليوبي",
+ "cuisine": "بيتزا وفطير",
+ "city": "القاهرة",
+ "phone": "01002489480",
+ "items": 70,
+ "sections": 8,
+ "cats": {
+  "none": 54,
+  "pizza": 16
+ }
+}
