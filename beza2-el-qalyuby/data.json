@@ -4,10 +4,10 @@
  "cuisine": "بيتزا وفطير",
  "city": "القاهرة",
  "phone": "01002489480",
- "items": 134,
- "sections": 13,
+ "items": 176,
+ "sections": 19,
  "cats": {
-  "none": 118,
+  "none": 160,
   "pizza": 16
  }
 }
